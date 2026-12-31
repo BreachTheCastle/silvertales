@@ -3,7 +3,7 @@
    With it on, the lists and pages show d/next.json (built by tools/next.py from next/) over the current text, and
    equipment is converted while it is shown. Nothing here is ever saved, and editors always get the current text. */
 (() => {
-const KEY = "st_rules", H = document.documentElement, S = "◆", RAW = /Edit$|^(BulkEdit|Export|AdminDashboard|ContentLinkAuditor|EntityConnections|DraftManager)$/;
+const KEY = "st_rules", H = document.documentElement, S = "◆", RAW = /Edit$|^(BulkEdit|Export|CharacterSheet|CharacterBuilder|AdminDashboard|ContentLinkAuditor|EntityConnections|DraftManager)$/;
 let on = false; try { on = localStorage.getItem(KEY) === "next"; } catch {}
 try { const u = new URL(location.href), q = u.searchParams.get("rules"); if (q === "next" || q === "now") { on = q === "next"; localStorage.setItem(KEY, q); u.searchParams.delete("rules"); history.replaceState(history.state, "", u); } } catch {}
 window.stRules = () => on ? "next" : "now";

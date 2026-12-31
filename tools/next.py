@@ -94,8 +94,8 @@ def bundles(out):
     a = lambda E, i, n: f'<a href="#{E}Detail-{i}">{html.escape(n)}</a>'
     t = "<table><thead><tr><th>Origin</th><th>Heritage</th><th>Culture</th><th>Background</th><th>Good for</th></tr></thead><tbody>" + "".join(f"<tr><td><strong>{x['name']}</strong><br>{html.escape(x['who'])}</td><td>{a('Heritage', x['heritage'], x['names'][0])}</td><td>{a('Culture', x['culture'], x['names'][1])}</td><td>{a('Background', x['background'], x['names'][2])}</td><td>{', '.join(x['good'])}</td></tr>" for x in B) + "</tbody></table>"
     return B, [t], warn
-def themes(out, T):
-    sp = {r["id"]: r for p in glob.glob(os.path.join(out, "Spell.[0-9]*.json")) for r in json.loads(read(p))}; o = []
+def themes(out, T, done):
+    sp = {r["id"]: r for p in glob.glob(os.path.join(out, "Spell.[0-9]*.json")) for r in json.loads(read(p))}; sp = {i: {**r, **done.get(i, {})} for i, r in sp.items()}; o = []
     for n, t in T.items():
         rows = "".join(f'<tr><td>{"Cantrip" if int(l) == 0 else "Level " + str(l)}</td><td><a href="#SpellDetail-{i}">{html.escape(sp[i]["name"])}</a></td><td>{html.escape(re.sub("<[^>]+>", "", sp[i].get("summary") or ""))}</td></tr>' for l, i in sorted(((l, i) for l, i in ((l, x["id"]) for l, x in t["signature"].items()) if i in sp), key=lambda x: int(x[0])))
         o += ["## " + n, t["about"], f"<table><thead><tr><th>Level</th><th>Signature spell</th><th>What it does</th></tr></thead><tbody>{rows}</tbody></table>"]
@@ -121,7 +121,7 @@ def main(out=None):
     ready = ["| What | Converted | Of all |", "| Core rules, weapons, armor, equipment | All | |"] + [f"| {n} | {len(entries[E]) if len(entries.get(E, ())) < len(pub[E]) else 'All'} | {len(pub[E])} |" for E, n in READY if E in entries]
     todo = [n.lower() for E, n in READY if E not in entries]
     if todo: ready += ["", "Not started yet: " + ", ".join(todo) + "."]
-    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_, "themes": themes(out, T) if T else [], "ready": ready}
+    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_, "themes": themes(out, T, entries.get("Spell", {})) if T else [], "ready": ready}
     for p in sorted(glob.glob(os.path.join(N, "rules", "*.md"))):
         if not T and "themes" in p: continue
         L = [y for x in read(p).rstrip().split("\n") for y in (fill[x[2:-2]] if re.fullmatch(r"\{\{\w+\}\}", x) else [x if T else x.replace(", Spell themes", "")])]; key = os.path.basename(p)[:2]; h = {"name": L[0][2:].strip()}; i = 1
@@ -167,4 +167,27 @@ def main(out=None):
     print(f"New rules: {len(rules)} pages, {len(set(hide))} older pages hidden, {len(G)} tooltips, {sum(map(len, entries.values()))} rewritten entries.")
     for w in warn: print("  !", w)
 
-if __name__ == "__main__": main(*sys.argv[1:])
+def check(*files):
+    """python3 tools/next.py check FILE...: what to look at before a batch goes into next/entries. Changes nothing."""
+    OLD = r"\b(?:bonus action|as an action|spell slots?|\d+(?: feet|-foot| ft\.)|long rest|short rest|\d+ gp|gold pieces|the GM|the DM)\b"
+    pub = {}; n = 0; seen = {}
+    for p in files:
+        x = json.loads(read(p))
+        for x in x if isinstance(x, list) else [x]:
+            n += 1; E, d = x["e"], x["data"]; live = pub.setdefault(E, {r["id"]: r for q in glob.glob(os.path.join(D, E + ".[0-9]*.json")) for r in json.loads(read(q))}).get(d["id"]); say = lambda t: print(f"{os.path.basename(p)}: {d.get('name')}: {t}")
+            if not live: say("not public"); continue
+            for k, v in d.items():
+                if live.get(k) and v and type(v) is not type(live[k]) and {type(v), type(live[k])} & {list, dict}: say(f"{k} is a {type(v).__name__}, the site has a {type(live[k]).__name__}")
+                if k not in live and k not in ("ap", "mana", "theme", "points", "role", "guardian", "routine", "initiative_score"): say(f"new field {k}")
+                for f, t in ((k, v),): seen.setdefault((E, d["id"], f), []).append(p)
+            old = re.findall(OLD, json.dumps({k: v for k, v in d.items() if k not in ("name", "id")}, ensure_ascii=False)); 
+            if old: say("old words: " + ", ".join(sorted(set(old))[:8]))
+            for f in ("features", "traits"):
+                if isinstance(live.get(f), list) and isinstance(d.get(f), list):
+                    gone = {a.get("name") for a in live[f]} - {re.sub(r"\s*[◆↺○]+$", "", a.get("name") or "") for a in d[f]}
+                    if gone: say(f"{f} no longer there: " + ", ".join(map(str, sorted(gone, key=str))))
+    for (E, i, f), ps in seen.items():
+        if len(ps) > 1 and f not in ("id", "name"): print(f"{E} {i}: {f} is in {len(ps)} files: {', '.join(map(os.path.basename, ps))}")
+    print(n, "entries checked")
+
+if __name__ == "__main__": check(*sys.argv[2:]) if sys.argv[1:2] == ["check"] else main(*sys.argv[1:])

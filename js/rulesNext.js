@@ -18,3 +18,26 @@ export const NEXT = {
     long: { n: "Long Rest", time: "8 hours, safe haven", hp: "all", temp: "clear", hitDice: "all", exertion: "all", slots: "all", points: "all", uses: ["short", "long"], tracks: true, haven: true, death: true },
   },
 };
+
+/* The rules a group can switch (next/optional.md, window.stOptional()). Each one here gets a copy of the rules in use and changes only its own part.
+   "on" runs when the rule is on, "off" when it's off. The ones that don't touch a sheet aren't listed. */
+const say = (r, k, t) => { r.common = { ...r.common, [k]: [...r.common[k], t] }; }, turn = (r, k, one) => { r.turn = r.turn.map(t => t.k === k ? { ...t, one } : t); }, sums = (r, o) => { r.sums = { ...r.sums, ...o }; }, rests = (r, f) => { r.rests = { ...r.rests }; f(r.rests); };
+export const OPTIONAL = {
+  high: { on: r => { r.maxLevel = 20; } },
+  dr: { on: r => { r.soak = { light: 1, medium: 2, heavy: 4 }; r.common = { ...r.common, bonus: r.common.bonus.map(x => x[0] === "Guard" ? ["Guard", "+2 to AC and Dexterity saves until your next turn."] : x) }; } },
+  map: { on: r => turn(r, "bonus", "Strike up to three times a turn. The second is at −4 and the third at −8, or −2 and −6 with Extra Attack.") },
+  lvsave: { on: r => { r.saves = { all: true, level: true }; } },
+  mana27: { on: r => { r.mana = { ...r.mana, extra: [7, 5], costs: [0, 2, 3, 5, 6, 7, 9, 10, 11, 13] }; } },
+  wounds: { on: r => { r.tracks = [...r.tracks, { k: "wounds", n: "Wounds", max: 10, rest: 2, haven: true, one: "Each Wound fills 1 Item Slot." }]; } },
+  usage: { on: r => { r.usage = ["d12", "d10", "d8", "d6", "d4"]; } },
+  supply: { off: r => { r.noSupply = true; rests(r, x => { x.camp = { ...x.camp, time: "A night", supply: 0 }; }); } },
+  slots: { off: r => { r.noLoad = true; } },
+  destiny: { off: r => { r.noDestiny = true; } },
+  haven: { off: r => rests(r, x => { x.long = { ...x.long, time: "8 hours", haven: true }; delete x.camp; }) },
+  weekrest: { on: r => rests(r, x => { x.short = { ...x.short, time: "A night" }; x.long = { ...x.long, time: "A week, safe haven" }; delete x.camp; }) },
+  corruption: { on: r => { r.tracks = r.tracks.map(t => t.k === "corruption" ? { ...t, flag: undefined } : t); } },
+  deed: { on: r => say(r, "free", ["Deed Die", "Warriors: roll it with a Strike, once a turn. On a hit and 3 or more: push 1 Space, trip, stop its Reaction, slip 2 Spaces past, or Disadvantage on its next attack. d4, d6 from 5th level, d8 from 11th."]) },
+  escalation: { on: r => say(r, "free", ["Escalation die", "Add it to attack rolls and to your spell and maneuver DCs: +1 in round 2, +2 in round 3, +3 from round 4."]) },
+  backlash: { on: r => say(r, "action", ["Spell backlash", "Pay less Mana for a spell: 1 less, or 2 less with Bigger Mana costs. Then roll a d20 + your spellcasting modifier against DC 12 + the spell's level. If you fail, you take 1d6 Psychic damage for each level of the spell."]) },
+  popcorn: { on: r => say(r, "free", ["Pass the turn", "When your turn ends, you choose who acts next: anyone who hasn't acted this round."]) },
+};

@@ -54,14 +54,16 @@ export const RULES = {
     { k: "gear", n: "Gear", ask: "What do you carry?", help: "Take a ready-made set, or take gold and shop." },
     { k: "done", n: "Finish", ask: "Meet your hero", help: "Check it over, give it a name, and play." },
   ],
+  /* more than one class: how much of a class's level counts for the shared spell slots, and whose table those come from */
+  multi: { table: "wizard", slots: { arcanist: 1, bard: 1, cleric: 1, druid: 1, sorcerer: 1, spiritualist: 1, witch: 1, wizard: 1, dirgesinger: 1, "leyline master": 1, herald: 1 / 2, magus: 1 / 2, shamanist: 1 / 2, "pious protector": 3 / 4, spellslinger: 3 / 4, inquisitor: 2 / 3, artificer: 0 } },
   specialties: 2, giftLevel: 1, paragonLevel: 10, raise: { points: 2, feat: true },
   languages: ["Common", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc", "Abyssal", "Celestial", "Draconic", "Infernal", "Primordial", "Sylvan", "Undercommon", "Deep Speech", "Thieves' Cant", "Sign language"],
 };
 
 /* Which rules are in use: today's, or the new ones from rulesNext.js when the site's switch is on. RULES itself changes, so everything follows. */
-import { NEXT } from "./rulesNext.js";
+import { NEXT, OPTIONAL } from "./rulesNext.js";
 const NOW = { ...RULES };
-export function useSet(k) { const on = k || (globalThis.stRules && globalThis.stRules() === "next" ? "next" : "now"); for (const x in RULES) if (!(x in NOW)) delete RULES[x]; Object.assign(RULES, NOW); if (on === "next") { const { sums, ...rest } = NEXT; Object.assign(RULES, rest, { sums: { ...NOW.sums, ...sums } }); } return on; }
+export function useSet(k) { const on = k || (globalThis.stRules && globalThis.stRules() === "next" ? "next" : "now"); for (const x in RULES) if (!(x in NOW)) delete RULES[x]; Object.assign(RULES, NOW); if (on === "next") { const { sums, ...rest } = NEXT; Object.assign(RULES, rest, { sums: { ...NOW.sums, ...sums } }); const o = globalThis.stOptional && globalThis.stOptional() || {}; for (const k in OPTIONAL) { const f = k in o && OPTIONAL[k][o[k] ? "on" : "off"]; if (f) f(RULES); } } return on; }
 
 export const isNext = () => RULES.ap !== undefined;
 export function using(k, f) { const was = isNext() ? "next" : "now"; if (was === k) return f(); useSet(k); try { return f(); } finally { useSet(was); } }

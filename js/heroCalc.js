@@ -39,13 +39,17 @@ export function hpParts(s, char) {
   if (num(s.hp_bonus)) out.push(["Extra", num(s.hp_bonus)]);
   return out;
 }
+/* armor as damage reduction: how much it takes off a weapon hit, by the kind of armor */
+export const soak = s => { const a = s.ac_armor; return !RULES.soak || !a || !a.base ? 0 : RULES.soak[a.dex === false ? "heavy" : a.max != null ? "medium" : "light"]; };
 export function acParts(s) {
   const v = vars(s), a = s.ac_armor, out = [];
-  if (a && a.base) { out.push([s.armor_name || "Armor", a.base]); if (a.dex !== false) out.push([`Dexterity${a.max != null && v.dex > a.max ? ` (at most ${a.max})` : ""}`, a.max != null ? Math.min(a.max, v.dex) : v.dex]); }
+  if (RULES.soak) out.push(["Base", 10], ["Dexterity", v.dex]);
+  else if (a && a.base) { out.push([s.armor_name || "Armor", a.base]); if (a.dex !== false) out.push([`Dexterity${a.max != null && v.dex > a.max ? ` (at most ${a.max})` : ""}`, a.max != null ? Math.min(a.max, v.dex) : v.dex]); }
   else out.push(...pieces(s.ac_base_formula || RULES.sums.unarmored_ac, v, NAMES).map(p => [p[0] === "Base" ? "No armor" : p[0], p[1]]));
   if (num(s.shield_bonus)) out.push(["Shield", num(s.shield_bonus)]); if (num(s.ac_bonus)) out.push(["Other bonus", num(s.ac_bonus)]);
   return out;
 }
+const saveBy = (s, a, v) => RULES.saves.level ? s[a + "_save_prof"] ? v.level : Math.floor(v.level / 2) : s[a + "_save_prof"] || RULES.saves.all ? v.prof : 0;
 const total = p => p.reduce((n, x) => n + x[1], 0);
 
 /* Everything the sheet fills in by itself. Returns only what is different, so a sheet nobody touched stays as it was. */
@@ -55,7 +59,7 @@ export function settle(s, campaign, char, locked) {
   if (s.prof_auto && lv) put("proficiency_bonus", store(sum(RULES.prof, { level: lv - freeLevel(s, lv) })));
   if (s.auto_calculate_modifiers) for (const a of AB) { const n = parseInt(s[a + "_score"]); put(a + "_mod", isNaN(n) ? "" : store(sum(RULES.mod, { score: n }))); }
   const w = { ...s, ...p }, v = vars(w, char), save = house(campaign, "save", v), skill = house(campaign, "skill", v);
-  if (s.auto_calculate_saves) for (const a of AB) put(a + "_save", store(v[a] + (s[a + "_save_prof"] || RULES.saves.all ? v.prof : 0) + save));
+  if (s.auto_calculate_saves) for (const a of AB) put(a + "_save", store(v[a] + saveBy(s, a, v) + save));
   if (s.auto_calculate_modifiers) put("initiative", store(v[abKey(s.initiative_attr) || "dex"]));
   if (s.auto_calculate_skills) {
     const fix = extra => k => { const n = (v[abKey(k.attr)] ?? v.str) + (k.proficient ? v.prof : s.jack_of_all_trades ? Math.floor(v.prof / 2) : 0) + extra, m = store(n); return k.mod === m ? k : { ...k, mod: m }; };
@@ -108,13 +112,19 @@ export function weight(s) {
   return Math.round(w * 100) / 100;
 }
 
+/* Item Slots, from the weight in pounds. Small things that count as nothing one by one still add up. */
+export function slotsUsed(s) {
+  const each = w => w < 1 ? 0 : w <= 10 ? 1 : w <= 30 ? 2 : Math.ceil(w / 10); let n = num(s.wounds) + (RULES.noSupply || RULES.usage ? 0 : Math.ceil(num(s.supply_current) / 5));
+  for (const i of list(s.inventory)) { if (i.not_carried) continue; const w = num(i.weight), q = String(i.qty ?? "") === "" ? 1 : num(i.qty); n += w >= 1 ? each(w) * q : each(w * q); } return n;
+}
+
 /* "Where does this number come from?" for the sheet's little sums */
 export function why(s, k, campaign, char) {
   const v = vars(s, char), P = "Proficiency bonus";
   if (k === "ac") return acParts(s); if (k === "hp") return hpParts(s, char);
   if (k === "initiative") { const a = abKey(s.initiative_attr) || "dex"; return [[ABN[a], v[a]], ...(num(s.initiative_bonus) ? [["Bonus", num(s.initiative_bonus)]] : [])]; }
   if (k === "prof") return [["Level " + v.level, sum(RULES.prof, v)]];
-  if (k.startsWith("save:")) { const a = k.slice(5), h = house(campaign, "save", v); return [[ABN[a], v[a]], ...(s[a + "_save_prof"] || RULES.saves.all ? [[P, v.prof]] : []), ...(h ? [["Campaign rule", h]] : [])]; }
+  if (k.startsWith("save:")) { const a = k.slice(5), h = house(campaign, "save", v); return [[ABN[a], v[a]], ...(saveBy(s, a, v) ? [[RULES.saves.level ? s[a + "_save_prof"] ? "Your level" : "Half your level" : P, saveBy(s, a, v)]] : []), ...(h ? [["Campaign rule", h]] : [])]; }
   if (k.startsWith("skill:")) { const x = [...list(s.skills), ...list(s.custom_skills), ...list(s.custom_tools)].find(y => y.name === k.slice(6)); if (!x) return []; const a = abKey(x.attr) || "str", h = list(s.skills).includes(x) ? house(campaign, "skill", v) : 0; return [[ABN[a], v[a]], ...(x.proficient ? [[P, v.prof]] : s.jack_of_all_trades ? [["Half proficiency", Math.floor(v.prof / 2)]] : []), ...(h ? [["Campaign rule", h]] : [])]; }
   if (k === "man_dc") { const a = abKey(s.man_save_dc_ability) || "str"; return [["Base", 8], [P, v.prof], [ABN[a], v[a]], ...(num(s.man_save_dc_bonus) ? [["Bonus", num(s.man_save_dc_bonus)]] : [])]; }
   if (k === "exertion") return [[RULES.sums.exertion === "2 * prof" ? "Twice your proficiency bonus" : RULES.sums.exertion.replace("warrior", "warrior level"), sum(RULES.sums.exertion, v)], ...(num(s.man_exertion_bonus) ? [["Bonus", num(s.man_exertion_bonus)]] : []), ...(house(campaign, "exertion", v) ? [["Campaign rule", house(campaign, "exertion", v)]] : [])];
@@ -183,11 +193,13 @@ export const roll = n => 1 + Math.floor((crypto.getRandomValues(new Uint32Array(
 export function parseDice(t) { const dice = []; let plus = 0; for (const m of String(t || "").replace(/−/g, "-").replace(/\s/g, "").matchAll(/([+-]?)(\d*)d(\d+)|([+-]?\d+)/gi)) if (m[3]) dice.push({ n: +(m[2] || 1), sides: +m[3], neg: m[1] === "-" }); else plus += +m[4]; return { dice, plus }; }
 
 /* The new rules never touch the saved numbers: what they work out differently, and what is spent under them, is kept apart in sheet.next. */
-const APART = [...AB.map(a => a + "_save"), "man_exertion_max", "man_exertion_current", "spell_points_max", "spell_points_current", "spell_slots", "spell_resource_mode", "just_up", "max_weight"];
+const APART = [...AB.map(a => a + "_save"), "man_exertion_max", "man_exertion_current", "spell_points_max", "spell_points_current", "spell_slots", "spell_resource_mode", "just_up", "max_weight", "wounds", "usage"];
 export function view(s, campaign, char) {
   if (!isNext() || !s) return s; const n = s.next || {}, v = vars(s, char), known = v.warrior || v.caster || v.half_caster || v.little, w = { ...s, ...n }, p = settle(w, campaign, char); for (const k of APART) if (k in p && (k !== "man_exertion_max" || v.warrior)) w[k] = p[k];
   if (v.warrior && n.man_exertion_current === undefined) w.man_exertion_current = w.man_exertion_max;
-  const mana = (v.caster || v.half_caster || v.little ? sum(RULES.mana.full, v) + sum(RULES.mana.half, v) + sum(RULES.mana.little, v) + (v.caster ? 3 : 2) : 0); if (known && mana) { w.spell_points_max = String(mana); w.spell_points_current = n.spell_points_current ?? String(mana); w.spell_resource_mode = "points"; w.spell_slots = Object.fromEntries(Object.keys(s.spell_slots || {}).map(k => [k, { ...s.spell_slots[k], max: 0, used: 0 }])); }
+  const mana = (v.caster || v.half_caster || v.little ? sum(RULES.mana.full, v) + sum(RULES.mana.half, v) + sum(RULES.mana.little, v) + (RULES.mana.extra || [3, 2])[v.caster ? 0 : 1] : 0); if (known && mana) { w.spell_points_max = String(mana); w.spell_points_current = n.spell_points_current ?? String(mana); w.spell_resource_mode = "points"; w.spell_slots = Object.fromEntries(Object.keys(s.spell_slots || {}).map(k => [k, { ...s.spell_slots[k], max: 0, used: 0 }])); }
+  if (RULES.soak && s.ac_auto) w.ac = String(total(acParts(w)));
+  const x = list(((s.build || {}).picks || {}).nextra)[0]; if (x && !`${s.prof_languages}, ${s.prof_tools}`.toLowerCase().includes(String(x).toLowerCase())) w.new_extra = x;
   return w;
 }
 export function apart(s, p) { if (!isNext()) return p; const out = {}, n = {}; for (const k in p) (APART.includes(k) ? n : out)[k] = p[k]; return Object.keys(n).length ? { ...out, next: { ...(s.next || {}), ...n } } : out; }

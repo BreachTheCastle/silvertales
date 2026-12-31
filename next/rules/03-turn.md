@@ -90,6 +90,12 @@ End | You stay Hidden. They must Search to find you
 
 Pay the AP for something now and name what you're waiting for. When it happens, use your Reaction to do it. If it doesn't happen before your next turn, the AP are gone. If you hold a spell, you pay its Mana now and need Concentration until you let it go.
 
+## Creatures you command
+
+A creature you summon, raise or command acts right after your turn. It has **2 AP and no Reaction**, unless its page says otherwise. If you have more than two, they make one attack roll together.
+
+?> A second creature shouldn't take as long as a second player.
+
 ## Your Reaction
 
 You have one Reaction between the start of one of your turns and the start of the next. It needs a Trigger, and it happens right after that Trigger unless it says otherwise.

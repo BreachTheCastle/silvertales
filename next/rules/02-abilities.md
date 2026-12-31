@@ -18,7 +18,7 @@ Your modifier is your score minus 10, halved and rounded down. A 16 gives you +3
 - **Any score can fight.** Each weapon says which scores it uses. See Weapons for Every Score.
 - **Constitution weapons** add half your modifier to damage, rounded down. You already get Hit Points from the same score.
 - **If your Constitution changes,** your Hit Points change too, as if you had always had the new score.
-- **Bonus Knowledge is gone.** If your character has languages, tools or specialties from it, keep them.
+- **Bonus Knowledge is gone.** Your background now gives you one more language or tool. If your character has anything from Bonus Knowledge, keep it.
 
 ?> Intelligence already has the most skills, so it didn't need free knowledge on top. Constitution has no skills, so it keeps Hit Points.
 

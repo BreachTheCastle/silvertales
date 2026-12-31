@@ -27,6 +27,17 @@ You can't use the same skill twice in a row for the same Clock. A clever idea, a
 | A cave coming down | You're outside | You're buried: 10d6 damage |
 | A ritual | It ends, or it works | It goes wrong |
 
+## Chases
+
+A chase is a Clock with 6 slices on each side. Nobody counts Spaces.
+
+- **Faster?** If one side's best Speed is higher, it starts with 1 slice filled. If it's at least twice as high, 2.
+- **Each round,** every hero does one thing: run hard (Athletics), cut through (Acrobatics), block the way (a skill, a spell or 1 Supply), or spot a shortcut (Perception).
+- **Something happens:** after each round the Narrator adds one obstacle, such as a cart, a river or a crowd. The next check has to deal with it.
+- **Running hard** more than three times in one chase gives you 1 Fatigue.
+
+## Clocks in a fight
+
 **In a fight,** working on a Clock costs {2}. If time is what matters, fill 1 slice of the Danger Clock at the start of each round.
 
 ?> Everyone can see how close you are to winning or losing, and one rule covers a dozen scenes that used to need their own.

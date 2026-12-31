@@ -1,6 +1,7 @@
 /* The "New rules" preview. window.stRules() says "now" or "next": one choice for this device, "now" unless someone turns
    it on. The owner sees a button in the header; anyone else turns it on with the owner's link (?rules=next).
-   With it on, the lists and pages show d/next.json (built by tools/next.py from next/) over the current text, and
+   With it on, the lists and pages show d/next.json (rules pages) and d/next-<Kind>.json (rewritten entries), both built by
+   tools/next.py from next/, over the current text, and
    equipment is converted while it is shown. Nothing here is ever saved, and editors always get the current text. */
 (() => {
 const KEY = "st_rules", H = document.documentElement, S = "◆", RAW = /Edit$|^(BulkEdit|Export|CharacterSheet|CharacterBuilder|AdminDashboard|ContentLinkAuditor|EntityConnections|DraftManager)$/;
@@ -10,8 +11,45 @@ window.stRules = () => on ? "next" : "now";
 const page = () => ((window.__vwin && __vwin.location.pathname) || "/").slice(1) || "Home", active = () => on && !RAW.test(page());
 
 /* ---------- the data ---------- */
-let got = null; const START = { id: "" };
-const load = () => got || (got = fetch("d/next.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The new rules didn't load."); return r.json(); }).then(d => { d.byId = new Map(d.rules.map(r => [r.id, r])); d.gone = new Set(d.hide); START.id = d.rules[0].id; return d; }).catch(e => { got = null; throw e; }));
+let got = null; const START = { id: "" }, kinds = new Map();
+const load = () => got || (got = fetch("d/next.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The new rules didn't load."); return r.json(); }).then(d => { d.byId = new Map(d.rules.map(r => [r.id, r])); d.gone = new Set(d.hide); d.has = {}; for (const E in d.ids) d.has[E] = new Set(d.ids[E]); d.entries = {}; OPT = d.options; START.id = d.rules[0].id; return d; }).catch(e => { got = null; throw e; }));
+
+/* the rewritten entries of one kind, fetched the first time a page needs them */
+const kind = (d, E) => !d.has[E] ? Promise.resolve() : kinds.get(E) || (kinds.set(E, fetch(`d/next-${E}.json`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The new rules didn't load."); return r.json(); }).then(x => { d.entries[E] = x; }).catch(e => { kinds.delete(E); throw e; })), kinds.get(E));
+
+/* ---------- which rules this group uses ----------
+   Only what differs from the start is kept, on this device. stOptional() gives { id: true or false } for every rule, or null with the preview off. */
+let OPT = [], mine = {}; const OK = "st_opt"; const readOpt = () => { try { mine = JSON.parse(localStorage.getItem(OK)) || {}; } catch { mine = {}; } }; readOpt();
+try { const u = new URL(location.href), q = u.searchParams.get("use"); if (q !== null) { mine = Object.fromEntries(q.split(".").filter(Boolean).map(x => x[0] === "-" ? [x.slice(1), false] : [x, true])); localStorage.setItem(OK, JSON.stringify(mine)); u.searchParams.delete("use"); history.replaceState(history.state, "", u); } } catch {}
+const uses = () => { const u = Object.fromEntries(OPT.map(o => [o.id, mine[o.id] === undefined ? o.on : !!mine[o.id]])); for (const o of OPT) if (u[o.id] && !o.on) for (const x of o.rep) u[x] = false; return u; };
+const by = o => OPT.find(x => !x.on && x.rep.includes(o.id) && uses()[x.id]);     // the rule that stands in for this one
+window.stOptional = () => on ? uses() : null;
+function keep(m) { for (const o of OPT) if (m[o.id] === o.on) delete m[o.id]; mine = m; try { localStorage.setItem(OK, JSON.stringify(m)); } catch {} dispatchEvent(new CustomEvent("st_rules", { detail: stRules() })); draw(); }
+function choose(id, v) {
+  const m = { ...mine, [id]: v }, o = OPT.find(x => x.id === id), said = [], name = x => (OPT.find(y => y.id === x) || {}).n, was = uses();
+  if (v) { for (const x of o.not) if (was[x]) { m[x] = false; said.push(name(x) + " is now off, because the two can't be used together."); } for (const x of o.needs) if (!was[x]) { m[x] = true; said.push(name(x) + " is now on, because this rule needs it."); } if (!o.on) for (const x of o.rep) if (was[x]) said.push("It takes the place of " + name(x) + "."); if (o.on) for (const x of OPT) if (!x.on && x.rep.includes(id) && was[x.id]) { m[x.id] = false; said.push(x.n + " is now off, because it took the place of this rule."); } }
+  else for (const x of OPT) if (x.needs.includes(id) && was[x.id]) { m[x.id] = false; said.push(x.n + " is now off too, because it needs this rule."); }
+  keep(m); return said.join(" ");
+}
+const changed = () => OPT.filter(o => uses()[o.id] !== o.on && !(o.on && by(o)));
+const link = () => { const q = Object.entries(mine).map(([k, v]) => (v ? "" : "-") + k).join("."); return location.origin + location.pathname + "?rules=next" + (q ? "&use=" + q : ""); };
+const WAYS = [["Easy and quick", { slots: false, flank: false, supply: false, milestones: true, themes: true }], ["The full game", {}], ["Grim and dangerous", { trust: false, injuries: true, weekrest: true, usage: true }]];
+function rules() {     // the switches on "Which Rules You Use", and the line on each page a choice changes
+  const R = document.querySelector("main .rule-content"); if (!R) return; const list = R.querySelectorAll(".nx-sw"), u = uses(), id = new URLSearchParams(__vwin.location.search).get("id");
+  for (const li of list) {
+    const o = OPT.find(x => li.classList.contains("nx-o-" + x.id)); if (!o) continue; let b = li.querySelector("button");
+    if (!b) { b = el("button", { type: "button", onclick: () => { const t = choose(o.id, !uses()[o.id]); const s = document.getElementById("nx-said"); if (s) s.textContent = o.n + (uses()[o.id] ? " is on. " : " is off. ") + t; } }); b.setAttribute("role", "switch"); b.setAttribute("aria-label", o.n); li.append(b); }
+    if (b.getAttribute("aria-checked") !== String(u[o.id])) b.setAttribute("aria-checked", u[o.id]); const w = o.on && !u[o.id] && by(o), t = w ? w.n + " takes its place." : ""; let n = li.querySelector(".nx-by"); if (t && !n) li.append(n = el("span", { className: "nx-by" })); if (n && n.textContent !== t) n.textContent = t;
+  }
+  if (list.length && !R.querySelector("#nx-ways")) {
+    const box = el("div", { id: "nx-ways" }), said = el("p", { id: "nx-said" }); said.setAttribute("role", "status");
+    for (const [n, m] of WAYS) box.append(el("button", { type: "button", textContent: n, onclick: () => { keep(Object.fromEntries(Object.entries(m).filter(([k]) => OPT.some(o => o.id === k)))); said.textContent = n + ": your rules are set."; } }));
+    const c = el("button", { type: "button", textContent: "Copy the link with these rules", onclick: async () => { try { await navigator.clipboard.writeText(link()); said.textContent = "Copied. Anyone who opens it gets the same rules."; } catch { said.replaceChildren(el("input", { value: link(), readOnly: true })); } } }); box.append(c);
+    list[0].parentElement.previousElementSibling.before(box, said);
+  }
+  const want = changed().filter(o => o.pages.includes(id)), sig = want.map(o => o.id).join(), old = R.querySelector(".nx-house"); if ((old ? old.dataset.s : "") === sig) return; if (old) old.remove(); if (!want.length) return;
+  const h = el("div", { className: "nx-house" }, el("p", { className: "t", textContent: "Your group plays this differently" }), el("ul", {}, ...want.map(o => el("li", {}, el("strong", { textContent: o.n + (o.on ? " is off. " : ". ") }), o.house)))); h.dataset.s = sig; const at = R.querySelector(".nx-badge"); at ? at.after(h) : R.prepend(h);
+}
 
 /* ---------- reading older gear with the new numbers ---------- */
 const COND = "blinded|charmed|deafened|frightened|grappled|restrained|poisoned(?!, frozen)|stunned|paralyzed|petrified|unconscious|incapacitated|slowed|confused|rattled|doomed|bloodied";
@@ -51,16 +89,23 @@ function gear(r) {
   if (r.description) o.description = conv(r.description); if (Array.isArray(r.variants)) o.variants = r.variants.map(v => ({ ...v, cost: v.cost && coins(String(v.cost)), description: v.description && conv(v.description), slots: v.weight > 0 ? slots({ ...v, type: r.type }) : null }));
   const ap = cost(o.description); if (ap !== undefined) o.ap = ap; return o;
 }
+const SIGN = { 0: "○", 1: "◆", 2: "◆◆", 3: "◆◆◆", reaction: "↺" }, money = x => typeof x === "string" ? coins(x, 1) : Array.isArray(x) ? x.map(money) : x && typeof x === "object" ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, money(v)])) : x;
 function one(d, E, r) {
   if (!r || r.nx) return r;
-  if (E === "MundaneEquipment") return gear(r); if (E === "MagicItem") return r.cost ? { ...r, cost: coins(String(r.cost)) } : r;
-  const p = d.entries[E] && d.entries[E][r.id]; if (E === "Class") r = { ...r, power: d.power[r.id] || "none" };
-  return p && !r.friends_only ? r._t ? { ...r, nx: 1 } : { ...r, ...p } : r;
+  if (E === "MundaneEquipment") return gear(r); if (E === "MagicItem") r = { ...r, ...(r.cost ? { cost: coins(String(r.cost)) } : {}), ...(Array.isArray(r.variants) ? { variants: r.variants.map(v => v.cost ? { ...v, cost: coins(String(v.cost)) } : v) } : {}) };
+  if (E === "Monster" && r.encounters && !r.friends_only) r = { ...r, encounters: money(r.encounters) };
+  if (r._t && d.has[E] && d.has[E].has(r.id) && !r.friends_only) return { ...(E === "Class" ? { ...r, power: d.power[r.id] || "none" } : r), nx: 1 };
+  let p = d.entries[E] && d.entries[E][r.id]; if (E === "Class") r = { ...r, power: d.power[r.id] || "none" };
+  if (!p || r.friends_only) return r; p = { ...r, ...p }; if (E === "Monster" && Array.isArray(p.actions)) p.actions = p.actions.map(a => ({ ...a, name: a.ap === undefined || a.ap === null || /[◆↺○]/.test(a.name) ? a.name : `${a.name} ${SIGN[a.ap] || ""}`.trim() })); return p;
 }
 window.stNext = {
-  async rows(E, a) { if (!active()) return a; const d = await load(); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : a; },
-  async one(E, id, r) { if (!active()) return r; const d = await load(); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
-  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : E === "Spell" ? Object.values(d.entries.Spell || {}) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins
+  async rows(E, a) { if (!active()) return a; const d = await load(); if (!a.every(r => r._t)) await kind(d, E); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : a; },
+  async one(E, id, r) { if (!active()) return r; const d = await load(); if (d.has[E] && d.has[E].has(id)) await kind(d, E); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
+  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
+  /* for the character pages, which show the new text beside the saved one: { Kind: { id: entry } }, plus class kinds and ready-made origins */
+  async entries(E) { const d = await load(); await Promise.all(E.map(k => kind(d, k))); return { entries: Object.fromEntries(E.map(k => [k, d.entries[k] || {}])), power: d.power, bundles: d.bundles }; },
+  /* role and routine at the top of a monster */
+  top(m) { const e = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); if (!m.nx || !m.role) return ""; return `<div class="nx-role"><p><b>${e(m.role)}</b>${m.guardian ? " <span>Has opportunity attacks ↺</span>" : ""}${m.initiative_score ? ` <span>Initiative score ${e(m.initiative_score)}</span>` : ""}</p>${Array.isArray(m.routine) && m.routine.length ? "<dl>" + m.routine.map(([k, v]) => `<div><dt>${e(k)}</dt><dd>${v}</dd></div>`).join("") + "</dl>" : ""}</div>`; }
 };
 
 /* ---------- the switch ---------- */
@@ -69,17 +114,17 @@ function turn(v) {
   if (v === on) return; on = v; try { localStorage.setItem(KEY, v ? "next" : "now"); } catch {}
   dispatchEvent(new CustomEvent("st_rules", { detail: stRules() })); dispatchEvent(new Event("__st_remount")); draw();
 }
-addEventListener("storage", e => { if (e.key === KEY && (e.newValue === "next") !== on) turn(e.newValue === "next"); });
+addEventListener("storage", e => { if (e.key === OK) { readOpt(); keep({ ...mine }); } if (e.key === KEY && (e.newValue === "next") !== on) turn(e.newValue === "next"); });
 const go = () => load().then(() => { __vwin.location.href = "/RuleDetail?id=" + START.id; }).catch(e => __alert(e.message));
 function open() {
   if (document.querySelector("dialog.nx-dlg")) return;
-  const link = location.origin + location.pathname + "?rules=next", d = el("dialog", { className: "nx-dlg" }), x = el("button", { type: "button", className: "x", textContent: "Close", onclick: () => d.close() });
+  const d = el("dialog", { className: "nx-dlg" }), x = el("button", { type: "button", className: "x", textContent: "Close", onclick: () => d.close() });
   const main = el("button", { type: "button", className: "nx-main", textContent: on ? "Turn the new rules off" : "Turn the new rules on", onclick: () => { d.close(); const w = !on; turn(w); if (w) go(); } });
-  const copy = el("button", { type: "button", textContent: "Copy the link for your group", onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = "Copied"; } catch { copy.replaceWith(el("input", { value: link, readOnly: true })); } } });
+  const copy = el("button", { type: "button", textContent: "Copy the link for your group", onclick: async () => { try { await navigator.clipboard.writeText(link()); copy.textContent = "Copied"; } catch { copy.replaceWith(el("input", { value: link(), readOnly: true })); } } });
   d.append(el("div", { className: "h" }, el("h2", { textContent: "New rules preview", id: "nx-h" }), x),
     el("p", { textContent: on ? "You're reading the site with the new rules." : "Read the site with the new rules: 3 Action Points a turn, Spaces, Mana, silver prices and weapons for every score." }),
-    el("ul", {}, el("li", { textContent: "Ready: the core rules, weapons, armor, equipment, Fighter, Warcaster, every combat maneuver, every cantrip and the spells those two classes use." }), el("li", { textContent: "Everything else still shows its current text, with a note on how to read it." }), el("li", { textContent: "This only changes what you see on this device. Nothing saved is changed." })),
-    el("div", { className: "b" }, main, copy), el("p", { className: "n", textContent: "Anyone who opens that link sees the new rules on their own device, until they turn them off." }));
+    el("ul", {}, el("li", { textContent: "The Start Here page lists what is converted so far." }), el("li", { textContent: "Pages that aren't converted yet keep their current text, with a note on how to read it." }), el("li", { textContent: "This only changes what you see on this device. Nothing saved is changed." })),
+    el("div", { className: "b" }, main, copy), el("p", { className: "n", textContent: "Anyone who opens that link sees the new rules on their own device, with the same optional rules as you, until they turn them off." }));
   d.setAttribute("aria-labelledby", "nx-h"); d.onclick = e => { if (e.target === d) d.close(); }; d.onclose = () => { d.remove(); const b = document.getElementById("nx-b"); b && b.focus(); }; document.body.append(d); d.showModal();
 }
 let owner = false; const ask = () => window.__stClient && __stClient.auth.me().then(m => m.role === "admin", () => false).then(v => { if (v !== owner) { owner = v; draw(); } });
@@ -88,13 +133,14 @@ const OWN = /^(Home|Rules|MundaneEquipment|Equipment|MundaneEquipmentDetail|Char
 let bar = null, sig = "";
 async function note() {
   const p = page(), id = new URLSearchParams(__vwin.location.search).get("id"), E = (p.match(/^(\w+)Detail$/) || [])[1];
-  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" ? d.byId.has(id) : E && d.entries[E] && d.entries[E][id]) return "nx"; return /Detail$/.test(p) ? "old" : "";
+  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" ? d.byId.has(id) : E && d.has[E] && d.has[E].has(id)) return "nx"; return /Detail$/.test(p) ? "old" : "";
 }
 async function draw() {
   H.toggleAttribute("data-nx", on);
   const s = document.querySelector("header .lucide-search"), near = document.getElementById("st-aa") || s && s.closest("button"); let b = document.getElementById("nx-b");
   if (near && (on || owner)) { if (!b) { b = el("button", { type: "button", id: "nx-b", title: "New rules preview", onclick: open }, el("i", { textContent: S }), el("span", { textContent: "New rules" })); b.setAttribute("aria-haspopup", "dialog"); b.firstChild.setAttribute("aria-hidden", "true"); near.after(b); } b.setAttribute("aria-label", "New rules preview, " + (on ? "on" : "off")); b.classList.toggle("on", on); } else if (b) b.remove();
   if (!on || RAW.test(page())) { if (bar) { bar.remove(); bar = null; sig = ""; } H.removeAttribute("data-nxp"); return; }
+  if (page() === "RuleDetail" && OPT.length) rules();
   const at = page() + __vwin.location.search; if (bar && bar.isConnected && sig === at) return; sig = at; let k = ""; try { k = await note(); } catch {} if (sig !== at || !on) return;
   H.toggleAttribute("data-nxp", k === "nx"); const head = document.querySelector("header"); if (!head) { sig = ""; return; }
   if (!bar) { bar = el("div", { id: "nx-bar" }); bar.setAttribute("role", "note"); }

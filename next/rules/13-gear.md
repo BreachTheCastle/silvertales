@@ -46,12 +46,17 @@ Supply is food, water, torches, rope, chalk, nails and arrows. You don't list th
 ## Things worth buying
 
 | What | Price |
-| A night out: everyone who joins can add 1 Depth | 1 silver × your level each |
-| Training: a language, a tool or a skill specialty, in 4 weeks | 50 silver |
+| Training, a night out, boons and hired help | See Downtime and Spending Money |
 | A follower or hireling | See Followers |
 | Better armor or a fine weapon | See Customizing Armaments |
 | Oils, poisons and bombs for the next fight | See Equipment |
 | A stronghold of your own | See Building a Stronghold |
+
+## Magic items with a Deed
+
+A named magic item has **3 charges** and a power that spends them. The charges don't come back by waiting. Each item asks for a **Deed**, such as winning a fair duel or bathing the blade in moonlight. When you do it, all the charges return. You also get 1 back at each Long Rest.
+
+If an item's page has no Deed yet, the Narrator and the owner choose one together.
 
 ## Quick crafting
 

@@ -188,7 +188,7 @@ window.stSym = t => { const k = symOf(t); return k && symHTML(k); };
 const read = new WeakMap(), FACTPAGE = /^(Class|Subclass|Feat|MagicItem|Heritage|Culture|Background|Destiny|Power|MartialKnack)Detail$/;
 function put(h, ks) { const now = [...h.querySelectorAll(":scope>.st-syms .st-sym")].map(x => x.dataset.act).join(); if (now === ks.join()) return; const old = h.querySelector(":scope>.st-syms"); if (old) old.remove(); if (!ks.length) return; const s = document.createElement("span"); s.className = "st-syms"; s.innerHTML = ks.map(symHTML).join(""); h.append(s); }
 function chips(p) {
-  if (p === "MonsterDetail" || p === "SummonDetail") for (const h of $("main .tracking-tight,main h3")) { const m = /^(Actions|Bonus Actions|Reactions)$/.exec(words(h)); if (m) put(h, [symOf(m[1].replace(/s$/, ""))]); }
+  if (p === "MonsterDetail" || p === "SummonDetail") for (const h of H.hasAttribute("data-nxp") ? [] : $("main .tracking-tight,main h3")) { const m = /^(Actions|Bonus Actions|Reactions)$/.exec(words(h)); if (m) put(h, [symOf(m[1].replace(/s$/, ""))]); }
   if (!FACTPAGE.test(p)) return;
   let lead = /^(Feat|MagicItem|Power|MartialKnack)/.test(p);
   for (const e of $("main .prose")) {

@@ -27,7 +27,36 @@ These numbers come from simulated fights, not from real tables. The magic item l
 
 ## Roles
 
-A role tells you how to play a monster. If you're making a new one, start with the average numbers for its Challenge Rating and change them like this.
+A role tells you how to play a monster. On a finished monster it is only a label, and its numbers stay as they are.
+
+## A new monster in one minute
+
+1. Choose its Challenge Rating and read its numbers here.
+2. Choose a role and change them as the next table says.
+3. Give it one thing nobody expects.
+
+| CR | AC | Hit Points | To hit | Save DC | Damage a round |
+| 1/8 | 12 | 9 | +3 | 11 | 4 |
+| 1/4 | 12 | 13 | +4 | 11 | 5 |
+| 1/2 | 13 | 19 | +4 | 12 | 7 |
+| 1 | 12 | 30 | +4 | 12 | 9 |
+| 2 | 14 | 44 | +5 | 12 | 12 |
+| 3 | 15 | 58 | +5 | 13 | 16 |
+| 4 | 15 | 75 | +6 | 13 | 18 |
+| 5 | 15 | 90 | +7 | 15 | 24 |
+| 6 | 15 | 100 | +7 | 15 | 26 |
+| 7 | 16 | 114 | +7 | 15 | 30 |
+| 8 | 16 | 126 | +8 | 16 | 36 |
+| 9 | 17 | 142 | +8 | 16 | 38 |
+| 10 | 17 | 153 | +9 | 17 | 41 |
+| 11 | 17 | 165 | +9 | 17 | 46 |
+| 12 | 17 | 175 | +9 | 17 | 48 |
+| 15 | 18 | 240 | +11 | 19 | 54 |
+| 20 | 19 | 317 | +14 | 21 | 70 |
+
+*These are the middle values of the 1,100 monsters on this site, smoothed where one level jumped.*
+
+Split the damage between its attacks. The whole routine costs {2}.
 
 | Role | Change | How it fights |
 | Minion | Any hit kills it. Four Minions count as one monster of that CR and make one attack roll together | Surround someone |
@@ -49,7 +78,7 @@ And one more if it has a brain: **when it runs**. Most creatures want to live. A
 
 ## Bosses
 
-If one monster fights the whole group, make it a Boss, or it dies too fast.
+If one monster fights the whole group, make it a Boss, or it dies too fast. A monster page that already says Boss has the extra Hit Points in its numbers.
 
 - **Half as many Hit Points again.**
 - **Two turns each round:** one after the fastest heroes, and one after everybody else. From the second round on, take one when half the heroes have acted, and one after the rest. It gets 3 AP each time, and its Reaction back.

@@ -1,0 +1,798 @@
+{
+ "Fire": {
+  "about": "Flame, heat and things that burn.",
+  "count": 57,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b62b",
+    "name": "Fire Bolt"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b66f",
+    "name": "Burning Hands"
+   },
+   "2": {
+    "id": "69b64db908e95950941a5050",
+    "name": "Scorching Ray"
+   },
+   "3": {
+    "id": "6a3c5737ed9a7f3c7634aa4d",
+    "name": "Fireball"
+   },
+   "4": {
+    "id": "379fdd2cba5952bd4a24771a",
+    "name": "Wall of Fire"
+   },
+   "5": {
+    "id": "6209e84a93b27bf15f3ce0e2",
+    "name": "Flame Strike"
+   },
+   "6": {
+    "id": "5565c3108a65ac746d689358",
+    "name": "Infernal Weapon"
+   },
+   "7": {
+    "id": "48d6470fc2c526b492e24f01",
+    "name": "Delayed Blast Fireball"
+   },
+   "8": {
+    "id": "1239cbc7f142b51841444b08",
+    "name": "Incendiary Cloud"
+   },
+   "9": {
+    "id": "2de1703aba84a5b71cfe4720",
+    "name": "Meteor Swarm"
+   }
+  }
+ },
+ "Frost": {
+  "about": "Ice, snow and cold that slows.",
+  "count": 24,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b611",
+    "name": "Ray of Frost"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b64a",
+    "name": "Freezing Retaliation"
+   },
+   "2": {
+    "id": "69b63f548063ebff3d4fd8e2",
+    "name": "Freeze"
+   },
+   "3": {
+    "id": "6a3c8b9bc0abb9ad10bbbe93",
+    "name": "Frigid Fog"
+   },
+   "4": {
+    "id": "bd64c6458584009b398a084a",
+    "name": "Ice Storm"
+   },
+   "5": {
+    "id": "85c4e9858fe28d0458949991",
+    "name": "Cone of Cold"
+   },
+   "6": {
+    "id": "e4348f0171f84922dce6b2b5",
+    "name": "Wall of Ice"
+   },
+   "8": {
+    "id": "69cd08e4c78100671dd918e9",
+    "name": "Heat Leech"
+   }
+  }
+ },
+ "Storm": {
+  "about": "Lightning, thunder, wind and weather.",
+  "count": 66,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5fd",
+    "name": "Shocking Grasp"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5a0",
+    "name": "Thunderwave"
+   },
+   "2": {
+    "id": "69b644274db52883547d875a",
+    "name": "Gust of Wind"
+   },
+   "3": {
+    "id": "6a3c7726da390b915a472291",
+    "name": "Lightning Bolt"
+   },
+   "4": {
+    "id": "d0aebb4779dffd4aff66f701",
+    "name": "Thunder Bolt"
+   },
+   "5": {
+    "id": "6a3def12d6e61d6ac96ffe14",
+    "name": "Wall of Lightning"
+   },
+   "6": {
+    "id": "72da79bdc884e30ed5e0a1a7",
+    "name": "Chain Lightning"
+   },
+   "7": {
+    "id": "69cdd2663cab885d0df81a66",
+    "name": "Razorwind"
+   },
+   "8": {
+    "id": "d099df606f0a9ef8225556f2",
+    "name": "Control Weather"
+   },
+   "9": {
+    "id": "add858fa958f585a4b803d69",
+    "name": "Storm of Vengeance"
+   }
+  }
+ },
+ "Stone": {
+  "about": "Earth, rock, metal and the ground itself.",
+  "count": 37,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b61a",
+    "name": "Elemental Manipulation"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5e3",
+    "name": "Tremor"
+   },
+   "2": {
+    "id": "69cccf655adee0a1748c5c9e",
+    "name": "Create Earth"
+   },
+   "3": {
+    "id": "6a3c7770303ad00c601f531b",
+    "name": "Meld Into Stone"
+   },
+   "4": {
+    "id": "d598e1f33f8b96b8e4ed2fee",
+    "name": "Stoneskin"
+   },
+   "5": {
+    "id": "92ff8ed438944eba87f431e9",
+    "name": "Wall of Stone"
+   },
+   "6": {
+    "id": "47d1803328a22547d6337f4f",
+    "name": "Move Earth"
+   },
+   "7": {
+    "id": "69cbc4caa74887cd0d320dc1",
+    "name": "Bones of the Earth"
+   },
+   "8": {
+    "id": "525e565aaaa231af6f6418a9",
+    "name": "Earthquake"
+   },
+   "9": {
+    "id": "cc3925cdea63baf05bf07d3a",
+    "name": "Raise Hell"
+   }
+  }
+ },
+ "Water": {
+  "about": "Water, ice melt, mist and acid.",
+  "count": 29,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b606",
+    "name": "Acid Splash"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b644",
+    "name": "Wavecrash"
+   },
+   "2": {
+    "id": "69b64843d919d159916c00d9",
+    "name": "Acid Arrow"
+   },
+   "3": {
+    "id": "6a3c8bf76ced4fe09193c877",
+    "name": "Wall of Water"
+   },
+   "4": {
+    "id": "65c5f7bc0a2174c5ed0ab2a2",
+    "name": "Control Water"
+   },
+   "5": {
+    "id": "6a3def35d082d0feffee793d",
+    "name": "Whirlpool"
+   },
+   "6": {
+    "id": "62a9055dce466c4d7cc5caef",
+    "name": "Freezing Sphere"
+   },
+   "8": {
+    "id": "6a3def732c1660dd0b366713",
+    "name": "Tsunami"
+   },
+   "9": {
+    "id": "69cf0284ff3d8a757e8b8b2e",
+    "name": "Welcome the Amoebic Sea"
+   }
+  }
+ },
+ "Nature": {
+  "about": "Plants, animals and poison.",
+  "count": 52,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5d8",
+    "name": "Druidcraft"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b671",
+    "name": "Entangle"
+   },
+   "2": {
+    "id": "69b65919d63eef75680275e7",
+    "name": "Barkskin"
+   },
+   "3": {
+    "id": "6a15dfcde108741d2dd262af",
+    "name": "Plant Growth"
+   },
+   "4": {
+    "id": "bb5f9beaa148a127a02280d8",
+    "name": "Wild Field"
+   },
+   "5": {
+    "id": "1839c0bfff0dbd2d493fd259",
+    "name": "Insect Plague"
+   },
+   "6": {
+    "id": "b81c5fd3ec991afc55d7f4a5",
+    "name": "Wall of Thorns"
+   },
+   "7": {
+    "id": "416ec9439c03d913b24d098d",
+    "name": "Sporesight"
+   },
+   "8": {
+    "id": "20a32708800eebc3b11f9ba7",
+    "name": "Animal Shapes"
+   },
+   "9": {
+    "id": "066bd5dce6010a40d96f06ca",
+    "name": "Forest Army"
+   }
+  }
+ },
+ "Light": {
+  "about": "Radiance, color and holy fire.",
+  "count": 34,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5e6",
+    "name": "Sacred Flame"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b679",
+    "name": "Guiding Bolt"
+   },
+   "2": {
+    "id": "699a3c11b3c4a1db2934b60d",
+    "name": "Moonbeam"
+   },
+   "3": {
+    "id": "6a3c771ef3a82d9fb452eb3a",
+    "name": "Daylight"
+   },
+   "4": {
+    "id": "a195761194c9bc7d95b825ec",
+    "name": "Mark of Splendor"
+   },
+   "5": {
+    "id": "6a3deaeaa64647fb4a8618ae",
+    "name": "Dawnlight"
+   },
+   "6": {
+    "id": "b41a38f4f8d28c8699b39b51",
+    "name": "Sunbeam"
+   },
+   "7": {
+    "id": "252d154e9784f42dde82344d",
+    "name": "Prismatic Spray"
+   },
+   "8": {
+    "id": "1b795c066fcd5f3e014db378",
+    "name": "Sunburst"
+   },
+   "9": {
+    "id": "fee95900320efe5cc955b44a",
+    "name": "Prismatic Wall"
+   }
+  }
+ },
+ "Shadow": {
+  "about": "Darkness, hiding and things that move in the dark.",
+  "count": 30,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b628",
+    "name": "Shadow Spike"
+   },
+   "1": {
+    "id": "69cddf47693785af6769a511",
+    "name": "Shadowstrike"
+   },
+   "2": {
+    "id": "69b64475199984aed670cbc3",
+    "name": "Darkness"
+   },
+   "3": {
+    "id": "69cddef9760825d007635e2a",
+    "name": "Shadowslip"
+   },
+   "4": {
+    "id": "69cd014bb71d168231e97f2b",
+    "name": "Gloom Ravens"
+   },
+   "5": {
+    "id": "69cddd611dd35ec644bb25d9",
+    "name": "Shadowfire"
+   },
+   "6": {
+    "id": "69cccf18cecba51981758067",
+    "name": "Crawling Darkness"
+   },
+   "7": {
+    "id": "40b85967406fadda5b9d9db5",
+    "name": "Sequester"
+   },
+   "8": {
+    "id": "69ccd165a07c2d7d0721b5aa",
+    "name": "Death Shade"
+   },
+   "9": {
+    "id": "69ceee5ffc581e93a3b2b912",
+    "name": "Ultimate Invisibility"
+   }
+  }
+ },
+ "Death": {
+  "about": "Draining life, bones and the walking dead.",
+  "count": 68,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b60f",
+    "name": "Ghastly Touch"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5b4",
+    "name": "Inflict Wounds"
+   },
+   "2": {
+    "id": "69b64fb83f7978eed59ed3ee",
+    "name": "Ray of Enfeeblement"
+   },
+   "3": {
+    "id": "6a3bb68a71496d562778815a",
+    "name": "Animate Dead"
+   },
+   "4": {
+    "id": "a74b0111500d5bf547271138",
+    "name": "Blight"
+   },
+   "5": {
+    "id": "20bec519f777109c5f4b0841",
+    "name": "Antilife Shell"
+   },
+   "6": {
+    "id": "37892e56eae17e8d6bb0a5e8",
+    "name": "Circle of Death"
+   },
+   "7": {
+    "id": "46d87cafa0a74dd222301f95",
+    "name": "Finger of Death"
+   },
+   "8": {
+    "id": "f9ca24b3e9deb94f88e6e24d",
+    "name": "Clone"
+   },
+   "9": {
+    "id": "69cdc94aeb8cfccfe548205a",
+    "name": "Plague of Undeath"
+   }
+  }
+ },
+ "Mind": {
+  "about": "Charms, fear and commands.",
+  "count": 111,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b617",
+    "name": "Vicious Mockery"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b66e",
+    "name": "Charm Person"
+   },
+   "2": {
+    "id": "69b64718c4cf22ed26e3b597",
+    "name": "Suggestion"
+   },
+   "3": {
+    "id": "6a3c56a3ca2ad605c1cb6df8",
+    "name": "Fear"
+   },
+   "4": {
+    "id": "38a5c5645cfa696892fbe3b1",
+    "name": "Confusion"
+   },
+   "5": {
+    "id": "86aa51a808853e98afb57a1f",
+    "name": "Dominate Person"
+   },
+   "6": {
+    "id": "978d8cb8ca4343e6ed1f8601",
+    "name": "Mass Suggestion"
+   },
+   "7": {
+    "id": "a1bf284f56ab8e0d1a7a8000",
+    "name": "Word of Refusal"
+   },
+   "8": {
+    "id": "c941c55c3e4b6fe3c5b37767",
+    "name": "Dominate Monster"
+   },
+   "9": {
+    "id": "35e2cb5006fde7f7e84d8070",
+    "name": "Weird"
+   }
+  }
+ },
+ "Illusion": {
+  "about": "False sights, false sounds and disguises.",
+  "count": 49,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b600",
+    "name": "Minor Illusion"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b650",
+    "name": "Disguise Self"
+   },
+   "2": {
+    "id": "69b65b66a92edffab6f32453",
+    "name": "Invisibility"
+   },
+   "3": {
+    "id": "6a3c775647a74326c4f4c2ef",
+    "name": "Major Image"
+   },
+   "4": {
+    "id": "f3090b0033fa55b381a0ccd3",
+    "name": "Greater Invisibility"
+   },
+   "5": {
+    "id": "f580857b6fa3d4d018c52b4b",
+    "name": "Mislead"
+   },
+   "6": {
+    "id": "113ad3a9e7e8c44b9d82b3bf",
+    "name": "Programmed Illusion"
+   },
+   "7": {
+    "id": "f03fc603f01adf2a1a4faa6a",
+    "name": "Mirage Arcane"
+   },
+   "8": {
+    "id": "69cd12e16fb99a3401893a80",
+    "name": "Life Illusion"
+   }
+  }
+ },
+ "Force": {
+  "about": "Pure magical force: hands, blades and walls.",
+  "count": 61,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5ea",
+    "name": "Mage Hand"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5af",
+    "name": "Magic Missile"
+   },
+   "2": {
+    "id": "69b64d7a471c7bc57859c6b0",
+    "name": "Spiritual Weapon"
+   },
+   "3": {
+    "id": "69ccff675b4686229ab649ee",
+    "name": "Forcebuckler"
+   },
+   "4": {
+    "id": "fdab95b3f57952a215513691",
+    "name": "Resilient Sphere"
+   },
+   "5": {
+    "id": "b35c60f9cf2696c5e73aac7d",
+    "name": "Wall of Force"
+   },
+   "6": {
+    "id": "9d28b53bcb377ce733b1cba7",
+    "name": "Disintegrate"
+   },
+   "7": {
+    "id": "1c40beb906fd727ca5de7e08",
+    "name": "Arcane Sword"
+   }
+  }
+ },
+ "Healing": {
+  "about": "Closing wounds, curing sickness and calling people back.",
+  "count": 42,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5fc",
+    "name": "Spare the Dying"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b675",
+    "name": "Cure Wounds"
+   },
+   "2": {
+    "id": "69b65bc85f991177a7dc191f",
+    "name": "Lesser Restoration"
+   },
+   "3": {
+    "id": "6a3c78bdb839bc70bf0b4787",
+    "name": "Revivify"
+   },
+   "4": {
+    "id": "3bd294544791e5ad4c018809",
+    "name": "Death Ward"
+   },
+   "5": {
+    "id": "df684b450173928b234de2cf",
+    "name": "Mass Cure Wounds"
+   },
+   "6": {
+    "id": "9ecaed8933a5acb946ee91d1",
+    "name": "Heal"
+   },
+   "7": {
+    "id": "ae6522d05e4b7d3465672777",
+    "name": "Regenerate"
+   },
+   "8": {
+    "id": "6a3def616b920d2c87c9e065",
+    "name": "Phoenix Rebirth"
+   },
+   "9": {
+    "id": "f2e907b0b93f6176ee1a3d67",
+    "name": "Mass Heal"
+   }
+  }
+ },
+ "Protection": {
+  "about": "Wards, armor and undoing other magic.",
+  "count": 79,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5fe",
+    "name": "Resistance"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5a7",
+    "name": "Shield"
+   },
+   "2": {
+    "id": "69b649f7fd90931ac2cdd131",
+    "name": "Warding Bond"
+   },
+   "3": {
+    "id": "6a3c55943667e8a0bd7800d5",
+    "name": "Counterspell"
+   },
+   "4": {
+    "id": "63197889e884e209812743c6",
+    "name": "Banishment"
+   },
+   "5": {
+    "id": "4d50ed0e2854e45d8f294294",
+    "name": "Hallow"
+   },
+   "6": {
+    "id": "f1af977a110d2818b2941e2a",
+    "name": "Globe of Invulnerability"
+   },
+   "7": {
+    "id": "964fe19884ee16bb00d94334",
+    "name": "Symbol"
+   },
+   "8": {
+    "id": "fed8a53c3f1db15ab5ecc82f",
+    "name": "Antimagic Field"
+   },
+   "9": {
+    "id": "00828356fb57848732b69f9c",
+    "name": "Imprisonment"
+   }
+  }
+ },
+ "Summoning": {
+  "about": "Calling creatures and things to your side.",
+  "count": 47,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5e8",
+    "name": "Direct Minion"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b656",
+    "name": "Find Familiar"
+   },
+   "2": {
+    "id": "69b65bfa8acb1ce14a78736b",
+    "name": "Find Steed"
+   },
+   "3": {
+    "id": "6a3c551f857069afdc978702",
+    "name": "Conjure Animals"
+   },
+   "4": {
+    "id": "b8e967588c0e958c84a35f50",
+    "name": "Conjure Minor Elementals"
+   },
+   "5": {
+    "id": "bac35f2f6b5dde16e17a60b9",
+    "name": "Conjure Elemental"
+   },
+   "6": {
+    "id": "84dd41cbecc5aa35c54f9cce",
+    "name": "Conjure Fey"
+   },
+   "7": {
+    "id": "b82e9c8c1b9498112d1fac90",
+    "name": "Conjure Celestial"
+   }
+  }
+ },
+ "Travel": {
+  "about": "Speed, flight, doorways and other planes.",
+  "count": 59,
+  "signature": {
+   "0": {
+    "id": "69cee3ec0a1ae542a88c8858",
+    "name": "Stepping Stones"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5b1",
+    "name": "Longstrider"
+   },
+   "2": {
+    "id": "69b655ac7744312c098e133f",
+    "name": "Misty Step"
+   },
+   "3": {
+    "id": "6a3c6de0ebbc89e06b41a092",
+    "name": "Fly"
+   },
+   "4": {
+    "id": "9cae96c0a00215fc9fa12cdc",
+    "name": "Dimension Door"
+   },
+   "5": {
+    "id": "4e2dbb43b2bffffe4dba1921",
+    "name": "Teleportation Circle"
+   },
+   "6": {
+    "id": "40c75cf0909294047f7f134e",
+    "name": "Word of Recall"
+   },
+   "7": {
+    "id": "d65bdd94b4164e761b234172",
+    "name": "Teleport"
+   },
+   "8": {
+    "id": "969bd8fd75ad9132991d47c3",
+    "name": "Demiplane"
+   },
+   "9": {
+    "id": "d642a9e0e2bec261a697a830",
+    "name": "Gate"
+   }
+  }
+ },
+ "Change": {
+  "about": "Reshaping bodies, objects and time.",
+  "count": 74,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5ff",
+    "name": "Prestidigitation"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b5db",
+    "name": "Transmutation Circle"
+   },
+   "2": {
+    "id": "69b65daa4033f819b0310c9e",
+    "name": "Enlarge/Reduce"
+   },
+   "3": {
+    "id": "6a3c769e3319c44185612993",
+    "name": "Haste"
+   },
+   "4": {
+    "id": "58e78e4e613b582a98414656",
+    "name": "Polymorph"
+   },
+   "5": {
+    "id": "3491c94438c061f15b02240e",
+    "name": "Animate Objects"
+   },
+   "6": {
+    "id": "80e10ce0610cc1ae771b5c2f",
+    "name": "Flesh to Stone"
+   },
+   "7": {
+    "id": "b228cf24ec911ebd4019196e",
+    "name": "Reverse Gravity"
+   },
+   "8": {
+    "id": "69cf63db0cd749f560ee2424",
+    "name": "Youth"
+   },
+   "9": {
+    "id": "6d206e55b893539411b2f86b",
+    "name": "True Polymorph"
+   }
+  }
+ },
+ "Knowledge": {
+  "about": "Seeing, knowing, finding and sending word.",
+  "count": 72,
+  "signature": {
+   "0": {
+    "id": "699a3c11b3c4a1db2934b5f0",
+    "name": "Message"
+   },
+   "1": {
+    "id": "699a3c11b3c4a1db2934b681",
+    "name": "Detect Magic"
+   },
+   "2": {
+    "id": "69b64dfb6fad69726103c011",
+    "name": "See Invisibility"
+   },
+   "3": {
+    "id": "6a3c4bf2891abb4f2f2a0ded",
+    "name": "Clairvoyance"
+   },
+   "4": {
+    "id": "8c94b340e48f1429b00642b5",
+    "name": "Arcane Eye"
+   },
+   "5": {
+    "id": "796dc0553b9d45720146f4dd",
+    "name": "Scrying"
+   },
+   "6": {
+    "id": "b3352d13f3a94ceb0c32dc0d",
+    "name": "True Seeing"
+   },
+   "7": {
+    "id": "69cee7f37512c1c593be561c",
+    "name": "Temporal Eye"
+   },
+   "8": {
+    "id": "69ccfb3907014aa8351073bf",
+    "name": "Familiarity of Place"
+   },
+   "9": {
+    "id": "a1a4083a3fb17561606dfcdf",
+    "name": "Foresight"
+   }
+  }
+ }
+}

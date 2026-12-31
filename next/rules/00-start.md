@@ -22,7 +22,7 @@ The new rules are a **preview**. You turned them on for this device, and you can
 
 ## Reading an older page
 
-Most classes, spells, monsters and other pages aren't converted yet. They still work. Change these as you read:
+A page that isn't converted yet says so at the top. It still works. Change these as you read:
 
 | The page says | At the table |
 | Action | {2} |
@@ -45,13 +45,7 @@ If an older page and New Core Rules disagree, New Core Rules are right.
 
 ## What is ready
 
-| Ready to play | Still the older text |
-| All the pages in New Core Rules | The other rules pages |
-| Weapons, armor and shields | Magic items, apart from their prices |
-| Equipment, with silver prices and Item Slots | The other classes and their archetypes |
-| Fighter and Warcaster, with their archetypes | Heritages and feats |
-| All combat maneuvers | Monsters |
-| All cantrips, and the spells those two classes can take | The other spells |
+{{ready}}
 
 ## Changing a character over
 

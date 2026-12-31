@@ -60,7 +60,7 @@ export const KINDS = {
     line: r => lvl(r) ? `${nth(lvl(r))}-level ${(r.school || "").toLowerCase()}` : `${r.school || ""} cantrip`.trim(),
     chips: r => [short(r.casting_time), plain(r.range), r.concentration && "Concentration", r.ritual && "Ritual"], also: r => list(r.classes).join(" "),
     sorts: [up("level", "Level, low to high", lvl, spellHead), down("leveld", "Level, high to low", lvl, spellHead), byName, up("school", "School", r => r.school || "~", r => r.school || "No school"), newest],
-    facets: [
+    facets: [{ k: "theme", l: "Theme", get: r => list(r.theme) }, 
       { k: "level", l: "Level", grid: 1, get: r => [lvl(r) ? String(lvl(r)) : "Cantrip"], ord: ["Cantrip", "1", "2", "3", "4", "5", "6", "7", "8", "9"] },
       { k: "class", l: "Class", get: r => list(r.classes).map(c => c.trim()) },
       { k: "school", l: "School", get: r => list(r.school) },
@@ -129,7 +129,7 @@ export const KINDS = {
     title: "Monsters", one: "creature", many: "creatures", sub: "Creatures and adversaries for your adventures", edit: "MonsterEdit", page: "MonsterDetail", ...crea, art: r => r.banner_image,
     tabs: ["Monsters", "Plants", "Endemic Life"], tab: r => ({ plants: "Plants", endemic: "Endemic Life" })[r.monster_tab] || "Monsters",
     sorts: [byName, up("cr", "Challenge, low to high", r => frac(r.challenge_rating), crHead), down("crd", "Challenge, high to low", r => frac(r.challenge_rating), crHead), up("type", "Type", r => r.type || "~", r => r.type || "No type"), up("size", "Size, small to large", r => SIZES.indexOf(r.size), r => r.size || "No size"), bySource, newest],
-    facets: [{ k: "cr", l: "Challenge rating", grid: 1, num: 1, get: r => list(r.challenge_rating) }, { k: "type", l: "Type", get: r => list(r.type) }, { k: "size", l: "Size", get: r => list(r.size), ord: SIZES }, { k: "terrain", l: "Terrain", get: r => list(r.terrains) }, { k: "tags", l: "Kind", get: r => list(r.tags) }, source]
+    facets: [{ k: "cr", l: "Challenge rating", grid: 1, num: 1, get: r => list(r.challenge_rating) }, { k: "type", l: "Type", get: r => list(r.type) }, { k: "role", l: "Role", get: r => String(r.role || "").split(" / ").filter(Boolean) }, { k: "size", l: "Size", get: r => list(r.size), ord: SIZES }, { k: "terrain", l: "Terrain", get: r => list(r.terrains) }, { k: "tags", l: "Kind", get: r => list(r.tags) }, source]
   },
   Summon: {
     title: "Summons", one: "summon", many: "summons", sub: "Summoned creatures and companions", edit: "SummonEdit", page: "SummonDetail", ...crea, art: r => r.banner_image || r.cover_image, also: r => list(r.variants).map(v => v.variant_name).join(" "),
@@ -148,14 +148,14 @@ export const KINDS = {
     sorts: [byName, up("class", "Class", r => r.class_name || "~", r => r.class_name || "No class"), bySource, newest], facets: [{ k: "class", l: "Class", get: r => list(r.class_name) }, source]
   },
   Heritage: {
-    title: "Heritages", one: "heritage", many: "heritages", sub: "Unique species and reimagined ancestries", edit: "HeritageEdit", page: "HeritageDetail", art: r => r.cover_image, line: r => "", chips: r => [from(SIZES, plain(r.size)).join(" or "), (/(\d+) (?:feet|ft)/.exec(plain(r.speed)) || [])[1] && "Speed " + /(\d+) (?:feet|ft)/.exec(plain(r.speed))[1] + " ft.", r.is_extra && "Alt: " + (r.extra_original || "Original")],
+    title: "Heritages", one: "heritage", many: "heritages", sub: "Unique species and reimagined ancestries", edit: "HeritageEdit", page: "HeritageDetail", art: r => r.cover_image, line: r => "", chips: r => [from(SIZES, plain(r.size)).join(" or "), /(\d+) Spaces/.test(plain(r.speed)) && "Speed " + /(\d+) Spaces/.exec(plain(r.speed))[1], (/(\d+) (?:feet|ft)/.exec(plain(r.speed)) || [])[1] && "Speed " + /(\d+) (?:feet|ft)/.exec(plain(r.speed))[1] + " ft.", r.is_extra && "Alt: " + (r.extra_original || "Original")],
     tab: r => "Standard",
     sorts: [byName, bySource, newest], read: true,
     facts: r => [["Prerequisites", r.prerequisites]],
     body: r => [["", r.description], ...[[has(r.creature_type_label) ? r.creature_type_label : "Creature Type", r.creature_type], ["Size", r.size], ["Speed", r.speed], ["Ability Score Increase", r.ability_score_increase], ["Languages", r.bonus_language], ["Age", r.age], ["Alignment", r.alignment], ["Society", r.race_culture], ["Suggested Cultures", r.suggested_cultures], ["Variant Cultures", r.variant_cultures], ...list(r.named_variant_cultures).map(v => [v.name, v.content]), ...list(r.custom_fields).map(v => [v.label, v.content])],
       ...(r.is_compound && list(r.compound_variants).length ? [{ t: "Heritage Variants", items: r.compound_variants.map(v => ({ name: v.variant_name, facts: [["Creature Type", v.creature_type], ["Size", v.size], ["Speed", v.speed], ["Age", v.age], ["Alignment", v.alignment], ["Ability Score Increase", v.ability_score_increase], ["Languages", v.bonus_language]], items: list(v.variant_traits).map(trait) })) }] : [{ t: "Heritage Traits", html: r.traits_intro, items: list(r.traits).map(trait) }]),
       ...rules(r), ...list(r.options).map(option)],
-    facets: [{ k: "size", l: "Size", get: r => from(SIZES, plain(r.size)), ord: SIZES }, { k: "speed", l: "Speed", get: r => { const m = /(\d+) (?:feet|ft)/.exec(plain(r.speed)); return m ? [m[1] + " ft."] : []; }, num: 1 }, source]
+    facets: [{ k: "size", l: "Size", get: r => from(SIZES, plain(r.size)), ord: SIZES }, { k: "speed", l: "Speed", get: r => { const m = /(\d+) (?:feet|ft)/.exec(plain(r.speed)); return m ? [m[1] + " ft."] : (/(\d+) Spaces/.exec(plain(r.speed)) || []).slice(0, 1); }, num: 1 }, source]
   },
   Culture: { title: "Cultures", one: "culture", many: "cultures", sub: "Unique societies and traditions", edit: "CultureEdit", page: "CultureDetail", art: r => r.cover_image, line: r => "", chips: r => list(r.traits).slice(0, 3).map(t => dot(t.name || t.title)), sorts: [byName, bySource, newest], read: true, light: true, body: r => [["", r.description], ["Languages", r.languages], { t: "Cultural Traits", items: list(r.traits).map(trait) }, ...list(r.options).map(option)], facets: [source] },
   Background: {

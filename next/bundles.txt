@@ -1,0 +1,25 @@
+# Ready-made origins: name | heritage | culture | background | good for | who you are. tools/next.py checks that each one exists.
+The Village Guard | Human | Villager | Guard | Fighter, Herald, Marshal | You kept the gate of a small place. Then something came that the gate couldn't stop.
+The City Thief | Halfling | Cosmopolitan | Criminal | Rogue, Bard, Gunslinger | You know every roof in a big city, and now somebody knows your name.
+The Young Scholar | Elf | High Elf | Sage | Wizard, Artificer, Scholar | You read about the world for years. You'd like to see if the books were right.
+The Forest Hunter | Elf | Wood Elf | Outlander | Ranger, Druid, Scout | The trees raised you, and they've gone quiet.
+The Mountain Smith | Dwarf | Mountain Dwarf | Crafter | Fighter, Artificer, Cleric | Your family made the finest steel under the mountain. You made something finer, and it was stolen.
+The Hill Healer | Dwarf | Hill Dwarf | Apothecary | Cleric, Druid, Herald | You mend people. Some wounds need more than bandages.
+The Home-Lover | Halfling | Stout Halfling | Cook | Cleric, Bard, Fighter | You left a warm kitchen for one short trip. That was a year ago.
+The Tinkerer | Gnome | Tinker Gnome | Inventor | Artificer, Wizard, Warcaster | Nearly all your ideas work. People only talk about the others.
+The Woodland Trickster | Gnome | Forest Gnome | Entertainer | Bard, Sorcerer, Rogue | You make lights dance for travelers, and you listen to what they say.
+The Chosen Warrior | Orc | Stoic Orc | Soldier | Berserker, Fighter, Herald | You fought in a war you no longer believe in. You still know how.
+The Wild One | Orc | Wildling | Beast Friend | Druid, Ranger, Berserker | Wolves come when you call. People mostly don't.
+The Dragon's Heir | Dragonborn | Dragonbound | Noble | Sorcerer, Herald, Fighter | A dragon rules your clan, and you carry its name. You don't agree with it.
+The Secret Believer | Dragonborn | Dragoncult | Cultist | Warlock, Sorcerer, Cleric | You were raised to serve a sleeping dragon. You got out. It remembers.
+The Street Survivor | Goblin | Packmate | Urchin | Rogue, Ranger, Adept | You and your pack shared everything. Now you need a new pack.
+The Wandering Cat | Tabaxi | Nomad | Explorer | Rogue, Adept, Ranger | You've never slept in the same place for a month. There's always another hill.
+The Swamp Guide | Lizardfolk | Villager | Farmer | Druid, Ranger, Fighter | You know what is safe to eat and what is waiting to eat you.
+The Touched by Heaven | Planetouched | Circusfolk | Famous Face | Bard, Sorcerer, Warlock | There's something not quite mortal in your blood. The crowd loves it.
+The High Flyer | Birdfolk | Nomad | Aeronaut | Ranger, Adept, Rogue | The ground is where things go wrong.
+The Gentle Giant | Half-Giant | Goliath | Laborer | Berserker, Fighter, Druid | You carry what others can't, and you try not to break anything.
+The Walking Tree | Dryadborn | Grovekept | Hermit | Druid, Cleric, Witch | You were planted, not born. Your grove sent you to find out why others are dying.
+The Sea's Child | Merfolk | Islander | Sailor | Bard, Druid, Rogue | The sea is your home, and every ship is a story.
+The Made One | Automaton | Construct-Kin | Amnesiac | Fighter, Warcaster, Artificer | Somebody built you for a purpose. You can't remember it, and you're not sure you want to.
+The Child of Night | Dhampir | Noble Court | Haunted | Warlock, Rogue, Witch | One of your parents still writes to you. You haven't opened the letters.
+The Labyrinth's Student | Minotaur | Collegiate | Archaeologist | Wizard, Fighter, Scholar | You love a good ruin. You never get lost in one.

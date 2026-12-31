@@ -68,7 +68,7 @@ Hit Dice | hit di(?:e|ce) | 08 | Roll as many as you like in a Short Rest. You h
 Short Rest | short rests? | 08 | 10 minutes, once after each fight or exploration challenge. ~ You can spend Hit Dice, and you regain all your Exertion, half your Mana and your Short Rest features.
 Long Rest | long rests? | 08 | 8 hours in a Safe Haven. You regain everything, and lose 1 Fatigue and 1 Strife.
 Camp* | Camps? | 08 | A night anywhere, for 1 Supply each. It works like a Short Rest, and also gives back some Hit Dice.
-Safe Haven | (?:safe )?havens? | 08 | A place with shelter, food and nobody who means you harm, such as an inn, a temple or your stronghold.
+Safe Haven | (?:safe )?havens?(?!['’]) | 08 | A place with shelter, food and nobody who means you harm, such as an inn, a temple or your stronghold.
 Exertion | exertion(?: points?| pool)? | 09 | You have 3 + half your warrior level. You regain all of it at a Short Rest. ~ Momentum: the first time you hit a real threat on each of your turns, regain 1.
 Momentum* | Momentum | 09 | The first time you hit a real threat on each of your turns, you regain 1 Exertion.
 Stance | stances? | 09 | Starting one costs 1 AP. It lasts until you start another, fall Unconscious, are Stunned or take a Long Rest.

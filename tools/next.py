@@ -115,6 +115,9 @@ def main(out=None):
                 if live.get(k) and v and type(v) is not type(live[k]) and {type(v), type(live[k])} & {list, dict}: raise SystemExit(f"{os.path.basename(p)}: {k} of {live['name']} is a {type(v).__name__}, but the site has a {type(live[k]).__name__}")
             entries.setdefault(E, {}).setdefault(d["id"], {}).update({**d, "name": live["name"], "nx": 1})   # the name on the site always wins
         if left: warn.append(f"Left out {left} in {os.path.basename(p)}: not public (deleted, or friends-only). Take them out of next/.")
+    half = [i for i, x in entries.get("Class", {}).items() if "features" not in x]     # only a knack list so far: not a converted class yet
+    for i in half: del entries["Class"][i]
+    if half: print(f"  {len(half)} classes have only their knacks converted, so they still show today's text.")
     O = options(); tp = os.path.join(N, "spell-themes.json"); T = json.loads(read(tp)) if os.path.exists(tp) else None
     if not T: O = [o for o in O if o["id"] != "themes"]   # until the spells have their themes
     B, table_, w = bundles(out); warn += w

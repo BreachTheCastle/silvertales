@@ -68,7 +68,7 @@ Your passive score is 10 + everything you would add to the roll. Add 5 for Advan
 ## Limits
 
 - **Same name:** two effects with the same name don't add up. Use the stronger one.
-- **Critical range:** features added together can't give you a Critical Hit on less than an 18.
+- **Critical range:** features added together can't give you a Critical Hit on less than an 18, or a 17 with a Vicious weapon.
 - **Maneuver DC:** features, feats and items can raise it by 2 at most.
 - **Getting things back:** if a feature gives you something for hitting or defeating a creature, it has to be a real threat.
 - **Rounding:** always round down.

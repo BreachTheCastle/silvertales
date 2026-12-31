@@ -26,7 +26,7 @@ You regain half your Mana at a Short Rest and all of it at a Long Rest.
 
 | Kind | Classes |
 | Full caster | Those with their own spells up to 9th level, such as Bard, Cleric, Druid, Sorcerer, Warlock, Witch and Wizard |
-| Half caster | Those with spells up to 5th level, such as Artificer, Herald and Magus |
+| Half caster | Those with spells up to 5th level, such as Herald and Magus |
 
 - **Warlock** uses the full caster rule in place of its own slots or points.
 - **Archetypes that cast a little** have a third of your level in that class + 2. The +2 counts only once if you have more than one kind.

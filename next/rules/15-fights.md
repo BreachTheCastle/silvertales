@@ -17,8 +17,9 @@ This page is for the Narrator.
 | Three quarters | About 55% to 60%, with a small chance of losing |
 | Equal | They probably all die |
 
-*Four 5th-level heroes have 20 levels. Monsters worth 10 in total make a fair fight.*
+*Four 5th-level heroes have 20 levels. Monsters worth 10 in total make a fair fight. So does one Boss of CR 5.*
 
+- **Bosses:** count a Boss as twice its Challenge Rating.
 - **Crowds:** if there are more than two monsters for each hero, go one row down.
 - **Magic items:** if most heroes have a +1 weapon and armor, count each hero as one level higher.
 - **A tired group:** if they have under half their Hit Points and no rest, go one row down.

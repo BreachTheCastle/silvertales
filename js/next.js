@@ -132,7 +132,7 @@ let owner = false; const ask = () => window.__stClient && __stClient.auth.me().t
 const OWN = /^(Home|Rules|MundaneEquipment|Equipment|MundaneEquipmentDetail|Characters|CharacterSheet|CharacterBuilder|Campaigns|Campaign\w+|PatchNotes|MyFavorites|Suggestions|Suggestion\w+)?$/;
 let bar = null, sig = "";
 async function note() {
-  const p = page(), id = new URLSearchParams(__vwin.location.search).get("id"), E = (p.match(/^(\w+)Detail$/) || [])[1];
+  const p = page(), id = new URLSearchParams(__vwin.location.search).get("id"), E = ((p.match(/^(\w+)Detail$/) || [])[1] || "").replace(/^Power$/, "PsionicPower");
   if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" ? d.byId.has(id) : E && d.has[E] && d.has[E].has(id)) return "nx"; return /Detail$/.test(p) ? "old" : "";
 }
 async function draw() {

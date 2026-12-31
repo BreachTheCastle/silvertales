@@ -92,7 +92,7 @@ Pay the AP for something now and name what you're waiting for. When it happens, 
 
 ## Creatures you command
 
-A creature you summon, raise or command acts right after your turn. It has **2 AP and no Reaction**, unless its page says otherwise. If you have more than two, they make one attack roll together.
+A companion, or a creature you summon, raise or command, acts right after your turn. It has **2 AP and no Reaction**, unless its page or the feature that gives it says otherwise. If you have more than two, they make one attack roll together.
 
 ?> A second creature shouldn't take as long as a second player.
 

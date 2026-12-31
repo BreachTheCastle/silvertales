@@ -1,0 +1,196 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5c2c9e2155c4bb5690fca",
+  "name": "Rein and Rudder",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Volley Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You form up and coordinate your salvos into a single devastating volley.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you shoot a salvo weapon, each other ship in the formation can use its Reaction to shoot one too. Anything that stops salvo weapons treats them all as one salvo.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Mark Quarry",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>A mounted duel is all about staying behind your enemy and never letting them get behind you.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> You mark it, and have Advantage on attacks against it.</li><li><strong>Duration:</strong> 1 minute, or until you attack or mark something else, or you are in different combat zones.</li><li><strong>Shaking it off ◆:</strong> Its rider or helmsman repeats the save.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Scouting Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You position yourselves to keep watch over as much of the sky as possible.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Riders and helmsmen in this formation gain an Expertise Die on Perception checks and Initiative.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "A Game of Chicken",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You charge head on at another rider or vessel, daring them to blink first and swerve out of the way.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Another mount or vehicle in your combat zone.</li><li><strong>Effect:</strong> Both riders or helmsmen make a Charisma check. If you win, the other is Rattled for 1d6 rounds. If you tie, you ram it.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Barrel Roll",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your mount or vehicle spins and jukes as arrows and bolts fly past.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack targets you.</li><li><strong>Effect:</strong> It has Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Escort Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>The formation closes around a single member to shield them.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> One ship in the formation.</li><li><strong>Effect:</strong> Until the start of your next turn, attacks against it have Disadvantage, and attacks against the other ships in the formation have Advantage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Lose Them",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You break direct line of sight with your enemies by flying into an area that's dangerous or obscured.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A combat zone with the obscuring property.</li><li><strong>Target:</strong> Each ship that has marked you.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It loses its mark.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Picked Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<p><em>Lining up the shots, you carefully pick out your target along a ship's massive frame.</em></p>",
+    "mechanics": "<ul><li><strong>Target:</strong> A deck or weapon system of a great ship in your combat zone.</li><li><strong>Effect:</strong> Make both of your Strikes with the weapons of your mount or vehicle. They have Disadvantage against the bridge or helm.</li><li><strong>Save:</strong> Constitution, for the ship, on each hit. It has -2 for every 10 damage the hit dealt.</li><li><strong>On a failure:</strong> A weapon system is damaged. A deck is damaged, or disabled if it was already damaged.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Dive Bomb",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Throwing personal safety by the wayside, you dive directly at your target to ensure the hit regardless of what little time there is to pull away afterward.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Effect:</strong> Make a Strike with Advantage. It is one of your two Strikes this turn. Then make a DC 15 Strength or Dexterity save, your choice. On a failure, you ram the target, unless it saves to avoid you.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Hunting Formation",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<p><em>You and your companions corral your targets to keep them from escaping.</em></p>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you mark a mount or vehicle, each other ship in the formation can use its Reaction to mark it too, and has Advantage on attacks against it. If you lose the mark, so do they.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Pull Up",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Suddenly the empty space in front of you is occupied and you desperately try to pull your ship out of a collision course!</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fail a save against a collision or a ram.</li><li><strong>Effect:</strong> Roll again and use the new roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Stealth Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<p><em>You hide in each other's shadows and try to fly unseen.</em></p>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Riders and helmsmen in this formation gain an Expertise Die on Stealth checks.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Ace Maneuvering",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<p><em>You pull a maneuver either too brilliant or foolhardy for your pursuer to predict, and suddenly you are behind them.</em></p>",
+    "mechanics": "<ul><li><strong>Target:</strong> A mount or vehicle that has marked you.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It loses its mark on you, and you mark it. This works like Mark Quarry.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Sudden Halt",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You stop short, and your foe flies past you and straight into your reach.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A mount or vehicle that has marked you attacks you.</li><li><strong>Save:</strong> Dexterity, after the attack.</li><li><strong>On a failure:</strong> You drop behind it and attack it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Under Their Bows",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You skim so close to the hull that the great ballistae fire over your head, but every archer at the rail can see you.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A combat zone around a great ship.</li><li><strong>Effect:</strong> Until the end of your next turn, attacks against you have Disadvantage, but you have Disadvantage on saves against weapons made to hit small craft. On your next turn, your attacks have Advantage and a Critical Hit range 1 wider.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Between Moments",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You slip through the gaps between one heartbeat and the next, and nothing can touch you.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, attacks that would hit your mount or vehicle miss, and you pass saves you would fail.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Trust Your Instincts",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You close your eyes, still your mind, and loose on pure instinct.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your next attack with a weapon on your mount or vehicle before the start of your next turn hits.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

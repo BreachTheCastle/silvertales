@@ -79,7 +79,7 @@ export function settle(s, campaign, char, locked) {
   if (s.auto_carry_limits) {
     const q = v.str_score; put("max_weight", q ? String(sum(RULES.sums.carry, v)) : ""); put("max_bulky", String(sum(RULES.sums.bulky, v))); put("supply_max", q ? String(sum(RULES.sums.supply, v)) : ""); put("current_weight", String(weight(s)));
   }
-  if (list(s.man_list).length || num(s.man_exertion_max) || s.man_exertion_auto) {
+  if (list(s.man_list).length || /warrior/.test(RULES.sums.exertion) && v.warrior || num(s.man_exertion_max) || s.man_exertion_auto) {
     if (s.man_save_dc_auto !== false) put("man_save_dc", String(sum(RULES.sums.maneuver_dc, v) + (v[abKey(s.man_save_dc_ability) || "str"]) + num(s.man_save_dc_bonus)));
     if (s.man_exertion_auto !== false) put("man_exertion_max", String(sum(RULES.sums.exertion, v) + num(s.man_exertion_bonus) + house(campaign, "exertion", v)));
   }

@@ -341,6 +341,27 @@ function signin(mode) {
     catch (x) { err.textContent = x.code === "invalid_credentials" || /invalid login/i.test(x.message) ? "That username and password don't match." : x.message; ok.disabled = false; }
   };
 }
+/* the owner adds a file of friends-only entries: a list of {"e": type, "data": whole entry} */
+function bookFile() {
+  const i = el("input", { type: "file", accept: ".json,application/json", hidden: true }), b = el("button", { type: "button", textContent: "Add a book file" }), t = el("small");
+  b.onclick = () => i.click();
+  i.onchange = async () => {
+    const f = i.files[0]; i.value = ""; if (!f) return; b.disabled = true;
+    try {
+      let l; try { l = JSON.parse(await f.text()); } catch {} const good = x => x && PUB.has(x.e) && x.data && /^[a-f0-9]{24}$/.test(x.data.id) && x.data.name && !x.data.is_locked;
+      if (!Array.isArray(l) || !l.length || !l.every(good)) throw new Error("That isn't a book file for this site, so nothing was added.");
+      const kinds = [...new Set(l.map(x => x.e))], pub = new Map(), have = new Map(); t.textContent = "Checking the file…";
+      for (const E of kinds) { fri.delete(E); have.set(E, await friends(E)); if (!fri.has(E)) throw new Error("Couldn't check what's already there. Try again."); pub.set(E, new Set((await overlay(E, await full(E))).map(r => r.id))); }
+      const add = l.filter(x => !have.get(x.e).has(x.data.id)), was = l.length - add.length, move = add.filter(x => pub.get(x.e).has(x.data.id)).length;
+      if (!add.length) { toast("All of those are already here. Nothing was changed."); return; }
+      if (!await dialog(`Add ${add.length} friends-only entries?${move ? ` ${move} of them are public now and will be hidden from everyone but your friends.` : ""}${was ? ` ${was} are already here and stay as they are.` : ""}`)) return;
+      let n = 0, bad = 0; const q = [...add];
+      await Promise.all(Array.from({ length: 6 }, async () => { for (let x; x = q.shift();) { try { await savePub(x.e, x.data.id, { ...x.data, friends_only: true }); n++; } catch { bad++; } t.textContent = `Added ${n} of ${add.length}…`; } }));
+      toast(bad ? `Added ${n}, but ${bad} didn't save. Add the same file again to finish.` : `Added ${n} friends-only entries.`); if (n) remount();
+    } catch (e) { toast(e.message); } finally { b.disabled = false; t.textContent = ""; }
+  };
+  return el("div", { className: "__row" }, el("span", {}, "Friends-only books", t), b, i);
+}
 window.__stAccount = {
   password() {
     const [al, a] = field("New password", { type: "password", minLength: 8, autocomplete: "new-password" }), err = el("p", { className: "__err" }), ok = el("button", { type: "submit", className: "ok", textContent: "Change password" }), f = el("form", {}, al, err, ok), d = sheet("Change password", f);
@@ -356,7 +377,7 @@ window.__stAccount = {
       g.onclick = async () => { const on = !a.friend; if (!await dialog(on ? `Let ${a.username} read your friends-only books? Check it's really them first.` : `Stop ${a.username} reading your friends-only books?`)) return; g.disabled = true;
         try { await rpc("friend_set", { p_user: a.id, p_on: on }); a.friend = on; draw(); toast(on ? a.username + " can read them the next time they open or refresh the site." : a.username + " can't read them any more."); } catch (e) { toast(e.message); } g.disabled = false; };
       return el("div", { className: "__row" }, el("span", {}, `${a.username}${a.role === "owner" ? " (you)" : ""} · ${a.characters} character${a.characters === 1 ? "" : "s"}`, t), ...(a.role === "owner" ? [] : [g, b])); }),
-      el("p", { className: "__note", textContent: "Only friends you approve here can read your friends-only books. Everyone else, signed in or not, doesn't see them at all." }));
+      el("p", { className: "__note", textContent: "Only friends you approve here can read your friends-only books. Everyone else, signed in or not, doesn't see them at all." }), bookFile());
     const old = p.old.filter(o => !o.user_id), done = p.old.filter(o => o.user_id);
     if (old.length) box.append(el("h3", { textContent: "Players from the old site" }), el("p", { className: "__note", textContent: "Once someone has made an account here, pick it to give them back their characters. Check it's really them first." }));
     for (const o of old) {

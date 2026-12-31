@@ -8,6 +8,7 @@ changes.json: [{"e":"Feat","id":"...","field":"description","old":"...","new":".
  - "field" may be a path such as "features.3.description".
  - "old" must be the whole current value, or with "part": true a piece of text found exactly once in it.
  - {"e":"Feat","new_entry":{...}} adds an entry (give it a fresh 24-character hex id).
+ - {"e":"Feat","id":"...","remove":"Its exact name"} takes an entry out.
 It first folds in the edits made on the site. A change whose "old" no longer matches is
 left out and listed, because the owner has edited that text since. Commit and push after.
 """
@@ -30,6 +31,9 @@ def main():
         r = m.get(c["id"])
         if not r: skipped.append((E, c["id"], "not found")); continue
         if r.get("is_locked"): skipped.append((E, c["id"], "hidden entry: change it on the site")); continue
+        if "remove" in c:
+            if r.get("name") != c["remove"]: skipped.append((E, c["id"], "name doesn't match")); continue
+            del m[c["id"]]; done += 1; continue
         ks = str(c["field"]).split("."); o = r
         try:
             for k in ks[:-1]: o = o[int(k)] if isinstance(o, list) else o[k]

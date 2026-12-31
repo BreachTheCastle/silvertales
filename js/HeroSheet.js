@@ -21,7 +21,7 @@ const kindOf = k => LISTS[k.startsWith("tab:") ? "items" : k];
 let NX = null; const MARK = { 0: " ○", 1: " ◆", 2: " ◆◆", 3: " ◆◆◆", reaction: " ↺" };
 async function loadNext() {
   try {
-    const [{ E, power }, cl, su, he, cu, fe, pw] = await Promise.all([newText(), ...["Class", "Subclass", "Heritage", "Culture", "Feat", "PsionicPower"].map(load)]), k = x => plain(x.name).toLowerCase(), by = a => new Map(a.map(x => [k(x), x])), pub = (a, T) => a.filter(x => E[T][x.id] && !x.friends_only);
+    const [{ E, power }, cl, su, he, cu, fe, pw] = await Promise.all([newText(), ...["Class", "Subclass", "Heritage", "Culture", "Feat", "PsionicPower"].map(load)]), k = x => plain(x.name).toLowerCase(), by = a => new Map(a.map(x => [k(x), x])), pub = (a, T) => a.filter(x => E[T][x.id]);
     const set = (a, T) => new Map(pub(a, T).map(x => [k(x), { id: x.id, was: new Set(list(x.features).map(k)), now: list(overlay(x, E[T][x.id]).features) }])), traits = (a, T) => new Map(pub(a, T).map(x => { const o = overlay(x, E[T][x.id]); return [x.id, by([...list(o.traits), ...list(o.options).flatMap(y => list(y.traits))])]; }));
     powers(cl.map(c => ({ name: c.name, power: power[c.id] || "none" })), su.filter(x => list(x.features).some(f => /^(tertiary )?spellcasting$/i.test(plain(f.name)))).map(x => x.name));
     NX = { c: set(cl, "Class"), s: set(su, "Subclass"), sp: by(Object.values(E.Spell)), ft: by(pub(fe, "Feat").map(x => overlay(x, E.Feat[x.id]))), pw: by(pub(pw, "PsionicPower").map(x => overlay(x, E.PsionicPower[x.id]))), kn: by(Object.values(E.MartialKnack).map(x => ({ ...x, description: x.feature || x.description }))), tr: new Map([...traits(he, "Heritage"), ...traits(cu, "Culture")]), named: new Map([...he, ...cu].map(x => [k(x), x.id])),

@@ -130,6 +130,10 @@ begin
   delete from app.hidden where e = p_e and id = p_id;
   insert into app.friends (e, id, data) values (p_e, p_id, p_data) on conflict (e, id) do update set data = excluded.data, updated_at = clock_timestamp();
 end $$;
+-- the same entries rewritten for the new rules (only the changed fields), kept beside the current text
+alter table app.friends add column next jsonb;
+create function public.friends_next(p_e text) returns jsonb language sql stable security definer set search_path = '' as $$
+  select coalesce(jsonb_object_agg(id, next), '{}') from app.friends where app.is_friend() and e = p_e and next is not null $$;
 create function public.friend_set(p_user uuid, p_on boolean) returns void language plpgsql security definer set search_path = '' as $$
 begin
   if not app.is_owner() then raise exception 'Only the site''s owner can do this.'; end if;
@@ -269,7 +273,7 @@ create function public.user_by_name(p_name text) returns uuid language sql stabl
 revoke execute on all functions in schema app from public, anon, authenticated;
 revoke execute on all functions in schema public from public, anon, authenticated;
 grant execute on function public.pub_since(timestamptz), public.rec_list(text, jsonb) to anon, authenticated;
-grant execute on function public.pub_save(text, text, jsonb, jsonb), public.hidden_list(text, text), public.version_save(text, text, jsonb), public.rec_create(text, text, jsonb), public.rec_update(text, text, jsonb), public.rec_delete(text, text), public.camp_join(text), public.me(), public.me_name(text), public.people(), public.people_link(text, uuid), public.friends_list(text), public.friends_save(text, text, jsonb), public.friend_set(uuid, boolean) to authenticated;
+grant execute on function public.pub_save(text, text, jsonb, jsonb), public.hidden_list(text, text), public.version_save(text, text, jsonb), public.rec_create(text, text, jsonb), public.rec_update(text, text, jsonb), public.rec_delete(text, text), public.camp_join(text), public.me(), public.me_name(text), public.people(), public.people_link(text, uuid), public.friends_list(text), public.friends_next(text), public.friends_save(text, text, jsonb), public.friend_set(uuid, boolean) to authenticated;
 grant execute on function public.signup_ok(text), public.is_owner_id(uuid), public.user_by_name(text) to service_role;
 
 ------------------------------------------------------------------ pictures people add

@@ -144,6 +144,8 @@ const friends = async E => {
   if (!fri.has(E)) fri.set(E, rpc("friends_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { fri.delete(E); console.warn("Friends-only entries not loaded:", e.message); return new Map(); }));
   return fri.get(E);
 };
+const friNext = new Map();                     // the same entries rewritten for the new rules: { id: changed fields }, fetched only while that switch is on
+window.__stFriendsNext = async E => { if (!(await friends(E)).size) return {}; if (!friNext.has(E)) friNext.set(E, rpc("friends_next", { p_e: E }).catch(e => { friNext.delete(E); console.warn("New rules text not loaded:", e.message); return {}; })); return friNext.get(E); };
 async function savePub(E, id, rec) {
   if (!await isOwner()) throw Object.assign(new Error("Only the site's owner can change this."), { status: 403 });
   const lock = rec && rec.is_locked, fr = await friends(E);

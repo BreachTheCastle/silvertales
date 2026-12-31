@@ -19,7 +19,8 @@ export async function saveHero(id, base, char, sheet) {
   for (const k in mine) if (mine[k] === undefined) delete next[k];
   const saved = await db.entities.Character.update(id, { ...top, sheet_data: next });
   const c = { ...char, ...saved, sheet_data: undefined };
-  return { base: baseline(c, next), char: c, sheet: next, wrote: true };
+  const seen = { ...base.sheet, ...next }; for (const k in mine) if (mine[k] === undefined) delete seen[k];   // empty fields the sheet filled in itself aren't changes
+  return { base: baseline(c, seen), char: c, sheet: next, wrote: true };
 }
 
 /* Put what came back from the database into the open sheet, leaving alone whatever was typed while it was saving. */

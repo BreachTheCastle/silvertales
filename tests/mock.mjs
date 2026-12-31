@@ -1,5 +1,5 @@
 import http from 'http';import pg from 'pg';import fs from 'fs';import crypto from 'crypto';import './importer.js';
-const pool=new pg.Pool({host:'/tmp/pg',port:5544,user:'postgres',database:'t2',max:8});export const q=(s,a)=>pool.query(s,a);
+const pool=new pg.Pool({host:'/tmp/pg',port:5544,user:'postgres',database:process.env.TDB||'t2',max:8});export const q=(s,a)=>pool.query(s,a);
 export const users=async()=>(await q('select id,email from auth.users')).rows;
 const J=(r,s,b)=>{r.writeHead(s,{'content-type':'application/json','access-control-allow-origin':'*','access-control-allow-headers':'*','access-control-allow-methods':'*'});r.end(b===undefined?'':JSON.stringify(b))};
 const pics=new Map();

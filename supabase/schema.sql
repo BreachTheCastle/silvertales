@@ -72,13 +72,17 @@ create function app.out(r app.records) returns jsonb language sql stable set sea
     'created_by', r.author, 'created_by_id', r.user_id) $$;
 
 create function app.new_user() returns trigger language plpgsql security definer set search_path = '' as $$
+declare m jsonb;
 begin
+  -- Supabase adds the row first and its app metadata a moment later in the same transaction,
+  -- so this runs at the end of the transaction and reads the row again.
+  select raw_app_meta_data into m from auth.users where id = new.id; if not found then return null; end if;
   -- accounts are only made by the site's own sign-up function, which sets this
-  if coalesce(new.raw_app_meta_data->>'username','') = '' then raise exception 'Sign up on the site.'; end if;
-  insert into app.profiles (id, username, name) values (new.id, new.raw_app_meta_data->>'username', coalesce(nullif(new.raw_app_meta_data->>'name',''), new.raw_app_meta_data->>'username'));
-  return new;
+  if coalesce(m->>'username','') = '' then raise exception 'Sign up on the site.'; end if;
+  insert into app.profiles (id, username, name) values (new.id, m->>'username', coalesce(nullif(m->>'name',''), m->>'username'));
+  return null;
 end $$;
-create trigger on_new_user after insert on auth.users for each row execute function app.new_user();
+create constraint trigger on_new_user after insert on auth.users deferrable initially deferred for each row execute function app.new_user();
 
 ------------------------------------------------------------------ public compendium
 create function public.pub_since(p_after timestamptz) returns jsonb language sql stable security definer set search_path = '' as $$

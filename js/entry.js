@@ -35,12 +35,13 @@ const rules = r => list(r.optional_rules).map((o, i) => ["Optional rule: " + (o.
 const nums = a => list(a).slice().sort((x, y) => x.number - y.number).map(x => [x.number, x.text]);
 
 /* filters and sorts that several kinds share */
-const source = { k: "source", l: "Source", get: r => [r.content_type || "Official"] };
+const label = c => c === "Voidrunner" ? "Skyfarer" : c || "Official";
+const source = { k: "source", l: "Source", get: r => [label(r.content_type)] };
 const byName = { k: "name", l: "Name, A to Z", cmp: (a, b) => (a.name || "").localeCompare(b.name || "") };
 const newest = { k: "new", l: "Newest first", cmp: (a, b) => (b.created_date || "").localeCompare(a.created_date || "") };
 const up = (k, l, get, head) => ({ k, l, cmp: (a, b) => { const x = get(a), y = get(b); return x < y ? -1 : x > y ? 1 : 0; }, head });
 const down = (k, l, get, head) => ({ k, l, cmp: (a, b) => { const x = get(a), y = get(b), p = x === Infinity, q = y === Infinity; return p || q ? p - q : x < y ? 1 : x > y ? -1 : 0; }, head });
-const bySource = up("source", "Source", r => (r.content_type || "Official") === "Official" ? "" : r.content_type, r => r.content_type || "Official");
+const bySource = up("source", "Source", r => (r.content_type || "Official") === "Official" ? "" : label(r.content_type), r => label(r.content_type));
 const needs = r => (has(r.structured_prerequisites) ? r.structured_prerequisites.map(p => plain(p.description)) : list(r.prerequisites_array).map(plain)).filter(Boolean);
 const lvl = r => +r.level || 0, spellHead = r => lvl(r) ? nth(lvl(r)) + "-level spells" : "Cantrips";
 const crHead = r => r.challenge_rating ? "Challenge " + r.challenge_rating : "No challenge rating";
@@ -198,7 +199,7 @@ function Table({ b }) {
     h("ol", { className: "stl-roll" }, b.rows.map((x, i) => h("li", { key: i, className: got === +x[0] ? "on" : undefined }, h("b", null, x[0]), h("span", null, plain(x[1]))))));
 }
 const Section = ({ b }) => { if (Array.isArray(b)) b = { t: b[0], html: b[1], cls: b[2] }; return h("section", null,
-  b.t && h("h3", null, title(plain(b.t)), b.src && b.src !== "Official" && h("span", { className: "stl-src" }, b.src)), has(b.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), h(Needs, { t: plain(b.pre), key: plain(b.pre) })),
+  b.t && h("h3", null, title(plain(b.t)), b.src && b.src !== "Official" && h("span", { className: "stl-src" }, label(b.src))), has(b.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), h(Needs, { t: plain(b.pre), key: plain(b.pre) })),
   has(b.html) && h(Rich, { html: b.html, className: b.cls === "lead" ? "stl-lead" : "" }), has(b.more) && h(Rich, { html: b.more }), b.rows && h(Table, { b }), list(b.items).map((x, i) => h(Item, { key: i, i: x }))); };
 const filled = b => Array.isArray(b) ? has(b[1]) : has(b.html) || list(b.items).length > 0 || list(b.rows).length > 0;
 
@@ -211,7 +212,7 @@ export function Entry({ d, r, owner, top, onDeleted }) {
   return h("article", { className: "stl-entry" + (top ? " full" : "") },
     d.art && d.art(r) && h("img", { className: "stl-hero", src: d.art(r), alt: "", style: pos && pos.x != null ? { objectPosition: `${pos.x}% ${pos.y}%` } : undefined }),
     h(top || "h2", { className: "stl-name", tabIndex: -1 }, r.name),
-    h("p", { className: "stl-line" }, line, r.content_type && r.content_type !== "Official" && h("span", { className: "stl-src" }, r.content_type), r.is_extra && h("span", { className: "stl-src" }, "Alternative version of " + (r.extra_original || "the original"))),
+    h("p", { className: "stl-line" }, line, r.content_type && r.content_type !== "Official" && h("span", { className: "stl-src" }, label(r.content_type)), r.is_extra && h("span", { className: "stl-src" }, "Alternative version of " + (r.extra_original || "the original"))),
     d.facts && h(Facts, { facts: d.facts(r) }),
     sum && first && !first.startsWith(sum.slice(0, 40)) && sum !== line && h("p", { className: "stl-sum" }, sum),
     full ? (d.body ? d.body(full) : [["", full.description]]).filter(filled).map((b, i) => h(Section, { key: i, b })) : h("p", { role: "status" }, "Loading…"),

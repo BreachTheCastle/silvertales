@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cefda11a270b356e79d2fc",
+  "name": "Vaeladaunce",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> A creature takes 3d8 Fire damage, or half on a success. On a failure, it is also Poisoned until the end of its next turn if it needs to breathe.</li><li><strong>Poisoned:</strong> It has Disadvantage on attacks and ability checks.</li></ul>",
+  "flavor_text": "You breathe in, and what you breathe out is green and burning.",
+  "mana": 2,
+  "saving_throw": "Dexterity",
+  "summary": "You exhale a jet of flaming, toxic green gas that is 6 Spaces long and 1 Space wide.",
+  "target": "A line 6 Spaces long and 1 wide. In zones, up to 6 creatures close together"
+ }
+}

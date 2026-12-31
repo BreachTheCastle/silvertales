@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cc435e7a3efbd4dacedb1c",
+  "name": "Chromatic Rod",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage for each extra Mana.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> You touch a target with the rod. It takes 1d8 Radiant damage, or half on a success. On a failure, it is also Blinded for 1 minute. It repeats the save at the end of each of its turns.</li><li><strong>Blinded:</strong> It can't see, it has Disadvantage on attacks, and attacks against it have Advantage.</li><li><strong>Again ◆◆:</strong> On later turns, touch a target with the rod.</li><li><strong>Light:</strong> The rod gives off Bright light for 2 Spaces and Dim light for 2 more.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A rod of shifting colors grows from your closed fist.",
+  "mana": 1,
+  "saving_throw": "Constitution",
+  "summary": "A rod of shimmering colors appears in your hand.",
+  "target": "One creature adjacent to you"
+ }
+}

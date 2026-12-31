@@ -1,0 +1,27 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b620",
+  "name": "Flare Shot",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Strike the target with a ranged weapon. On a hit, it gives off Bright light for 4 Spaces and Dim light for 4 more, so it can't be Invisible or Hidden.</li><li><strong>Into the sky:</strong> You can fire straight up instead. The shot drifts down for 1 minute, with Bright light for 20 Spaces and Dim light for 20 more.</li><li><strong>Edge case:</strong> You can have one light at a time.</li><li><strong>Strike limit:</strong> This counts as one of your Strikes this turn.</li></ul>",
+  "flavor_text": "Your shot leaves a trail of light through the air.",
+  "level_scaling": "<strong>5th level:</strong> a hit deals 1d4 more Radiant damage. <strong>11th level:</strong> 2d4 more. <strong>17th level (variant):</strong> 3d4 more.",
+  "mana": 0,
+  "range": "Self",
+  "rare_variants": [
+   {
+    "name": "Solis's Blinding Flare",
+    "description": "When fired at a creature, the radiant light flares intensely on impact. The target must succeed on a Constitution saving throw against your spell save DC or become Blinded until the end of your next turn. Creatures that are particularly sensitive to light (such as those with Sunlight Sensitivity) make this saving throw with Disadvantage."
+   },
+   {
+    "name": "Voren's Signal Flare",
+    "description": "When fired into the sky, the flare does not descend slowly—it hangs suspended for the full minute, shedding bright light in a 40 Space radius and dim light in a 80 Space radius, making it visible from up to 1 mile away in clear conditions. Additionally, you may choose the flare's color when casting, and it can be used to communicate simple coded signals with creatures who know the system."
+   }
+  ],
+  "saving_throw": null,
+  "target": "One target within your weapon's range"
+ }
+}

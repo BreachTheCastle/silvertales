@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b63e8f0a8aa33c73da182d",
+  "name": "Weapon of Woe",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>3 Mana:</strong> you can also choose Breaker, Reach (2 Spaces) and Vicious. <strong>4 Mana:</strong> 3d8 damage. <strong>5 Mana:</strong> also Versatile, for d10s in two hands. <strong>6 Mana:</strong> 4d8. <strong>7 Mana:</strong> also Two-Handed, for d12s. <strong>8 Mana:</strong> 5d8. <strong>9 Mana:</strong> up to five properties.",
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> You hold a magic melee weapon, and you are trained with it. It deals 2d8 damage. Choose Acid, Cold, Fire, Necrotic, Poison or Psychic.</li><li><strong>Properties:</strong> Choose up to three: Defensive, Finesse, Parrying, Parrying Immunity, Thrown (4 Spaces, or 12 with Disadvantage) or Trip.</li><li><strong>Letting go:</strong> If you throw it, it returns to your hand at once. If you drop it, the spell ends.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A cruel weapon takes shape in your hand, made of magic and bad intentions.",
+  "mana": 2,
+  "rare_variants": [
+   {
+    "name": "Weapon of the Consecrated.",
+    "description": "This version of the spell is available to clerics and heralds and can deal fire, lightning, radiant, or Thunder damage instead of the listed types."
+   }
+  ],
+  "saving_throw": null,
+  "target": "You"
+ }
+}

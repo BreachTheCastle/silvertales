@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64d7a471c7bc57859c6b0",
+  "name": "Spiritual Weapon",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage for every 2 extra Mana.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> A floating weapon appears in range. Make a melee spell attack with it. On a hit, the target takes 1d8 + your spellcasting modifier Force damage.</li><li><strong>Again ◆:</strong> Once on each later turn, move the weapon up to 4 Spaces and attack with it.</li><li><strong>Edge case:</strong> These attacks don't count toward your limit of Strikes.</li></ul>",
+  "flavor_text": "A weapon of light hangs in the air and waits for you to point.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Komanov's Fell Spiritual Weapon",
+    "description": "The weapon deals Necrotic damage instead of Force damage, and when it scores a critical hit its target is Rattled until the end of your next turn."
+   }
+  ],
+  "saving_throw": null,
+  "target": "One creature adjacent to the weapon"
+ }
+}

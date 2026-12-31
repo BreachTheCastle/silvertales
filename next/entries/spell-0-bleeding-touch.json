@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cbbdf7abd65c12462d7cd3",
+  "name": "Bleeding Touch",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a melee spell attack. On a hit, the target takes 1 damage now and 1 more at the end of each of its turns.</li><li><strong>Slow:</strong> Its Speed is 1 Space lower until the end of its next turn.</li><li><strong>Ending it:</strong> Any magical healing closes the wounds. So does ◆ and a Medicine check against your spell save DC, by anyone adjacent.</li><li><strong>Edge case:</strong> New wounds replace the old ones. They don't add up.</li></ul>",
+  "flavor_text": "A wound opens where your finger was.",
+  "level_scaling": "<strong>5th level:</strong> 2 damage each time. <strong>11th level:</strong> 3. <strong>17th level (variant):</strong> 4.",
+  "mana": 0,
+  "saving_throw": null,
+  "target": "One creature that has blood"
+ }
+}

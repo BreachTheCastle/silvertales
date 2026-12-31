@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b643afef3087c7ded761cf",
+  "name": "Alter Self",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>With 5 Mana or more:</strong> you can also choose Great Claws (2d6 damage and +2), Grave Mask (you look and count as Undead, mindless Undead ignore you, you don't breathe, and you are immune to poison) or Wings (a flying Speed equal to your Speed).",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these. On later turns, you can change to another for ◆◆.</li><li><strong>Water:</strong> You breathe underwater and gain a swimming Speed equal to your Speed.</li><li><strong>New face:</strong> You look like someone else. You can change your heritage, face, voice, hair, skin, sex and weight, and your height by up to 1 foot. Your size and number of limbs stay the same.</li><li><strong>Tooth and claw:</strong> Your unarmed Strikes are magical, with +1 to attack and damage. They deal 1d6 Bludgeoning, Piercing or Slashing damage, to match the weapon you grow.</li></ul>",
+  "duration": "Up to 1 hour",
+  "flavor_text": "You use magic to mold yourself into a new form.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

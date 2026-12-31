@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b632",
+  "name": "Magnemancy",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Pull an object:</strong> A metal object that nobody holds slides up to 3 Spaces toward you. It can weigh up to your spellcasting modifier in pounds. If it ends adjacent to you, you can catch it for free.</li><li><strong>Disarm:</strong> A creature holding a metal object makes the save. On a failure, the object flies up to 2 Spaces toward you.</li><li><strong>Pull a creature:</strong> A Medium or smaller creature in metal armor makes the save. On a failure, it is pulled 2 Spaces toward you. If it ends adjacent to you, it is Grappled until the end of your next turn: its Speed is 0, and it has Disadvantage on attacks against anyone but you.</li><li><strong>Heavy metal:</strong> A creature in plate armor or made of metal has Disadvantage on the save.</li></ul>",
+  "flavor_text": "Metal turns its head to look at you.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Strength",
+  "target": "See the options"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b603",
+  "name": "Withering Attack",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Strike the target with a melee weapon. On a hit, accursed energy surrounds it until the end of its next turn.</li><li><strong>If it moves:</strong> The first time it moves by choice, it makes the save. On a failure, it takes 1d8 Necrotic damage and is Rattled until the end of its next turn. It can't use Reactions or Expertise Dice.</li><li><strong>Edge case:</strong> Pushing or pulling it doesn't count.</li><li><strong>Strike limit:</strong> This counts as one of your Strikes this turn.</li></ul>",
+  "flavor_text": "A sickly light creeps along your weapon, waiting for the wounded to run.",
+  "level_scaling": "<strong>5th level:</strong> a hit deals 1d8 more Necrotic damage, and moving costs 2d8. <strong>11th level:</strong> 2d8 more, and 3d8 for moving. <strong>17th level (variant):</strong> 3d8 more, and 4d8 for moving.",
+  "mana": 0,
+  "saving_throw": "Wisdom, if it moves",
+  "target": "One creature within your reach"
+ }
+}

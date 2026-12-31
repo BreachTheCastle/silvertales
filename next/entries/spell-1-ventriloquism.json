@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b643",
+  "name": "Ventriloquism",
+  "ap": 2,
+  "area": null,
+  "at_higher_levels": "<strong>2 Mana:</strong> range 12 Spaces. <strong>3 Mana or more:</strong> 24 Spaces.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Your voice, or any sound you can make with it, comes from the point you choose.</li><li><strong>Seeing through it:</strong> A creature that hears it can make the save. On a success, it knows the sound is false.</li></ul>",
+  "flavor_text": "Your lips stay still, and the statue clears its throat.",
+  "mana": 1,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Wisdom, to see through it",
+  "target": "A point in range"
+ }
+}

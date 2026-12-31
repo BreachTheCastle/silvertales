@@ -1,0 +1,27 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b642",
+  "name": "Fire Cider",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a melee spell attack. On a hit, the target takes 1d6 Fire damage. At the end of its next turn, it takes 1d4 more unless the fire is put out.</li><li><strong>Putting it out:</strong> ◆ The target or anyone adjacent to it.</li></ul>",
+  "flavor_text": "You open a bottle, and what comes out is on fire.",
+  "level_scaling": "<strong>5th level:</strong> 2d6, then 2d4. <strong>11th level:</strong> 3d6, then 3d4. <strong>17th level (variant):</strong> 4d6, then 4d4.",
+  "mana": 0,
+  "range": "2 Spaces",
+  "rare_variants": [
+   {
+    "name": "Torcha's Splash Cider",
+    "description": "On a hit, the fiery liquid splashes outward. Each creature within 1 Space of the target must make a Dexterity saving throw against your spell save DC or take the ongoing Fire damage at the start of their next turn as well. Creatures that succeed take no splash damage."
+   },
+   {
+    "name": "Mirelle's Vintage Hellfire",
+    "description": "The concoction is far more potent and flammable. The ongoing Fire damage die increases by one size."
+   }
+  ],
+  "saving_throw": null
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b601",
+  "name": "Zeal",
+  "ap": 1,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Sign:</strong> A halo or wings of light mark you until the start of your next turn.</li><li><strong>Footsteps:</strong> Each of your steps booms like a drum until the start of your next turn.</li><li><strong>Weapon:</strong> A melee weapon you hold gains Defensive or Thrown (2 Spaces, or 8 with Disadvantage) for 1 minute.</li><li><strong>Word:</strong> You shout one word. Everyone within 60 Spaces hears and understands it.</li></ul>",
+  "flavor_text": "Your belief shows itself in a small way.",
+  "level_scaling": "",
+  "mana": 0,
+  "target": "You"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b613",
+  "name": "Altered Strike",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Strike the target. You can use your spellcasting modifier for the attack and the damage.</li><li><strong>Material:</strong> Choose bone, bronze, cold iron, steel, stone or wood. The Strike counts as that material against resistance and immunity.</li><li><strong>Strike limit:</strong> This counts as one of your Strikes this turn.</li></ul>",
+  "duration": "Instantaneous",
+  "flavor_text": "You briefly turn your weapon or fist into another material and strike with it.",
+  "level_scaling": "<strong>5th level:</strong> you can also choose silver or mithral. <strong>11th level:</strong> you can choose adamantine, and if you have Extra Attack you make two Strikes. They count as both of your Strikes this turn. <strong>17th level (variant):</strong> each hit deals 1d6 more damage.",
+  "mana": 0,
+  "target": "One creature within your reach"
+ }
+}

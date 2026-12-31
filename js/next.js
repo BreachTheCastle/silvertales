@@ -60,7 +60,7 @@ function one(d, E, r) {
 window.stNext = {
   async rows(E, a) { if (!active()) return a; const d = await load(); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : a; },
   async one(E, id, r) { if (!active()) return r; const d = await load(); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
-  extra: async E => on ? E === "Rule" ? (await load()).rules : [] : [], hidden: async () => on ? (await load()).gone : new Set(), conv, coins
+  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : E === "Spell" ? Object.values(d.entries.Spell || {}) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins
 };
 
 /* ---------- the switch ---------- */
@@ -78,7 +78,7 @@ function open() {
   const copy = el("button", { type: "button", textContent: "Copy the link for your group", onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = "Copied"; } catch { copy.replaceWith(el("input", { value: link, readOnly: true })); } } });
   d.append(el("div", { className: "h" }, el("h2", { textContent: "New rules preview", id: "nx-h" }), x),
     el("p", { textContent: on ? "You're reading the site with the new rules." : "Read the site with the new rules: 3 Action Points a turn, Spaces, Mana, silver prices and weapons for every score." }),
-    el("ul", {}, el("li", { textContent: "Ready: the core rules, weapons, armor, equipment, Fighter and Warcaster." }), el("li", { textContent: "Everything else still shows its current text, with a note on how to read it." }), el("li", { textContent: "This only changes what you see on this device. Nothing saved is changed." })),
+    el("ul", {}, el("li", { textContent: "Ready: the core rules, weapons, armor, equipment, Fighter, Warcaster, every combat maneuver, every cantrip and the spells those two classes use." }), el("li", { textContent: "Everything else still shows its current text, with a note on how to read it." }), el("li", { textContent: "This only changes what you see on this device. Nothing saved is changed." })),
     el("div", { className: "b" }, main, copy), el("p", { className: "n", textContent: "Anyone who opens that link sees the new rules on their own device, until they turn them off." }));
   d.setAttribute("aria-labelledby", "nx-h"); d.onclick = e => { if (e.target === d) d.close(); }; d.onclose = () => { d.remove(); const b = document.getElementById("nx-b"); b && b.focus(); }; document.body.append(d); d.showModal();
 }

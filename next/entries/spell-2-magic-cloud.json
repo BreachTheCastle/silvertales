@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd98382a9c6735fb30c64b",
+  "name": "Magic Cloud",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 to the Burst for each extra Mana.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The area is Heavily Obscured, so nobody can see into or out of it. No wind moves it.</li><li><strong>In the cloud:</strong> A creature that is there when it appears, or that starts its turn there, takes 2d6 Lightning damage, or half on a success. It is Deafened while it stays.</li><li><strong>Bolt ◆:</strong> Once a turn, lightning strikes one creature within 2 Spaces of the cloud. It takes 2d8 Lightning damage, or half on a success.</li><li><strong>Rainbows ◆:</strong> The cloud makes harmless rainbows within 6 Spaces of it.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A raincloud appears indoors, full of thunder and colors.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Constitution in the cloud, Dexterity for a bolt",
+  "target": "A Burst 1. In zones, one creature"
+ }
+}

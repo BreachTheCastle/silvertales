@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64db908e95950941a5050",
+  "name": "Scorching Ray",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 ray for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make three ranged spell attacks, at one target or several. Each hit deals 2d6 Fire damage.</li></ul>",
+  "flavor_text": "Rays of blazing orange fire shoot from your fingertips.",
+  "mana": 2,
+  "range": "24 Spaces, or 3 zones",
+  "saving_throw": null
+ }
+}

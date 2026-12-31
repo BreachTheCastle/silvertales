@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b670",
+  "name": "Fog Cloud",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+4 to the Burst for each extra Mana.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Fog fills the area and goes around corners. It is Heavily Obscured: nobody can see into, out of or through it.</li><li><strong>Ending it:</strong> A wind of 10 miles an hour or more clears it.</li></ul>",
+  "duration": "Up to 1 hour",
+  "flavor_text": "The world goes white and quiet.",
+  "mana": 1,
+  "range": "24 Spaces, or 3 zones",
+  "rare_variants": [
+   {
+    "name": "Ravjahani's Accompanying Fog Cloud",
+    "description": "Until the spell ends, you can spend 1 AP to move the area of fog up to 6 Spaces horizontally and 1 Space vertically."
+   }
+  ],
+  "saving_throw": null,
+  "target": "Everything in a Burst 4. In zones, one zone"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64304f5a442f273081632",
+  "name": "Aid",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+5 Hit Points for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Each target's Hit Points and Hit Point maximum go up by 5.</li></ul>",
+  "flavor_text": "You draw upon divine power, and their backs straighten.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Stekart's Fortifying Aid",
+    "description": "Once per round each target gains an Expertise Die on its first saving throw made to resist or end a condition."
+   }
+  ],
+  "saving_throw": null
+ }
+}

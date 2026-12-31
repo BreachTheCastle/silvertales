@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b62c",
+  "name": "Faux Pas",
+  "ap": "reaction",
+  "area": null,
+  "casting_time": "Reaction, when the target succeeds on a check to sway or impress someone",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> The target succeeds on a check to sway or impress someone.</li><li><strong>Effect:</strong> On a failure, everyone thinks it said something shocking, and its check fails instead.</li><li><strong>Seeing through it:</strong> Anyone who sees you cast can make an Insight check against 10 + your Deception bonus to know it was a spell.</li></ul>",
+  "flavor_text": "You gasp, press a hand to your chest and look appalled, and everyone wonders what was just said.",
+  "mana": 1,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Charisma"
+ }
+}

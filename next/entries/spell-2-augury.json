@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b6437460f2c16776a82ec4",
+  "name": "Augury",
+  "area": null,
+  "area_shape": null,
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You ask about something you plan to do in the next 30 minutes. The Narrator gives you an omen.</li><li><strong>The omens:</strong> Fortune for good results, calamity for bad ones, both for a mix, or nothing if it doesn't matter much.</li><li><strong>Limits:</strong> The omen doesn't know about anything that changes later.</li><li><strong>Asking too often:</strong> If you cast this again before a Long Rest, the omen may be random. The chance is 25% the second time, 50% the third, 75% the fourth and 100% the fifth. The Narrator rolls in secret.</li></ul>",
+  "flavor_text": "The bones, the cards or the tea leaves have an opinion.",
+  "mana": 2,
+  "saving_throw": null,
+  "summary": "You ask about something you plan to do in the next 30 minutes. The Narrator gives you an omen.",
+  "target": "You"
+ }
+}

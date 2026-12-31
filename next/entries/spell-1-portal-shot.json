@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b63a",
+  "name": "Portal Shot",
+  "ap": 1,
+  "area": null,
+  "at_higher_levels": "Once this turn, after you attack the target with a ranged weapon, you can attack it again once for each extra Mana, up to 4. These attacks don't count toward your limit of Strikes.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Until the end of your turn, the target has no benefit from cover or from being Obscured against your ranged attacks. Nobody can use a Reaction to interfere with them.</li></ul>",
+  "duration": "Instantaneous",
+  "flavor_text": "The distance between you and your target folds up like paper.",
+  "mana": 1,
+  "range": "24 Spaces, or 3 zones",
+  "saving_throw": null,
+  "target": "One creature or object you know is there"
+ }
+}

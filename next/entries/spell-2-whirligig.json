@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1e29cdcb70e11cfdd7cb7",
+  "name": "Whirligig",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "One size larger for each extra Mana, up to Huge with 4 Mana.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target spins in place. Its Speed is 0, it has Disadvantage on attacks and Dexterity saves, and attacks against it have Advantage. It repeats the save at the end of each of its turns.</li><li><strong>Holding on:</strong> The target lets go of anything its own size or larger. If someone else holds the target, that creature makes the save too, with Advantage if it is two sizes larger. On a success, the target doesn't spin. On a failure, it loses its grip.</li><li><strong>Spinning blades:</strong> If the target has a slashing or bludgeoning weapon, it can let it swing. A creature that enters its reach or starts its turn there makes a Dexterity save, once a turn. On a failure, it takes the weapon's dice + your spellcasting modifier. The target can stop or start this at the end of each of your turns.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You twirl one finger, and they follow.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Strength",
+  "target": "One Medium or smaller creature"
+ }
+}

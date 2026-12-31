@@ -1,0 +1,20 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b610",
+  "name": "Produce Flame",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The flame gives off Bright light for 2 Spaces and Dim light for 2 more.</li><li><strong>Throw it:</strong> When you cast this, or on a later turn for ◆◆, you can throw the flame at a creature within 6 Spaces. Make a ranged spell attack. On a hit, it takes 1d8 Fire damage. The spell then ends.</li><li><strong>Edge case:</strong> Casting this again also ends it.</li></ul>",
+  "flavor_text": "You create a flame in your hand which does no harm to you or your equipment.",
+  "level_scaling": "<strong>5th level:</strong> 2d8. <strong>11th level:</strong> 3d8. <strong>17th level (variant):</strong> 4d8.",
+  "mana": 0,
+  "rare_variants": [
+   {
+    "name": "Sidoneth’s Charged Produce Flame",
+    "description": "You conjure a ball of lightning in your hand instead of flame. The ball of lightning produces bright light in a 4 Space radius and dim light for an additional 2 Spaces, and when flung deals Lightning damage instead of Fire damage."
+   }
+  ],
+  "target": "You"
+ }
+}

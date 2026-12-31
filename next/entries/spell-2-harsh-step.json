@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd07ce5ec9dc4cd431378b",
+  "name": "Harsh Step",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+2 to the Burst for each extra Mana. <strong>With 6 Mana or more:</strong> 24 hours.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The ground is loud. A creature that is Small or larger has Disadvantage on Stealth checks there.</li><li><strong>Edge case:</strong> The area stays where you cast it.</li></ul>",
+  "flavor_text": "Every leaf and floorboard has promised to tell you.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "The ground in a Burst 4 around you. In zones, your zone"
+ }
+}

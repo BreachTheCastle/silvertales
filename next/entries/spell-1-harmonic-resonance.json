@@ -1,0 +1,22 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b655",
+  "name": "Harmonic Resonance",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Once on each of your turns, you can Aid without spending AP.</li><li><strong>Bardic Inspiration:</strong> When a creature within 6 Spaces of you rolls your Bardic Inspiration die, you can reroll it before you know the result.</li><li><strong>Edge case:</strong> You can't cast another spell through your focus while you concentrate on this.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You harmonize with the rhythm of those around you until you're perfectly in sync.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Koren's Lasting Harmonic Resonance",
+    "description": "The spell's effects continue for 1 round after its duration ends."
+   }
+  ],
+  "saving_throw": null,
+  "target": "You"
+ }
+}

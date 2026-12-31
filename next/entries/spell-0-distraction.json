@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5f1",
+  "name": "Distraction",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, a creature has Disadvantage on Perception checks until the start of your next turn, except to notice you.</li><li><strong>Slip away:</strong> One creature you choose can Hide from them for free at once, even in the open.</li><li><strong>Edge case:</strong> At the end of your next turn, it needs somewhere to hide as usual.</li></ul>",
+  "flavor_text": "You make a sudden loud noise and a gesture that nobody could ignore, and every head in the area turns your way.",
+  "level_scaling": "<strong>5th level:</strong> two creatures can Hide. <strong>11th level:</strong> three. <strong>17th level (variant):</strong> four.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Wisdom",
+  "target": "A square 2 Spaces on a side. In zones, up to 2 creatures close together"
+ }
+}

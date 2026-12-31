@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ccf6d3edf8561b5463b4ea",
+  "name": "Dive/Float",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 target for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these. A creature repeats the save at the end of each of its turns.</li><li><strong>Dive:</strong> On a failure, the target sinks 6 Spaces a round. At the bottom, it is stuck there.</li><li><strong>Float:</strong> On a failure, the target rises to the top and can't go deeper than 1 Space.</li></ul>",
+  "flavor_text": "The water changes its mind about them.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Strength",
+  "target": "One creature or object in water"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5ce",
+  "name": "Unnerving Strike",
+  "ap": 0,
+  "area": null,
+  "at_higher_levels": "<strong>2 Mana:</strong> also Frightened of you. It has Disadvantage on D20 Tests while it sees you, and it can't move closer. <strong>3 Mana:</strong> it also gains 1 level of Strife, up to 3 levels in all. <strong>4 Mana or more:</strong> up to 4 levels, and it makes the save. On a failure, it is Paralyzed instead. It has 1 AP, which it can only use to repeat the save, and hits from adjacent foes are Critical Hits.",
+  "casting_time": "Free, as part of a Strike",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> You deal Sneak Attack damage with a melee Strike.</li><li><strong>Effect:</strong> The Sneak Attack damage becomes Psychic damage, and the target is Rattled until the end of its next turn. It can't use Reactions or Expertise Dice.</li></ul>",
+  "flavor_text": "The blade goes into the body, and the fear goes somewhere deeper.",
+  "mana": 1,
+  "saving_throw": "Wisdom, with 4 Mana or more",
+  "summary": "Your Sneak Attack deals Psychic damage and shakes the target.",
+  "target": "A creature you hit"
+ }
+}

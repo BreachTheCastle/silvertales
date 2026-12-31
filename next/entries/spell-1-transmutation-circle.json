@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5db",
+  "name": "Transmutation Circle",
+  "area": null,
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The target becomes a new object of the same material and weight. Clothes can become rope, and scrap metal can become a weapon.</li><li><strong>Quality:</strong> It is as good as what it was made from. To make jewelry, weapons, glass or armor, you need training with the right tools.</li><li><strong>Limits:</strong> It can't be a creature, a magic item or part of something bigger. The new object is worth up to 50 gold more than its materials, but it sells only for what they were worth.</li></ul>",
+  "duration": "Permanent",
+  "flavor_text": "You chalk a circle around the target and decide what else it might have been.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Edward's Intuitive Transmutation Touch",
+    "description": "This spell costs 2 AP and it requires no material component. The target is an object up to Small-size, or a cube 1 Space on a side of unattended raw material."
+   },
+   {
+    "name": "Armstrong's Exquisite Transmutation Masterpiece",
+    "description": "When you cast this spell, choose one tool. You are considered proficient with it for the casting of this spell."
+   }
+  ],
+  "saving_throw": null,
+  "target": "One tiny object, or up to 2 cubic feet of raw material"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ccfd742e372a94a011bdff",
+  "name": "Firecracker",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> A creature takes 1d4 Fire damage, or half on a success. On a failure, it is also Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> It can't use Reactions or Expertise Dice.</li><li><strong>Smoke:</strong> The area is Lightly Obscured until the end of your next turn, so creatures can Hide there.</li></ul>",
+  "flavor_text": "A string of colored firecrackers goes off in a cloud of smoke.",
+  "level_scaling": "<strong>5th level:</strong> two Spaces, anywhere in range. <strong>11th level:</strong> three Spaces and 2d4 damage. <strong>17th level (variant):</strong> four Spaces and 3d4 damage. A creature is affected only once.",
+  "mana": 0,
+  "range": "24 Spaces, or 3 zones",
+  "saving_throw": "Dexterity",
+  "target": "Everything in 1 Space. In zones, one creature"
+ }
+}

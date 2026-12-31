@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5bc",
+  "name": "Arcane Prowess",
+  "ap": 1,
+  "area": null,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Your Maneuver DC is higher by half your Proficiency Bonus for maneuvers you spend Exertion on.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A little magic goes into every feint and grip.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

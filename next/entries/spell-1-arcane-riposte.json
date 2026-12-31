@@ -1,0 +1,23 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b677",
+  "name": "Arcane Riposte",
+  "ap": "reaction",
+  "area": null,
+  "at_higher_levels": "+1d6 damage for each extra Mana. <strong>With 4 Mana or more:</strong> you can also choose Psychic, Radiant or Necrotic. <strong>With 6 or more:</strong> or Force.",
+  "casting_time": "Reaction, when a creature makes a melee attack against you",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> A creature makes a melee attack against you.</li><li><strong>Effect:</strong> Make a melee spell attack against it. On a hit, it takes 3d6 damage. Choose Acid, Cold, Fire, Lightning, Poison or Thunder.</li></ul>",
+  "flavor_text": "You answer the attack with one of your own, and yours is on fire.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Kasvarina's Unsettling Arcane Riposte",
+    "description": "When you deal 10 or more damage, the target is Rattled until the end of your next turn."
+   }
+  ],
+  "saving_throw": null,
+  "target": "A creature that makes a melee attack against you"
+ }
+}

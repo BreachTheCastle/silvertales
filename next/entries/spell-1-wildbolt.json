@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cf0356e12b44e7599e764d",
+  "name": "Wildbolt",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "You can add one d12, and its d4, for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Choose one, two or three d12s, and then make a ranged spell attack. On a hit, the target takes that much Force damage.</li><li><strong>The price:</strong> On a hit, you take 1d4 Force damage for each d12.</li></ul>",
+  "flavor_text": "You let go of the leash.",
+  "mana": 1,
+  "range": "24 Spaces, or 3 zones",
+  "saving_throw": null,
+  "target": "One creature you can see"
+ }
+}

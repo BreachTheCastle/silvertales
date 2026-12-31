@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69c8d13f88144c00981a0028",
+  "name": "Draining Blade",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Strike the target with a melee weapon. If you hit a foe, you gain Temporary Hit Points equal to your Proficiency Bonus.</li><li><strong>Strike limit:</strong> This counts as one of your Strikes this turn.</li></ul>",
+  "flavor_text": "Your weapon grows cold and thirsty, taking some of the life force from its target.",
+  "level_scaling": "<strong>5th level:</strong> a hit deals 1d4 more Necrotic damage. <strong>11th level:</strong> 2d4 more. <strong>17th level (variant):</strong> 3d4 more.",
+  "mana": 0,
+  "saving_throw": null,
+  "summary": "Your melee hit deals Necrotic damage and heals you.",
+  "target": "One creature within your reach"
+ }
+}

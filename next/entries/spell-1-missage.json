@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b62d",
+  "name": "Missage",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Only the target hears your message, and it can whisper back so that only you hear. Your message comes in the voice of any creature you have heard.</li><li><strong>Lying:</strong> You have Advantage on Deception and Performance checks to fool the target with it.</li><li><strong>Walls:</strong> You don't have to see the target. The whisper goes through doors and around corners. Three feet of soil, 1 foot of stone or 1 inch of metal stops it.</li></ul>",
+  "flavor_text": "You whisper, and it hears someone else.",
+  "mana": 1,
+  "range": "24 Spaces, or 3 zones",
+  "saving_throw": null
+ }
+}

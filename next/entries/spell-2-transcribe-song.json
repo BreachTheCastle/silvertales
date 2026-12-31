@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ceec6b076e39b47188aa9c",
+  "name": "Transcribe Song",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> One piece of music that you can hear writes itself down until it ends. The words aren't included.</li></ul>",
+  "duration": "See the text",
+  "flavor_text": "The notes land on the page like birds on a wire.",
+  "mana": 2,
+  "saving_throw": null
+ }
+}

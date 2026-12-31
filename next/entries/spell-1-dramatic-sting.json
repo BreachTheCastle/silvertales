@@ -1,0 +1,23 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b65e",
+  "name": "Dramatic Sting",
+  "ap": 1,
+  "area": null,
+  "at_higher_levels": "+1d4 damage for each extra Mana.",
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target takes 1d4 Psychic damage and is Frightened of you.</li><li><strong>Frightened:</strong> It has Disadvantage on D20 Tests while it sees you, and it can't move closer to you.</li><li><strong>Each turn:</strong> It repeats the save at the end of its turn. On a failure, it takes 1d4 Psychic damage. On a success, the spell ends.</li><li><strong>Edge case:</strong> You can't cast another spell through your focus while you concentrate on this.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "Ominous music follows every step it takes.",
+  "mana": 1,
+  "range": "6 Spaces, or your zone",
+  "rare_variants": [
+   {
+    "name": "Koren's Subtle Dramatic Sting",
+    "description": "When you cast this spell, make a Performance check opposed by the target's Perception check. On a success, the target is affected by the spell but does not realize it is being targeted by a spell. Each round at the start of its turn, the target gains an Expertise Die on a Perception check made against the result of your Performance check to realize it has been targeted by a spell."
+   }
+  ],
+  "saving_throw": "Wisdom"
+ }
+}

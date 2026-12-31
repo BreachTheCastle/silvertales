@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64d44a61e09f79d74235b",
+  "name": "Sufferer's Strike",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage for every 2 extra Mana. <strong>At 11th level:</strong> the target gains 2 levels instead of 1. <strong>At 17th (variant):</strong> 3 levels.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a melee spell attack with your weapon. On a hit, the target takes the weapon's damage + 2d8 Force damage.</li><li><strong>Misery:</strong> Add 1d8 for each level of Fatigue and Strife you have, up to 4d8 more.</li><li><strong>Share it:</strong> If you have 3 or more levels in all, the target makes the save. On a failure, it gains 1 level of Fatigue or Strife, your choice. This can't take it above 3 levels of either.</li></ul>",
+  "flavor_text": "Your weapon thrums with the power of your misery.",
+  "mana": 2,
+  "saving_throw": "Constitution, if you suffer enough",
+  "target": "One creature within your reach"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1e24c39bebb9324d35fd6",
+  "name": "Snapback",
+  "ap": "reaction",
+  "area": null,
+  "area_shape": null,
+  "casting_time": "Reaction, when the target moves or is moved",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> The target moves or is moved.</li><li><strong>Effect:</strong> On a failure, it teleports back to where it was at the start of this round. If that Space is taken, it picks one adjacent to it. You pick for an object.</li><li><strong>Edge case:</strong> A Condition it got rid of doesn't return unless it wants it.</li></ul>",
+  "flavor_text": "You snap your fingers, and the last few seconds happen backward.",
+  "mana": 1,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Charisma, if unwilling",
+  "target": "One creature or object you can see"
+ }
+}

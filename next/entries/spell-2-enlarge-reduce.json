@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b65daa4033f819b0310c9e",
+  "name": "Enlarge/Reduce",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>With 4 Mana or more:</strong> Enlarge can add two sizes, and its weapons then deal 2d4 more damage.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The target grows or shrinks with everything it wears and holds. An object it lets go of returns to its usual size.</li><li><strong>Enlarge:</strong> It is one size larger and eight times as heavy. It has Advantage on Strength checks and saves, and its weapons deal 1d4 more damage.</li><li><strong>Reduce:</strong> It is one size smaller and an eighth as heavy. It has Disadvantage on Strength checks and saves, and its weapons deal 1d4 less damage, but at least 1.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "The ceiling comes closer, or the floor does.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Constitution, if unwilling",
+  "target": "One creature, or one object nobody holds"
+ }
+}

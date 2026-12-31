@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b637",
+  "name": "Winter's Bite",
+  "ap": 1,
+  "area": null,
+  "at_higher_levels": "+1d6 damage for each extra Mana.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Your next hit with a weapon deals 2d6 more Cold damage, and the target makes the save.</li><li><strong>On a failure:</strong> Its Speed is halved until the spell ends. It repeats the save at the end of each of its turns.</li></ul>",
+  "flavor_text": "Frost climbs your weapon and waits.",
+  "mana": 1,
+  "saving_throw": "Constitution",
+  "target": "You"
+ }
+}

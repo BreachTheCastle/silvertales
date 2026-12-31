@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5c0",
+  "name": "Push Through",
+  "ap": 1,
+  "area": null,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> When you cast this, and each time you spend Exertion, you can repeat one save against an effect that a save can end. Add the Exertion you spent to the roll.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "Every effort you make strengthens your resistance.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

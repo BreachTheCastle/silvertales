@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ce04cca94e6b0b72778104",
+  "name": "Smelting",
+  "area": null,
+  "area_shape": null,
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The ore becomes clean metal bars. Roll a d10. That is the percentage of the ore that was metal. A 5 on 1 ton gives you 100 pounds.</li></ul>",
+  "duration": "Permanent",
+  "flavor_text": "You hold the rock until it gives up what it was hiding.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "Up to 1 ton of raw ore"
+ }
+}

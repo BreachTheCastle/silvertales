@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5d6",
+  "name": "Dancing Lights",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> You make up to four small lights, in any shape and color. Each gives off Dim light for 3 Spaces.</li><li><strong>Moving them:</strong> ◆ Move any of them up to 12 Spaces, or put them out. Each must stay within 6 Spaces of another one.</li><li><strong>Edge case:</strong> A light that leaves the range goes out. Casting this again puts out the old ones.</li></ul>",
+  "flavor_text": "Small lights drift into the air and wait for you.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "24 Spaces, or 3 zones",
+  "target": "Up to four points"
+ }
+}

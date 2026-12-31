@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5b0",
+  "name": "Mage Armor",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+5 Temporary Hit Points for each extra Mana. They last as long as the spell.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The target's AC becomes 13 + its Dexterity modifier.</li><li><strong>Ending it:</strong> It ends if the target puts on armor. You can end it for ◆.</li></ul>",
+  "flavor_text": "A shimmering magical force settles over the skin.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "One willing creature that wears no armor"
+ }
+}

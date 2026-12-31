@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cdd1461339ed1ef0859a9d",
+  "name": "Ray of Clumsiness",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, the target's Speed is 2 Spaces lower. It has Disadvantage on Dexterity checks, Dexterity saves, and attacks that use Dexterity.</li><li><strong>Ending it:</strong> It makes the save at the end of each of its turns. On a success, the spell ends.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A crackling ray turns every joint to rust.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Constitution, to end it"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5c2",
+  "name": "Invigorating Authority",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Once a turn, when you use Commanding Presence to have an ally attack a foe, you regain Hit Points equal to your Proficiency Bonus.</li><li><strong>Rallying Surge:</strong> When you use it, you can end this spell. You and each target then regain 1d8 more Hit Points.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "Directing your allies bolsters you.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

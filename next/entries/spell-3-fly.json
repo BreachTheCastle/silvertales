@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "6a3c6de0ebbc89e06b41a092",
+  "name": "Fly",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 target for each extra Mana.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The target gains a flying Speed of 12. If it is in the air when the spell ends, it falls.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "The ground lets go.",
+  "level_scaling": "",
+  "mana": 3,
+  "rare_variants": [
+   {
+    "name": "Soliogn's Swift Fly",
+    "description": "<p>The target gains a flying speed of 18 Spaces.</p>"
+   }
+  ],
+  "saving_throw": null,
+  "summary": "Grant a willing creature a flying speed of 12 Spaces for up to 10 minutes."
+ }
+}

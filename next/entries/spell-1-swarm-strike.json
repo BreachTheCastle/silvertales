@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5dc",
+  "name": "Swarm Strike",
+  "ap": 1,
+  "area": null,
+  "at_higher_levels": "+1d6 to both for each extra Mana. <strong>With 2 Mana or more:</strong> the target is also Rattled while the swarm lasts. It can't use Reactions or Expertise Dice.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Your next hit with a weapon deals 1d6 more Poison damage, and a swarm of insects surrounds the target.</li><li><strong>The swarm:</strong> At the end of each of its turns, the target makes the save. On a failure, it takes 1d6 Poison damage. On a success, the spell ends.</li><li><strong>Driving it off:</strong> ◆ The target or anyone adjacent to it, or a jump into water.</li></ul>",
+  "flavor_text": "Something inside your weapon starts to buzz.",
+  "mana": 1,
+  "saving_throw": "Constitution",
+  "summary": "Your next hit covers the target in stinging insects that deal Poison damage.",
+  "target": "You"
+ }
+}

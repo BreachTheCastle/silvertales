@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b65d21936f0b51245e1822",
+  "name": "Darkvision",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>With 3 Mana or more:</strong> 24 Spaces. +1 target for each Mana above 3.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The target gains Darkvision for 12 Spaces. It sees in the Dark as if it were Dim light.</li></ul>",
+  "flavor_text": "The dark opens its eyes, or maybe you do.",
+  "mana": 2,
+  "saving_throw": null,
+  "summary": "The target gains darkvision out to a range of 12 Spaces."
+ }
+}

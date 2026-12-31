@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cbbd86a420fef33103b43f",
+  "name": "Bladeleap",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d6 damage for each extra Mana. <strong>Bonus:</strong> it goes up by 1 for every 2 extra Mana, up to +3.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You throw a melee weapon you hold. Make a ranged spell attack with +1. On a hit, the weapon deals its usual damage + 1, and 2d6 more Force damage.</li><li><strong>Return:</strong> The weapon flies back to your hand.</li></ul>",
+  "flavor_text": "You let go of your weapon, and it knows where to go.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "One creature within 6 Spaces, or 12 with Disadvantage"
+ }
+}

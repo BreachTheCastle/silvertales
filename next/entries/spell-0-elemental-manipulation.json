@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b61a",
+  "name": "Elemental Manipulation",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one element and one of its effects. Each effect fits in 1 Space, does no damage and lasts up to 1 hour.</li><li><strong>Air:</strong> Make a puff of wind that puts out a candle. Make a bubble that holds one round of air underwater. Make colored smoke that blocks nothing. Add or remove a smell.</li><li><strong>Earth:</strong> Turn a handful of dirt, sand or clay into another of the three. Shape a cubic foot of it. Dig up to 25 holes for seeds. Dry mud hard, or soften dirt into mud that shows footprints.</li><li><strong>Fire:</strong> Change a flame's color. Carry a flame in your hands to something adjacent. Put out a campfire. Throw a shower of sparks.</li><li><strong>Water:</strong> Make water flow where you point. Freeze it, if no creature is in it. Change its color or cloud it. Turn it into thin mist that hides nothing.</li></ul>",
+  "duration": "Instantaneous",
+  "flavor_text": "Air, earth, fire or water does you one small favor.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "target": "See the options"
+ }
+}

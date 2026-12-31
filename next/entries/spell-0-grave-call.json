@@ -1,0 +1,28 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b638",
+  "name": "Grave Call",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target takes 1d8 Necrotic damage, or 1d12 if it is Bloodied.</li><li><strong>Bloodied:</strong> It has half its Hit Points or fewer.</li></ul>",
+  "flavor_text": "You chant a few lines of the song they'll sing at its funeral.",
+  "level_scaling": "<strong>5th level:</strong> 2d8, or 2d12. <strong>11th level:</strong> 3d8, or 3d12. <strong>17th level (variant):</strong> 4d8, or 4d12.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Kessler's Harbinger's Call",
+    "description": "The dirge resonates deeper with the already-dying, drawing their fate closer. If the target is below half its maximum Hit Points, they also have Disadvantage on their Wisdom saving throw against this spell."
+   },
+   {
+    "name": "Sorra's Funeral March",
+    "description": "When this spell kills a creature, it leaves behind a funerary mark: for the next minute, the first creature other than you that steps into the space the creature died in must make a Wisdom saving throw against your spell save DC or become Frightened of you until the end of its next turn, as the lingering dirge echoes in the space."
+   }
+  ],
+  "saving_throw": "Wisdom",
+  "target": "One creature"
+ }
+}

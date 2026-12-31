@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd0600efe229b181098cc1",
+  "name": "Guiding Star",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> A tiny star circles your head. It gives off Bright light for 1 Space and Dim light for 1 more.</li><li><strong>The way:</strong> You can tell it to lead you to a place you have been. It floats straight toward that place at 6 Spaces a round and stays within 4 Spaces of you.</li><li><strong>Limits:</strong> The place can't move, and it must be on the same plane. The star ignores walls and rivers, so you must find your own way around.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "A single star comes down to walk with you.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

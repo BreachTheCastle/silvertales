@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b65bfa8acb1ce14a78736b",
+  "name": "Find Steed",
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+20 Hit Points for each extra Mana. <strong>With 4 Mana or more:</strong> it also gains a swimming or flying Speed equal to its Speed.",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> A spirit becomes your loyal mount. You choose its looks and use the statistics of an elk, a giant lizard, a panther, a warhorse or a wolf. The Narrator can offer others.</li><li><strong>What changes:</strong> It is a Celestial, Fey or Fiend, and Medium or Large. Its Intelligence is 6, and it understands one language you speak.</li><li><strong>The bond:</strong> You can speak with it in your thoughts within 1 mile. While you ride it, a spell that targets only you can also target it.</li><li><strong>If it falls:</strong> At 0 Hit Points, or if you send it away for ◆, it vanishes. Casting this again brings it back healed.</li><li><strong>Edge case:</strong> You can have one steed. To call a different one, you must release the first for good.</li></ul>",
+  "duration": "Permanent",
+  "flavor_text": "You call, and something that has been waiting for you comes running.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "rare_variants": [
+   {
+    "name": "Serathiel's Find Fiendish Steed",
+    "description": "<p>When casting this spell with 4 Mana or more, your steed can use the statistics of a hell hound or nightmare, which are changed by the spell as normal. A steed summoned with this spell always has the fiend type.</p>"
+   }
+  ],
+  "saving_throw": null,
+  "target": "An empty Space"
+ }
+}

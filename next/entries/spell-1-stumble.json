@@ -1,0 +1,26 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5a1",
+  "name": "Stumble",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d6 damage for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target moves up to 2 Spaces where you choose and then falls Prone.</li><li><strong>Bumping into things:</strong> If it hits a wall or an object, it takes 2d6 Bludgeoning damage. If it hits a creature, they share the damage.</li><li><strong>Prone:</strong> Standing up costs ◆. Until then it has Disadvantage on Strikes, and adjacent foes have Advantage against it.</li><li><strong>Edge case:</strong> It stops before a ledge or other danger. Nobody can make an opportunity attack against it for this.</li></ul>",
+  "flavor_text": "Its feet have somewhere else to be.",
+  "mana": 1,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "D'Amandre's Perilous Stumble",
+    "description": "If its movement would cause it to fall off of ledges or into other hazards, it makes a second saving throw at Disadvantage. On a failure, it does not stop short of the hazard."
+   }
+  ],
+  "saving_throw": "Wisdom",
+  "summary": "Move a creature up to 2 Spaces, stopping short of hazards.",
+  "target": "One creature that isn't Prone"
+ }
+}

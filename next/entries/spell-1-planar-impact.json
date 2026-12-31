@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5d2",
+  "name": "Planar Impact",
+  "ap": 1,
+  "area": null,
+  "at_higher_levels": "+1 Martial Arts die of damage for each extra Mana.",
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Your next hit with a melee weapon deals more damage equal to your Martial Arts die. Choose Radiant or Necrotic. The target makes the save, and then the spell ends.</li><li><strong>On a failure:</strong> It is Blinded until the end of your next turn. It can't see, it has Disadvantage on attacks, and attacks against it have Advantage.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You fill your next blow with the light or the darkness of another plane.",
+  "mana": 1,
+  "saving_throw": "Constitution",
+  "summary": "Your next melee hit deals Radiant or Necrotic damage and can blind the target.",
+  "target": "You"
+ }
+}

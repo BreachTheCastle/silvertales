@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1e0bceb9b09ddac4b4c9f",
+  "name": "Metronome",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Each target gains an Expertise Die on Concentration checks and Intelligence saves. It also gains one on saves against being Charmed, Confused, Slowed or Rattled.</li><li><strong>Edge case:</strong> A Deafened creature gets nothing.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "A steady beat settles in behind their thoughts.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": null
+ }
+}

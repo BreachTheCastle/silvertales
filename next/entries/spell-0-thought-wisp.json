@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b63d",
+  "name": "Thought Wisp",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The thought becomes a tiny, weightless wisp in your hand. Ideas are yellow, memories are silver and messages are blue.</li><li><strong>Reading it ◆◆:</strong> A creature takes in the thought, and the wisp is gone. You can limit who can do this when you cast the spell.</li><li><strong>Breaking the limit:</strong> Anyone who knows this cantrip, or is concentrating on a spell that reads thoughts, can read any wisp. They can also turn thoughts they read into a wisp. Modify Memory can change one.</li><li><strong>Destroying it:</strong> ◆ Anyone who touches the wisp can scatter it.</li></ul>",
+  "flavor_text": "You touch your head, and a thought comes away on your fingers.",
+  "mana": 0,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5fd",
+  "name": "Shocking Grasp",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Make a melee spell attack. You have Advantage if the target wears metal armor. On a hit, it takes 1d8 Lightning damage and can't use Reactions until the start of its next turn.</li></ul>",
+  "flavor_text": "Electricity arcs from your hand to shock the target.",
+  "level_scaling": "<strong>5th level:</strong> 2d8. <strong>11th level:</strong> 3d8. <strong>17th level (variant):</strong> 4d8.",
+  "mana": 0,
+  "rare_variants": [
+   {
+    "name": "Amber Prince's Shocking Grasp",
+    "description": "<p>Electricity arcs from your hand to shock the target. Make a ranged spell attack (with Advantage if the target is wearing armor made of metal). On a hit, you deal 1d8 Lightning damage, and the target can't take reactions until the start of its next turn as the electricity courses through its body.</p><p>This spell's damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>"
+   }
+  ]
+ }
+}

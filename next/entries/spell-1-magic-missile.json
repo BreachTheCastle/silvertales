@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5af",
+  "name": "Magic Missile",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 dart and +1 target for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You make three darts and share them among the targets. Each dart hits, all at the same moment, for 1d4 + 1 Force damage.</li></ul>",
+  "flavor_text": "A trio of glowing darts finds its way, whatever stands between.",
+  "mana": 1,
+  "range": "24 Spaces, or 3 zones",
+  "rare_variants": [
+   {
+    "name": "Kreven's Ruinous Magic Missile",
+    "description": "Creatures damaged by this spell make a Strength saving throw or are Rattled until the end of your next turn."
+   }
+  ],
+  "saving_throw": null
+ }
+}

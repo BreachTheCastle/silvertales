@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cdde4f99c3c6e02bd23c9e",
+  "name": "Shadowplay",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You change ordinary shadows into any flat shape that fits in the Space. The shape stays still.</li><li><strong>With Concentration:</strong> The shape moves as you like.</li><li><strong>Unnerve ◆◆:</strong> One creature that can see the shadow makes a Wisdom save. On a failure, it is Rattled until the end of your next turn. It can't use Reactions or Expertise Dice.</li></ul>",
+  "flavor_text": "The shadow on the wall lifts its head.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Wisdom, if it is a creature's shadow",
+  "target": "Shadows in 1 Space"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b648",
+  "name": "Paper Cut",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, the target takes 1d6 Slashing damage.</li><li><strong>Critical Hit:</strong> This cantrip scores a Critical Hit on a 19 or 20. Each hit in a row on the same target lowers that number by 1, down to 17. A miss or a new target puts it back to 19.</li></ul>",
+  "flavor_text": "You summon forth an ethereal sheet of paper, or a playing card, and throw it at your target.",
+  "level_scaling": "<strong>5th level:</strong> 2d6. <strong>11th level:</strong> 3d6. <strong>17th level (variant):</strong> 4d6.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Death by a Thousand Cuts",
+    "description": "<p>Using the power of binding law, you unleash repeated cuts at a target. The spell gains the following properties:</p><p>It gains the law property.</p><p>Its material component becomes \"a document signed by the target\".</p><p>Its duration becomes Concentration, up to 1 minute.</p><p>While concentrating on this spell, once a turn you can spend 1 AP to repeat the attack at the original target.</p>"
+   },
+   {
+    "name": "Hubris of the Copyist",
+    "description": "If the target is a Wizard, the spell scores a critical hit on a roll of 17–20, and they have Disadvantage for any Concentration check triggered by this attack."
+   },
+   {
+    "name": "Verso's Seeking Card",
+    "description": "The ethereal card homes in on its target with uncanny accuracy. You may reroll the attack roll once and take the higher result. Additionally, the spell's range increases to 24 Spaces, and it ignores half cover."
+   }
+  ],
+  "saving_throw": null,
+  "target": "One creature"
+ }
+}

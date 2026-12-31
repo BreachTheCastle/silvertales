@@ -1,0 +1,21 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b60a",
+  "name": "Dizziness",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, until the end of your next turn, the target's Speed is 2 Spaces lower and it has Disadvantage on saves against falling Prone.</li><li><strong>If it falls:</strong> It takes 1d6 Bludgeoning damage the first time it falls Prone each turn.</li></ul>",
+  "flavor_text": "The floor tilts, but only for them.",
+  "level_scaling": "<strong>5th level:</strong> 2d6. <strong>11th level:</strong> 3d6. <strong>17th level (variant):</strong> 4d6.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "rare_variants": [
+   {
+    "name": "D’Amandre’s Fainting Dizziness",
+    "description": "A creature that fails its save is immediately knocked Prone, taking damage as usual."
+   }
+  ],
+  "saving_throw": "Wisdom"
+ }
+}

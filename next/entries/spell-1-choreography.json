@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1dfcfb012599c9e4bc9c5",
+  "name": "Choreography",
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 d20 for each extra Mana.",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Roll three d20s and write them down.</li><li><strong>Using one ↺:</strong> When you make a Strength or Dexterity check or save, you can replace your d20 with one of these numbers. Each works once.</li><li><strong>Edge case:</strong> Casting this again removes the old numbers.</li></ul>",
+  "flavor_text": "You practice your movements in advance to execute them flawlessly later.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

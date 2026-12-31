@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5ea",
+  "name": "Mage Hand",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The hand can hold an object, open an unlocked door or box, and put things in or take them out. It carries up to 10 pounds.</li><li><strong>Using it:</strong> ◆ Move the hand up to 6 Spaces and do one of these things.</li><li><strong>Limits:</strong> It can't attack or use magic items. It fades if you are more than 6 Spaces from it.</li></ul>",
+  "flavor_text": "A faintly shimmering phantasmal hand appears.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "target": "A point you can see"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5cc",
+  "name": "Imprecating Strike",
+  "ap": 0,
+  "area": null,
+  "at_higher_levels": "<strong>2 Mana:</strong> Blinded instead of Rattled. It can't see, it has Disadvantage on attacks, and attacks against it have Advantage. <strong>3 Mana:</strong> Blinded and Rattled. <strong>4 Mana or more:</strong> it also makes the save. On a failure, it is Stunned for the same time. It has 1 AP and no Reaction, and attacks against it have Advantage.",
+  "casting_time": "Free, as part of a Strike",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> You deal Sneak Attack damage with a melee Strike.</li><li><strong>Effect:</strong> The Sneak Attack damage becomes Radiant damage, and the target is Rattled until the end of its next turn. It can't use Reactions or Expertise Dice.</li></ul>",
+  "flavor_text": "Holy light runs down your blade, and the wound it leaves carries a judgment.",
+  "mana": 1,
+  "saving_throw": "Constitution, with 4 Mana or more",
+  "summary": "Your Sneak Attack deals Radiant damage and weakens the target.",
+  "target": "A creature you hit"
+ }
+}

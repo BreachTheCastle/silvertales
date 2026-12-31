@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5ed",
+  "name": "Dynamism",
+  "ap": 1,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Wind:</strong> A wind that touches nobody else stirs your hair and clothes.</li><li><strong>Crackle:</strong> Harmless colored energy plays over you. You gain an Expertise Die on your next Intimidation, Performance or Persuasion check about your magic, with anyone who saw it.</li><li><strong>Grab:</strong> An object of up to 1 pound that nobody holds, within 1 Space, flies to your hand.</li><li><strong>Hover:</strong> You float 1 foot up until the end of your turn and can cross 1 Space of water or danger. Cast it again next turn to stay up.</li></ul>",
+  "flavor_text": "You let a little of your power show, purely for effect.",
+  "level_scaling": "",
+  "mana": 0,
+  "summary": "You surround yourself with a small magical display that makes you more impressive.",
+  "target": "You"
+ }
+}

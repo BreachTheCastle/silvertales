@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd9cc3f39a30529ee9a510",
+  "name": "Mudpack",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, the target is Blinded and Deafened until the start of its next turn.</li><li><strong>Blinded:</strong> It can't see, it has Disadvantage on attacks, and attacks against it have Advantage.</li><li><strong>Cleaning up ◆:</strong> Anyone adjacent can wipe the mud off sooner.</li></ul>",
+  "flavor_text": "You throw a ball of mud, and it lands exactly where you wanted.",
+  "mana": 0,
+  "range": "18 Spaces, or 2 zones",
+  "saving_throw": null
+ }
+}

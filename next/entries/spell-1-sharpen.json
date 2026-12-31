@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cde8feb141f0e28522f483",
+  "name": "Sharpen",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 weapon for each extra Mana.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The weapon has +1 to attack and damage rolls. This isn't magical, and it doesn't add to a magical bonus.</li></ul>",
+  "flavor_text": "Nicks close, dents smooth out, and the edge starts to sing.",
+  "mana": 1,
+  "saving_throw": null
+ }
+}

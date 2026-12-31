@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b634188063ebff3d4fd061",
+  "name": "Adaptive Physiology",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Flight:</strong> Your arms become wings. You gain a flying Speed equal to your Speed. You can't use your hands or cast other spells.</li><li><strong>Burrowing:</strong> Your fingers become claws like shovels. You gain a burrowing Speed equal to your Speed, and Darkvision for 4 Spaces.</li><li><strong>Swimming:</strong> You grow gills and webbed hands. You breathe air and water, and gain a swimming Speed equal to your Speed.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "You reshape your body to go where it couldn't go before.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

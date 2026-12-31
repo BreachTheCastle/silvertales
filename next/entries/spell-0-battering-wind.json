@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b61d",
+  "name": "Battering Wind",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target takes 1d6 Bludgeoning damage. If it is Large or smaller, it is pushed 1 Space.</li></ul>",
+  "flavor_text": "You throw a hard fist of air.",
+  "level_scaling": "<strong>5th level:</strong> 2d6. <strong>11th level:</strong> 3d6. <strong>17th level (variant):</strong> 4d6. <strong>Push:</strong> 2 Spaces at 5th level, 3 at 11th and 4 at 17th.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "rare_variants": [
+   {
+    "name": "Caelum's Updraft Blast",
+    "description": "<p>If the target fails their Strength saving throw and is Medium-sized or smaller, instead of being pushed horizontally they are lifted 2 Spaces into the air (4 at 11th level, 6 at 17th level). They fall at the end of your turn, taking falling damage as normal.</p><p>You may also choose to cast this on yourself to be pushed 2 Spaces into the air, ignoring the damage caused by the spell. This does not reduce the fall damage in any way.</p>"
+   },
+   {
+    "name": "Morwen's Focused Jet",
+    "description": "The jet of air becomes a concentrated needle of wind. The spell loses the push effect but the damage die increases by one size (to 1d8, then 2d8, 3d8, 4d8 at the appropriate levels). In addition, the range increases to 12 Spaces and the spell now targets objects and creatures regardless of size, bypassing the Large-size restriction."
+   }
+  ],
+  "saving_throw": "Strength"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5d5",
+  "name": "Dance of War",
+  "ap": 1,
+  "area": null,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Add your Martial Arts die to your Acrobatics and Athletics checks, your Performance checks to dance, and your Dexterity saves.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "Your feet find a rhythm, and the rest of you follows.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

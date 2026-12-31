@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b67f",
+  "name": "Color Spray",
+  "ap": 2,
+  "area": null,
+  "at_higher_levels": "+2d10 Hit Points for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Roll 6d10. That is how many Hit Points of creatures you blind, starting with the creature that has the fewest.</li><li><strong>Counting:</strong> Take each creature's current Hit Points off the total. If a creature has more than what is left, it isn't affected. Skip anyone who is Unconscious.</li><li><strong>Blinded:</strong> Until the start of your next turn, it can't see, it has Disadvantage on attacks, and attacks against it have Advantage.</li></ul>",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "A cone 3 Spaces long. In zones, up to 3 creatures close together"
+ }
+}

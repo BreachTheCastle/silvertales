@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64f464db52883547d8e4d",
+  "name": "Sabotage",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage and +1 hour of delay for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> If nobody saves the object, make a melee spell attack against it. On a hit, it takes 4d8 Force damage.</li><li><strong>Setting a trap:</strong> You can delay the damage for up to 1 hour, until something physical happens to the object. For example, a rope holds too much weight, a crossbow fires or a cart moves 2 Spaces. If it never happens, the spell fades.</li><li><strong>Spotting it:</strong> A creature can make an Investigation check against your spell save DC. If it beats the DC by 5, it also learns the trigger.</li></ul>",
+  "flavor_text": "You find the one screw that everything depends on.",
+  "mana": 2,
+  "rare_variants": [
+   {
+    "name": "Dryvel's Subtle Sabotage",
+    "description": "Creatures have Disadvantage on Investigation checks made to determine if an object has been compromised by this spell."
+   }
+  ],
+  "saving_throw": "Dexterity, if someone holds it",
+  "target": "One ordinary made object, or a part of one, up to Large"
+ }
+}

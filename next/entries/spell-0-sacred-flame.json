@@ -1,0 +1,22 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5e6",
+  "name": "Sacred Flame",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The target takes 1d8 Radiant damage, or half on a success. Cover doesn't help it.</li></ul>",
+  "flavor_text": "A flame-like radiance descends upon your target.",
+  "level_scaling": "<strong>5th level:</strong> 2d8. <strong>11th level:</strong> 3d8. <strong>17th level (variant):</strong> 4d8.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Komanov’s Purifying Flame",
+    "description": "When a target damaged by this spell is undead, has the Evil trait, or is vulnerable to Radiant damage, it is Rattled for the next minute. At the end of each of its turns, the target may make a Wisdom saving throw to end the effect on itself."
+   }
+  ],
+  "saving_throw": "Dexterity",
+  "target": "One creature you can see"
+ }
+}

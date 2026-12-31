@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b63f0ff473b5fc50d6478f",
+  "name": "Concealed Weapon",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>3 Mana:</strong> a common, uncommon or rare magic weapon. <strong>4 Mana:</strong> very rare. <strong>5 Mana or more:</strong> legendary. The object isn't magical while it is changed.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The weapon becomes an everyday object of about the same size.</li><li><strong>Changing back ◆:</strong> Anyone who holds it and says your word ends the spell.</li></ul>",
+  "flavor_text": "You whisper a word, and the sword is a broom.",
+  "mana": 2,
+  "saving_throw": null,
+  "target": "One ordinary weapon you hold"
+ }
+}

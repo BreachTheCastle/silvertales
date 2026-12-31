@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1e20bdcb70e11cfdd7c7e",
+  "name": "Shrill Resonance",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target takes 1d6 Thunder damage and is Deafened until the start of its next turn.</li><li><strong>Concentration:</strong> It has Disadvantage on the Concentration check from this damage.</li><li><strong>Objects:</strong> Glass, metal, stone and crystal objects take double damage. Creatures made of them don't.</li></ul>",
+  "flavor_text": "You find the note that makes teeth ache.",
+  "level_scaling": "<strong>5th level:</strong> 2d6. <strong>11th level:</strong> 3d6. <strong>17th level (variant):</strong> 4d6.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Constitution"
+ }
+}

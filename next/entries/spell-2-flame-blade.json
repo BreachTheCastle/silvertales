@@ -1,0 +1,28 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b65cf34a1cccbf13c09f7e",
+  "name": "Flame Blade",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d6 damage for every 2 extra Mana.",
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> You hold a sword of fire. It gives off Bright light for 2 Spaces and Dim light for 2 more.</li><li><strong>Slash ◆◆:</strong> Make a melee spell attack with the blade. On a hit, the target takes 3d6 Fire damage.</li><li><strong>Dropping it:</strong> The blade vanishes. ◆ brings it back.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "Fire settles into your hand in the shape of a blade.",
+  "mana": 2,
+  "rare_variants": [
+   {
+    "name": "Nevard's Radiant Flame Blade",
+    "description": "You transform a freshly plucked blade of grass into a scimitar-shaped blade which glows with emerald radiance. Attacks with this weapon deal Radiant damage. The duration of this spell is 1 hour, and it doesn't require Concentration."
+   },
+   {
+    "name": "Sidoneth's Storming Flame Blade",
+    "description": "This spell produces a crackling white blade which deals Lightning damage. Attacks with this weapon have Advantage against creatures wearing metal armor."
+   }
+  ],
+  "saving_throw": null,
+  "target": "You"
+ }
+}

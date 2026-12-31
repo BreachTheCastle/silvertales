@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ce065a04f880702857b2e2",
+  "name": "Snowball",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, the target takes 1d6 Cold damage, or 1d12 if it is a creature of fire. Its Speed is 2 Spaces lower until the end of its next turn.</li><li><strong>Fire:</strong> The snowball puts out a campfire or a burning creature.</li></ul>",
+  "flavor_text": "You conjure a magical snowball in your hands and throw it.",
+  "level_scaling": "<strong>5th level:</strong> 2d6, or 2d12. <strong>11th level:</strong> 3d6, or 3d12. <strong>17th level (variant):</strong> 4d6, or 4d12.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": null
+ }
+}

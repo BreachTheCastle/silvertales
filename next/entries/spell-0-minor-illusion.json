@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b600",
+  "name": "Minor Illusion",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> You make a sound or an image of an object.</li><li><strong>Sound:</strong> Anything from a whisper to a scream. It can go on, or you can change it as you like.</li><li><strong>Image:</strong> It stays inside the Space. It makes no sound, light or smell.</li><li><strong>Seeing through it:</strong> Touching it shows that it is false. So does ◆ and an Investigation check against your spell save DC. It then looks faint to that creature.</li><li><strong>Edge case:</strong> You can have one at a time.</li></ul>",
+  "flavor_text": "You show them something that isn't there.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": null,
+  "target": "1 Space"
+ }
+}

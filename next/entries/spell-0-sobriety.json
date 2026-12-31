@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ce06f91119084e5b1d6116",
+  "name": "Sobriety",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The target is sober at once, with a mild hangover.</li><li><strong>Edge case:</strong> This doesn't cure poison or magical drunkenness.</li></ul>",
+  "flavor_text": "The room stops moving, and the headache arrives.",
+  "level_scaling": "<strong>5th level:</strong> one more creature. <strong>11th level:</strong> two more. <strong>17th level (variant):</strong> three more.",
+  "mana": 0,
+  "saving_throw": "Constitution, if unwilling"
+ }
+}

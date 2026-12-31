@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5c4",
+  "name": "Protective Command",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> When an ally affected by your Commanding Presence attacks, its AC is higher by 1 + half your Proficiency Bonus until the start of its next turn.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You call out the danger along with the opening.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

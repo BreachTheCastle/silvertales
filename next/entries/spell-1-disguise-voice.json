@@ -1,0 +1,23 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69a1e0275112e252c7782694",
+  "name": "Disguise Voice",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You choose how the target's voice sounds. It can copy anyone you have heard.</li><li><strong>Limits:</strong> You can't change how loud it is or what it says. A creature without a voice doesn't gain one. Spells and features that need the voice still work.</li><li><strong>Seeing through it:</strong> A listener can make an Insight check against your spell save DC.</li><li><strong>Ending it:</strong> You can end it for ◆.</li></ul>",
+  "flavor_text": "You touch its throat, and somebody else starts talking.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Alfonso's Sweet Voice",
+    "description": "You may choose to grant the target Advantage on Persuasion, Deception, and Performance checks that rely on the target speaking or singing for the duration of the spell."
+   }
+  ],
+  "saving_throw": "Charisma, if unwilling",
+  "summary": "You choose how the target's voice sounds. It can copy anyone you have heard."
+ }
+}

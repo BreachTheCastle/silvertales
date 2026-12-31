@@ -1,0 +1,22 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b65c",
+  "name": "Burst of Strength",
+  "ap": 1,
+  "area": null,
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You escape at once from a creature that Grapples you or from ordinary bonds.</li><li><strong>Magic bonds:</strong> If a spell or magic item holds you after a failed save, you repeat that save with Advantage.</li><li><strong>The price:</strong> You gain 1 level of Fatigue at the end of your turn.</li></ul>",
+  "flavor_text": "In a sudden eruption of fortitude, you break bonds in inhuman fashion.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Gormund's Iron Break",
+    "description": "The burst of strength is so violent that the creature or effect that was grappling or restraining you takes damage equal to your spellcasting ability modifier as you wrench free. If the grapple was from a creature, that creature must also succeed on a Strength saving throw against your spell save DC or be knocked Prone by the force of your escape."
+   }
+  ],
+  "saving_throw": null,
+  "target": "You"
+ }
+}

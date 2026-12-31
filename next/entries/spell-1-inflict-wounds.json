@@ -1,0 +1,23 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5b4",
+  "name": "Inflict Wounds",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d10 damage for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Make a melee spell attack. On a hit, the target takes 3d10 Necrotic damage.</li></ul>",
+  "flavor_text": "Your hand is cold, and then theirs is.",
+  "mana": 1,
+  "rare_variants": [
+   {
+    "name": "Harut's Debilitating Inflict Wounds",
+    "description": "If this spell hits, the target has Disadvantage on saving throws against being Charmed or Frightened until the end of its next turn."
+   }
+  ],
+  "saving_throw": null
+ }
+}

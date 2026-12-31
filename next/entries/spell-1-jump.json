@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5b3",
+  "name": "Jump",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 Space to each of the three numbers for each extra Mana.",
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The target jumps 6 Spaces farther and 3 Spaces higher. It takes no damage from a fall of up to 4 Spaces.</li></ul>",
+  "flavor_text": "You give its legs an idea they never had before.",
+  "mana": 1,
+  "saving_throw": null
+ }
+}

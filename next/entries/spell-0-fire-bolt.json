@@ -1,0 +1,20 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b62b",
+  "name": "Fire Bolt",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, you deal 1d10 Fire damage.</li><li><strong>Objects:</strong> A flammable object that nobody is holding catches fire.</li></ul>",
+  "flavor_text": "You cast a streak of flame at the target.",
+  "level_scaling": "<strong>5th level:</strong> 2d10. <strong>11th level:</strong> 3d10. <strong>17th level (variant):</strong> 4d10.",
+  "mana": 0,
+  "range": "24 Spaces, or 3 zones",
+  "rare_variants": [
+   {
+    "name": "Katrina’s Hellish Fire Bolt",
+    "description": "This spell's damage ignores fire resistance and treats a creature's immunity to Fire damage as resistance to Fire damage."
+   }
+  ]
+ }
+}

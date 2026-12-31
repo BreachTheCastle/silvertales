@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b633",
+  "name": "Merciless Weapon",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The weapon's damage is magical, and it changes with the kind of damage it deals.</li><li><strong>Piercing:</strong> Each hit deals 1d6 more Poison damage.</li><li><strong>Slashing:</strong> A hit makes the target bleed for 1d4 damage at the end of each of its turns, for 1 minute. ◆ or any magical healing stops it. Several wounds don't add up.</li><li><strong>Bludgeoning:</strong> The weapon deals Force damage instead.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "Your weapon grows crueler, in whatever way suits it.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "A weapon you hold"
+ }
+}

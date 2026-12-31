@@ -1,0 +1,20 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd00ca5e55e804f36fcaa2",
+  "name": "Frostfire",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d10 damage to Freeze the Fire for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Cool fire:</strong> A fire that fits in 1 Space gives light but no heat for 1 hour. Touching it does no harm.</li><li><strong>Cold fire:</strong> A fire up to 2 Spaces on a side burns cold for 1 hour. It deals Cold damage in place of Fire, and its light reaches 1 Space less.</li><li><strong>Freeze the Fire:</strong> A creature with a body or aura of fire takes 3d10 Cold damage, or half on a success.</li></ul>",
+  "duration": "See the text",
+  "flavor_text": "The flames turn blue, and the kettle freezes over.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": "Constitution, for Freeze the Fire",
+  "target": "One creature or ordinary fire"
+ }
+}

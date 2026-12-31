@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5f7",
+  "name": "Theatrics",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Hidden words:</strong> Words or pictures fill 1 Space. Only you can see them, and up to two willing creatures you touch as you cast.</li><li><strong>Carrying sound:</strong> Pick a Burst 2. Everyone within 60 Spaces hears any sound made there as if they stood next to it.</li><li><strong>Music:</strong> Music without words follows you. It is as good as you could play it and as loud as you could shout. You can change it as you like.</li><li><strong>Spotlight:</strong> Bright or Dim light follows one creature or object you can see. An unwilling creature can make a Dexterity save to avoid it.</li><li><strong>No breath:</strong> You seem not to breathe. This fools eyes and ears, but not touch or smell.</li><li><strong>Edge case:</strong> You can keep three effects going at once. You can end one for ◆.</li></ul>",
+  "flavor_text": "You silently weave a simple magic to aid in theatrical productions or tricks of misdirection.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "target": "See the options"
+ }
+}

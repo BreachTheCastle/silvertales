@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5a7",
+  "name": "Shield",
+  "ap": "reaction",
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 AC, and +1 to the limit, for every 2 extra Mana.",
+  "casting_time": "Reaction, when an attack hits you, or Magic Missile targets you",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Trigger:</strong> An attack hits you, or Magic Missile targets you.</li><li><strong>Effect:</strong> You have +5 AC until the start of your next turn, up to AC 21. This counts against the attack that hit you and can turn it into a miss.</li><li><strong>Magic Missile:</strong> It does nothing to you.</li></ul>",
+  "flavor_text": "A shimmering barrier snaps shut between you and the blow.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

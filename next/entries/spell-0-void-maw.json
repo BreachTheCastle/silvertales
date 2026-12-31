@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5e5",
+  "name": "Void Maw",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, the target takes 1d8 Necrotic damage.</li><li><strong>Nothing left:</strong> A corpse, or a Tiny ordinary object, crumbles to nothing. A creature this drops to 0 Hit Points crumbles only if it dies.</li></ul>",
+  "flavor_text": "You reach out into the perilous void to create an orb of hungry shadows.",
+  "level_scaling": "<strong>5th level:</strong> 2d8. <strong>11th level:</strong> 3d8. <strong>17th level (variant):</strong> 4d8.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Nhareth's Gnawing Void",
+    "description": "When you hit a creature with this spell, they must make a Constitution saving throw against your spell save DC or lose any Temporary Hit Points they currently have as the void devours them first before touching their true life force. If the creature had Temporary Hit Points and they are fully consumed by this effect, any remaining damage from the attack still applies to their Hit Points normally."
+   },
+   {
+    "name": "Urath's Consuming Darkness",
+    "description": "If this spell kills a creature and disintegrates it, you may pull a tendril of void energy back to yourself, gaining Temporary Hit Points equal to the number of damage dice you rolled."
+   }
+  ]
+ }
+}

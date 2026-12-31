@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b61e",
+  "name": "Calculate",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> You know the answer to any sum you say out loud, if a brilliant person could work it out in an hour with pen and paper.</li><li><strong>Engineering:</strong> You gain an Expertise Die on Engineering checks.</li><li><strong>At the table:</strong> You can use a calculator.</li></ul>",
+  "duration": "Up to 1 hour",
+  "flavor_text": "Numbers line up for you like soldiers.",
+  "level_scaling": "",
+  "mana": 0,
+  "summary": "You instantly know the answer to any mathematical equation that you speak aloud.",
+  "target": "You"
+ }
+}

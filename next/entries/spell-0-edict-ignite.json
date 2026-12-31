@@ -1,0 +1,27 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b602",
+  "name": "Edict: Ignite",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, the target burns. It takes Fire damage equal to your Proficiency Bonus at the end of each of its turns.</li><li><strong>Putting it out:</strong> ◆ The target or anyone adjacent to it puts the fire out.</li><li><strong>Edge case:</strong> Stone, metal and other things that don't burn are safe.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You speak one word in the old language of fire, and your target obeys it.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "rare_variants": [
+   {
+    "name": "Alton's Stubborn Flame",
+    "description": "The fire from this spell cannot be extinguished with AP alone. Instead, the burning creature (or an adjacent ally) must succeed on a Dexterity check against your spell save DC for 1 AP to put out the flames. Water or magical fire suppression extinguishes it automatically."
+   },
+   {
+    "name": "Vael's Spreading Ember",
+    "description": "Whenever a creature doesn't extinguish the flames and ends its turn within 1 Space of another flammable creature, the fire may spread. The adjacent creature must succeed on a Dexterity saving throw against your spell save DC or also begin burning, suffering the same ongoing Fire damage. A creature can only catch fire from spreading once per round."
+   }
+  ],
+  "saving_throw": "Dexterity",
+  "target": "One creature or object that can burn"
+ }
+}

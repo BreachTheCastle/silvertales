@@ -1,0 +1,20 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cee3ec0a1ae542a88c8858",
+  "name": "Stepping Stones",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You make four discs of force, each 1 foot wide, an inch above ground or water. Together they hold 200 pounds.</li><li><strong>Duration:</strong> A number of rounds equal to half your Proficiency Bonus.</li></ul>",
+  "duration": "See the text",
+  "flavor_text": "Four discs of pale light settle just above the water.",
+  "level_scaling": "<strong>5th level:</strong> 300 pounds. <strong>11th level:</strong> 400 pounds. <strong>17th level (variant):</strong> 600 pounds.",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": null,
+  "target": "Four points within 4 Spaces of each other"
+ }
+}

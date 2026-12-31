@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b64ca69b575030aede8316",
+  "name": "Shatter",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1d8 damage for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> A creature takes 3d8 Thunder damage, or half on a success.</li><li><strong>Stone and metal:</strong> A creature made of stone, metal or the like has Disadvantage on the save.</li><li><strong>Objects:</strong> Ordinary objects that nobody holds take the damage too.</li></ul>",
+  "flavor_text": "The sound arrives before you've finished making it.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Constitution",
+  "target": "Everything in a Burst 2. In zones, up to 2 creatures close together"
+ }
+}

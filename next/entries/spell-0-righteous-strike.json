@@ -1,0 +1,25 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5e7",
+  "name": "Righteous Strike",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Strike the target with a melee weapon. On a hit, it takes 1 more Radiant damage and is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> It can't use Reactions or Expertise Dice.</li><li><strong>Strike limit:</strong> This counts as one of your Strikes this turn.</li></ul>",
+  "flavor_text": "Your weapon shines as you bring it down.",
+  "level_scaling": "<strong>5th level:</strong> 1d4 Radiant damage instead of 1. <strong>11th level:</strong> 2d4. <strong>17th level (variant):</strong> 3d4.",
+  "mana": 0,
+  "rare_variants": [
+   {
+    "name": "Solara's Blazing Verdict",
+    "description": "On a hit, undead and fiends take maximum damage from this spell rather than rolling."
+   },
+   {
+    "name": "Dawnbringer's Righteous Strike",
+    "description": "When you hit with this spell, you may choose to forgo the Radiant damage to instead push the target up to 2 Spaces away from you and knock them Prone. The target must succeed on a Strength saving throw against your spell save DC to resist the push and remain standing."
+   }
+  ],
+  "summary": "Your weapon attack also deals Radiant damage and rattles the target.",
+  "target": "One creature within your reach"
+ }
+}

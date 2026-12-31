@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b6507aca6aebd08339c053",
+  "name": "Soulwrought Fists",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The target's hands turn as hard as iron. It drops what it holds, and it can't grip things or do fine work. It can still cast spells that don't need its hands.</li><li><strong>Fists:</strong> Its unarmed Strikes are magical and deal 1d8 Bludgeoning damage. It can use Dexterity or its spellcasting modifier for the attack and damage.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "Fingers close, and don't open again.",
+  "mana": 2,
+  "saving_throw": "Constitution, if unwilling"
+ }
+}

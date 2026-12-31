@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5c7",
+  "name": "Outrider Efficiency",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You can do one more travel activity: Chronicle, Cover Tracks, Gather Components or Harvest.</li><li><strong>Survivalist:</strong> This adds to that feature if you have it.</li></ul>",
+  "flavor_text": "A touch of magic makes the day on the road seem longer.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

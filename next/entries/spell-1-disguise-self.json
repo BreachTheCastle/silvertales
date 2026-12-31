@@ -1,0 +1,18 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b650",
+  "name": "Disguise Self",
+  "ap": 2,
+  "area": null,
+  "at_higher_levels": "<strong>With 3 Mana or more:</strong> it works as Seeming instead, but for 10 minutes.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You, your clothes and your gear look different. You can change your heritage, face, hair, skin, sex and weight, and your height by up to 1 foot.</li><li><strong>Limits:</strong> Your size and your number of limbs look the same.</li><li><strong>Seeing through it:</strong> A hand passes through anything false. ◆ A creature can Search you and make an Investigation check against your spell save DC.</li><li><strong>Ending it:</strong> You can end it for ◆.</li></ul>",
+  "flavor_text": "They see the face you want them to see.",
+  "mana": 1,
+  "saving_throw": null,
+  "summary": "An illusion makes you and your gear look like someone else.",
+  "target": "You"
+ }
+}

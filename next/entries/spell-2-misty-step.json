@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b655ac7744312c098e133f",
+  "name": "Misty Step",
+  "ap": 1,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "1 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You teleport up to 6 Spaces, to an empty Space you can see.</li></ul>",
+  "flavor_text": "You disappear and reappear in a swirl of shimmering mist.",
+  "mana": 2,
+  "range": "Self",
+  "rare_variants": [
+   {
+    "name": "Cyneburg's Elusive Misty Step",
+    "description": "Until the start of your next turn, attack rolls against you are made with Disadvantage."
+   }
+  ],
+  "saving_throw": null,
+  "target": "You"
+ }
+}

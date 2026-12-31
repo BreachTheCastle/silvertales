@@ -1,0 +1,26 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b623",
+  "name": "Celestial Burst",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Make a ranged spell attack. On a hit, a creature takes 1d8 Radiant damage.</li><li><strong>Objects:</strong> An object takes no damage. It gives off Bright light for 6 Spaces until the end of your next turn.</li></ul>",
+  "duration": "Instantaneous",
+  "flavor_text": "A small bright star leaps from your palm.",
+  "level_scaling": "<strong>5th level:</strong> 2d8. <strong>11th level:</strong> 3d8. <strong>17th level (variant):</strong> 4d8.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "rare_variants": [
+   {
+    "name": "Vasara's Searing Comet",
+    "description": "On a hit against a creature, the target also catches a fragment of celestial fire and is outlined in radiant light until the end of your next turn. While outlined, the creature cannot benefit from invisibility or concealment, and attack rolls against it cannot have Disadvantage."
+   },
+   {
+    "name": "Oryn's Twin Burst",
+    "description": "You may split the burst into two smaller comets, each targeting a different creature or object within range. Make a separate ranged spell attack for each. If both hit the same target, the second comet deals an additional die of damage. Each comet deals half the spell's normal damage, before any additional die."
+   }
+  ],
+  "summary": "You throw a burst of starlight that deals Radiant damage or lights up an object."
+ }
+}

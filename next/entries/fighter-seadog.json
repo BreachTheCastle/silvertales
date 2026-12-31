@@ -36,7 +36,7 @@
    },
    {
     "name": "Ever More Adaptable",
-    "description": "<p>Choose another Fighting Style from this list: Dueling, Technical Fighting, Thrown Weapon Fighting, Two weapons, or Unarmed Fighting. You can change it when you finish a Short Rest or a Long Rest.</p>",
+    "description": "<p>Choose another Fighting Style from this list: Dueling, Technical Fighting, Thrown Weapon Fighting, Two-Weapon Fighting, or Unarmed Fighting. You can change it when you finish a Short Rest or a Long Rest.</p>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5e8",
+  "name": "Direct Minion",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The creature uses its Reaction to make one attack or to Move up to twice its Speed.</li><li><strong>Edge case:</strong> If it has no Reaction left, nothing happens.</li></ul>",
+  "flavor_text": "You pull on the thread that ties it to you.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "target": "A creature you conjured that obeys you"
+ }
+}

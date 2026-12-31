@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69ccfb9130657042a67cfe93",
+  "name": "Fashion Whim",
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+1 outfit for each extra Mana.",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> The clothes turn into any other outfit you can imagine.</li><li><strong>Limits:</strong> They are as clean and as well made as before. A close look shows cheap cloth and poor stitches. Magic clothes and armor don't change.</li><li><strong>Ending it:</strong> The clothes change back when they are taken off.</li></ul>",
+  "flavor_text": "You tug at a sleeve, and the whole outfit follows.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "The clothes of one willing creature"
+ }
+}

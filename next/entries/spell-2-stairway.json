@@ -1,0 +1,19 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cee255bb0c47b587107191",
+  "name": "Stairway",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "+4 Spaces of height for each extra Mana.",
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> You make a clear staircase of force, up to 2 Spaces wide and 4 Spaces high. It leads up or down and holds 500 pounds.</li><li><strong>In the way:</strong> Creatures in the area are moved safely to a Space next to it.</li></ul>",
+  "flavor_text": "One step appears, then another, all the way up.",
+  "mana": 2,
+  "range": "6 Spaces, or your zone",
+  "saving_throw": null,
+  "target": "A line of Spaces"
+ }
+}

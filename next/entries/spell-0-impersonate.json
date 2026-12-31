@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69cd0ffa69ca5de48177e26d",
+  "name": "Impersonate",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "casting_time": "2 AP",
+  "concentration_duration": null,
+  "description": "<ul><li><strong>Effect:</strong> Until the end of your next turn, you sound exactly like one creature you have heard speak for at least 10 minutes.</li><li><strong>Seeing through it:</strong> A listener can make an Insight check against your spell save DC.</li></ul>",
+  "flavor_text": "Someone else's voice comes out of your mouth.",
+  "mana": 0,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

@@ -1,0 +1,99 @@
+# Short answers for the tooltips and the quick lookup while the new rules are on.
+# Name | pattern | page | sentence ~ sentence      (a * after the name: capital letters count)
+Action | actions?(?! points?| surge| die) | 03 | Older text: this costs 2 AP. ~ You have 3 AP each turn.
+Bonus action | bonus actions? | 03 | Older text: this costs 1 AP. ~ You have 3 AP each turn.
+Reaction | reactions? | 03 | You have one Reaction each round. ~ It needs a Trigger, and happens right after it.
+Free object interaction | (?:free )?object interactions? | 03 | The first simple thing you do with an object each turn is free. After that it costs 1 AP.
+Action Points* | Action Points?|AP | 03 | You have 3 AP each turn, and they come back when your turn starts. ~ A Strike or a Move costs 1. Most spells cost 2.
+Strike* | Strikes? | 03 | 1 AP: attack once with a weapon, or use a Basic Maneuver. ~ At most 2 a turn. The second has Disadvantage until you gain Extra Attack.
+Attack action | attack action | 03 | Older text: one Strike costs 1 AP. Two Strikes with Extra Attack cost 2 AP.
+Extra Attack | extra attack | 03 | Your second Strike each turn no longer has Disadvantage.
+Move* | Moves? | 05 | 1 AP: go up to your Speed. You can Move more than once a turn. ~ At half Speed, you don't trigger opportunity attacks.
+Guard* | Guards? | 03 | 1 AP: +2 to AC and Dexterity saves until your next turn. ~ In heavy armor, each hit also deals less damage: take away your Proficiency Bonus.
+Full Defense | full defense | 03 | 2 AP: attacks against you have Disadvantage until your next turn.
+Aid* | Aid(?: action)? | 03 | 1 AP: an ally's next D20 Test before your next turn gains an Expertise Die.
+Hide* | Hide(?: action)? | 03 | 1 AP: roll Dexterity (Stealth) against the highest passive Perception among those who could see you. ~ If you succeed, you're Hidden.
+Dash* | Dash(?: action)? | 03 | Older text: Move again for 1 AP. ~ If a feature lets you do it as a bonus action, Move once each turn for no AP instead.
+Disengage* | Disengage(?: action)? | 03 | Older text: Move at half Speed, and you don't trigger opportunity attacks. ~ If a feature lets you do it as a bonus action, your Moves this turn don't trigger them.
+Dodge* | Dodge(?: action)? | 03 | Older text: Guard for 1 AP, or use Full Defense for 2 AP.
+Help* | Help action | 03 | Older text: Aid for 1 AP.
+Sprint* | Sprint(?: action)? | 03 | Older text: Move again. Each Move costs 1 AP.
+Ready* | Ready(?: action)? | 03 | Pay the AP now and name what you're waiting for. When it happens, use your Reaction to do it.
+Search* | Search action | 03 | 1 AP: roll Wisdom (Perception) or Intelligence (Investigation) to find something.
+Study* | Study(?: action)? | 03 | 1 AP: make an Intelligence check about something you can see. ~ If you succeed, you learn one useful fact, and the next attack against it gains an Expertise Die.
+Influence* | Influence(?: action)? | 03 | 1 AP: ask a creature that understands you to do something.
+Magic action* | Magic action | 03 | 2 AP: cast a spell, or use a magic item, that doesn't list another cost.
+Potion | potions? of healing|healing potions? | 03 | 1 AP: drink it and roll. ~ 2 AP: drink it slowly for the highest result.
+D20 Test* | D20 Tests? | 01 | Any attack roll, ability check or saving throw.
+Advantage | (?<!dis)advantage | 01 | Roll two d20s and keep the higher. ~ Advantage and Disadvantage cancel out.
+Disadvantage | disadvantage | 01 | Roll two d20s and keep the lower. ~ Advantage and Disadvantage cancel out.
+Expertise Die | expertise di(?:e|ce) | 01 | A d4 you add to the d20. ~ Two of them become a single d6, and three or more a single d8.
+Proficiency Bonus | proficiency bonus(?:es)? | 01 | +2 at 1st level, +3 at 5th and +4 at 9th. ~ Add it to everything you're trained in, and to every saving throw.
+Saving throw | saving throws?|saves(?= against) | 01 | Roll a d20 and add the ability modifier and your Proficiency Bonus. ~ On your class's two good saves, also add an Expertise Die.
+Ability check | ability checks? | 01 | Roll a d20 and add the ability modifier. Add your Proficiency Bonus if you're trained.
+Critical Hit | critical hits? | 04 | A natural 20 doubles all the damage, including your modifier. ~ Slashing makes the target bleed, Piercing ignores resistance, and Bludgeoning knocks it Prone.
+Opportunity attack | opportunity attacks? | 04 | Only front-line classes, some feats and Guardian monsters have one. ~ When a foe leaves your reach, use your Reaction to Strike it once.
+Maneuver DC | maneuver (?:save )?dc | 04 | 8 + your Proficiency Bonus + the ability modifier of the weapon you're using.
+Knockdown | knockdown | 04 | Costs 1 AP and counts as a Strike. The target makes a Strength save or falls Prone.
+Grapple | grapple(?!d|r) | 04 | Costs 1 AP and counts as a Strike. The target makes a Strength or Dexterity save or is Grappled.
+Shove | shove | 04 | Costs 1 AP and counts as a Strike. The target makes a Strength save or is pushed 1 Space, and 1 more for every 5 it failed by.
+Disarm | disarm | 04 | Costs 1 AP and counts as a Strike. The target makes a Strength or Dexterity save or drops one item.
+Overrun | overrun | 04 | Older text: get past a foe. It costs 1 AP and one save against its maneuver DC.
+Press the Attack | press the attack | 09 | This no longer exists. ~ Anything that improves it gives you an Expertise Die on your first Strike each turn instead.
+Fall Back | fall back | 09 | This no longer exists.
+Two weapons | two-weapon fighting | 04 | Your first Strike each turn also gives you one free Strike with a Light weapon in your other hand. ~ Don't add your ability modifier to its damage.
+Space* | Spaces? | 05 | One square or hex, about 5 feet. ~ Divide older distances in feet by 5.
+Zone* | Zones? | 05 | One clear part of a place. One Move takes you anywhere in it, or into the next one.
+Difficult Terrain | difficult terrain | 05 | Each Space costs 2.
+Half Cover | half cover | 05 | +2 to AC and Dexterity saves.
+Three-quarters Cover | three-quarters cover | 05 | +5 to AC and Dexterity saves.
+Total Cover | total cover | 05 | You can't be targeted directly.
+Burst* | Burst \d+ | 05 | Every Space within this many Spaces of a point.
+Emanation | emanation(?: \d+)? | 05 | Every Space within this distance of a creature. It moves with them, and doesn't affect them.
+Cone | cone(?: \d+)? | 05 | A triangle as wide as it is long.
+Flanking | flank(?:ing|ed)? | 05 | You and an ally on opposite sides of a foe both gain an Expertise Die on melee attacks against it.
+Bright Light | bright light | 05 | You can see normally.
+Dim Light | dim light | 05 | You can Hide in it. Perception checks that use sight have Disadvantage.
+Darkvision | darkvision | 05 | You treat Dark as Dim within its range.
+Squeezing | squeez(?:e|ing) | 05 | Each Space costs 2. You have Disadvantage on attacks and Dexterity saves, and attacks against you have Advantage.
+Initiative | initiative | 03 | Roll d20 + Dexterity against the enemies' score. ~ If you meet or beat it, you act before them in the first round. After that, all heroes and then all enemies.
+Fatigue | fatigue | 06 | Wear on your body, from 1 to 7. ~ Level 1: you can only Move once a turn. ~ A Long Rest takes away 1.
+Strife | strife | 06 | Wear on your mind, from 1 to 7. ~ Level 1: Disadvantage on Intelligence, Wisdom and Charisma checks. ~ A Long Rest takes away 1.
+Resistance | resistan(?:ce|t) (?:to|against)|resistance | 07 | You take half damage of that type.
+Vulnerability | vulnerab(?:le|ility) | 07 | You take double damage of that type.
+Ongoing damage | ongoing(?: \w+)? damage | 07 | It happens at the end of each of your turns. ~ You, or anyone next to you, can spend 1 AP to end it, unless it says otherwise.
+Temporary Hit Points | temporary hit points | 07 | You lose these first. They never add up: keep the set you like better.
+Death save | death sav(?:e|es|ing throws?) | 07 | At 0 Hit Points, roll a d20 at the start of each turn. 10 or more is a success. ~ Three successes and you're stable. Three failures and you die.
+Hit Dice | hit di(?:e|ce) | 08 | Roll as many as you like in a Short Rest. You heal the roll + your Constitution modifier for each.
+Short Rest | short rests? | 08 | 10 minutes, once after each fight or exploration challenge. ~ You can spend Hit Dice, and you regain all your Exertion, half your Mana and your Short Rest features.
+Long Rest | long rests? | 08 | 8 hours in a Safe Haven. You regain everything, and lose 1 Fatigue and 1 Strife.
+Camp* | Camps? | 08 | A night anywhere, for 1 Supply each. It works like a Short Rest, and also gives back some Hit Dice.
+Safe Haven | (?:safe )?havens? | 08 | A place with shelter, food and nobody who means you harm, such as an inn, a temple or your stronghold.
+Exertion | exertion(?: points?| pool)? | 09 | You have 3 + half your warrior level. You regain all of it at a Short Rest. ~ Momentum: the first time you hit a real threat on each of your turns, regain 1.
+Momentum* | Momentum | 09 | The first time you hit a real threat on each of your turns, you regain 1 Exertion.
+Stance | stances? | 09 | Starting one costs 1 AP. It lasts until you start another, fall Unconscious, are Stunned or take a Long Rest.
+Mana* | Mana | 10 | A spell costs its own level in Mana. Cantrips are free. ~ You regain half at a Short Rest and all at a Long Rest.
+Spell slot | spell slots?|spell points? | 10 | Older text: read this as Mana. A 3rd-level spell costs 3 Mana.
+Cantrip | cantrips? | 10 | A spell that costs no Mana.
+Spell attack | (?:ranged |melee )?spell attacks? | 10 | d20 + your spellcasting modifier + your Proficiency Bonus.
+Spell DC | spell (?:save )?dc | 10 | 8 + your spellcasting modifier + your Proficiency Bonus.
+Concentration | concentrat(?:ion|ing|e) | 10 | You can keep one Concentration spell going. ~ When you take damage, make a Constitution save. The DC is 10 or half the damage, whichever is higher.
+Ritual | rituals? | 10 | It takes 10 minutes more, and costs no Mana.
+Depth* | Depth | 11 | How much you care about another hero, from 0 to 3. ~ Spend 1 to take a hit for them, or to let them reroll a failed D20 Test.
+Bond* | Bonds? | 11 | What two heroes are to each other. You can choose one when you both have 3 Depth.
+Trust* | Trust | 11 | A pool your group shares, 1 for each hero at the start of a session. Spend 1 to Aid someone for no AP.
+Item Slots | item slots? | 13 | You have as many as your Strength score, and at least 10. Most things take 1.
+Supply | supply | 13 | Food, water, torches, rope and arrows. Spend 1 when you need something ordinary.
+Carrying capacity | carrying capacity | 13 | You carry things in Item Slots. If you have too much, you're Encumbered.
+Bulky | bulky(?: items?)? | 13 | It takes 5 Item Slots.
+Clock* | (?:Success |Danger )?Clocks? | 14 | A circle with 4, 6 or 8 slices. A success fills one. When it's full, something happens.
+Boss* | Boss(?:es)? | 15 | It has half as many Hit Points again, two turns each round, and can end an effect on itself by losing 10% of its Hit Points.
+Minion* | Minions? | 15 | Any hit kills it.
+Guardian* | Guardians?(?= monster) | 15 | A monster that protects others. It has opportunity attacks.
+Defensive | defensive \((?:light|medium|heavy|any)\) | 17 | When you Guard with a shield of this size or lighter, you gain +3 AC in place of +2.
+Finesse | finesse | 17 | It works with features such as Sneak Attack. You can use Strength as well.
+Parrying | parrying(?! immunity) | 17 | Once each round, add an Expertise Die to your AC against one melee attack you can see.
+Loading | loading | 17 | After a shot, spend 1 AP to reload.
+Vicious | vicious | 17 | It gets a Critical Hit on a 19 or 20.
+Legendary Resistance | legendary resistances? | 15 | Older text: use the Boss rule. It can end an effect on itself by losing 10% of its Hit Points.
+Multiattack | multiattack | 15 | Older text: the whole routine costs the monster 2 AP.

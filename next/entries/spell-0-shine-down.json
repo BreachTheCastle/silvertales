@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5f2",
+  "name": "Shine Down",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Until the start of your next turn, attacks against you take 1d4 off the roll. A creature that ends its turn adjacent to you takes 1d4 damage.</li><li><strong>Damage type:</strong> Cold for a warlock, Fire for a druid, Radiant for a cleric. Anyone else picks one of the three each time.</li><li><strong>Light:</strong> You give off Bright light for 2 Spaces and Dim light for 2 more.</li></ul>",
+  "flavor_text": "A shaft of light finds you and follows where you go.",
+  "level_scaling": "<strong>5th level:</strong> 2d4. <strong>11th level:</strong> 3d4. <strong>17th level (variant):</strong> 4d4.",
+  "mana": 0,
+  "rare_variants": [
+   {
+    "name": "Pyriel's Scorching Halo",
+    "description": "Creatures that take damage from your Shine Down must also succeed on a Constitution saving throw against your spell save DC or be Blinded until the start of their next turn as the sudden intensity of the light sears their eyes. Creatures that are immune to the chosen damage type are not Blinded."
+   },
+   {
+    "name": "Lumenith's Lasting Radiance",
+    "description": "The light lingers. After the spell ends at the beginning of your next turn, the light effect persists for one additional round, and creatures entering or ending their turn in the 1 Space radius still take damage on that second round. The penalty to attack rolls against you, however, ends at the normal time."
+   }
+  ],
+  "target": "Every other creature adjacent to you"
+ }
+}

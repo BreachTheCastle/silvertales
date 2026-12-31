@@ -1,0 +1,17 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b606",
+  "name": "Acid Splash",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> On a failure, a target takes 1d6 Acid damage.</li><li><strong>Objects:</strong> You can aim at an object instead. It takes the highest damage the dice can deal.</li></ul>",
+  "flavor_text": "A stinking bubble of acid is conjured out of thin air.",
+  "level_scaling": "<strong>5th level:</strong> 2d6. <strong>11th level:</strong> 3d6. <strong>17th level (variant):</strong> 4d6.",
+  "mana": 0,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Dexterity",
+  "summary": "A stinking bubble of acid is conjured out of thin air to fly at the targets, dealing 1d6 Acid damage.",
+  "target": "One creature, or two adjacent to each other"
+ }
+}

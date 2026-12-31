@@ -1,0 +1,16 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5c3",
+  "name": "Keep Them Busy",
+  "ap": 2,
+  "area": null,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> When an ally affected by your Commanding Presence hits a creature, its Speed is 2 Spaces lower until the end of its next turn. Several hits don't lower it further.</li></ul>",
+  "duration": "Up to 1 minute",
+  "flavor_text": "You point out where it will hurt the most.",
+  "mana": 1,
+  "saving_throw": null,
+  "target": "You"
+ }
+}

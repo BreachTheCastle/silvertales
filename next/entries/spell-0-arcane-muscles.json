@@ -1,0 +1,24 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5ee",
+  "name": "Arcane Muscles",
+  "ap": 2,
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> Your unarmed Strikes deal 1d6 Bludgeoning damage and count as magical.</li><li><strong>Your choice:</strong> You can use your spellcasting modifier for Athletics checks, and for the attack and damage of unarmed Strikes.</li></ul>",
+  "flavor_text": "Your muscles swell with arcane power. They're too clumsy to effectively wield weapons but certainly strong enough for a powerful punch.",
+  "level_scaling": "",
+  "mana": 0,
+  "rare_variants": [
+   {
+    "name": "Arcane Muscles of the Funambulist",
+    "description": "Rumored to have been created by a wizard enamored with a funambulist, this rare variant additionally grants you an Expertise Die in Acrobatics."
+   },
+   {
+    "name": "Arcane Muscles of the Panther",
+    "description": "Your unarmed Strikes deal 1d4 Slashing damage. While you are not wearing a shield, when you Strike unarmed on your turn, you can make one more unarmed Strike for 1 AP, once a turn."
+   }
+  ],
+  "target": "You"
+ }
+}

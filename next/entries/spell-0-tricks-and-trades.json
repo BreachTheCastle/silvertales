@@ -1,0 +1,15 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "699a3c11b3c4a1db2934b5f6",
+  "name": "Tricks and Trades",
+  "ap": 1,
+  "casting_time": "1 AP",
+  "description": "<ul><li><strong>Effect:</strong> Choose one of these.</li><li><strong>Change:</strong> Up to 100 gold in coins becomes other coins of the same value.</li><li><strong>Palm it:</strong> An object no larger than your palm that you touch, and nobody else holds, jumps to your pocket or sleeve.</li><li><strong>Beat:</strong> A simple sound, such as a ticking clock, repeats for up to 10 minutes.</li><li><strong>Sober up:</strong> The drink you took wears off at once.</li><li><strong>Perfume:</strong> You smell of whatever you like for 1 hour.</li><li><strong>Wardrobe:</strong> One thing you wear changes color or pattern for good.</li></ul>",
+  "flavor_text": "You use a bit of sly magic.",
+  "level_scaling": "",
+  "mana": 0,
+  "range": "6 Spaces, or your zone",
+  "target": "See the options"
+ }
+}

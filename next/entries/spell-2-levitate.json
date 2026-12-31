@@ -1,0 +1,20 @@
+{
+ "e": "Spell",
+ "data": {
+  "id": "69b655e665b28df41632fcd5",
+  "name": "Levitate",
+  "ap": 2,
+  "area": null,
+  "area_shape": null,
+  "at_higher_levels": "<strong>With 5 Mana or more:</strong> the target can rise and sink as it likes. <strong>With 7 or more:</strong> 1 hour, without Concentration.",
+  "casting_time": "2 AP",
+  "description": "<ul><li><strong>Effect:</strong> The target floats up to 4 Spaces into the air and stays there.</li><li><strong>Moving:</strong> It can only pull or push itself along something it can reach, as if it were climbing.</li><li><strong>Up and down ◆:</strong> You move it up to 4 Spaces up or down. If the target is you, this is part of your Move.</li><li><strong>The end:</strong> It floats gently to the ground.</li></ul>",
+  "duration": "Up to 10 minutes",
+  "flavor_text": "Its feet leave the ground, and it isn't sure it likes that.",
+  "mana": 2,
+  "range": "12 Spaces, or the next zone",
+  "saving_throw": "Constitution, if unwilling",
+  "summary": "The target rises vertically in the air up to 4 Spaces and remains floating there, able to move only by pushing or pulling on fixed objects or surfaces within its reach.",
+  "target": "One creature or object of up to 500 pounds"
+ }
+}

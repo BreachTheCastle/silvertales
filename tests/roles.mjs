@@ -3,7 +3,9 @@ const X=await seed();const O=await owner(),A=await user('alice'),B=await user('b
 const pg=async c=>{const p=await c.newPage();p.er=watch(p);await p.goto(URLB);await p.waitForSelector('text=Explore Content');await p.waitForTimeout(800);return p};
 const [o,a,b,n]=await Promise.all([O,A,B,N].map(pg));const E=(p,f,x)=>p.evaluate(f,x).catch(e=>'ERR '+String(e.message).split('\n')[0].slice(0,120));
 let bad=0;const ok=(l,v,w)=>{const g=JSON.stringify(v)===JSON.stringify(w);if(!g)bad++;console.log(g?'pass':'FAIL',l,g?'':JSON.stringify(v)+' wanted '+JSON.stringify(w))};
-const cnt=async()=>{const o={};for(const k of ['Character','Campaign','CampaignJournalEntry','CombatEncounter','DiceRollLog','Suggestion','Comment','Favorite'])o[k]=(await __stClient.entities[k].list()).length;const v=(await __stClient.entities.Class.list()).find(c=>c.name==='Vanguard');o.v=!!v.features;return o};
+const cnt=async()=>{const o={};for(const k of ['Character','Campaign','CampaignJournalEntry','CombatEncounter','DiceRollLog','Suggestion','Comment','Favorite'])o[k]=(await __stClient.entities[k].list()).length;const v=(await __stClient.entities.Class.list()).find(c=>c.name==='Fighter');o.v=!!v.features;return o};
+// no class ships hidden, so the owner hides one here
+const vid='699b34edf8c1542b118f2528';await E(o,i=>__stClient.entities.Class.update(i,{is_locked:true}),vid);for(const p of [a,b,n]){await p.reload();await p.waitForTimeout(800)}
 const pub=X.recs.filter(r=>r.e==='Character'&&r.data.visibility==='public').length;
 ok('owner sees all',await E(o,cnt),{Character:74,Campaign:2,CampaignJournalEntry:2,CombatEncounter:2,DiceRollLog:265,Suggestion:1,Comment:2,Favorite:2,v:true});
 ok('player sees',await E(a,cnt),{Character:pub,Campaign:2,CampaignJournalEntry:0,CombatEncounter:0,DiceRollLog:0,Suggestion:1,Comment:2,Favorite:0,v:false});
@@ -19,7 +21,7 @@ for(const f of ['signup_ok','is_owner_id','user_by_name'])ok('player can\'t call
 // owner edits
 ok('owner edit',await E(o,async()=>{const S=__stClient.entities.Spell,s=(await S.list())[0];window.sid=s.id;await S.update(s.id,{summary:'NEW TEXT'});return (await S.filter({id:s.id}))[0].summary}),'NEW TEXT');
 const sid=await E(o,()=>sid);await n.reload();await n.waitForTimeout(800);ok('visitor sees edit',await E(n,async i=>(await __stClient.entities.Spell.list()).find(x=>x.id===i).summary,sid),'NEW TEXT');
-const vid=X.hidden[0].id;ok('unlock then lock',await E(o,async i=>{const C=__stClient.entities.Class;await C.update(i,{is_locked:false});const m=await __stDebug.rpc('pub_since',{p_after:'2026-01-01'});const u=!!m.rows.find(r=>r.id===i).d.features;await C.update(i,{is_locked:true});const k=await __stDebug.rpc('pub_since',{p_after:'2026-01-01'});return[u,!!k.rows.find(r=>r.id===i).d.features,!!(await C.get(i)).features]},vid),[true,false,true]);
+ok('unlock then lock',await E(o,async i=>{const C=__stClient.entities.Class;await C.update(i,{is_locked:false});const m=await __stDebug.rpc('pub_since',{p_after:'2026-01-01'});const u=!!m.rows.find(r=>r.id===i).d.features;await C.update(i,{is_locked:true});const k=await __stDebug.rpc('pub_since',{p_after:'2026-01-01'});return[u,!!k.rows.find(r=>r.id===i).d.features,!!(await C.get(i)).features]},vid),[true,false,true]);
 ok('versions kept to 15',await E(o,async i=>{for(let k=0;k<17;k++)await __stClient.entities.VersionHistory.create({entity_id:i,entity_type:'Spell',snapshot:{k}});const v=await __stClient.entities.VersionHistory.filter({entity_id:i});return[v.length,v[0].snapshot.k]},sid),[15,16]);
 // campaign between players
 const cid=await E(a,async()=>{const c=await __stClient.entities.Campaign.create({name:'Alice game',member_emails:[],admin_emails:[],dm_user_id:'x'});return c.id});

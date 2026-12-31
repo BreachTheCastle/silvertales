@@ -181,11 +181,12 @@ export const summary = (d, r) => { if (d.noSum) return ""; const s = plain(r.sum
 export const Rich = ({ html, className }) => h("div", { className: "prose prose-sm max-w-none " + (className || ""), dangerouslySetInnerHTML: { __html: html } });
 const small = /^(a|an|and|at|by|for|from|in|of|on|or|the|to|with|where|not|this|than)$/;
 const title = t => typeof t !== "string" ? t : t.split(" ").map((w, i) => i && small.test(w) ? w : w.replace(/^\(?[a-z]/, c => c.toUpperCase())).join(" ");
-const Facts = ({ facts }) => { const f = facts.map(([k, v]) => [k, plain(v)]).filter(x => x[1]); return f.length ? h("dl", { className: "stl-facts" }, f.map(([k, v]) => h("div", { key: k }, h("dt", null, title(k)), h("dd", null, v)))) : null; };
+const Needs = ({ t }) => h("span", { key: t, "data-needs": "" }, t);
+const Facts = ({ facts }) => { const f = facts.map(([k, v]) => [k, plain(v)]).filter(x => x[1]); return f.length ? h("dl", { className: "stl-facts" }, f.map(([k, v]) => h("div", { key: k }, h("dt", null, title(k)), h("dd", null, /^(Prerequisites|Available to|Requires|Classes)$/i.test(k) ? h(Needs, { t: v, key: v }) : [/\btime$/i.test(k) && window.stSym && window.stSym(v) ? h("span", { key: "y", className: "st-syms", dangerouslySetInnerHTML: { __html: window.stSym(v) } }) : null, v])))) : null; };
 const Item = ({ i, sub }) => h("div", { className: sub ? "stl-sub" : "stl-item" },
   has(i.name) && h(sub ? "h5" : "h4", null, plain(i.name), i.star && h("span", { className: "stl-star" }, "Prominent")),
-  list(i.chips).some(Boolean) && h("p", { className: "stl-c" }, i.chips.filter(Boolean).map((c, k) => h("span", { key: k }, c))),
-  has(i.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), plain(i.pre)),
+  list(i.chips).some(Boolean) && h("p", { className: "stl-c" }, i.chips.filter(Boolean).map((c, k) => { const y = window.stSym && window.stSym(c); return y ? h("span", { key: k, className: "st-syms", dangerouslySetInnerHTML: { __html: y } }) : h("span", { key: k }, c); })),
+  has(i.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), h(Needs, { t: plain(i.pre), key: plain(i.pre) })),
   i.facts && h(Facts, { facts: i.facts }), has(i.html) && h(Rich, { html: i.html }),
   i.pick > 0 && h("p", { className: "stl-pick" }, `Choose ${i.pick}:`), list(i.items).map((x, k) => h(Item, { key: k, i: x, sub: true })));
 function Table({ b }) {
@@ -195,7 +196,7 @@ function Table({ b }) {
     h("ol", { className: "stl-roll" }, b.rows.map((x, i) => h("li", { key: i, className: got === +x[0] ? "on" : undefined }, h("b", null, x[0]), h("span", null, plain(x[1]))))));
 }
 const Section = ({ b }) => { if (Array.isArray(b)) b = { t: b[0], html: b[1], cls: b[2] }; return h("section", null,
-  b.t && h("h3", null, title(plain(b.t)), b.src && b.src !== "Official" && h("span", { className: "stl-src" }, b.src)), has(b.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), plain(b.pre)),
+  b.t && h("h3", null, title(plain(b.t)), b.src && b.src !== "Official" && h("span", { className: "stl-src" }, b.src)), has(b.pre) && h("p", { className: "stl-pre" }, h("b", null, "Prerequisites: "), h(Needs, { t: plain(b.pre), key: plain(b.pre) })),
   has(b.html) && h(Rich, { html: b.html, className: b.cls === "lead" ? "stl-lead" : "" }), has(b.more) && h(Rich, { html: b.more }), b.rows && h(Table, { b }), list(b.items).map((x, i) => h(Item, { key: i, i: x }))); };
 const filled = b => Array.isArray(b) ? has(b[1]) : has(b.html) || list(b.items).length > 0 || list(b.rows).length > 0;
 

@@ -117,9 +117,9 @@ function find(n) {
 }
 const NOTERM = "a,button,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
 function glossary() {
-  if (!words2 || !paint) return; const p = page(); paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet") return;
+  if (!words2 || !paint) return; const p = page(); paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
   const here = location.hash + location.search;
-  for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose" : "main :is(.prose,.rule-content)")) {
+  for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : "main :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
     if (box.parentElement.closest(".prose,.rule-content") || editing(box) || box.closest("[contenteditable=true]")) continue;
     let seen = new Set(); const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : /^H[1-4]$/.test(n.tagName) ? (seen = new Set(), 2) : n.matches(NOTERM) ? 2 : 3 });
     for (let n; (n = w.nextNode());) for (const h of find(n)) {
@@ -128,7 +128,7 @@ function glossary() {
   }
 }
 function termAt(x, y, el) {
-  if (!words2 || !el || !el.closest || H.hasAttribute("data-edit") || !el.closest(".prose,.rule-content") || el.closest(NOTERM)) return null;
+  if (!words2 || !el || !el.closest || H.hasAttribute("data-edit") || !el.closest(".prose,.rule-content,[data-stat='3'],[data-needs],[data-terms]") || el.closest(NOTERM)) return null;
   let n, o; if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (c) { n = c.offsetNode; o = c.offset; } } else if (document.caretRangeFromPoint) { const c = document.caretRangeFromPoint(x, y); if (c) { n = c.startContainer; o = c.startOffset; } }
   if (!n || n.nodeType !== 3) return null; const h = find(n).find(h => o >= h.a && o <= h.b); if (!h) return null;
   if ((location.hash + location.search).includes(terms[h.g].r)) return null;
@@ -139,47 +139,58 @@ function hideTip() { clearTimeout(tipT); if (tip) tip.hidden = true; tipOf = nul
 function showTip(t) {
   if (tipOf === t.key) return; tipOf = t.key;
   if (!tip) { tip = document.createElement("div"); tip.id = "st-tip"; tip.setAttribute("role", "tooltip"); document.body.append(tip); tip.addEventListener("pointerleave", e => e.pointerType === "mouse" && hideTip()); }
-  tip.textContent = ""; const h = document.createElement("div"); h.className = "h"; const b = document.createElement("b"); b.textContent = t.g.n; const k = document.createElement("span"); k.textContent = t.g.k === "Condition" ? "Condition" : "Rule"; h.append(b, k);
+  tip.textContent = ""; const h = document.createElement("div"); h.className = "h"; const b = document.createElement("b"); b.textContent = t.g.n; const k = document.createElement("span"); k.textContent = t.g.href || t.g.k === "Condition" || t.g.k === "Skill" ? t.g.k : "Rule"; h.append(b, k);
   const u = document.createElement("ul"); for (const s of t.g.t) { const l = document.createElement("li"), m = /^(Level \d+:) (.*)/.exec(s); if (m) { const q = document.createElement("b"); q.textContent = m[1] + " "; l.append(q, m[2]); } else l.textContent = s; u.append(l); }
-  const a = document.createElement("a"); a.href = "#RuleDetail-" + t.g.r; a.textContent = "Read the full rule"; a.onclick = () => setTimeout(hideTip, 0); tip.append(h, u, a); tip.hidden = false; tip.scrollTop = 0;
+  const a = document.createElement("a"); a.href = t.g.href || "#RuleDetail-" + t.g.r; a.textContent = t.g.go || "Read the full rule"; a.onclick = () => { window.__stJump = t.g.href ? null : { h: t.g.n, id: t.g.r, at: Date.now() }; setTimeout(hideTip, 0); }; tip.append(h, u, a); tip.hidden = false; tip.scrollTop = 0;
   const w = tip.offsetWidth, ht = tip.offsetHeight; tip.style.left = Math.max(10, Math.min(t.b.left - 14, innerWidth - w - 10)) + "px"; tip.style.top = (t.b.bottom + ht + 14 > innerHeight && t.b.top - ht - 6 > 0 ? t.b.top - ht - 6 : Math.max(10, Math.min(t.b.bottom + 6, innerHeight - ht - 10))) + "px";
+}
+/* symbols and linked names explain themselves too */
+function tipFor(el) {
+  const s = el && el.closest && el.closest(".st-sym,.st-ref"); if (!s) return null; let g;
+  if (s.matches(".st-ref")) g = window.stRefTip && window.stRefTip(s); else { const k = SYM[s.dataset.act], w = terms.find(t => t.n === k[1]); g = { n: k[0], k: "Rule", t: w ? w.t : [k[0]], r: w ? w.r : "" }; if (!w) g.href = "#Rules"; }
+  return g && { g, b: s.getBoundingClientRect(), key: s };
+}
+document.addEventListener("focusin", e => { if (e.target.matches && e.target.matches(".st-sym,.st-ref") && e.target.matches(":focus-visible")) showTip(tipFor(e.target)); });
+/* "Read the full rule" goes to the right part of the page, and shows where it is */
+function jump(p) {
+  const j = window.__stJump; if (!j) return; if (Date.now() - j.at > 8000) { window.__stJump = null; return; } if (p !== "RuleDetail" || !location.hash.includes(j.id)) return;
+  const bare = s => s.toLowerCase().replace(/s\b|[^a-z ]/g, "").trim(), n = bare(j.h), H2 = $("main :is(h2,h3,h4)"), h = H2.find(x => bare(words(x)) === n) || H2.find(x => bare(words(x)).split(" ").join(" ").includes(n)); if (!$("main .rule-content,main .prose").length) return;
+  window.__stJump = null; if (h) setTimeout(() => { h.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "start" }); h.classList.add("st-here"); setTimeout(() => h.classList.remove("st-here"), 2600); }, 120);
 }
 let mv = 0; document.addEventListener("pointermove", e => {
   if (e.pointerType !== "mouse" || mv) return; mv = requestAnimationFrame(() => {
-    mv = 0; if (tip && !tip.hidden && tip.contains(e.target)) { clearTimeout(tipT); return; } const t = e.buttons ? null : termAt(e.clientX, e.clientY, e.target); clearTimeout(tipT);
+    mv = 0; if (tip && !tip.hidden && tip.contains(e.target)) { clearTimeout(tipT); return; } const t = e.buttons ? null : tipFor(e.target) || termAt(e.clientX, e.clientY, e.target); clearTimeout(tipT);
     if (t) { if (tipOf !== t.key) tipT = setTimeout(() => showTip(t), 140); } else if (tipOf) tipT = setTimeout(hideTip, 260);
   });
 }, { passive: true });
-document.addEventListener("click", e => { if (tip && tip.contains(e.target)) return; const t = termAt(e.clientX, e.clientY, e.target); if (t && !String(getSelection())) { tipOf = null; showTip(t); } else hideTip(); });
+document.addEventListener("click", e => { if (tip && tip.contains(e.target)) return; const y = e.target.closest && e.target.closest(".st-sym"); if (y) { tipOf = null; showTip(tipFor(y)); return; } const t = termAt(e.clientX, e.clientY, e.target); if (t && !String(getSelection())) { tipOf = null; showTip(t); } else hideTip(); });
 document.addEventListener("keydown", e => e.key === "Escape" && hideTip()); addEventListener("scroll", () => tipOf && hideTip(), { passive: true });
 
-/* ---------- quick facts read from the entry's own words ---------- */
-const ABIL = "Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma", DMG = "acid|bludgeoning|cold|fire|force|lightning|necrotic|piercing|poison|psychic|radiant|slashing|thunder";
-function facts(text) {
-  const out = [], add = (k, t) => { if (!out.some(o => o[1] === t)) out.push([k, t]); }, S = text.replace(/\((?:for example|e\.g\.)[^)]*\)/gi, "").replace(/\s+/g, " ").split(/(?<=[.!?:;])\s+/);
-  for (const s of S) {
-    for (const m of s.matchAll(/\b(?:as|using|use|spend|take|expend) (?:an?|your|one) (bonus action|reaction|action)\b(?! (?:die|dice|surge|on its|on their))/gi)) { const b = s.slice(0, m.index); if (/\byou\b/i.test(b.slice(-90)) || /^as/i.test(m[0]) && /\byou\b/i.test(s.slice(m.index, m.index + 170))) if (!/\b(?:creature|target|ally|allies|it|they|enemy|enemies|opponent|attacker)\b[^,.;]{0,22}$/i.test(b)) add("act", m[1][0].toUpperCase() + m[1].slice(1).toLowerCase()); }
-    for (const m of s.matchAll(new RegExp(`(\\byou (?:can |must |may )?)?\\b(?:makes?|succeeds? on|attempts?|fails?) (?:an?|the|their|its) (?:DC (\\d+) )?(${ABIL})(?: or (${ABIL}))? sav(?:ing throw|e)`, "gi"))) if (!m[1] && !/\b(?:when|whenever|if|each time|you can|you may)\b[^,.]*$/i.test(s.slice(0, m.index))) add("save", `${m[2] ? "DC " + m[2] + " " : ""}${m[3]}${m[4] ? " or " + m[4] : ""} save`);
-    for (const m of s.matchAll(new RegExp(`(\\d+d\\d+(?: ?\\+ ?\\d+)?) (${DMG}) damage`, "gi"))) if (out.filter(o => o[0] === "dmg").length < 2) add("dmg", `${m[1]} ${m[2].toLowerCase()}`);
-    const r = /\b(short or long|short|long) rest/i.exec(s); if (r && /\b(?:regain|again|can['’]t|cannot|once|recover|per|between|expended|uses?)\b/i.test(s) && /\b(?:until|after|when(?:ever)?|per|between|each|every|at the end of|at the start of|finish(?:ing)?)\b/i.test(s) && !/hit points|hit dice|fatigue|strife/i.test(s)) add("rest", "Recharges on a " + (/short/i.test(r[1]) ? "short rest" : "long rest"));
-    const x = /\b(?:spend|expend|spending|costs?) (\d+|one|two|three) (?:points? of )?exertion/i.exec(s); if (x) add("cost", `${{ one: 1, two: 2, three: 3 }[x[1].toLowerCase()] || x[1]} exertion`);
-    if (/\brequires? (?:your )?concentration|\bwhile you concentrate\b|\bas if concentrating\b/i.test(s)) add("con", "Concentration");
-  }
-  const o = ["act", "cost", "save", "dmg", "con", "rest"], n = out.filter(x => x[0] === "rest"); const l = out.filter(x => x[0] !== "rest" || x === n[n.findIndex(q => /short/.test(q[1]))] || n.length === 1);
-  return l.sort((a, b) => o.indexOf(a[0]) - o.indexOf(b[0])).slice(0, 6);
+/* ---------- which kinds of action a feature uses ---------- */
+function facts(text) {   // which kinds of action the text lets you take
+  const out = new Set(), S = text.replace(/\((?:for example|e\.g\.)[^)]*\)/gi, "").replace(/\s+/g, " ").split(/(?<=[.!?:;])\s+/);
+  for (const s of S) for (const m of s.matchAll(/\b(?:as|using|use|spend|take|expend) (?:an?|your|one) (bonus action|reaction|action)\b(?! (?:die|dice|surge|on its|on their))/gi)) { const b = s.slice(0, m.index); if (/\byou\b/i.test(b.slice(-90)) || /^as/i.test(m[0]) && /\byou\b/i.test(s.slice(m.index, m.index + 170))) if (!/\b(?:creature|target|ally|allies|it|they|enemy|enemies|opponent|attacker)\b[^,.;]{0,22}$/i.test(b)) out.add(m[1]); }
+  return [...out];
 }
-const read = new WeakMap(), FACTPAGE = /^(Class|Subclass|Feat|MagicItem|Heritage|Culture|Background|Destiny|Tradition|Power)Detail$/;
+/* long text in short pieces, see js/easy.js */
+function easy(p) { if (window.easyRead && (DETAIL.test(p) || p === "CharacterSheet")) for (const e of $(p === "CharacterSheet" ? ".sheet-container .prose" : "main :is(.prose,.rule-content)")) if (!editing(e)) easyRead(e); }
+/* The action symbols. To change the action system, change this list: name shown, rules word it explains, picture. */
+const SYM = { act: ["Action", "Action", '<path d="M8 1.2 14.8 8 8 14.8 1.2 8z"/>'], bonus: ["Bonus action", "Bonus action", '<path d="M8 2 15 14H1z"/>'], react: ["Reaction", "Reaction", '<path d="M6.6 1.6v3.1h2.6a5 5 0 0 1 0 10H4.4v-2.6h4.8a2.4 2.4 0 0 0 0-4.8H6.6v3.1L1.6 6z"/>'], free: ["Free object interaction", "Free object interaction", '<path fill-rule="evenodd" d="M8 1.2 14.8 8 8 14.8 1.2 8zM8 4.4 4.4 8 8 11.6 11.6 8z"/>'] };
+const symOf = t => { t = String(t || "").trim().toLowerCase(); return /^(?:1 |an? )?bonus action/.test(t) ? "bonus" : /^(?:1 |an? )?reaction/.test(t) ? "react" : /^(?:1 |an? )?action\b/.test(t) ? "act" : /object interaction/.test(t) ? "free" : ""; };
+const symHTML = k => `<button type="button" class="st-sym" data-act="${k}" aria-label="${SYM[k][0]}"><svg viewBox="0 0 16 16" aria-hidden="true">${SYM[k][2]}</svg></button>`;
+window.stSym = t => { const k = symOf(t); return k && symHTML(k); };
+const read = new WeakMap(), FACTPAGE = /^(Class|Subclass|Feat|MagicItem|Heritage|Culture|Background|Destiny|Power|MartialKnack)Detail$/;
+function put(h, ks) { const now = [...h.querySelectorAll(":scope>.st-syms .st-sym")].map(x => x.dataset.act).join(); if (now === ks.join()) return; const old = h.querySelector(":scope>.st-syms"); if (old) old.remove(); if (!ks.length) return; const s = document.createElement("span"); s.className = "st-syms"; s.innerHTML = ks.map(symHTML).join(""); h.append(s); }
 function chips(p) {
-  for (const u of $(".st-facts")) if (!u.nextElementSibling || !u.nextElementSibling.hasAttribute("data-stf")) u.remove();
+  if (p === "MonsterDetail" || p === "SummonDetail") for (const h of $("main .tracking-tight,main h3")) { const m = /^(Actions|Bonus Actions|Reactions)$/.exec(words(h)); if (m) put(h, [symOf(m[1].replace(/s$/, ""))]); }
   if (!FACTPAGE.test(p)) return;
-  let lead = /^(Feat|MagicItem|Power)/.test(p);
+  let lead = /^(Feat|MagicItem|Power|MartialKnack)/.test(p);
   for (const e of $("main .prose")) {
     if (e.closest("[data-stopt]") || editing(e) || e.parentElement.closest(".prose")) continue;
-    const q = e.previousElementSibling, pr = q && q.matches(".st-facts") ? q.previousElementSibling : q, first = lead; lead = false;
-    if (read.get(e) === e.innerHTML.length) continue; read.set(e, e.innerHTML.length); set(e, "data-stf", ""); if (q && q !== pr) q.remove();
-    if (!first && !(pr && /^H[3-5]$/.test(pr.tagName)) || e.textContent.length > 3000) continue;
-    const l = facts(e.innerHTML.replace(/<\/?(?:p|li|ul|div|br|h\d|tr|td)[^>]*>/g, ". ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&")); if (!l.length) continue;
-    const u = document.createElement("ul"); u.className = "st-facts"; u.setAttribute("aria-label", "Quick facts"); for (const [k, t] of l) { const i = document.createElement("li"); i.dataset.k = k; i.textContent = t; u.append(i); } e.before(u);
+    const pr = e.previousElementSibling, first = lead; lead = false; let h = pr && /^H[3-5]$/.test(pr.tagName) ? pr : first ? document.querySelector("main h1") : null;
+    if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
+    const t = e.innerHTML.replace(/<\/?(?:p|li|ul|div|br|h\d|tr|td)[^>]*>/g, ". ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
+    const ks = facts(t).map(symOf).filter(Boolean); if (/free object interaction/i.test(t)) ks.push("free"); put(h, ["act", "bonus", "react", "free"].filter(k => ks.includes(k)));
   }
 }
 
@@ -202,7 +213,7 @@ function run() {
   document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
   if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
-  if (!H.hasAttribute("data-edit")) { chips(p); colours(); toc(); glossary(); } else if (bar) toc();
+  if (!H.hasAttribute("data-edit")) { easy(p); chips(p); colours(); toc(); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
 }
 let t = 0, last = 0;
 const soon = () => { if (t) return; t = setTimeout(() => { t = 0; last = Date.now(); try { run(); } catch (e) { console.error("look", e); } }, Date.now() - last > 400 ? 30 : 250); };

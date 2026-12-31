@@ -72,7 +72,7 @@ html:not([data-edit]) main [data-stlead]{font-size:1.15em!important;font-weight:
 :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table td{font-size:15px;color:var(--st-body);font-variant-numeric:tabular-nums}
 :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table th{font-size:14px;color:var(--st-ink)}
 :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table :is(td,th){border-left:0;border-right:0}
-[data-st="options"]{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px;margin-top:18px}
+[data-st="options"]{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:12px;margin-top:18px}
 [data-st="options"]>*{margin:0!important}
 [data-st="options"]>:not([data-stopt]){grid-column:1/-1}
 [data-stopt]{border-width:1px!important;border-color:var(--st-line)!important;border-radius:10px!important;padding:14px 16px!important}
@@ -213,9 +213,11 @@ main .school-chip-tome{font-size:11.5px!important;letter-spacing:.02em;padding:2
 #st-tip ul{list-style:disc;margin:0;padding-left:1.15em}#st-tip li{margin:.28em 0}#st-tip li::marker{color:#a99fc4}
 #st-tip ul:has(>li:only-child){list-style:none;padding:0}
 #st-tip a{display:inline-block;margin-top:8px;font-weight:650;color:var(--st-brand)}#st-tip a:hover{text-decoration:underline}
-main .st-facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px;padding:0}
-.st-facts li{padding:3px 10px;border-radius:6px;background:var(--st-wash);border:1px solid var(--st-line);color:var(--st-ink);font-size:13.5px;line-height:1.45;font-weight:600}
-.st-facts li[data-k=act]{background:var(--st-ink);border-color:var(--st-ink);color:#fff}
+.st-syms{display:inline-flex;gap:5px;margin-left:10px;vertical-align:-.12em}dd .st-syms{margin:0 7px 0 0}
+.st-sym{display:inline-grid;place-items:center;width:28px;height:28px;padding:0;border:1.5px solid var(--st-line);border-radius:8px;background:var(--st-paper);color:var(--st-ink);cursor:help}.st-sym svg{width:15px;height:15px;fill:currentColor}
+.st-sym:hover{border-color:var(--st-brand);color:var(--st-brand)}.st-sym[data-act=bonus]{color:#8a4b08}.st-sym[data-act=react]{color:#0b5e8a}
+.st-ref{color:var(--st-brand)!important;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.st-here{animation:st-here 2.4s ease-out}@keyframes st-here{0%,55%{background:#efe7ff;box-shadow:0 0 0 8px #efe7ff;border-radius:4px}}
 [data-sthide]{display:none!important}
 [data-stlv]::before{content:attr(data-stlv);color:var(--st-accent)}
 [data-stcol]{display:flex;flex-direction:column}[data-stcol]>[data-sttop]{order:-1;margin-top:0!important}[data-stcol]>[data-sttop]+*{margin-top:0}[data-stcol]>:first-child{margin-top:28px}
@@ -277,7 +279,7 @@ header.fixed :is(.text-xs,.text-sm){font-size:14px}
 
 /* ---------- 9. Class, subclass, monster, summon and rule pages: same page shape as js/entry.js ---------- */
 :is([data-page=MonsterDetail],[data-page=SummonDetail],[data-page=RuleDetail]) main>div{background:none!important}
-[data-page=RuleDetail] main>div{max-width:1000px;margin:0 auto}
+[data-page=RuleDetail] main>div{max-width:1400px;margin:0 auto}
 :is([data-page=ClassDetail],[data-page=SubclassDetail]) main .themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl,[data-page=MonsterDetail] main .bg-card.shadow{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
 :is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child:is(.h-64,.h-40){height:auto!important;background:none!important}
 :is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0{display:none}
@@ -293,8 +295,8 @@ header.fixed :is(.text-xs,.text-sm){font-size:14px}
 .themed-card>.p-6{padding:26px 0!important}
 [data-page=ClassDetail] main .bg-blue-50.border-2{background:var(--st-wash)!important;border:1px solid var(--st-line)!important}[data-page=ClassDetail] main .bg-blue-50.border-2>p:first-child{font-size:16px!important;text-transform:none;color:var(--st-ink)!important}
 [data-page=RuleDetail] main .bg-card.shadow-xl>.p-4{padding:18px 0 6px!important}[data-page=RuleDetail] main .rounded-2xl.border:has(>.rule-content){padding:0!important;border:0!important;box-shadow:none!important;background:none!important;min-height:0}
-[data-page=RuleDetail] main .rule-content{max-width:82ch!important}[data-page=RuleDetail] main .rule-content hr{height:1px!important;margin:1.8em 0!important;border:0;background:var(--st-line)!important}
-[data-page=MonsterDetail] main .max-w-5xl{max-width:940px}
+[data-page=RuleDetail] main .rule-content{max-width:none!important}[data-page=RuleDetail] main .rule-content hr{height:1px!important;margin:1.8em 0!important;border:0;background:var(--st-line)!important}
+[data-page=MonsterDetail] main .max-w-5xl{max-width:1400px}
 [data-page=MonsterDetail] main .relative.h-48{height:auto!important;box-shadow:none!important;border-radius:0!important}[data-page=MonsterDetail] main .relative.h-48>img{height:clamp(190px,30vw,350px)!important;border-radius:14px;object-fit:cover}
 :is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-gray-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50,.bg-stone-50){background:var(--st-wash)!important;border-color:var(--st-line)!important}
 :is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50) :is(p,h2,h3,h4,.uppercase,.text-2xl){color:var(--st-ink)!important}
@@ -308,10 +310,36 @@ header a[href$="/Home"] span,header a,header button{white-space:nowrap}@media (m
 :is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:has(>.lucide-arrow-left):first-child{padding:0!important;background:none!important;border:0!important;box-shadow:none!important}:is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:first-child:has(>.lucide-arrow-left)>*{display:none!important}[data-page=MonsterDetail] main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{content:"‹ All monsters"}[data-page=SummonDetail] main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{content:"‹ All summons"}:is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{font-size:16px;font-weight:650;color:var(--st-soft)}
 @media (min-width:1024px) and (max-width:1099px){header a[href$="/Home"]:first-of-type>span{display:none}header a[href$="/Home"]:first-of-type{margin-right:0!important}}@media (max-width:359px){header .gap-2,header .gap-3{gap:2px!important}header button,header a{padding-left:5px!important;padding-right:5px!important}header{padding-left:4px!important;padding-right:4px!important}}
 @media (max-width:359px){header a[href*=PatchNotes]>svg,header .lucide-file-text{display:none}}
-/* class and subclass pages: the page is as wide as a readable line, so text fills its card; wide level tables may stick out */
-:is([data-page=ClassDetail],[data-page=SubclassDetail]) main>div{max-width:820px}.themed-card>.relative:first-child p{max-width:none!important}
+/* pages fill the width by default; Medium and Short under "Aa" make narrower columns, with cards as wide as the text */
+:is([data-page=ClassDetail],[data-page=SubclassDetail]) main>div{max-width:1400px}.themed-card>.relative:first-child p{max-width:none!important}
 @media (min-width:1100px){[data-page=ClassDetail] main .overflow-x-auto:has(>table){width:max-content;min-width:100%;max-width:min(calc(100vw - 340px),1240px);margin-left:50%;transform:translateX(-50%)}}
 html[data-r-line=short]:is([data-page=ClassDetail],[data-page=SubclassDetail]) main>div{max-width:660px}html[data-r-line=short]:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=SummonDetail]) main .prose>*{max-width:none!important}html[data-r-line=short][data-page=SummonDetail] main>div{max-width:720px}html[data-r-line=short][data-page=RuleDetail] main>div{max-width:700px}html[data-r-line=short] main .stl-entry{max-width:58ch}html[data-r-line=short] main .stl-page{max-width:calc(58ch + 56px)}
 main .grid>*,main [class*="space-y-"]>*{min-width:0}
 [data-page=ClassDetail] main .overflow-x-auto>table :is(th,td,th *,td *){word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
 @media (min-width:1100px){[data-page=ClassDetail] main .overflow-x-auto>table :is(th,td){padding-left:10px;padding-right:10px}[data-page=ClassDetail] main .overflow-x-auto>table :is(th,td):not(:nth-child(3)){min-width:0!important}}
+/* text broken into short pieces by js/easy.js */
+ul[data-ez]{list-style:disc!important;margin:6px 0 12px!important;padding-left:22px!important}ul[data-ez]>li{margin:4px 0!important;padding-left:2px}ul[data-ez]>li::marker{color:var(--st-accent,#6d28d9)}
+p[data-ez]{margin:0 0 10px!important}li>p[data-ez]:last-child{margin-bottom:0!important}.ez-k{font-weight:700;color:var(--st-ink)}
+
+/* Medium lines: about 80 letters */
+html[data-r-line=med]:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=SummonDetail]) main>div{max-width:820px}html[data-r-line=med][data-page=RuleDetail] main>div{max-width:900px}html[data-r-line=med][data-page=MonsterDetail] main .max-w-5xl{max-width:900px}
+html[data-r-line=med] .stl-page{max-width:calc(74ch + 56px)}html[data-r-line=med] :is(.stl-entry,.stl-note){max-width:76ch}html[data-r-line=short] .stl-note{max-width:60ch}
+
+/* ---------- 9b. Quick lookup (js/lookup.js) ---------- */
+.st-look{width:min(720px,calc(100vw - 24px));max-height:min(78vh,760px);margin:9vh auto auto;padding:0;border:1px solid var(--st-line);border-radius:14px;background:var(--st-paper);color:var(--st-body);box-shadow:0 24px 70px rgba(28,18,56,.32);overflow:hidden}.st-look[open]{display:flex;flex-direction:column}.st-look::backdrop{background:rgba(25,16,50,.5)}
+.st-look .h{display:flex;gap:10px;padding:14px;border-bottom:1px solid var(--st-line)}.st-look input{flex:1;min-width:0;height:48px;padding:0 14px;font-size:18px;border:1.5px solid #cfc9de;border-radius:10px;background:var(--st-paper);color:var(--st-ink)}.st-look .x{padding:0 14px;border-radius:10px;font-weight:600;color:var(--st-soft)}.st-look .x:hover{background:var(--st-wash)}
+.st-look .n{margin:0;padding:12px 18px;color:var(--st-soft);font-size:15px}.st-look .n:empty{display:none}#st-lkl{overflow-y:auto;overscroll-behavior:contain;padding:8px}#st-lkl:empty{display:none}
+#st-lkl a{display:block;padding:10px 12px;border-radius:10px;border-left:3px solid transparent;color:inherit;font-size:15.5px;line-height:1.5}#st-lkl a[aria-selected=true]{background:#f3eeff;border-left-color:var(--st-brand)}
+#st-lkl .t{display:flex;justify-content:space-between;gap:14px;align-items:baseline}#st-lkl b{font-size:17px;color:var(--st-ink)}#st-lkl i{font-style:normal;font-size:13.5px;color:var(--st-soft);text-align:right}
+#st-lkl .s{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}#st-lkl a[aria-selected=true] .s{-webkit-line-clamp:9}#st-lkl .go{display:none;margin-top:4px;font-weight:650;color:var(--st-brand)}#st-lkl a[aria-selected=true] .go{display:block}
+@media (max-width:640px){.st-look{margin-top:12px;max-height:calc(100dvh - 24px)}}
+
+/* ---------- 10. Movement: short and soft, and none at all when the device asks for less motion ---------- */
+@media (prefers-reduced-motion:no-preference){
+@keyframes st-in{from{opacity:0;translate:0 8px}}@keyframes st-fade{from{opacity:0}}@keyframes st-pop{from{opacity:0;scale:.97;translate:0 -6px}}
+html:not([data-edit]) main>div{animation:st-fade .22s ease-out}html:not([data-edit]) main :is(.stl-entry,.stl-head){animation:st-in .24s ease-out}main [role=tabpanel][data-state=active]{animation:st-in .2s ease-out}
+.st-look[open],.st-read[open],.stl-over[open]{animation:st-pop .18s ease-out}:is(.st-look,.st-read,.stl-over)::backdrop{animation:st-fade .18s ease-out}#st-tip:not([hidden]){animation:st-in .14s ease-out}
+:is(main,header,dialog) :is(a,button),.stl-card,.st-sym,#st-toc a{transition:background-color .16s,color .16s,border-color .16s,box-shadow .16s,translate .16s}
+main .stl-card:hover{translate:0 -2px}:is(main,dialog) button:active{translate:0 1px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto!important}}

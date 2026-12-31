@@ -52,8 +52,56 @@ TERMS = [
  ("Fall Back", r"Fall Back", "Actions in Combat", ["Whenever a creature takes the Press", "You move backwards"]),
  ("Knockdown", r"Knockdown", "Basic Maneuvers", ["You can use the Knockdown", "The target makes"]),
  ("Overrun", r"Overrun", "Basic Maneuvers", ["You can use an action or bonus action to make an Overrun", "Make a Strength saving throw against"]),
+ # the new rules, and the words around spells, psionics and gear
+ ("Magic action", r"Magic action", "Actions in Combat", ["When you take the Magic"]),
+ ("Attack action", r"Attack action", "Actions in Combat", ["Certain class and monster features, like Extra", "Each time you make an attack as part"]),
+ ("Study", r"Study action", "Actions in Combat", ["When you take the Study"]),
+ ("Influence", r"Influence action", "Actions in Combat", ["When you take the Influence"]),
+ ("Drawing and stowing weapons", r"(?:draw|stow|draw or stow) (?:a|one|the|your) weapons?", "Actions in Combat", ["Each time you make an attack as part"]),
+ ("Emanation", r"emanations?", "Spellcasting", ["An emanation surrounds", "A 10-foot emanation", "If text calls an effect an aura"]),
+ ("Cone", r"(?<=foot )cone|(?<=feet )cone", "Spellcasting", ["A cone extends"]),
+ ("Cylinder", r"cylinder", "Spellcasting", ["A cylinder's point of origin", "A cylinder includes"]),
+ ("Line", r"(?<=foot )line|(?<=foot-long )line|line(?= that is \d)", "Spellcasting", ["A line extends"]),
+ ("Sphere", r"(?<=radius )sphere|(?<=foot )sphere", "Spellcasting", ["A sphere's point of origin", "The sphere's radius"]),
+ ("Spell slot", r"spell slots?", "Spellcasting", ["Most spellcasting classes' reserves", "A spell slot is expended", "Taking a long rest restores", "On each turn, you can spend a spell slot"]),
+ ("Cantrip", r"cantrips?", "Spellcasting", ["Level 0 spells"]),
+ ("Spell attack", r"(?:(?:ranged|melee) )?spell attacks?(?: rolls?| modifier)?", "Spellcasting", ["Ranged and melee spell attacks", "The attack bonus for a spell attack"]),
+ ("Potion", r"potions?(?! of)", "Medicinals", ["As an action, you drink a potion", "You don't roll", "As a bonus action, you drink a potion"]),
+ ("Psionic points", r"psionic points?", "Psionics", ["To manifest a power of level I", "You regain all of your psionic points"]),
+ ("Power rating", r"power rating", "Psionics", ["Your power rating shows", "You can only learn and manifest"]),
+ ("Surge", r"surges?(?= costs?| options?)|(?:a|the|this|its) surge", "Psionics", ["Many powers have a surge", "A surge costs more"]),
+ ("Psionics save DC", r"psionics? save DC", "Psionics", ["Psionics save DC ="]),
+ ("Psionic power", r"psionic powers?", "Psionics", ["Each psionic power has", "Level 0 powers are called", "Psionic powers aren't spells"]),
+ ("Inspiration", r"(?<!bardic )inspiration(?! feature| die| dice)", "Destiny", ["Whenever you or an ally you can see makes", "Alternatively, you can spend inspiration", "You either have inspiration"]),
+ ("Attunement", r"attun(?:e|es|ed|ing|ement)", "Enchanted Gear", ["The process of attunement requires", "Unless it has a feature or trait that allows it, a creature can be attuned"]),
+ ("Skill specialty", r"skill special(?:ty|ties)", "Skills", ["When a character makes an ability check to which"]),
+ ("Supply", r"Supply", "Resting", ["Any character that does not consume", "A character recovers from one level"]),
+ ("Blindsight", r"blindsight", "The Environment", ["A creature with blindsight"]),
+ ("Darkvision", r"darkvision", "The Environment", ["Darkvision allows"]),
+ ("Truesight", r"truesight", "The Environment", ["This allows a creature to see in normal or magical darkness", "A creature with truesight can also"]),
+ ("Suffocating", r"suffocat(?:e|es|ing|ion)", "The Environment", ["Once a creature is out of breath", "At the start of its next turn, the suffocating"]),
+ ("Bright light", r"bright light", "The Environment", ["Bright light is"]),
+ ("Grapple", r"Grapple", "Basic Maneuvers", ["You can use the Grapple maneuver to grab", "You must have at least one free hand", "On a failure, you deal basic melee damage and the target becomes grappled"]),
+ ("Shove", r"Shove", "Basic Maneuvers", ["You can use the Shove"]),
+ ("Disarm", r"Disarm", "Basic Maneuvers", ["You can use the Disarm"]),
+ ("Unarmed strike", r"unarmed strikes?", "Making an Attack", ["All creatures are proficient with their natural", "Unless otherwise noted, an unarmed strike"]),
+ ("Attack roll", r"attack rolls?", "Making an Attack", ["An attack roll is", "A natural 20 on an attack", "On the flip side"]),
+ ("Critical success", r"critical success(?:es)?", "The Core Rule", ["A natural 20 on an ability check", "On a critical success"]),
+ ("Critical failure", r"critical failures?", "The Core Rule", ["A natural 1 on an ability check", "On a critical failure"]),
+ ("Damage immunity", r"immun(?:e|ity) to (?:\w+, )*(?:and |or )?\w+ damage", "Damage and Recovery", ["Damage immunity does not"]),
+ ("Stable", r"(?:is|becomes?|being|and) stable|stabili[sz]es?", "Damage and Recovery", ["A stable creature doesn't", "The creature stops being stable", "A stable creature that isn't healed"]),
+ ("Hit Dice", r"hit (?:die|dice)", "Resting", ["At the end of a short rest", "For each Hit Die", "The character also regains expended"]),
+ ("Flanking", r"flank(?:s|ed|ing)?", "Movement and Position", ["When you and", "If you are not using a grid"]),
+ ("Squeezing", r"squeez(?:e|es|ing)(?= through| into)", "Movement and Position", ["A creature usually has the option to squeeze"]),
+ ("Carrying capacity", r"carrying capacity", "Lifting and Carrying", ["Your carrying capacity is", "If you exceed your carrying"]),
+ ("Bulky", r"bulky(?: items?)?", "Lifting and Carrying", ["You can carry a number of bulky"]),
+ ("Initiative", r"initiative", "Initiative", ["The initiative step sets", "Each participant makes an ability check", "This ability check is"]),
+ ("Reaction", r"reactions?", "Turn Order", ["Within a single round, you can take"]),
+ ("Action", r"(?!)", "Turn Order", ["Within a single round, you can take"]),
+ ("Free object interaction", r"free object interactions?", "Turn Order", ["Within a single round, you can take"]),
+ ("Bonus action", r"bonus actions?", "Turn Order", ["Within a single round, you can take"]),
 ]
-CASED = {"Dash", "Disengage", "Dodge", "Help", "Hide", "Ready", "Search", "Sprint", "Press the Attack", "Fall Back", "Knockdown", "Overrun"}
+CASED = {"Magic action", "Attack action", "Study", "Influence", "Grapple", "Shove", "Disarm", "Supply", "Dash", "Disengage", "Dodge", "Help", "Hide", "Ready", "Search", "Sprint", "Press the Attack", "Fall Back", "Knockdown", "Overrun"}
 # words that also have an everyday meaning only count in these uses
 CONDITION_WORDS = {"Placid": r"placid condition", "Manic": r"manic condition", "Enraged": r"enraged condition|(?:is|becomes?|are) enraged", "Prone": r"(?<!Being )prone(?! to)", "Slowed": r"slowed(?! by)"}
 BLOCK = re.compile(r"</?(?:p|li|ul|ol|h[1-6]|tr|td|th|div|table|tbody|thead|br|hr)\b[^>]*>", re.I)
@@ -63,7 +111,7 @@ def lines(h):
     return [x for x in t if x]
 def sentences(h): return [s.strip() for x in lines(h) for s in re.split(r"(?<=[.!?])\s+(?=[A-Z“])", x)]
 
-def main():
+def main(out_dir=None):
     rules = {}
     for f in sorted(glob.glob(os.path.join(D, "Rule.[0-9]*.json"))):
         for r in json.load(open(f, encoding="utf-8")): rules.setdefault(r["name"], r)
@@ -76,6 +124,12 @@ def main():
             if not re.fullmatch(r"[A-Z][a-z]+", name) or not ls: continue
             ls = [x for x in ls if name != "Fixated" or re.match("A (?:fixated )?creature", x)]
             out.append({"n": name, "k": "Condition", "m": CONDITION_WORDS.get(name, name.lower()), "t": ls[:7], "r": c["id"]})
+    sk = rules.get("Skills")
+    if sk:
+        parts = re.split(r"<h[2-4]\b[^>]*>(.*?)</h[2-4]>", sk["description"], flags=re.S | re.I)
+        for name, body in zip(parts[1::2], parts[2::2]):
+            name = " ".join(lines(name)); ls = [x for x in sentences(body) if not x.startswith("Specialties")]
+            if re.fullmatch(r"[A-Z][a-z]+(?: (?:of )?[A-Z][a-z]+)*", name) and "Specialties:" in " ".join(lines(body)) and ls: out.append({"n": name, "k": "Skill", "m": rf"{name}(?= (?:checks?|skills?|proficiency))|(?<=\()(?:{name})(?=[),])|(?<=proficien(?:t|cy) (?:in|with) (?:the )?){name}", "t": ls[:3], "r": sk["id"], "c": 1})
     for name, pat, rule, starts in TERMS:
         r = rules.get(rule); got = []
         if r:
@@ -87,7 +141,7 @@ def main():
         if name in ("Fatigue", "Strife"): got = [got[0]] + [f"Level {i}: {x}" if not x.startswith("A creature which") else x for i, x in enumerate(got[1:], 1)]
         if got: out.append({"n": name, "k": rule, "m": pat, "t": got, "r": r["id"], **({"c": 1} if name in CASED else {})})
     txt = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
-    open(os.path.join(D, "glossary.json"), "w", encoding="utf-8").write(txt)
+    open(os.path.join(out_dir or D, "glossary.json"), "w", encoding="utf-8").write(txt)
     print(len(out), "rules words explained.")
     for m in missing: print("  no sentence starts with ->", m)
 

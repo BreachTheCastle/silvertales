@@ -74,7 +74,7 @@ document.addEventListener("click", e => {
   if (e.defaultPrevented || e.button > 0) return;
   const a = e.target.closest && e.target.closest("a[href]"); if (!a || a.isContentEditable) return;
   const h = a.getAttribute("href"); if (!h || /^(blob:|data:|mailto:|tel:|javascript:)/i.test(h)) return;
-  if (h[0] === "#") { e.preventDefault(); let t = null; try { t = document.getElementById(decodeURIComponent(h.slice(1))); } catch {} if (t) t.scrollIntoView({ behavior: "smooth" }); return; }
+  if (h[0] === "#") { e.preventDefault(); let t = null; try { t = document.getElementById(decodeURIComponent(h.slice(1))); } catch {} if (t) t.scrollIntoView({ behavior: "smooth" }); else { const u = fromHash(h); if (u) nav(u); } return; }
   let x; try { x = new URL(h, ORIGIN + cur); } catch { return; }
   if (internal(x)) { e.preventDefault(); nav(x.pathname + x.search + x.hash); }
   else { a.target = "_blank"; a.rel = "noopener noreferrer"; }
@@ -137,6 +137,7 @@ const rpcAnon = (fn, args) => http("/rest/v1/rpc/" + fn, { method: "POST", body:
 const hid = new Map();                         // full text of locked entries, owner only
 const hidden = async E => { if (!await isOwner()) return new Map(); if (!hid.has(E)) hid.set(E, rpc("hidden_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { hid.delete(E); throw e; })); return hid.get(E); };
 const fri = new Map();                         // friends-only entries: the database gives them to the owner and approved accounts only
+window.__stNewer = E => overlay(E, []);        // for the quick lookup: edits newer than the files, and friends-only entries for those allowed
 const friends = async E => {
   let m = null; try { m = ses && await who(); } catch {} if (!m || !(m.friend || m.role === "owner")) return new Map();
   if (!fri.has(E)) fri.set(E, rpc("friends_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { fri.delete(E); console.warn("Friends-only entries not loaded:", e.message); return new Map(); }));

@@ -195,6 +195,12 @@ function monster() {
 function run() {
   const p = page(); set(H, "data-page", p); H.toggleAttribute("data-edit", /Edit$|^(BulkEdit|CharacterBuilder)$/.test(p));
   if (p === "ClassDetail" || p === "SubclassDetail") classPage(); else H.style.removeProperty("--st-accent");
+  document.querySelectorAll("header a[href], header button").forEach(e => {   // icon-only on phones, so they need a spoken name
+    if (e.getAttribute("aria-label") || e.title) return; const w = e.innerText.trim(), u = e.getAttribute("href") || "";
+    if (!w && e.getAttribute("aria-haspopup") === "dialog") set(e, "aria-label", "Menu"); else if (!w && /\/Home$/.test(u)) set(e, "aria-label", "Silver Tales home"); else if (!w && /CharacterBuilder/.test(u)) set(e, "aria-label", "Create character"); });
+  if (p === "MonsterDetail" || p === "SummonDetail") { const b = document.querySelector("main .justify-between>button:first-child"); if (b && b.querySelector(".lucide-arrow-left")) set(b, "aria-label", p === "MonsterDetail" ? "All monsters" : "All summons"); }
+  document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
+  if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
   if (!H.hasAttribute("data-edit")) { chips(p); colours(); toc(); glossary(); } else if (bar) toc();
 }

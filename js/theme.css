@@ -43,7 +43,7 @@ html:not([data-edit]) main [data-stlead]{font-size:1.15em!important;font-weight:
 #st-toc button.i{display:block;width:100%;text-align:left;padding:7px 10px;border-radius:7px;color:var(--st-soft);font-weight:600}
 #st-toc ol ol{margin:2px 0 8px 10px;border-left:1px solid var(--st-line)}
 #st-toc ol ol button.i{font-weight:450;padding:5px 10px;border-radius:0 7px 7px 0;display:flex;gap:8px}
-#st-toc .lv{flex:0 0 1.5em;color:#8a849c;font-variant-numeric:tabular-nums;font-size:12px;padding-top:1px}
+#st-toc .lv{flex:0 0 1.5em;color:#6b6580;font-variant-numeric:tabular-nums;font-size:12px;padding-top:1px}
 #st-toc button.i:hover{background:var(--st-wash);color:var(--st-ink)}
 #st-toc button.i.on{background:color-mix(in srgb,var(--st-accent) 10%,#fff);color:var(--st-accent);font-weight:700}
 #st-toc li:not(.open)>ol{display:none}
@@ -229,3 +229,83 @@ main .st-facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 
 [data-stat="3"]{font-size:15px;padding-bottom:20px;border-bottom:1px solid var(--st-line)}
 [data-stat="1"] p.text-2xl{font-size:20px;line-height:1.3}
 @media (max-width:640px){[data-stat="1"]{gap:8px}[data-stat="1"]>div{padding:9px 12px!important}[data-stat="3"]{gap:9px!important}}
+/* ---------- 7. Plain markup in entries (tools/clean_format.py leaves only these) ---------- */
+html:not([data-edit]) main :is(.prose,.rule-content) ul{list-style-type:disc}html:not([data-edit]) main :is(.prose,.rule-content) ul ul{list-style-type:circle}html:not([data-edit]) main :is(.prose,.rule-content) ol{list-style-type:decimal}
+html:not([data-edit]) main :is(.prose,.rule-content) li::marker{color:#9189a8}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(.ability-list,.ability-item):not([style]){margin:.6em 0;padding:.1em 0 .1em 14px;border-left:3px solid var(--st-line)}
+html:not([data-edit]) main :is(.prose,.rule-content) .ability-list:not([style]){padding:0;border:0}
+html:not([data-edit]) main :is(.prose,.rule-content) blockquote{margin:.9em 0;padding:10px 16px;border-left:3px solid #b08a2e;background:#f8f2e1;color:#3b3220;font-style:italic;font-weight:400;quotes:none}
+html:not([data-edit]) main :is(.prose,.rule-content) blockquote p::before,html:not([data-edit]) main :is(.prose,.rule-content) blockquote p::after{content:none}
+html:not([data-edit]) main :is(.prose,.rule-content) table:not([style]){width:100%;margin:.9em 0}
+html:not([data-edit]) main :is(.prose,.rule-content) table:not([style]) th{text-align:left;font-weight:700;color:var(--st-ink);background:var(--st-wash);border-bottom:2px solid var(--st-line)}
+html:not([data-edit]) main :is(.prose,.rule-content) table:not([style]) td{border-bottom:1px solid var(--st-line)}
+html:not([data-edit]) main :is(.prose,.rule-content) caption{caption-side:top;text-align:left;font-weight:700;color:var(--st-ink);padding:4px 0 6px}
+html:not([data-edit]) main :is(.prose,.rule-content) hr:not([style]){margin:1.4em 0;border:0;border-top:1px solid var(--st-line)}
+html:not([data-edit]) main :is(.prose,.rule-content) img:not([style]){float:right;width:min(280px,38%);height:auto;margin:0 0 12px 20px}
+html:not([data-edit]) main :is(.prose,.rule-content) a:not([style],[class]){color:var(--st-brand);font-weight:500;text-decoration:none}html:not([data-edit]) main :is(.prose,.rule-content) a:not([style],[class]):hover{text-decoration:underline}
+html:not([data-edit]) main .prose:has(>:is(p,img)>img:not([style]),>img:not([style])){display:flow-root}
+@media (max-width:640px){html:not([data-edit]) main :is(.prose,.rule-content) img:not([style]){float:none;display:block;width:min(260px,100%);margin:0 auto 12px}}
+html:not([data-edit]) main :is(.prose,.rule-content) table:not([style])>tbody>tr:nth-child(even)>td{background:#faf9fd}
+
+/* ---------- 8. Reading settings (js/reading.js) ---------- */
+@font-face{font-family:"Atkinson Hyperlegible";src:url(../i/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(../i/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:600 900;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(../i/fonts/atkinson-hyperlegible-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../i/fonts/opendyslexic-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../i/fonts/opendyslexic-latin-700-normal.woff2) format("woff2");font-weight:600 900;font-display:swap}
+@font-face{font-family:OpenDyslexic;src:url(../i/fonts/opendyslexic-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+:root{--st-paper:#fff;--st-z:1}
+html[data-r-font=clear] :is(main,#st-toc,#st-tip) :not(svg),.st-read .f-clear{font-family:"Atkinson Hyperlegible",Verdana,sans-serif!important}
+html[data-r-font=dys] :is(main,#st-toc,#st-tip) :not(svg),.st-read .f-dys{font-family:OpenDyslexic,Verdana,sans-serif!important}
+html[data-r-font=dys] main{letter-spacing:-.06em;word-spacing:-.05em}html[data-r-font=dys] main :is(h1,h2,h3){letter-spacing:-.08em!important;font-size:max(18px,.8em)}html[data-r-font=dys] main h1{font-size:28px!important}
+html[data-r-size=l]{--st-z:1.12}html[data-r-size=xl]{--st-z:1.26}html[data-r-size=xxl]{--st-z:1.45}
+html[data-r-size] :is(main,#st-toc,#st-tip){zoom:var(--st-z)}
+html[data-r-space=wide]:not([data-r-font=dys]) main{letter-spacing:.035em;word-spacing:.12em}html[data-r-space=wide] main :is(h1,h2,h3,h4){letter-spacing:.01em}
+html[data-r-space=wide]:not([data-edit]) main :is(.prose,.rule-content),html[data-r-space=wide] #st-tip{line-height:1.95}
+html[data-r-space=wide]:not([data-edit]) main :is(.prose,.rule-content) :is(p,li){margin-top:.9em!important;margin-bottom:.9em!important}
+html[data-r-space=wide]:not([data-edit]) main :is(.prose,.rule-content) [style*="line-height"]{line-height:inherit!important}
+html[data-r-line=short]:not([data-edit]) main :is(.prose,.rule-content)>*:not(table):not(:has(table)){max-width:56ch!important}
+html[data-r-paper=cream]{--st-paper:#fdf8ec;--st-wash:#f6eedb;--st-line:#e2d8c0}html[data-r-paper=cream] :is(body,main,main>*){background-color:#faf3e2!important}html[data-r-paper=cream] main>*{background-image:none!important}
+html[data-r-paper=cream] :is(main .bg-white,#st-toc,#st-tip,header.fixed){background-color:var(--st-paper)!important}
+#st-aa{display:inline-grid;place-items:center;min-width:40px;height:36px;padding:0 8px;border-radius:8px;font-size:17px;font-weight:750;color:var(--st-ink)}#st-aa:hover{background:var(--st-wash)}#st-aa.on{background:#ede5fd;color:#4c1d95}
+.st-read{position:fixed;inset:72px 14px auto auto;width:min(430px,calc(100vw - 28px));max-height:calc(100dvh - 90px);margin:0;padding:18px 20px 16px;overflow-y:auto;border:1px solid var(--st-line);border-radius:14px;background:#fff;color:var(--st-body);font-size:16px;line-height:1.5;box-shadow:0 18px 50px rgba(25,16,50,.3)}.st-read::backdrop{background:rgba(25,16,50,.25)}
+.st-read .h{display:flex;align-items:center;justify-content:space-between}.st-read h2{font-size:21px;font-weight:800;color:var(--st-ink)}.st-read .x{min-height:40px;padding:0 12px;border-radius:8px;font-weight:650}.st-read .x:hover{background:var(--st-wash)}
+.st-read p{margin:4px 0 12px}.st-read .n{margin:12px 0 0;font-size:14px;color:var(--st-soft)}.st-read .b{display:flex;flex-wrap:wrap;gap:8px}.st-read .b button{flex:1 1 auto;min-height:46px;padding:0 14px;border:1.5px solid #cfc9de;border-radius:10px;font-weight:650;color:var(--st-ink)}.st-read .st-easy{background:var(--st-brand);border-color:var(--st-brand)!important;color:#fff!important}
+.st-read fieldset{margin:14px 0 0;padding:0;border:0}.st-read legend{margin-bottom:5px;font-weight:700;color:var(--st-ink)}.st-read fieldset>div{display:flex;border:1.5px solid #cfc9de;border-radius:10px;overflow:hidden}
+.st-read label{position:relative;flex:1 1 auto;display:grid;place-items:center;min-height:44px;padding:4px 8px;text-align:center;cursor:pointer;line-height:1.2}.st-read label+label{border-left:1.5px solid #cfc9de}.st-read label input{position:absolute;inset:0;opacity:0;cursor:pointer}.st-read label:has(:checked){background:var(--st-ink);color:#fff}.st-read label:has(:focus-visible){outline:3px solid var(--st-brand);outline-offset:-4px}
+/* the header's small print */
+header.fixed :is(.text-xs,.text-sm){font-size:14px}
+
+/* ---------- 9. Class, subclass, monster, summon and rule pages: same page shape as js/entry.js ---------- */
+:is([data-page=MonsterDetail],[data-page=SummonDetail],[data-page=RuleDetail]) main>div{background:none!important}
+[data-page=RuleDetail] main>div{max-width:1000px;margin:0 auto}
+:is([data-page=ClassDetail],[data-page=SubclassDetail]) main .themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl,[data-page=MonsterDetail] main .bg-card.shadow{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
+:is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child:is(.h-64,.h-40){height:auto!important;background:none!important}
+:is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0{display:none}
+:is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0[style*="url("]{display:block;position:relative;height:clamp(190px,30vw,370px);border-radius:14px}
+.themed-card>.relative:first-child>.absolute.bottom-0,[data-page=MonsterDetail] main .relative.h-48>.absolute{position:static;padding:20px 0 0!important}
+.themed-card>.relative:first-child .flex.items-end{align-items:center;gap:18px}
+.themed-card>.relative:first-child .flex.items-end>.flex-shrink-0{width:76px;height:76px;border-width:0!important;border-radius:16px;box-shadow:none!important}
+.themed-card>.relative:first-child .flex.items-end>.flex-shrink-0 :is(img,svg){width:48px;height:48px}
+:is(.themed-card>.relative:first-child,[data-page=MonsterDetail] main .relative.h-48) :is(h1,p){color:var(--st-ink)!important;filter:none!important;text-shadow:none!important;-webkit-line-clamp:unset}
+:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=MonsterDetail],[data-page=SummonDetail]) main h1,[data-page=RuleDetail] main .bg-card.shadow-xl [data-stname]{font-size:40px!important;line-height:1.12!important;font-weight:850!important;letter-spacing:-.02em;color:var(--st-ink)}
+.themed-card>.relative:first-child p{margin-top:4px!important;font-size:17px!important;line-height:1.5!important;font-style:normal!important;font-weight:450!important}
+.themed-card>.relative:first-child h1+p{color:var(--st-soft)!important;font-weight:600!important}
+.themed-card>.p-6{padding:26px 0!important}
+[data-page=ClassDetail] main .bg-blue-50.border-2{background:var(--st-wash)!important;border:1px solid var(--st-line)!important}[data-page=ClassDetail] main .bg-blue-50.border-2>p:first-child{font-size:16px!important;text-transform:none;color:var(--st-ink)!important}
+[data-page=RuleDetail] main .bg-card.shadow-xl>.p-4{padding:18px 0 6px!important}[data-page=RuleDetail] main .rounded-2xl.border:has(>.rule-content){padding:0!important;border:0!important;box-shadow:none!important;background:none!important;min-height:0}
+[data-page=RuleDetail] main .rule-content{max-width:82ch!important}[data-page=RuleDetail] main .rule-content hr{height:1px!important;margin:1.8em 0!important;border:0;background:var(--st-line)!important}
+[data-page=MonsterDetail] main .max-w-5xl{max-width:940px}
+[data-page=MonsterDetail] main .relative.h-48{height:auto!important;box-shadow:none!important;border-radius:0!important}[data-page=MonsterDetail] main .relative.h-48>img{height:clamp(190px,30vw,350px)!important;border-radius:14px;object-fit:cover}
+:is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-gray-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50,.bg-stone-50){background:var(--st-wash)!important;border-color:var(--st-line)!important}
+:is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50) :is(p,h2,h3,h4,.uppercase,.text-2xl){color:var(--st-ink)!important}
+[data-page=MonsterDetail] main .bg-card.shadow>.p-6{padding:8px 0!important}
+[data-page=SummonDetail] main .bg-gradient-to-r.from-violet-700{padding:0!important;background:none!important;color:var(--st-ink);overflow:visible}[data-page=SummonDetail] main .from-violet-700 :is(p,svg){color:var(--st-soft)}[data-page=SummonDetail] main .from-violet-700 .flex-wrap>div,[data-page=MonsterDetail] main h1+.flex-wrap>div{padding:2px 9px;border:1px solid var(--st-line);border-radius:6px;background:var(--st-wash)!important;color:var(--st-ink)!important;font-size:14px;font-weight:600}
+[data-page=MonsterDetail] main [role=tablist]{display:flex;justify-content:flex-start;gap:22px;padding:0;border-radius:0;border-bottom:1.5px solid var(--st-line);background:none!important}
+[data-page=MonsterDetail] main [role=tab]{min-height:44px;padding:8px 2px;margin-bottom:-1.5px;border-bottom:3px solid transparent;border-radius:0;background:none!important;box-shadow:none!important;font-size:16px;font-weight:650;color:var(--st-soft)}[data-page=MonsterDetail] main [role=tab][data-state=active]{border-color:var(--st-brand);color:var(--st-ink)}
+@media (max-width:640px){:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=MonsterDetail],[data-page=SummonDetail]) main h1,[data-page=RuleDetail] main .bg-card.shadow-xl [data-stname]{font-size:31px!important}.themed-card>.relative:first-child .flex.items-end{align-items:flex-start;gap:14px}.themed-card>.relative:first-child .flex.items-end>.flex-shrink-0{width:56px;height:56px}.themed-card>.relative:first-child .flex.items-end>.flex-shrink-0 :is(img,svg){width:36px;height:36px}:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=MonsterDetail],[data-page=SummonDetail],[data-page=RuleDetail]) main>div{padding-left:16px!important;padding-right:16px!important}[data-page=MonsterDetail] main .max-w-5xl{padding-left:0;padding-right:0}}
+main .opacity-60.uppercase.font-black{opacity:1;color:#4b4560!important;font-size:12px!important}[data-page=SummonDetail] main .text-red-500{color:#b91c1c}
+header a[href$="/Home"] span,header a,header button{white-space:nowrap}@media (max-width:1759px){header nav a>svg{display:none}}
+:is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:has(>.lucide-arrow-left):first-child{padding:0!important;background:none!important;border:0!important;box-shadow:none!important}:is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:first-child:has(>.lucide-arrow-left)>*{display:none!important}[data-page=MonsterDetail] main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{content:"‹ All monsters"}[data-page=SummonDetail] main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{content:"‹ All summons"}:is([data-page=MonsterDetail],[data-page=SummonDetail]) main .justify-between>button:first-child:has(>.lucide-arrow-left)::before{font-size:16px;font-weight:650;color:var(--st-soft)}
+@media (min-width:1024px) and (max-width:1099px){header a[href$="/Home"]:first-of-type>span{display:none}header a[href$="/Home"]:first-of-type{margin-right:0!important}}@media (max-width:359px){header .gap-2,header .gap-3{gap:2px!important}header button,header a{padding-left:5px!important;padding-right:5px!important}header{padding-left:4px!important;padding-right:4px!important}}
+@media (max-width:359px){header a[href*=PatchNotes]>svg,header .lucide-file-text{display:none}}

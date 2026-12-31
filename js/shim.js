@@ -89,7 +89,7 @@ const keep = s => { ses = s; try { s ? localStorage.setItem(SK, JSON.stringify(s
 window.addEventListener("storage", e => { if (e.key !== SK) return; const was = ses && ses.uid; try { ses = JSON.parse(e.newValue); } catch { ses = null; } if ((ses && ses.uid) !== was) changed(); });
 const writes = window.__stWrites = { open: 0, failed: 0 };   // version.js waits for these before it refreshes
 async function http(path, o, token) {
-  if (!/rpc\/(rec_(create|update|delete)|pub_save|version_save|camp_join|people_link)|storage\//.test(path)) return ask(path, o, token);
+  if (!/rpc\/(rec_(create|update|delete)|pub_save|version_save|camp_join|people_link|friends_save|friend_set)|storage\//.test(path)) return ask(path, o, token);
   writes.open++; try { return await ask(path, o, token); } catch (e) { writes.failed++; throw e; } finally { writes.open--; }
 }
 async function ask(path, o, token) {
@@ -123,7 +123,7 @@ async function me() {
   const m = await who(); if (!m) throw new Error("Not signed in");
   return { id: m.role === "owner" ? OWNER_ID : m.id, email: m.username, full_name: m.name || m.username, role: m.role === "owner" ? "admin" : "user" };
 }
-function changed() { whoP = null; hid.clear(); remount(); }
+function changed() { whoP = null; hid.clear(); fri.clear(); remount(); }
 
 /* ---------- the owner's newer edits, laid over the site's files ---------- */
 const baked = fetch("d/baked.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({ v: "0", t: "2026-01-01T00:00:00Z" }));
@@ -136,12 +136,23 @@ const edits = () => edP = edP || (async () => {
 const rpcAnon = (fn, args) => http("/rest/v1/rpc/" + fn, { method: "POST", body: JSON.stringify(args) }, null);
 const hid = new Map();                         // full text of locked entries, owner only
 const hidden = async E => { if (!await isOwner()) return new Map(); if (!hid.has(E)) hid.set(E, rpc("hidden_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { hid.delete(E); throw e; })); return hid.get(E); };
+const fri = new Map();                         // friends-only entries: the database gives them to the owner and approved accounts only
+const friends = async E => {
+  let m = null; try { m = ses && await who(); } catch {} if (!m || !(m.friend || m.role === "owner")) return new Map();
+  if (!fri.has(E)) fri.set(E, rpc("friends_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { fri.delete(E); console.warn("Friends-only entries not loaded:", e.message); return new Map(); }));
+  return fri.get(E);
+};
 async function savePub(E, id, rec) {
   if (!await isOwner()) throw Object.assign(new Error("Only the site's owner can change this."), { status: 403 });
-  const lock = rec && rec.is_locked, show = rec ? lock ? stub(rec) : rec : null;
+  const lock = rec && rec.is_locked, fr = await friends(E);
+  if (rec && rec.friends_only && !lock) {
+    await rpc("friends_save", { p_e: E, p_id: id, p_data: rec }); fr.set(id, rec); (await hidden(E)).delete(id);
+    const m = await edits(); if (m) { if (!m.has(E)) m.set(E, new Map()); m.get(E).set(id, null); } return;
+  }
+  const show = rec ? lock ? stub(rec) : rec : null;
   await rpc("pub_save", { p_e: E, p_id: id, p_data: show, p_hidden: lock ? rec : null });
   const m = await edits(); if (m) { if (!m.has(E)) m.set(E, new Map()); m.get(E).set(id, show); }
-  const h = await hidden(E); lock ? h.set(id, rec) : h.delete(id);
+  fr.delete(id); const h = await hidden(E); lock ? h.set(id, rec) : h.delete(id);
 }
 
 /* ---------- the site's own data files ---------- */
@@ -153,11 +164,12 @@ const fulls = new Map();
 const full = E => { if (!fulls.has(E)) fulls.set(E, count(E).then(n => Promise.all(Array.from({ length: n }, (_, i) => file(`d/${E}.${i}.json`)))).then(a => a.flat()).catch(e => { fulls.delete(E); throw e; })); return fulls.get(E); };
 
 async function overlay(E, base) {
-  const [ed, h] = await Promise.all([edits(), hidden(E)]), o = ed && ed.get(E);
-  if (!o && !h.size) return base;
+  const [ed, h, fr] = await Promise.all([edits(), hidden(E), friends(E)]), o = ed && ed.get(E);
+  if (!o && !h.size && !fr.size) return base;
   const m = new Map(base.map(r => [r.id, r]));
   if (o) for (const [k, v] of o) v ? m.set(k, v) : m.delete(k);
   for (const [k, v] of h) if (m.has(k)) m.set(k, v);
+  for (const [k, v] of fr) m.set(k, v);
   return [...m.values()];
 }
 const page = () => loc.pathname.slice(1);
@@ -165,7 +177,8 @@ async function all(E, wantFull) { return overlay(E, PUB.has(E) ? await (wantFull
 
 async function byId(E, id) {
   if (!PUB.has(E)) return (await rpc("rec_list", { p_e: E, p_q: { id } }))[0] || null;
-  const [ed, h] = await Promise.all([edits(), hidden(E)]), o = ed && ed.get(E);
+  const [ed, h, fr] = await Promise.all([edits(), hidden(E), friends(E)]), o = ed && ed.get(E);
+  if (fr.has(id)) return fr.get(id);
   if (o && o.has(id) && !o.get(id)) return null;
   if (h.has(id)) return h.get(id); if (o && o.has(id)) return o.get(id);
   if (!LIGHT.has(E)) return (await full(E)).find(r => r.id === id) || null;
@@ -339,7 +352,11 @@ window.__stAccount = {
     const acc = p.accounts, by = new Map(acc.map(a => [a.id, a]));
     box.append(el("h3", { textContent: "Accounts" }), ...acc.map(a => { const b = el("button", { type: "button", textContent: "Reset password" });
       b.onclick = async () => { const w = await dialog(`New password for ${a.username} (at least 8 characters). Tell them yourself.`, true, ""); if (!w) return; try { await account({ do: "reset", user: a.id, password: w }, await token()); toast("Password changed for " + a.username + "."); } catch (e) { toast(e.message); } };
-      return el("div", { className: "__row" }, el("span", { textContent: `${a.username}${a.role === "owner" ? " (you)" : ""} · ${a.characters} character${a.characters === 1 ? "" : "s"}` }), ...(a.role === "owner" ? [] : [b])); }));
+      const g = el("button", { type: "button" }), t = el("small"), draw = () => { g.textContent = a.friend ? "Remove friend" : "Approve friend"; t.textContent = a.friend ? "Friend: can read your books" : ""; }; draw();
+      g.onclick = async () => { const on = !a.friend; if (!await dialog(on ? `Let ${a.username} read your friends-only books? Check it's really them first.` : `Stop ${a.username} reading your friends-only books?`)) return; g.disabled = true;
+        try { await rpc("friend_set", { p_user: a.id, p_on: on }); a.friend = on; draw(); toast(on ? a.username + " can read them the next time they open or refresh the site." : a.username + " can't read them any more."); } catch (e) { toast(e.message); } g.disabled = false; };
+      return el("div", { className: "__row" }, el("span", {}, `${a.username}${a.role === "owner" ? " (you)" : ""} · ${a.characters} character${a.characters === 1 ? "" : "s"}`, t), ...(a.role === "owner" ? [] : [g, b])); }),
+      el("p", { className: "__note", textContent: "Only friends you approve here can read your friends-only books. Everyone else, signed in or not, doesn't see them at all." }));
     const old = p.old.filter(o => !o.user_id), done = p.old.filter(o => o.user_id);
     if (old.length) box.append(el("h3", { textContent: "Players from the old site" }), el("p", { className: "__note", textContent: "Once someone has made an account here, pick it to give them back their characters. Check it's really them first." }));
     for (const o of old) {

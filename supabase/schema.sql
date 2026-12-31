@@ -88,6 +88,8 @@ create function public.pub_save(p_e text, p_id text, p_data jsonb, p_hidden json
 begin
   if not app.is_owner() then raise exception 'Only the site''s owner can change this.'; end if;
   if app.is_people(p_e) then raise exception 'Wrong kind of entry.'; end if;
+  if coalesce((p_data->>'friends_only')::boolean, false) then raise exception 'This entry is for friends only.'; end if;
+  delete from app.friends where e = p_e and id = p_id;
   insert into app.entries as t (e, id, data, gone, updated_at) values (p_e, p_id, p_data, p_data is null, clock_timestamp())
     on conflict (e, id) do update set data = excluded.data, gone = excluded.gone, updated_at = excluded.updated_at;
   if p_hidden is null then delete from app.hidden where e = p_e and id = p_id;
@@ -101,6 +103,33 @@ begin
   insert into app.hidden (e, id, k, data) values ('VersionHistory', p_id, p_k, p_data);
   delete from app.hidden where e = 'VersionHistory' and k = p_k and id not in
     (select id from app.hidden where e = 'VersionHistory' and k = p_k order by updated_at desc limit 15);
+end $$;
+
+------------------------------------------------------------------ friends-only entries
+-- Shown to the owner and to accounts the owner approved. They never go in the files on GitHub:
+-- app.entries only gets an empty "gone" mark for them, so a public copy of the same entry disappears.
+alter table app.profiles add column friend boolean not null default false;
+create table app.friends (
+  e text not null, id text not null, data jsonb not null,
+  updated_at timestamptz not null default clock_timestamp(), primary key (e, id));
+alter table app.friends enable row level security;
+create function app.is_friend() returns boolean language sql stable security definer set search_path = '' as
+$$ select exists (select 1 from app.profiles where id = auth.uid() and (friend or role = 'owner')) $$;
+create function public.friends_list(p_e text) returns jsonb language sql stable security definer set search_path = '' as $$
+  select coalesce(jsonb_agg(data || jsonb_build_object('id', id, 'friends_only', true)), '[]') from app.friends where app.is_friend() and e = p_e $$;
+create function public.friends_save(p_e text, p_id text, p_data jsonb) returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if not app.is_owner() then raise exception 'Only the site''s owner can change this.'; end if;
+  if p_data is null or app.is_people(p_e) then raise exception 'Wrong kind of entry.'; end if;
+  insert into app.entries as t (e, id, data, gone, updated_at) values (p_e, p_id, null, true, clock_timestamp())
+    on conflict (e, id) do update set data = null, gone = true, updated_at = case when t.gone then t.updated_at else excluded.updated_at end;
+  delete from app.hidden where e = p_e and id = p_id;
+  insert into app.friends (e, id, data) values (p_e, p_id, p_data) on conflict (e, id) do update set data = excluded.data, updated_at = clock_timestamp();
+end $$;
+create function public.friend_set(p_user uuid, p_on boolean) returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if not app.is_owner() then raise exception 'Only the site''s owner can do this.'; end if;
+  update app.profiles set friend = coalesce(p_on, false) where id = p_user; if not found then raise exception 'No such account.'; end if;
 end $$;
 
 ------------------------------------------------------------------ people's things
@@ -204,12 +233,12 @@ end $$;
 
 ------------------------------------------------------------------ accounts
 create function public.me() returns jsonb language sql stable security definer set search_path = '' as $$
-  select jsonb_build_object('id', id, 'username', username, 'name', name, 'role', role) from app.profiles where id = auth.uid() $$;
+  select jsonb_build_object('id', id, 'username', username, 'name', name, 'role', role, 'friend', friend) from app.profiles where id = auth.uid() $$;
 create function public.me_name(p_name text) returns void language sql security definer set search_path = '' as $$
   update app.profiles set name = left(btrim(p_name), 60) where id = auth.uid() and btrim(p_name) <> '' $$;
 create function public.people() returns jsonb language sql stable security definer set search_path = '' as $$
   select case when app.is_owner() then jsonb_build_object(
-    'accounts', (select coalesce(jsonb_agg(jsonb_build_object('id', p.id, 'username', p.username, 'name', p.name, 'role', p.role, 'characters', (select count(*) from app.records r where r.user_id = p.id and r.e = 'Character')) order by p.created_at), '[]') from app.profiles p),
+    'accounts', (select coalesce(jsonb_agg(jsonb_build_object('id', p.id, 'username', p.username, 'name', p.name, 'role', p.role, 'friend', p.friend, 'characters', (select count(*) from app.records r where r.user_id = p.id and r.e = 'Character')) order by p.created_at), '[]') from app.profiles p),
     'old', (select coalesce(jsonb_agg(jsonb_build_object('label', o.label, 'email', o.email, 'user_id', o.user_id, 'characters', (select coalesce(jsonb_agg(r.data->>'name'), '[]') from app.records r where r.author = o.label and r.e = 'Character')) order by o.email), '[]') from app.old_people o)) end $$;
 -- give everything an old Base44 player made to their new account
 create function public.people_link(p_label text, p_user uuid) returns int language plpgsql security definer set search_path = '' as $$
@@ -236,7 +265,7 @@ create function public.user_by_name(p_name text) returns uuid language sql stabl
 revoke execute on all functions in schema app from public, anon, authenticated;
 revoke execute on all functions in schema public from public, anon, authenticated;
 grant execute on function public.pub_since(timestamptz), public.rec_list(text, jsonb) to anon, authenticated;
-grant execute on function public.pub_save(text, text, jsonb, jsonb), public.hidden_list(text, text), public.version_save(text, text, jsonb), public.rec_create(text, text, jsonb), public.rec_update(text, text, jsonb), public.rec_delete(text, text), public.camp_join(text), public.me(), public.me_name(text), public.people(), public.people_link(text, uuid) to authenticated;
+grant execute on function public.pub_save(text, text, jsonb, jsonb), public.hidden_list(text, text), public.version_save(text, text, jsonb), public.rec_create(text, text, jsonb), public.rec_update(text, text, jsonb), public.rec_delete(text, text), public.camp_join(text), public.me(), public.me_name(text), public.people(), public.people_link(text, uuid), public.friends_list(text), public.friends_save(text, text, jsonb), public.friend_set(uuid, boolean) to authenticated;
 grant execute on function public.signup_ok(text), public.is_owner_id(uuid), public.user_by_name(text) to service_role;
 
 ------------------------------------------------------------------ pictures people add

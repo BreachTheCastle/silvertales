@@ -1,1 +1,206 @@
-/* The look of the site: rules here win over main.css. */
+/* The look of the site: rules here win over main.css.
+      Only changes how things look: no wording and no saved content is touched. */
+:root{--st-ink:#1f1b2e;--st-body:#2f2b3d;--st-soft:#5b5670;--st-line:#e4e1ec;--st-wash:#f7f6fb;--st-brand:#6d28d9;--st-accent:#6d28d9}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{-webkit-font-smoothing:antialiased}
+#root :focus-visible{outline:2px solid var(--st-brand);outline-offset:2px}
+
+/* ---------- 1. Rules text: one font, one size, everywhere (editors are left alone) ---------- */
+html:not([data-edit]) main :is(.prose,.rule-content){--tw-prose-body:var(--st-body);color:var(--st-body);font-size:16px;line-height:1.65}
+html:not([data-edit]) main :is(.prose,.rule-content) [style*="font-family"]:not([contenteditable="true"] *){font-family:inherit!important}
+html:not([data-edit]) main :is(.prose,.rule-content,.text-gray-900) :is([style*="font-size: 8"],[style*="font-size: 9"],[style*="font-size: 10"],[style*="font-size: 11"],[style*="font-size: 12"],[style*="font-size: 13"],[style*="font-size: 14.6"],[style*="font-size: 16px"],[style*="font-size:9"],[style*="font-size:10"],[style*="font-size:11"],[style*="font-size:12"]):not([contenteditable="true"] *){font-size:inherit!important}
+html:not([data-edit]) main [style*="font-family"]:not(.tome-title):not([contenteditable="true"] *){font-family:inherit!important}
+html:not([data-edit]) main :is(.prose,.rule-content) [style*="line-height"]:not([contenteditable="true"] *){line-height:inherit!important}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(p,li,span,td)[style*="color: rgb(0, 0, 0)"],html:not([data-edit]) main :is(.prose,.rule-content) :is(p,li,span,td)[style*="color:rgb(0,0,0)"]{color:inherit!important}
+html:not([data-edit]) main :is(.prose,.rule-content) p{margin-top:.55em!important;margin-bottom:.55em!important}
+html:not([data-edit]) main :is(.prose,.rule-content) p:first-child{margin-top:0!important}
+html:not([data-edit]) main :is(.prose,.rule-content) p+br:has(+p),html:not([data-edit]) main :is(.prose,.rule-content)>span>br:last-child{display:none}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(ul,ol){margin:.5em 0;padding-left:1.4em}
+html:not([data-edit]) main :is(.prose,.rule-content) li{margin:.25em 0}
+html:not([data-edit]) main :is(.prose,.rule-content) li>p{margin:0!important}
+html:not([data-edit]) main :is(.prose,.rule-content) strong,html:not([data-edit]) main :is(.prose,.rule-content) [style*="font-weight: 700"]{color:var(--st-ink)}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(h1,h2,h3,h4){line-height:1.3!important;margin:1.4em 0 .4em!important;font-weight:750;color:var(--st-ink)}
+html:not([data-edit]) main :is(.prose,.rule-content) h1{font-size:1.5em}html:not([data-edit]) main :is(.prose,.rule-content) h2{font-size:1.3em}html:not([data-edit]) main :is(.prose,.rule-content) h3{font-size:1.15em}html:not([data-edit]) main :is(.prose,.rule-content) h4{font-size:1.05em}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(h1,h2,h3,h4) span[style*="font-size"]{font-size:inherit!important}
+html:not([data-edit]) main :is(.prose,.rule-content) a{text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* tables inside rules text */
+html:not([data-edit]) main :is(.prose,.rule-content) table{font-size:14.5px;line-height:1.5;border-collapse:collapse}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(td,th){padding:9px 12px!important;vertical-align:top}
+html:not([data-edit]) main :is(.prose,.rule-content) td p{margin:0!important}
+html:not([data-edit]) main .prose:has(table){overflow-x:auto}
+@media (max-width:640px){html:not([data-edit]) main :is(.prose,.rule-content) table:has(td:nth-child(5)){min-width:660px}}
+/* pasted links carried a negative margin that glued them to the next word ("advantageon attacks") */
+html:not([data-edit]) main :is(.freelinking-link,[style*="-2.5px"]){margin-right:0!important}
+html:not([data-edit]) main :is(.freelinking-link,.freelinking-link *){font-family:inherit!important}
+/* a whole paragraph that was typed as a heading reads as an intro instead */
+html:not([data-edit]) main [data-stlead]{font-size:1.15em!important;font-weight:600!important;line-height:1.6!important}
+
+/* ---------- 2. Page contents list ---------- */
+#st-toc{position:fixed;z-index:30;top:65px;bottom:0;left:0;width:264px;overflow-y:auto;overscroll-behavior:contain;padding:26px 12px 40px 20px;background:#fff;border-right:1px solid var(--st-line);font-size:14px;line-height:1.35;scrollbar-width:thin}
+#st-toc .t{font-weight:800;color:var(--st-ink);font-size:16px;margin:0 0 12px 10px}
+#st-toc ol{list-style:none;margin:0;padding:0}
+#st-toc button.i{display:block;width:100%;text-align:left;padding:7px 10px;border-radius:7px;color:var(--st-soft);font-weight:600}
+#st-toc ol ol{margin:2px 0 8px 10px;border-left:1px solid var(--st-line)}
+#st-toc ol ol button.i{font-weight:450;padding:5px 10px;border-radius:0 7px 7px 0;display:flex;gap:8px}
+#st-toc .lv{flex:0 0 1.5em;color:#8a849c;font-variant-numeric:tabular-nums;font-size:12px;padding-top:1px}
+#st-toc button.i:hover{background:var(--st-wash);color:var(--st-ink)}
+#st-toc button.i.on{background:color-mix(in srgb,var(--st-accent) 10%,#fff);color:var(--st-accent);font-weight:700}
+#st-toc li:not(.open)>ol{display:none}
+#st-tocb,#st-toc .x{display:none}
+@media (min-width:1280px){html[data-toc] main,html[data-toc] main~footer{padding-left:264px}}
+@media (max-width:1279px){
+ #st-tocb{display:inline-flex;align-items:center;gap:8px;position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;padding:12px 18px;border-radius:999px;background:var(--st-ink);color:#fff;font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(20,12,40,.3)}
+ #st-toc{top:auto;left:0;right:0;width:auto;max-height:72vh;z-index:60;border:0;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(20,12,40,.25);padding:20px 14px 30px;display:none;font-size:16px}
+ #st-toc button.i{padding:11px 10px}#st-toc ol ol button.i{padding:9px 10px}
+ html[data-tocopen] #st-toc{display:block}
+ #st-toc .x{display:block;position:sticky;top:0;float:right;padding:8px 14px;border-radius:999px;background:var(--st-wash);font-weight:700;color:var(--st-ink)}
+ html[data-tocopen] #st-tocb{display:none}
+}
+
+/* ---------- 3. Class and subclass pages ---------- */
+[data-st="facts"]{display:grid!important;gap:0 32px!important;border-top:3px solid var(--st-accent)}
+[data-st="facts"]>div{grid-column:auto!important;background:none!important;border:0!important;border-bottom:1px solid var(--st-line)!important;border-radius:0!important;padding:13px 2px!important;display:grid;grid-template-columns:8.5rem 1fr;gap:14px;align-items:baseline}
+[data-st="facts"]>div>p:first-child{margin:0!important;text-transform:none;font-size:14px;letter-spacing:0;color:var(--st-soft)!important;font-weight:600}
+[data-st="facts"]>div>div{font-weight:600;font-size:16px;line-height:1.5;color:var(--st-ink)}
+[data-st="kits"]>div{background:var(--st-wash)!important;border:1px solid var(--st-line)!important}
+[data-st="kits"]>div p:last-child{font-size:15px;line-height:1.55;color:var(--st-body)}
+[data-stlevel]{padding:5px 14px!important;font-size:15px!important;box-shadow:none!important;margin-bottom:12px!important;font-weight:750!important}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main .border-l-4{box-shadow:none!important;border-top-color:var(--st-line)!important;border-right-color:var(--st-line)!important;border-bottom-color:var(--st-line)!important;border-left-width:4px}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main .border-l-4>div{padding:22px 26px}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main .border-l-4 h4{font-size:21px;line-height:1.3;margin-bottom:8px;font-weight:800}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main .prose>:is(p,ul,ol,span){max-width:74ch}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table td{font-size:15px;color:var(--st-body);font-variant-numeric:tabular-nums}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table th{font-size:14px;color:var(--st-ink)}
+:is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table :is(td,th){border-left:0;border-right:0}
+[data-st="options"]{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px;margin-top:18px}
+[data-st="options"]>*{margin:0!important}
+[data-st="options"]>:not([data-stopt]){grid-column:1/-1}
+[data-stopt]{border-width:1px!important;border-color:var(--st-line)!important;border-radius:10px!important;padding:14px 16px!important}
+[data-stopt]>p:first-child{font-size:16.5px;line-height:1.35}
+[data-stopt] .prose{font-size:15px!important;margin-top:6px}
+@media (max-width:640px){
+ [data-st="facts"]>div{grid-template-columns:1fr;gap:2px;padding:11px 0!important}
+ :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main .border-l-4>div{padding:16px 14px}
+ [data-st="options"]{grid-template-columns:1fr;gap:10px}
+ [data-st="options"][data-stfold]{gap:0}
+ [data-st="options"][data-stfold]>[data-stopt]{border:0!important;border-bottom:1px solid var(--st-line)!important;border-radius:0!important;padding:0!important}
+ [data-st="options"][data-stfold]>[data-stopt]>p:first-child{padding:12px 30px 12px 2px;position:relative;cursor:pointer}
+ [data-st="options"][data-stfold]>[data-stopt]>p:first-child::after{content:"";position:absolute;right:8px;top:18px;width:8px;height:8px;border:solid var(--st-soft);border-width:0 2px 2px 0;transform:rotate(45deg)}
+ [data-st="options"][data-stfold]>[data-stopt][data-stopen]>p:first-child::after{transform:rotate(225deg);top:22px}
+ [data-st="options"][data-stfold]>[data-stopt]:not([data-stopen])>:not(:first-child){display:none}
+ [data-st="options"][data-stfold]>[data-stopt]>:last-child:not(:first-child){padding-bottom:14px}
+ [data-page="ClassDetail"] main .relative.h-64 .line-clamp-3{-webkit-line-clamp:4}
+ :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main table :is(td,th):first-child{position:sticky;left:0;background:inherit;z-index:1}
+ :is([data-page="ClassDetail"],[data-page="SubclassDetail"]) main thead tr th{background:#f3f4f6}
+}
+[data-stc]{color:var(--stc)!important}
+
+/* ---------- 4. Character sheet ---------- */
+.sheet-container{--sl:#4b465c}
+.sheet-container :is(.text-\[8px\],.text-\[9px\],.text-\[10px\]){font-size:12px;line-height:1.35}
+.sheet-container :is(.text-\[11px\],.text-xs){font-size:13px;line-height:1.4}
+.sheet-container .text-sm{font-size:15px;line-height:1.45}
+.sheet-container .tracking-wider{letter-spacing:.01em}
+.sheet-container .sheet-card .uppercase{text-transform:none}
+.sheet-container .sheet-card h3{font-size:16px!important;letter-spacing:0;font-weight:800;color:var(--st-ink);padding-bottom:6px;margin-bottom:10px}
+.sheet-container .text-gray-400{color:#6b6680}
+.sheet-container .text-gray-500{color:var(--sl)}
+.sheet-container ::placeholder{color:#8f8aa1!important;opacity:1}
+.sheet-container .sheet-card{border-color:var(--st-line);border-radius:12px;box-shadow:0 1px 2px rgba(30,20,60,.05)}
+.sheet-container .sheet-card :is(input:not([type=checkbox]):not([type=radio]),select){min-height:32px}
+.sheet-container .sheet-card button.border-violet-200{min-height:30px;padding:3px 9px;white-space:nowrap;font-size:13px}
+.sheet-container .w-4.h-4.rounded.border-2{width:20px;height:20px}
+.sheet-container .w-12{width:3.7rem}.sheet-container .w-10{width:3rem}
+.sheet-container .sticky button.whitespace-nowrap{font-size:15px;padding:10px 14px}
+.sheet-container .fixed.bottom-2.left-2{left:auto;right:16px;bottom:16px;opacity:1}
+.sheet-container .fixed.bottom-2.left-2>button{width:46px;height:46px}
+.sheet-container .fixed.bottom-2.left-2>button svg{width:22px;height:22px}
+/* play order: name, hit points, abilities, attacks, skills, then the reference boxes */
+[data-st="overview"]{display:flex;flex-direction:column;gap:14px}
+[data-st="overview"]>*{margin:0!important;order:50}
+[data-st="overview"]>[data-so="who"]{order:1}[data-st="overview"]>[data-so="vitals"]{order:2}
+[data-st="overview"]>[data-so="abilities"]{order:3}[data-st="overview"]>[data-so="attacks"]{order:4}
+[data-st="overview"]>[data-so="skills"]{order:5}[data-st="overview"]>[data-so="passive"]{order:6}
+[data-st="overview"]>[data-so="resources"]{order:7}[data-st="overview"]>[data-so="speed"]{order:8}
+[data-so="abilities"] .grid>div{background:rgba(60,40,110,.035)!important;padding:12px 10px}
+[data-so="abilities"] .grid>div>div:first-child{font-size:15px!important;font-weight:750;color:var(--st-ink)}
+[data-so="abilities"] .grid>div>input{font-size:22px;border-bottom-width:1px}
+[data-so="abilities"] .flex-1>input{font-size:19px;font-weight:800;min-height:38px}
+[data-so="abilities"] .flex-1>div:first-child{flex-direction:column;gap:3px;margin-bottom:4px}
+[data-so="abilities"] .flex-1>div:first-child button{margin-left:0}
+[data-so="vitals"] .text-3xl{font-size:34px}
+[data-so="skills"] .grid>.border>.flex{gap:8px;padding:6px 8px}
+[data-so="skills"] .grid>.border>.flex>span[title]{width:auto;flex:1 1 7.5rem;font-size:15px;font-weight:600;color:var(--st-ink)}
+[data-so="skills"] .grid>.border>.flex input{font-size:16px;font-weight:750}
+[data-so="skills"] .grid>.border>.flex>button:last-child{margin-left:0}
+@media (max-width:1100px){[data-so="skills"] .grid.sm\:grid-cols-2{grid-template-columns:1fr}}
+@media (max-width:640px){
+ [data-so="skills"] .grid>.border>.flex{flex-wrap:wrap;row-gap:8px;padding:10px 6px}
+ [data-so="skills"] .grid>.border>.flex>span[title]{flex:1 1 calc(100% - 130px)}
+ [data-so="skills"] .grid>.border>.flex>button:last-child{order:1}
+ [data-so="skills"] .grid>.border>.flex>:not(:first-child):not(span[title]):not(:last-child){order:2}
+ [data-so="skills"] .grid>.border>.flex>span.hidden{display:inline}
+ .sheet-container .sheet-card :is(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px}
+ [data-so="vitals"]{gap:10px}
+ [data-so="attacks"] .grid-cols-6{gap:8px}
+ [data-so="attacks"] .grid-cols-6>:first-child{grid-column:span 5;order:1}
+ [data-so="attacks"] .grid-cols-6>:last-child{order:2}
+ [data-so="attacks"] .grid-cols-6>:nth-child(2){grid-column:span 2;order:3}
+ [data-so="attacks"] .grid-cols-6>:nth-child(3){grid-column:span 4;order:4}
+}
+
+/* ---------- 5. Lists and the other pages ---------- */
+main .tome-body.italic:is(.text-xs,.text-sm,[class*="text-[1"]){font-style:normal}
+main p.tome-body:is(.text-sm,[class*="text-[1"]){font-size:15px;line-height:1.45}
+main .tome-title[class*="text-[1"],main .tome-body[class*="text-[1"]{font-size:12.5px}
+main .tome-title.tracking-wider{letter-spacing:.03em}
+main .tome-title [role=tab]{font-size:14px}
+html:not([data-page="CharacterSheet"]) main :is([class*="text-[9px]"],[class*="text-[10px]"],[class*="text-[11px]"]):not(.tome-title,.tome-body){font-size:12.5px;line-height:1.4}
+html:not([data-page="CharacterSheet"]) main .text-xs:not([class*=":text-"]){font-size:13px;line-height:1.45}
+html:not([data-page="CharacterSheet"]) main p.text-sm:not([class*=":text-"]){font-size:15px;line-height:1.55}
+@media (max-width:640px){
+ main .mb-10>.flex.justify-between:has(>div>h1.tome-title){flex-wrap:wrap;gap:14px}
+ main h1.tome-title.text-6xl{font-size:2.5rem;line-height:1.1}
+ main h2.tome-title{font-size:2rem!important;line-height:1.15}
+ main .tome-page.p-10{padding:22px 18px}
+ [data-page="Monsters"] main .h-40 svg.w-16,[data-page="Monsters"] main .h-40 .absolute.inset-0 svg{opacity:.35}
+ main p.tome-body.text-2xl{font-size:1.2rem;line-height:1.4}
+ main .mb-6>[role=tablist],main [role=tablist].grid{height:auto;max-width:100%}
+ main [role=tablist].grid.grid-cols-4{grid-template-columns:1fr 1fr}
+ [data-page="Monsters"] main .grid.md\:grid-cols-2.gap-6{grid-template-columns:1fr 1fr;gap:10px}
+ [data-page="Monsters"] main .grid.md\:grid-cols-2.gap-6 .h-40{height:92px}
+ [data-page="Monsters"] main .grid.md\:grid-cols-2.gap-6 .p-4{padding:10px}
+ [data-page="Monsters"] main .grid.md\:grid-cols-2.gap-6 h3{font-size:16px;line-height:1.3}
+ [data-page="Monsters"] main .grid.md\:grid-cols-2.gap-3{grid-template-columns:1fr 1fr}
+}
+
+main nav[aria-label="Breadcrumb"] a{color:#57526a!important}
+main nav[aria-label="Breadcrumb"] span{color:var(--st-ink)!important}
+.sheet-container :is(select,input,textarea){max-width:100%;min-width:0}
+.sheet-container .sheet-card .grid>*{min-width:0}
+@media (max-width:640px){
+ .sheet-container .flex.items-center.px-2.py-2:has(>.flex-1>input[placeholder="Item name"]){flex-wrap:wrap;row-gap:8px;padding:10px}
+ .sheet-container .flex.items-center.px-2.py-2>.flex-1:has(>input[placeholder="Item name"]){flex:1 1 100%}
+ .sheet-container .flex-1>input[placeholder="Item name"]{flex:1 1 100%;font-weight:650}
+ .sheet-container .flex.items-center.px-2.py-2:has(>.flex-1>input[placeholder="Item name"])>:last-child{margin-left:auto}
+}
+.sheet-container .flex-wrap>input[placeholder="Item name"]{min-width:9rem}
+main .tome-title[class*="text-[9px]"],main .tome-body[class*="text-[9px]"]{font-size:12px;letter-spacing:.02em}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){html[data-edit] main :is(.flex.gap-3,.flex.gap-2,.flex.gap-1,.flex.border-r){flex-wrap:wrap}}
+html:not([data-edit]) main :is(.prose,.rule-content) :is(p,span)[style*="background-color: rgb(236, 236, 236)"]{background-color:transparent!important}
+@media (max-width:640px){main .flex.items-center.justify-between:has(>div>h1){flex-wrap:wrap;gap:12px}}
+.sheet-container .text-xl:is(.text-sm,input){font-size:22px}
+@media (max-width:640px){
+ .sheet-container [data-so="who"]{gap:10px}
+ .sheet-container [data-so="who"]>.sheet-card.items-center{flex-direction:row;align-items:center;gap:14px}
+ .sheet-container [data-so="who"]>.sheet-card.items-center>:first-child{width:92px;flex:0 0 92px}
+ .sheet-container [data-so="who"]>.sheet-card.items-center .w-28.h-28{width:92px;height:92px}
+ .sheet-container [data-so="who"] .text-xl{font-size:20px!important}
+ .sheet-container [data-so="vitals"] .w-8{width:2.35rem;font-size:14px!important;min-height:30px}
+ .sheet-container [data-so="vitals"] .w-10{width:2.5rem;font-size:14px!important}
+ .sheet-container [data-so="vitals"] .w-8::placeholder{font-size:12px}
+ .sheet-container [data-so="abilities"] .space-y-1>.flex.gap-1:has(select){margin-top:6px}
+}
+main .school-chip-tome{font-size:11.5px!important;letter-spacing:.02em;padding:2px 7px}

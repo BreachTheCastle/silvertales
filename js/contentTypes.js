@@ -1,0 +1,1 @@
+const r=["Official","Voidrunner","ZELGEIST","Veranthea","Planestrider","Pets & Sidekicks","Homebrew","Ecology of Gravitas","Martial Artistry","Mike Mylers Modules","Mythological & Maleficent","To Save A Kingdom","Trials & Treasures"];function s(n){const t={};for(const e of r)t[e]=0;for(const e of n){const o=e.content_type;o&&(t[o]=(t[o]||0)+1)}return t}export{r as C,s as g};

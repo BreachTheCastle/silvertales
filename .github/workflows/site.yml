@@ -1,0 +1,29 @@
+# Puts the site online whenever something here changes, and once a day folds the
+# owner's newest edits from the database into the files.
+name: Site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "17 9 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.go.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Fold in the newest edits
+        run: |
+          python3 tools/bake.py || echo "::warning::Couldn't read the newest edits, so the files stay as they are."
+          if [ -n "$(git status --porcelain d)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add d && git commit -m "Fold in the newest edits" && git push
+          fi
+      - run: mkdir _site && cp -r index.html js d i _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: go
+        uses: actions/deploy-pages@v4

@@ -13,10 +13,10 @@ const NAMES = { ...ABN, prof: "Proficiency bonus", "8": "Base", "10": "Base" };
 /* a commoner's 8th level doesn't count against character level (Common No More) */
 const freeLevel = (s, lv) => lv > 8 && list(s.classes_list).some(c => c && /^commoner$/i.test(String(c.name || "").trim()) && parseInt(c.level) >= 8) ? 1 : 0;
 export const level = (s, char) => { const n = list(s.classes_list).reduce((n, c) => n + (parseInt(c.level) || 0), 0); return n - freeLevel(s, n) || num(s.total_level) || (char && num(char.level)) || 1; };
-let POWER = {};
-export const powers = classes => { POWER = Object.fromEntries(list(classes).filter(c => c.power).map(c => [String(c.name).trim().toLowerCase(), { half: "half_caster" }[c.power] || c.power])); };
+let POWER = {}, LITTLE = new Set();
+export const powers = (classes, little) => { LITTLE = new Set(list(little).map(n => String(n).trim().toLowerCase())); POWER = Object.fromEntries(list(classes).filter(c => c.power).map(c => [String(c.name).trim().toLowerCase(), { half: "half_caster" }[c.power] || c.power])); };
 export function vars(s, char) {
-  const v = { level: level(s, char), prof: num(s.proficiency_bonus), warrior: 0, caster: 0, half_caster: 0 }; for (const c of list(s.classes_list)) { const r = POWER[String(c && c.name || "").trim().toLowerCase()]; if (r in v) v[r] += parseInt(c.level) || 0; }
+  const v = { level: level(s, char), prof: num(s.proficiency_bonus), warrior: 0, caster: 0, half_caster: 0, little: 0 }; for (const c of list(s.classes_list)) { const r = POWER[String(c && c.name || "").trim().toLowerCase()]; if (r in v) v[r] += parseInt(c.level) || 0; if (r !== "caster" && r !== "half_caster" && LITTLE.has(String(c && c.subclass || "").trim().toLowerCase())) v.little += parseInt(c.level) || 0; }
   for (const a of AB) { v[a] = num(s[a + "_mod"]); v[a + "_score"] = num(s[a + "_score"]); }
   return v;
 }
@@ -174,7 +174,7 @@ export const setDice = (c, left) => { const l = Math.max(0, Math.min(diceMax(c),
 
 /* Damage takes temporary hit points first; healing stops at the most. */
 export function hurt(s, n) { const t = num(s.hp_temp), a = Math.min(t, n), p = { hp_current: String(Math.max(0, num(s.hp_current) - (n - a))) }; if (a) p.hp_temp = t - a ? String(t - a) : ""; return p; }
-export function heal(s, n) { const m = num(s.hp_max), h = num(s.hp_current) + n, p = { hp_current: String(m ? Math.min(m, h) : h) }; if (num(s.hp_current) <= 0 && n > 0 && (s.death_passes || s.death_fails)) { p.death_passes = 0; p.death_fails = 0; } return p; }
+export function heal(s, n) { const m = num(s.hp_max), h = num(s.hp_current) + n, p = { hp_current: String(m ? Math.min(m, h) : h) }; if (num(s.hp_current) <= 0 && n > 0 && (s.death_passes || s.death_fails)) { p.death_passes = 0; p.death_fails = 0; } if (RULES.ap && num(s.hp_current) <= 0 && n > 0) p.just_up = true; return p; }
 /* a new amount never adds to the old one: the bigger one stays */
 export const shield = (s, n) => ({ hp_temp: String(Math.max(num(s.hp_temp), n)) });
 
@@ -183,13 +183,15 @@ export const roll = n => 1 + Math.floor((crypto.getRandomValues(new Uint32Array(
 export function parseDice(t) { const dice = []; let plus = 0; for (const m of String(t || "").replace(/−/g, "-").replace(/\s/g, "").matchAll(/([+-]?)(\d*)d(\d+)|([+-]?\d+)/gi)) if (m[3]) dice.push({ n: +(m[2] || 1), sides: +m[3], neg: m[1] === "-" }); else plus += +m[4]; return { dice, plus }; }
 
 /* The new rules never touch the saved numbers: what they work out differently, and what is spent under them, is kept apart in sheet.next. */
-const APART = [...AB.map(a => a + "_save"), "man_exertion_max", "man_exertion_current", "spell_points_max", "spell_points_current", "spell_slots", "max_weight"];
+const APART = [...AB.map(a => a + "_save"), "man_exertion_max", "man_exertion_current", "spell_points_max", "spell_points_current", "spell_slots", "spell_resource_mode", "just_up", "max_weight"];
 export function view(s, campaign, char) {
-  if (!isNext() || !s) return s; const n = s.next || {}, v = vars(s, char), known = v.warrior || v.caster || v.half_caster, w = { ...s, ...n }, p = settle(w, campaign, char); for (const k of APART) if (k in p && (k !== "man_exertion_max" || v.warrior)) w[k] = p[k];
+  if (!isNext() || !s) return s; const n = s.next || {}, v = vars(s, char), known = v.warrior || v.caster || v.half_caster || v.little, w = { ...s, ...n }, p = settle(w, campaign, char); for (const k of APART) if (k in p && (k !== "man_exertion_max" || v.warrior)) w[k] = p[k];
   if (v.warrior && n.man_exertion_current === undefined) w.man_exertion_current = w.man_exertion_max;
-  const mana = (v.caster ? sum(RULES.mana.full, v) : 0) + (v.half_caster ? sum(RULES.mana.half, v) : 0); if (known && mana) { w.spell_points_max = String(mana); w.spell_points_current = n.spell_points_current ?? String(mana); w.spell_slots = Object.fromEntries(Object.keys(s.spell_slots || {}).map(k => [k, { ...s.spell_slots[k], total: 0, used: 0 }])); }
+  const mana = (v.caster || v.half_caster || v.little ? sum(RULES.mana.full, v) + sum(RULES.mana.half, v) + sum(RULES.mana.little, v) + (v.caster ? 3 : 2) : 0); if (known && mana) { w.spell_points_max = String(mana); w.spell_points_current = n.spell_points_current ?? String(mana); w.spell_resource_mode = "points"; w.spell_slots = Object.fromEntries(Object.keys(s.spell_slots || {}).map(k => [k, { ...s.spell_slots[k], max: 0, used: 0 }])); }
   return w;
 }
 export function apart(s, p) { if (!isNext()) return p; const out = {}, n = {}; for (const k in p) (APART.includes(k) ? n : out)[k] = p[k]; return Object.keys(n).length ? { ...out, next: { ...(s.next || {}), ...n } } : out; }
 export const settledNow = (...a) => using("now", () => settled(...a));
-export const turnAp = s => { const c = list(s.conditions).map(x => String(x && x.name || x).toLowerCase()).join(" "), m = RULES.ap.max; return /stunned|paralyzed/.test(c) ? 1 : /slowed/.test(c) ? m - 1 : m; };
+export const turnAp = s => { if (s.just_up) return 1; const c = list(s.active_conditions).map(x => String(x && x.name || x).toLowerCase()).join(" "), m = RULES.ap.max; return /stunned|paralyzed/.test(c) ? 1 : /slowed/.test(c) ? m - 1 : m; };
+/* Constitution already gives Hit Points, so under the new rules its weapons add half of it to damage. */
+export const nextWeapon = (w, s) => { if (!isNext() || w.auto_dmg !== true || weaponAb(w, s) !== "con") return w; const c = num(s.con_mod), n = num(w.damage_bonus) - c + Math.floor(c / 2); return { ...w, damage_bonus: n >= 0 ? "+" + n : String(n) }; };

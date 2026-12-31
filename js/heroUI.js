@@ -34,7 +34,7 @@ export function Panel({ title, sub, onClose, children, foot, wide, className }) 
   useEffect(() => { const d = ref.current, back = document.activeElement; if (d && !d.open) d.showModal(); return () => { if (d && d.open) d.close(); if (back && back.isConnected) back.focus({ preventScroll: true }); }; }, []);
   return h("dialog", { ref, className: "hs-panel" + (wide ? " wide" : "") + (className ? " " + className : ""), "aria-label": title, onCancel: e => { e.preventDefault(); shut(); }, onClick: e => { if (e.target === ref.current) shut(); } },
     h("div", { className: "hs-ph" }, h("div", null, h("h2", null, title), sub && h("p", null, sub)), h(IconBtn, { i: "x", label: "Close", onClick: shut })),
-    h("div", { className: "hs-pb" }, typeof children === "function" ? children(shut) : children), foot && h("div", { className: "hs-pf" }, typeof foot === "function" ? foot(shut) : foot));
+    h("div", { className: "hs-pb" }, ...[].concat(children).map(c => typeof c === "function" ? c(shut) : c)), foot && h("div", { className: "hs-pf" }, typeof foot === "function" ? foot(shut) : foot));
 }
 /* something that opens in place */
 export const Fold = ({ open, children }) => { const [seen, setSeen] = useState(open); useEffect(() => { if (open) setSeen(true); }, [open]); return h("div", { className: "hs-fold" + (open ? " open" : ""), "aria-hidden": !open, inert: open ? undefined : "" }, h("div", null, (open || seen) && h("div", null, children))); };

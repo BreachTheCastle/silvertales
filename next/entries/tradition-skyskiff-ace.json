@@ -1,0 +1,197 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5c2c9e2155c4bb5690fca",
+  "name": "Skyskiff Ace",
+  "description": "<p>While most people can operate a skyskiff, only a few can really fly it. The Skyskiff Ace combat tradition is mastered by pilots across the known realms, enabling them to perform stunts and maneuvers far beyond those taught at piloting school.</p><h2>Formations</h2><p>Skyskiff pilots are also able to lead formations, which are a type of combat stance. Only the formation leader needs to know the requisite combat ability, and is able to grant benefits to any allied ships in the same combat zone who spend ◆ to join that formation.</p><p>While acting as a formation leader: You and any allied ships in your formation gain the benefits of your formation.</p><ul><li>You and all the ships in your formation move at your initiative but cannot move during their own turns.</li><li>Any ships in your formation may break off from your formation during their turn for ◆, losing any formation bonuses but reverting to its normal movement.</li><li>You may break your formation or switch to a different one during your turn for ◆. When switching in this way allied ships in your formation may choose to</li><li>remain in the new formation or break off. Unless broken, a formation lasts indefinitely.</li></ul><h2>Skyship Combat</h2><p>These maneuvers use the skyship combat rules your Narrator has chosen, including combat zones, locks, ramming, and critical malfunctions.</p><p>In addition to the Skyskiff Ace combat tradition, a number of basic maneuvers are available to all characters when piloting a skyskiff, including Emergency Repairs, Evasive Action, Full Throttle, Launch/Dock, and Wingman.</p>",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Bombing Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You form up and coordinate your salvos into a single devastating bombing run.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you fire a salvo weapon, each other ship in the formation can use its Reaction to fire one too. Anything that stops salvo weapons treats them all as one salvo.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Lock Target",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Dogfighting is all about putting your enemy in your sights and staying out of theirs, taking the best shots while staying on target.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> You lock on, and have Advantage on attacks against it.</li><li><strong>Duration:</strong> 1 minute, or until you attack or lock on to something else, or you are in different combat zones.</li><li><strong>Shaking it off ◆:</strong> Its pilot repeats the save.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Scouting Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You position yourselves to put active eyes on as much of the area as possible.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Pilots in this formation gain an Expertise Die on Perception checks and Initiative.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "A Game of Chicken",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You fly head on against another skyskiff, daring them to blink first and swerve out of the way.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Another skyskiff in your combat zone.</li><li><strong>Effect:</strong> Both pilots make a Charisma check. If you win, the other pilot is Rattled for 1d6 rounds. If you tie, you ram it.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Barrel Roll",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your skyskiff spins and jukes in response to oncoming fire.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack targets you.</li><li><strong>Effect:</strong> It has Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Escort Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>The squadron forms up around a single member to protect them from fire.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> One ship in the formation.</li><li><strong>Effect:</strong> Until the start of your next turn, attacks against it have Disadvantage, and attacks against the other ships in the formation have Advantage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Lose Them",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You break direct line of sight with your enemies by flying into an area that's dangerous or obscured.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A combat zone with the obscuring property.</li><li><strong>Target:</strong> Each ship locked on to you.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It loses its lock.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Targeted Fire",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<p><em>Lining up the shots, you carefully pick out your target along a ship's massive frame.</em></p>",
+    "mechanics": "<ul><li><strong>Target:</strong> A deck or weapon system of a great skyship in your combat zone.</li><li><strong>Effect:</strong> Make both of your Strikes with your skiff's weapons. They have Disadvantage against the bridge or engines.</li><li><strong>Save:</strong> Constitution, for the ship, on each hit. It has -2 for every 10 damage the hit dealt.</li><li><strong>On a failure:</strong> A weapon system is damaged. A deck is damaged, or disabled if it was already damaged.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Dive Bomb",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Throwing personal safety by the wayside, you dive directly at your target to ensure the hit regardless of what little time there is to pull away afterward.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Effect:</strong> Make a Strike with Advantage. It is one of your two Strikes this turn. Then make a DC 15 Strength or Dexterity save, your choice. On a failure, you ram the target, unless it saves to avoid you.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Interceptor Formation",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<p><em>You and your wingmen corral your targets to keep them from escaping.</em></p>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you lock on to a skyskiff, each other ship in the formation can use its Reaction to lock on too, and has Advantage on attacks against it. If you lose the lock, so do they.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Pull Up",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Suddenly the empty space in front of you is occupied and you desperately try to pull your ship out of a collision course!</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fail a save against a collision or a ram.</li><li><strong>Effect:</strong> Roll again and use the new roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Stealth Formation",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<p><em>You hide in each other's shadows and try to fly unseen.</em></p>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Pilots in this formation gain an Expertise Die on Stealth checks.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Ace Maneuvering",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<p><em>You pull a maneuver either too brilliant or foolhardy for your tail to predict—putting them in your crosshairs.</em></p>",
+    "mechanics": "<ul><li><strong>Target:</strong> A skyskiff locked on to you.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It loses its lock, and you lock on to it. This works like Lock Target.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Hit the Brakes",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You suddenly decelerate, causing your foe to fly past you and into your gunsights.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A skyskiff that is locked on to you attacks you.</li><li><strong>Save:</strong> Dexterity, after the attack.</li><li><strong>On a failure:</strong> You drop behind it and attack it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Trench Run",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You fly dangerously close to avoid the guns firing above you and line up a perfect shot, but doing so puts you right in the crosshairs of the close range guns.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A combat zone around a great skyship.</li><li><strong>Effect:</strong> Until the end of your next turn, attacks against you have Disadvantage, but you have Disadvantage on saves against anti-skiff weapons. On your next turn, your attacks have Advantage and a Critical Hit range 1 wider.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Between Moments",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You use irregularities in the space-time continuum to continuously jink your ship, making it impossible to target you.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, attacks that would hit your skyskiff miss, and you pass saves you would fail.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Trust Your Instincts",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Setting aside sights and aiming runes, you focus your mind and make an attack out of pure instinct.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your next attack with a skyskiff weapon before the start of your next turn hits.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

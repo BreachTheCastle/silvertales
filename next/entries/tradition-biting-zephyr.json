@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d6eb38499b44e1e6f07f",
+  "name": "Biting Zephyr",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Covering Fire",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Making haphazard shots to dissuade enemies, you force opponents onto the defensive by unleashing death from above so an ally can move into position.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> Your weapon's normal range.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, they don't trigger opportunity attacks from creatures you can see. Spend one piece of ammunition each time this stops one.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Doubleshot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>You palm two blades or nock two arrows, launching both missiles at the same opponent.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A ranged weapon.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. The first one fires two missiles. If it hits, it deals one more weapon die.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Farshot Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By arching your back and stretching your arms to their fullest extent, you make your ranged weaponry travel further than usual.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your ranged weapons have a normal range 4 Spaces longer and a long range 10 Spaces longer.</li><li><strong>Limit:</strong> No range can go past 20 Spaces.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Point Blank Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With uncanny swiftness you ready a weapon normally only used at range, compensating for making an attack at an opponent within only a few feet and giving your enemies reason to be wary.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the end of your next turn, foes next to you don't give your ranged attacks Disadvantage.</li><li><strong>Parting shot:</strong> When an adjacent foe you can see moves away before then, you can use your Reaction to make a ranged attack against it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Countershot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>With awe-inspiring skill you unleash a thrown weapon or arrow, knocking a missile out of the air.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see a missile from a ranged attack come within your weapon's normal range.</li><li><strong>Effect:</strong> Make a ranged attack against the missile. Its AC is the attack roll that sent it. On a hit, the missile misses.</li><li><strong>Too heavy:</strong> Your Narrator can rule that something like a giant's boulder can't be stopped.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Quickdraw",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>With incredible swiftness you tear your weapon from its sheath and let fly a reckless attack.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You roll Initiative and aren't surprised.</li><li><strong>Effect:</strong> Draw a weapon and make a ranged attack with it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Trickshot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Carefully judging the wind and everything else that might interfere, you unleash an impressive shot that delights all who see it.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> An object nobody is holding or wearing.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, you can use the attack roll as a Performance check, with an Expertise Die.</li><li><strong>Other tricks:</strong> Your Narrator decides what else a shot can do, such as cutting a rope.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Blindshot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By closing your eyes and focusing on the sound of the environment, you target an unseen foe with uncanny accuracy.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Make a Perception check against the passive Stealth of a target you can't see. On a success, you know where it is, and your next ranged attack against it this turn doesn't have Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Missile Volley",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Seizing upon the moment you make the sky rain death, striking at a multitude of creatures in rapid succession.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and ammunition for each target.</li><li><strong>Area:</strong> Within 2 Spaces of a point in your weapon's range.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures there.</li><li><strong>Effect:</strong> Make one ranged attack against each. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Ricochet",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With careful judgments of distances, materials, wind, and applied force you let loose a shot that bounces off of one or more surfaces to strike opponents crouching behind walls or otherwise hidden from sight by cover.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your next ranged attack this turn ignores cover, and you don't have Disadvantage for not seeing the target.</li><li><strong>Limit:</strong> A target that is fully sealed in still has total cover.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Dive For Cover",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Under fire, you dive for cover.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A ranged attack targets you. You can wait to see if it hits.</li><li><strong>Effect:</strong> Move up to your Speed. If you end next to a solid barrier or creature at least your size, you have three-quarters cover against ranged attacks (+5 AC and +5 to Dexterity saves) while you stay beside it, until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Heartseeker",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You aim carefully at your opponent's most vulnerable spot.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> Your weapon's normal range.</li><li><strong>Effect:</strong> Make a ranged Strike with Advantage. It is one of your two Strikes this turn. If both dice would hit, it is a Critical Hit.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Mundane Missile Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>By focusing on balance and heft you can throw whatever you have in hand with deadly accuracy.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Any weapon you hold has the thrown property, unless it is Heavy or Special.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Hear the Wind",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You can literally hear the sound of incoming missiles and react to them easily.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the end of your next turn, you have Blindsight out to 4 Spaces. When a ranged attack hits you, make a Perception check against the attack roll. On a success, it misses. On a natural 20, it hits the attacker instead.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Horizon Shot",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>No matter how far away a foe is, if you can see them they're still in danger.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> One creature you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, it counts as within your weapon's normal range, and only total cover helps it. Then make both of your Strikes with a ranged weapon.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

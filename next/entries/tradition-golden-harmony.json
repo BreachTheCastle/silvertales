@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "908ceacd2b9321272b875bcf",
+  "name": "Golden Harmony",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Elegant Arc",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "Your flow of combat and angle of attack is so perfect, even your enemies can't help but admire your technique.",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If at least one melee attack hits, each creature you choose within 3 Spaces of you or your target makes a save.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It is Fixated on you until the end of your next turn.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Jagged Edge of Light",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "You find a way for your resiliency to shine through after an enemy breaks through your defense.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature hits you in melee.</li><li><strong>Effect:</strong> Attack it in melee. Don't add your ability modifier to the damage. Add radiant damage equal to your Proficiency Bonus.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Matching Speed Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "You reflexively fall into rhythm with a speedy combatant.",
+    "mechanics": "<ul><li><strong>Effect:</strong> In a fight, one of your Speeds matches the fastest creature there, up to twice your normal Speed.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Spirit Voice",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "You vocalize a song, tune, poetic verse, or prose that inspires an ally.",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally who can hear you.</li><li><strong>Effect:</strong> They gain an Expertise Die to use once in the next 10 minutes on an attack, check or save. They can roll it after the d20, but before they know if they succeed.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Cooling Fever",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "Your touch is both heat and ice simultaneously which counteracts a negative condition.",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you touch.</li><li><strong>Effect:</strong> They stop being Paralyzed or Stunned. Or, if they have only 1 Fatigue, 1 Strife or 1 of each, they lose them.</li><li><strong>Limit:</strong> Fatigue and Strife only once per Long Rest for each creature.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Planar Resonance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "You align your combative defense with the frequency of the planes.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An aberration, celestial, fey, fiend or undead would hit you.</li><li><strong>Effect:</strong> Its attack roll is 1d4 lower.</li><li><strong>Limit:</strong> Doesn't work if you are both on its home plane.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Slowing Chant",
+    "prerequisites": "",
+    "exertion_cost": "1 to 3",
+    "action_type": "1 AP",
+    "description": "You voice an acapella chant that slows your enemies.",
+    "mechanics": "<ul><li><strong>Range:</strong> 12 Spaces.</li><li><strong>Target:</strong> One creature that can hear you for each Exertion you spend.</li><li><strong>Save:</strong> Charisma.</li><li><strong>On a failure:</strong> It is Slowed until the end of its next turn.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Golden Tones",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "When an ally strikes an enemy, you intone a musical note perfectly pitched to match the intensity of the blow.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You or an ally within 3 Spaces hits a creature.</li><li><strong>Save:</strong> Charisma.</li><li><strong>On a failure:</strong> It takes 2d8 thunder damage, or half on a success. An aberration, fiend or undead also takes radiant damage equal to your Charisma modifier.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Harmonic Vibration",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "You initiate a vibrating sound that disrupts the physical structures of protective gear.",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces in armor or with a shield.</li><li><strong>Effect:</strong> Make a Performance check against its AC. On a success, it has -1 AC until the start of your next turn, or -2 if it has both.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Radiant Flair",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "Catching and amplifying the light just right, you blind and burn your enemy with radiant energy.",
+    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. If you hit it in melee, it takes more radiant damage equal to your Proficiency Bonus and is Blinded until the start of its next turn.</li><li><strong>If you miss with all of them:</strong> It takes only the radiant damage, and is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Fluid Reflex",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "Your fluid combat movement allows you to quickly dodge and re-attack.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A foe attacks you in melee.</li><li><strong>Effect:</strong> Attacks against you have Disadvantage until the start of your next turn, and this counts for that attack. Hit or miss, attack the foe in melee.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Hunters' Dance Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "You move in a graceful yet powerful manner that can be entrancing to behold.",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have an Expertise Die on weapon attacks and on Performance checks that are part of a maneuver.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Spirit Ward",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "You dedicate two turns of combat to spirit warriors who erect a nigh-invulnerable barrier on your behalf.",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with Disadvantage. It is one of your two Strikes this turn. On a hit, you call up ancient warriors that only you can see. If you keep Concentration until the end of your next turn, they form a barrier where you choose, as the wall of force spell.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Spiral Cage",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "5",
+    "action_type": "2 AP",
+    "description": "You dance ritual circles around your enemy, attacking from all sides and trapping them in an invisible box of spiritual energy.",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes against one creature as you circle it. You can use a Performance check in place of each attack roll.</li><li><strong>Save:</strong> Dexterity, if two hit.</li><li><strong>On a failure:</strong> It is trapped in a cage of spirits, as the forcecage spell.</li><li><strong>Duration:</strong> 1 minute, with Concentration.</li><li><strong>Limit:</strong> Once you trap a creature, not again until you take a Long Rest.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Spiritual Choreography",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "Your movements are filled with spiritual energy.",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a DC 20 Performance check. On a success, your Dexterity is 2 higher, to 24 at most.</li><li><strong>Duration:</strong> 1 minute, with Concentration.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

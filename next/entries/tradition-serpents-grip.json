@@ -1,0 +1,185 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b598f5877147a0bd9b4601",
+  "name": "Serpent's Grip",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Improved Grab",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand.</li><li><strong>Trigger:</strong> You hit with a melee Strike.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> It is Grappled.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Suplex",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You Strike while you are Grappling a creature.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone and takes damage from your unarmed strike.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Dragon's Hide Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You shift your weight so that the opponent you hold is always between you and the next blow.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When an attack hits you while you are Grappling a foe, you can use your Reaction to take less damage, by 1d6 + your Proficiency Bonus. If the attacker isn't the one you hold, the one you hold takes that much.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Haul",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Effect:</strong> Move up to your Speed and take it with you. It doesn't slow you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Crushing Grip",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>With a serpent's grip, you crush your enemy.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> On your turn.</li><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Effect:</strong> It takes damage as if you had hit it with an unarmed strike.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Wrenching Throw",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>By pulling on your opponent's center of gravity, you launch them just as they try to drive out of your grip.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature gets out of your grapple.</li><li><strong>Effect:</strong> Throw it 2 Spaces, 1 more for each size it is smaller than you, or 1 less for each size bigger. It takes basic melee damage.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Disabling Grip",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You wrench muscle and bone to stop an enemy from being able to attack.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Effect:</strong> It takes basic melee damage. Choose one of its attacks, such as its bite or its sword. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It can't use that attack until it gets free or you choose a different one.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Unyielding Grip",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>However hard they pull, you don't let go.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you are Grappling would be pushed or pulled out of your reach.</li><li><strong>Effect:</strong> Make a Strength save against the spell save DC or Maneuver DC of whoever is moving it. On a success, it stays. On a failure, you go with it and keep your hold.</li><li><strong>It is a stance too:</strong> You can do this again for free until the creature gets free.</li></ul>",
+    "is_stance": true,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Pin",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>As your enemy tries to escape your grip, you shift, pressing them all the harder.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature saves to get out of your grapple.</li><li><strong>Effect:</strong> It rolls again. If it fails, you still have it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Giant Swing",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Planting your feet, you swing your enemy into his friend, slamming them both painfully.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Grappling a creature up to your size.</li><li><strong>Target:</strong> Another creature within 1 Space.</li><li><strong>Effect:</strong> Swing one into the other, using both of your Strikes. You are proficient. Each hit deals 1d10 + your Strength modifier bludgeoning damage to both.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Flying Elbow",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You leap off an elevated position to deal increased damage to your target.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Leap down at least 2 Spaces onto a creature and make an unarmed Strike. It is one of your two Strikes this turn. It deals 1d6 more bludgeoning damage for each Space you drop, up to 6d6. You take half of this extra damage instead of falling damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Skullcracker",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With a sharp twist and a fast impact with the nearest object, you discombobulate your target.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Slam a creature's head into something. This is one of your two Strikes this turn.</li><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Strength or Dexterity, whichever you choose.</li><li><strong>On a failure:</strong> It takes basic melee damage, and is Blinded or Deafened, whichever you choose, for rounds equal to your Proficiency Bonus. It makes a Constitution save at the end of each of its turns to end it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Hammerlock",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>By shifting your position into a devastating lock, you render your opponent impotent.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Strength. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> You are locked together while you hold it. It has 1 AP and no Reaction, and can only use the AP to try to get free. If it tries and fails, it takes damage from your unarmed strike. You have no Reaction and can't Strike.</li><li><strong>Duration:</strong> 1 minute, or until you let go of the lock for free.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Large Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By focusing in on your opponent's center of gravity, you are able to hold onto much larger foes than normal.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You count as one size bigger for what you can Grapple.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Piledriver",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>Twisting your grip on your opponent, you leap into a sitting position to slam their head into the ground, using both your weight and theirs against them.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers. It then makes a Constitution save at the end of each of its turns.</li><li><strong>On a failure:</strong> It takes damage from your unarmed strike and is Paralyzed. It has 1 AP, and can only use it to repeat the save.</li><li><strong>Duration:</strong> Rounds equal to your Constitution modifier, at least 1.</li><li><strong>Limit:</strong> This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Backbreaker",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Hauling a grappled enemy up into the air, you drop them, dramatically, onto your bent knee, seeking to end the fight in a brutally effective manner.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It takes 10d6 bludgeoning damage.</li><li><strong>On a success:</strong> Half damage, and it gets free.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

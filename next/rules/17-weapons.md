@@ -31,7 +31,7 @@ Every weapon lists the scores it works with. Pick the one you like best, and use
 | Punching dagger | 1d4 Piercing | Strength or Dexterity | Light, Hand-mounted | 1 | 4 sp |
 | Sickle | 1d4 Slashing | Strength, Dexterity or Wisdom | Simple, Light, Trip | 1 | 1 sp |
 | Throwing dagger | 1d4 Piercing | Dexterity or Charisma | Light, Finesse, Thrown 6 | 0 | 3 sp |
-| Whip | 1d4 Slashing | Dexterity or Charisma | Finesse, Wraps around, Reach 3, Trip | 1 | 2 sp |
+| Whip | 1d4 Slashing | Dexterity or Charisma | Finesse, Parrying immunity, Reach 3, Trip | 1 | 2 sp |
 | Handaxe | 1d6 Slashing | Strength | Simple, Breaker (wood), Defensive (light), Light, Thrown 4 | 1 | 5 sp |
 | Javelin | 1d6 Piercing | Strength or Dexterity | Thrown 6 | 1 | 5 cp |
 | Light hammer | 1d6 Bludgeoning | Strength or Constitution | Simple, Breaker (stone), Light, Thrown 4 | 1 | 2 sp |
@@ -46,7 +46,7 @@ Every weapon lists the scores it works with. Pick the one you like best, and use
 | Anchor chain | 1d8 Bludgeoning | Constitution | Heavy, Reach 2, Trip, Two-handed | 2 | 15 sp |
 | Bastard sword | 1d8 Slashing | Strength | Parrying, Versatile (1d10) | 1 | 35 sp |
 | Battleaxe | 1d8 Slashing | Strength | Breaker (wood), Versatile (1d10) | 1 | 10 sp |
-| Flail | 1d8 Bludgeoning | Strength or Constitution | Wraps around, Trip | 1 | 20 sp |
+| Flail | 1d8 Bludgeoning | Strength or Constitution | Parrying immunity, Trip | 1 | 20 sp |
 | Greatclub | 1d8 Bludgeoning | Strength or Constitution | Simple, Versatile (1d10) | 1 | 5 cp |
 | Hooked sword | 1d8 Slashing | Intelligence or Dexterity | Finesse, Parrying, Trip | 1 | 25 sp |
 | Longsword | 1d8 Slashing | Strength or Intelligence | Defensive (medium) | 1 | 20 sp |
@@ -59,7 +59,7 @@ Every weapon lists the scores it works with. Pick the one you like best, and use
 | Halberd | 1d10 Piercing or slashing | Strength or Intelligence | Heavy, Reach 2, Trip, Two-handed | 2 | 25 sp |
 | Pike | 1d10 Piercing | Strength or Constitution | Defensive (heavy), Heavy, Reach 2 | 2 | 5 sp |
 | Scythe | 1d10 Slashing | Strength or Charisma | Heavy, Trip, Two-handed, Vicious | 2 | 1 sp |
-| Great flail | 1d12 Bludgeoning | Constitution or Strength | Heavy, Two-handed, Wraps around | 2 | 30 sp |
+| Great flail | 1d12 Bludgeoning | Constitution or Strength | Heavy, Two-handed, Parrying immunity | 2 | 30 sp |
 | Greataxe | 1d12 Slashing | Strength | Breaker (wood), Heavy, Two-handed, Vicious | 2 | 30 sp |
 | Greatsword | 2d6 Slashing | Strength | Heavy, Parrying, Two-handed | 2 | 50 sp |
 | Maul | 2d6 Bludgeoning | Strength or Constitution | Breaker, Heavy, Two-handed | 2 | 20 sp |
@@ -104,7 +104,7 @@ You don't count ordinary arrows and bolts. See Supply.
 | Two-handed | You need both hands |
 | Versatile | It deals the damage in brackets if you use both hands |
 | Vicious | It gets a Critical Hit on a 19 or 20. If you already have that, on one number lower, but never below 17 |
-| Wraps around | It ignores Parrying and the AC from a shield |
+| Parrying immunity | It ignores Parrying and the AC from a shield |
 
 ## Special weapons
 
@@ -139,7 +139,7 @@ These use another weapon's row. Your Narrator decides which ones exist in your w
 | Hook sword | Shortsword | Trip | 12 sp |
 | Katana | Bastard sword | It counts as a fine weapon | 60 sp |
 | Khopesh | Scimitar | | 20 sp |
-| Kusarigama | Sickle | Light, Reach 2, Two-handed, Wraps around | 10 sp |
+| Kusarigama | Sickle | Light, Reach 2, Two-handed, Parrying immunity | 10 sp |
 | Kpinga | None | 1d8 Piercing, Strength or Dexterity, Thrown 4 | 20 sp |
 | Labrys | Battleaxe | | 10 sp |
 | Machahuitl | Longsword | It counts as a fine weapon | 30 sp |
@@ -173,7 +173,7 @@ You need a feature, or training between adventures, to be trained with these. Fi
 | Ring blade | 1d6 Slashing | Strength or Dexterity | Thrown 6 | 1 | 10 sp |
 | Double weapon | 1d8 Two from bludgeoning, piercing, or slashing | Strength or Dexterity | Light, Parrying, Two-handed | 2 | 150 sp |
 | Sword pistol | 1d8 Piercing | Dexterity or Charisma | Finesse, Loading, Range 2 | 1 | 200 sp |
-| Spiked chain | 2d4 Bludgeoning and slashing | Strength or Constitution | Heavy, Wraps around, Reach 2, Trip, Two-handed | 2 | 35 sp |
+| Spiked chain | 2d4 Bludgeoning and slashing | Strength or Constitution | Heavy, Parrying immunity, Reach 2, Trip, Two-handed | 2 | 35 sp |
 | Mercurial maul | 2d6 Bludgeoning | Strength or Constitution | Breaker, Heavy, Two-handed | 2 | 150 sp |
 
 | Weapon | Damage | Scores | Properties | Slots | Price |
@@ -205,13 +205,13 @@ These are very hard to find, and you can only train with them through their feat
 
 | Weapon | Damage | Scores | Properties | Slots | Price |
 | Battle Syringe | 1d6 Piercing | Dexterity or Intelligence | Defensive (medium), Finesse, Versatile (1d8), Special | 1 | 250 sp |
-| Flagellant's Scourge | 1d8 Slashing | Strength or Constitution | Defensive (medium), Wraps around, Special, Vicious | 1 | 300 sp |
+| Flagellant's Scourge | 1d8 Slashing | Strength or Constitution | Defensive (medium), Parrying immunity, Special, Vicious | 1 | 300 sp |
 | Lotus-Blade Staff | 1d8 Piercing | Strength or Wisdom | Heavy, Reach 2, Special, Vicious | 2 | 325 sp |
 | Shatterblade | 1d8 Slashing | Strength | Versatile (1d10), Special | 1 | 300 sp |
 | Butcher's Blade | 1d10 Slashing | Strength | Versatile (1d12), Vicious [defensive (any), Breaker (wood)] | 1 | 200 sp |
 | Dire Bow | 1d10 Piercing | Dexterity or Wisdom | Range 20, Heavy, Two-handed [compounding] | 2 | 300 sp |
 | Flashing Skewer | 1d10 Piercing | Dexterity or Charisma | Finesse, Parrying [defensive (any), vicious] | 1 | 200 sp |
-| Skull Crusher | 1d10 Bludgeoning | Strength or Constitution | Versatile (1d12), Breaker [Wraps around, Defensive (medium)] | 1 | 200 sp |
+| Skull Crusher | 1d10 Bludgeoning | Strength or Constitution | Versatile (1d12), Breaker [Parrying immunity, Defensive (medium)] | 1 | 200 sp |
 | Siege Arbalest | 1d12 Slashing or piercing | Dexterity or Intelligence | Range 20, Heavy, Two-handed, Loading | 2 | 350 sp |
 | Flattener | 2d6 Bludgeoning | Strength | Breaker, Heavy, Special, Two-handed | 2 | 250 sp |
 | Helm Cleaver | 2d6 Piercing | Strength or Constitution | Heavy, Two-handed, Reach 2 [breaker, vicious, trip] | 2 | 250 sp |

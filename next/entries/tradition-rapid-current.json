@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5b81b4334bc85461273d4",
+  "name": "Rapid Current",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Charge",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Flinging yourself forward, you barrel towards an enemy with your weapon held at the ready to unleash an attack before they can react!</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 6 Spaces in a straight line and make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Eye Slash",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You rapidly lash out in a rising strike targeting your opponent's brow, leaving a wound that obscures their vision.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit a creature that uses its eyes.</li><li><strong>On a failure:</strong> It is Blinded until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Speed Over Strength",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>With practiced agility you weave around an opponent wielding a more cumbersome weapon, quickly darting in to strike with a lighter armament.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A Heavy weapon, or the natural weapon of a Large or bigger creature, attacks you in melee.</li><li><strong>Effect:</strong> Attack it with a finesse or Light weapon.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Swift Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You adopt a loose stance that gives you an extra bit of swiftness that can make all the difference in a fight or chase.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your Speed is 1 Space higher.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Parrying Counter",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Pointing your weapon at your foe you challenge them, forcing them to lower their defenses so you can launch an attack of your own.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> Your turn ends with a creature you can see within your reach.</li><li><strong>Effect:</strong> You gain an Expertise Die to AC against it until the start of your next turn. If it misses you before then, make a melee attack against it. Do this once.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Rapid Drink",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>As casually as any seasoned alchemist, you pluck the cork from a magical concoction and pour it down your throat or a companion's.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Drink a potion, or give one to a creature within your reach. It has its full effect, with no roll.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Rolling Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Flowing through battle like the wind itself, you deftly sprint forward through the reach of enemies to deliver an unexpected attack.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without triggering opportunity attacks and make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Disarming Counter",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>With expert timing you apply just the right amount of force to send an opponent's weapon flying just as they strike.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature misses you in melee with a weapon.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> One weapon it holds, your choice, lands in a random Space 2 Spaces away.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Rapid Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With an array of quick, carefully placed attacks against the same opponent you throw them off their guard.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If one hits, spend ◆ to attack that creature again.</li><li><strong>More Exertion:</strong> If that hits too, spend your Reaction and 2 Exertion to attack it once more.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Whirlwind Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Shouldering into a hard spin you lash out at opponents that have surrounded you, striking at each of them in rapid succession.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "First Blood",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You react and attack quicker than the eye can see.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You roll Initiative.</li><li><strong>Effect:</strong> Count the die as a 20.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Flowing Steps Stance",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You focus on moving so swiftly and with such subtlety that nothing can stop you.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You ignore Difficult Terrain, and have Advantage on saves against being Grappled, Paralyzed, Restrained or Stunned.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Whirlpool Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You spin around, gathering momentum as you strike your foes harder and harder.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Every creature you choose within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. Each hit after the first deals 1d6 more damage. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Tidal Parry",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>An expert parry turns a hit into a miss.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Save:</strong> Dexterity, for the attacker. It has Advantage on a Critical Hit.</li><li><strong>On a failure:</strong> The attack misses.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Tsunami Dash",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You sprint through your enemies, striking at every one you pass.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a finesse or Light weapon.</li><li><strong>Effect:</strong> Move up to twice your Speed, 12 Spaces at most. Each time you come next to a creature, you can attack it. This uses both of your Strikes.</li><li><strong>Limit:</strong> Attacks equal to your Proficiency Bonus, and not the same creature twice in a row.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

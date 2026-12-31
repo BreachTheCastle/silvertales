@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5b30217ffc96fa837d425",
+  "name": "Mirror's Glint",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Knockdown Assault",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Your unpredictable maneuvering puts your opponent off-balance—when you connect with your weapon they stumble and fall.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, a creature you deal 8 or more melee damage to in one hit makes a save.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Leading Throw",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>An opponent that strikes at you invites peril as they find the momentum from their attack turned against them.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach misses you in melee.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It moves 3 Spaces in a straight line, in a direction you choose.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Warning Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>When an opponent opens themselves up to a reflexive strike you can deliver a blow that shakes them to their core and forces them to hesitate.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A foe you can see leaves your reach.</li><li><strong>Effect:</strong> Make a melee attack against it. On a hit, its Speed is 0 until the start of its next turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Wary Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a keen eye you constantly assess everything within sight, paying close attention to subtle visual cues and tells to better anticipate an opponent.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Insight checks, and your passive Insight is 3 higher.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Assisted Roll",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You take the force delivered by an opponent's failed attack and make it your own, propelling yourself away.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach misses you in melee.</li><li><strong>Effect:</strong> Move up to 3 Spaces without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Off-Balancing Strikes",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Focusing your attacks on an opponent's weak points allows you to not just wound, but to confound.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, when you hit in melee, you can deal no damage and unbalance the target instead. Until the end of your next turn, its Speed is halved, and it has Disadvantage on ability checks and Dexterity saves.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Take Weapon",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You snatch your enemy's weapon and use it against them.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature misses you in melee with a weapon.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It drops the weapon, and you catch it.</li><li><strong>More Exertion:</strong> Spend 2 more to attack the creature with that weapon at once.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Flowing Form",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You turn into a twisting leaf upon the wind of battle, turning every dodged strike into a sublime counterattack.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Take the Full Defense action. Attacks against you have Disadvantage until the start of your next turn. Until then, make one melee attack against each creature that misses you in melee. You also have Disadvantage on Perception checks.</li><li><strong>Limit:</strong> One attack against each creature, and up to your Proficiency Bonus in all.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Heightened Reflexes",
+    "prerequisites": "",
+    "exertion_cost": "1–3",
+    "action_type": "1 AP",
+    "description": "<em>Bracing yourself with a controlled burst of adrenaline propels you into a state of superior awareness along with the energy to act with unnatural quickness.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Gain one more Reaction for each Exertion you spend. Use them before the start of your next turn.</li><li><strong>Limit:</strong> Only one of them can be used to attack. Reactions gained from different maneuvers don't add together.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Redirect",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Your opponent's blow is not simply turned away but re-oriented entirely, forced into inflicting a wound against a foe unfortunate enough to be nearby.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Save:</strong> Intelligence, for the attacker. It has Advantage if it is Huge or bigger, or if you did this to it already this fight.</li><li><strong>On a failure:</strong> You take no damage, and the attack targets another creature within 1 Space of you.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Discerning Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>A probing blow allows you to take the measure of your foe.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, when you damage a creature, you learn its Hit Points, resistances, immunities and vulnerabilities.</li><li><strong>On a Critical Hit:</strong> Choose one of its resistances or immunities. It loses it until the end of your next turn. You also have Advantage on melee attacks against it until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Retributive Blow",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You return a blow so quickly that your opponent is shocked.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Effect:</strong> Make a melee attack against the attacker. On a hit, it has Disadvantage on attacks against you until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Strike the Cracks Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You focus on targeting your enemy's weakest spots.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your melee attacks score a Critical Hit on 19 or 20, and a melee Critical Hit deals one more weapon die.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Blinding Strikes",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>With a vicious strike, you blind your enemy.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, a creature you damage in melee is Blinded, and Blindsight and Tremorsense don't help it.</li><li><strong>Save:</strong> Constitution, at the start of each of its turns.</li><li><strong>On a success:</strong> It can see again.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Reflect Attack",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You redirect your enemy's attack back upon itself.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Effect:</strong> The attack misses you.</li><li><strong>Save:</strong> Intelligence, for the attacker.</li><li><strong>On a failure:</strong> It takes the hit itself. This is a Critical Hit if you have hit it with a Mirror's Glint maneuver since the start of your last turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

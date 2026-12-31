@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b59c59f853b6d93fd14ae5",
+  "name": "Thundering Bombard",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Disarming Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By aiming for your target's weapon, you hope to burn their hands and end the battle quickly.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Instead of one of your two Strikes, shoot at what the target is holding.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 1 damage and drops one item it holds.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Powder Burn",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>While within close proximity, you angle your weapon to allow the powder to sear your target.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 2 Spaces.</li><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. On a hit, it deals 2 more fire damage.</li><li><strong>Save:</strong> Dexterity, if you hit.</li><li><strong>On a failure:</strong> It burns for 1d4 fire damage at the end of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Dexterity modifier, or until it spends ◆ to put the fire out or goes into water.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Defensive Rifle Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You have learned to use a two handed firearm as a defensive weapon as much as an offensive one.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A two-handed firearm.</li><li><strong>Effect:</strong> When a creature attacks you in melee, you can use your Reaction to give the attack Disadvantage. Until the end of your next turn, being next to that creature doesn't give your firearm Disadvantage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Counterfire",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You fire at point blank range before the blow can land.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A loaded firearm.</li><li><strong>Trigger:</strong> An attack targets you, before the roll.</li><li><strong>Effect:</strong> Shoot the attacker. Foes next to you don't give you Disadvantage. If it drops to 0 Hit Points, its attack doesn't happen.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Breaching Blast",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You've learned that sometimes the best way to attack a target behind cover is to destroy the cover.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You miss a target behind cover up to 6 inches thick.</li><li><strong>Effect:</strong> It takes slashing damage equal to your Dexterity modifier, and its cover gets one step worse. If it has total cover, you must be able to target its Space.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Shoot the Hostage",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>As awful as it is, you have learned that sometimes firing through obstacles gives you the best chance of success.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. It ignores cover from creatures, but the creature in the way takes damage equal to your Dexterity modifier.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Quick Draw Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By readying a brace of weapons that you can easily fire and discard, you ready yourself for incredible violence.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You can draw a different firearm for each attack, and put them away again.</li><li><strong>One more:</strong> If each firearm you fired this turn was a different one, spend ◆ to fire another you haven't used. Don't add your ability modifier to its damage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Post Up",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Your training in controlling lines of fire and the speed at which you can aim and fire a firearm is so precise that you are a true master of the use of cover.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Half cover counts as three-quarters cover for you. If you already have three-quarters cover, you have +1 AC.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Penetrating Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With careful aim, or a bit too much powder, it's possible to punch through multiple targets.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A line as long as your firearm's normal range, up to 20 Spaces.</li><li><strong>Target:</strong> The first three creatures in it.</li><li><strong>Effect:</strong> Make one attack roll with a firearm and compare it to each AC. It deals normal damage to each one it hits. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Stopping Power",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By striking your target with a heavy slug, you are able to put them off balance.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. On a hit, it deals damage equal to your Proficiency Bonus instead of its own, and the target's Speed is 1 Space until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Holepuncher",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>By overloading your weapon, you initiate a blast meant to knock doors off hinges and punch holes through walls.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A two-handed firearm.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make an attack roll against the DC to break a door, or a wall up to 6 inches thick. On a success, you make a hole that a Medium creature can crawl through. This uses both of your Strikes.</li><li><strong>Target:</strong> Each creature within 1 Space of the hole, on either side.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes damage as if the firearm had hit it twice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Center Mass",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>By aiming your shot above your target's center of gravity, you are able to push them back and topple them.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a ranged weapon.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It is pushed 2 Spaces and falls Prone.</li><li><strong>On a success:</strong> It is pushed 1 Space.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Rigged Weapon",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>In an act of desperation, you are able to overload a firearm in order to turn it into a makeshift grenade.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> A firearm, which is destroyed.</li><li><strong>Effect:</strong> Throw it or set it down. It explodes now, or on your turn up to 3 rounds from now.</li><li><strong>Area:</strong> Burst 2, or Burst 3 for an automatic or energy firearm.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes three rolls of the firearm's damage dice, or half on a success. Objects take full damage.</li><li><strong>Placed with care:</strong> If you wait 2 rounds or more, objects there don't get their hardness.</li><li><strong>Limit:</strong> One rigged weapon at a time.</li></ul>",
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Explosive Blast",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>By overloading your weapon in a particularly foolish manner, you may expend all of the ammunition in a devastating blast.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A firearm, and three more rounds of ammunition.</li><li><strong>Area:</strong> A cone 4 Spaces long. This uses both of your Strikes.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes damage as if the firearm had hit it three times, and is pushed 2 Spaces.</li><li><strong>On a success:</strong> Half damage, and it is pushed 1 Space. You take this much too, but you aren't pushed.</li><li><strong>After:</strong> The firearm is broken until you spend a Short Rest on it.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Hammershot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By aiming to strike the same point on your target, again and again, you beat down their defenses with successive attacks.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Each time you attack the same target, hit or miss, your Critical Hit range against it grows by 1, to 17 at best.</li><li><strong>Duration:</strong> 1 minute.</li><li><strong>It resets if:</strong> You score a Critical Hit, roll a 1, or attack somebody else.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   }
+  ]
+ }
+}

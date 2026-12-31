@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5a293727be5d31b4288e3",
+  "name": "Whirling Dancer",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Duelist's Dance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You offer your hand to an opponent, and the dance begins.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see within 6 Spaces.</li><li><strong>Effect:</strong> Make a Performance check. You are Fixated on each other. You don't trigger opportunity attacks from it, and it saves against your maneuvers with your check as the DC if that is higher, up to your Maneuver DC + 2.</li><li><strong>Duration:</strong> 1 minute, or until you can't see each other.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Piercing Intro",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You select your dance partner with a graceful strike they can't ignore.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Use a Performance check as the attack roll. On a hit, the target is Fixated on you for 1 minute, or until one of you is Incapacitated or ends a turn out of sight.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Enchulfa",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You artfully spin with your partner, swapping positions.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 2 Spaces that is Fixated on you.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> You swap places without triggering opportunity attacks.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Whirling Retreat",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>As your partner advances you dance back, keeping the range on your terms.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you moves closer to you.</li><li><strong>Effect:</strong> Make a Performance check. Move 1 Space away from it for every 5 points, without triggering opportunity attacks. If you are Fixated on it too, moving away still costs double.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Cante Fluster",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Your witty banter is not mere bravado, it is a tool to fluster and distract.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can hear and understand you.</li><li><strong>Save:</strong> Charisma. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Rattled.</li><li><strong>Duration:</strong> 1 minute, or until it can't see you.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Change Partners",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You ditch your partner in favor of a new one, leaving the old one on the backfoot.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> A creature Fixated on you, and a second creature.</li><li><strong>Effect:</strong> The first is free, and its next attack before the start of your next turn has Disadvantage.</li><li><strong>Save:</strong> Charisma, for the second.</li><li><strong>On a failure:</strong> It is Fixated on you for 1 minute, or until it can't see you.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Swift Braceo",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your partner is caught in the flow, keep your arms moving and take advantage.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit a creature Fixated on you.</li><li><strong>Effect:</strong> Your next attack against it this turn with an unarmed strike or off-hand weapon has + your Charisma modifier to hit and to damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Flamboyant Performance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You grab the stage and refuse to let go, growing in tempo and flow so long as you can go uninterrupted.</em>",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> Any creatures you can see.</li><li><strong>Effect:</strong> They are Fixated on you while you are in this stance. Each time you start your turn in it, you gain the next benefit and keep the old ones.</li><li><strong>1st turn:</strong> your Speed is 2 Spaces higher, and you don't trigger opportunity attacks from them.</li><li><strong>2nd turn:</strong> you have +2 AC against them.</li><li><strong>3rd turn:</strong> you have Advantage on saves against them.</li><li><strong>4th turn:</strong> you have Advantage on attacks against them.</li><li><strong>It ends if:</strong> An attack damages you, or nobody is Fixated on you.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Flamenco Step",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Your partner may be far, but not far enough to escape your rhythm.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Move up to 6 Spaces towards it without triggering opportunity attacks, then make both of your Strikes against it.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Graceful Parry",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You're in control of this dance, and your injury is not in the steps.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you attacks you with a weapon.</li><li><strong>Effect:</strong> You have an Expertise Die to AC against it. If it misses, move up to 4 Spaces without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Aerial Silks",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With twisting leaps and graceful kicks you dance through the air as if flying.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have a Fly Speed equal to your Speed while you are within 2 Spaces of something solid to kick off from. Other creatures' heads count. You fall if you end your turn in the air. You don't trigger opportunity attacks.</li><li><strong>The price:</strong> You gain 1 Fatigue for each minute you stay in this stance.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Danse Macabre",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Your allure turns sinister as you artfully cut, a macabre waltz to terrify the next amateur on your dance card.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit a creature Fixated on you with a weapon.</li><li><strong>Target:</strong> It and any other creatures you choose within 2 Spaces.</li><li><strong>Save:</strong> Wisdom. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Fixated on you and Frightened of you.</li><li><strong>Duration:</strong> 1 minute, or until it can't see you.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Toss the Rose",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With a whirl and flourish you catch your partner's weapon and toss it into the crowd.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature next to you.</li><li><strong>Effect:</strong> Make a Performance check, then use the Disarm basic maneuver with that as the DC, up to your Maneuver DC + 2. It is one of your two Strikes this turn. A creature Fixated on you has Disadvantage on the save. If it works, throw the item up to 4 Spaces. If it is a thrown weapon, you can attack with it instead.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Suite Finale",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>It is time to end this dance, and you will take your partner through a breathtaking masterpiece suite before their ultimate end.</em>",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see within 6 Spaces.</li><li><strong>Effect:</strong> You are Fixated on each other for 1 minute, or until you can't see each other. It can't make opportunity attacks against you. Each time you start your turn in this stance, you gain the next benefit against creatures Fixated on you, and keep the old ones.</li><li><strong>1st turn:</strong> they make a Charisma save or are Charmed by you. Hitting one ends this for it.</li><li><strong>2nd turn:</strong> they have Disadvantage on attacks.</li><li><strong>3rd turn:</strong> they make a Wisdom save or are Frightened of you while Fixated.</li><li><strong>4th turn:</strong> your first hit against one on each of your turns is a Critical Hit.</li><li><strong>It ends if:</strong> Nobody is Fixated on you.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Upstage",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You twirl and glide around your partner so gracefully that their attempts to fight back against you seem slow and oafish.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Make a Performance check. For 1 minute, while it is Fixated on you, your AC against its attacks is the result if that is higher, up to your AC + 4. This doesn't add to Guard.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

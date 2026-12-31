@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5a43e9fa451c3e1e9eac3",
+  "name": "Vicious Vein",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Stanching Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You take control of the flow of your blood, willing it to stay within your body and tapping into its restorative properties to close your wounds.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You can use your Reaction and 1 Exertion to end one source of repeating damage on you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Bloody Backlash",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach damages you in melee.</li><li><strong>Effect:</strong> Attack it in melee.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Open Vein",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself. It needs blood.</li><li><strong>Duration:</strong> 1 minute, or until someone spends ◆ to stop the bleeding.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Blinding Ichor",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You exploit your own wounded state to hamper your enemies, flicking your own blood into their eyes.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Bloodied.</li><li><strong>Range:</strong> 4 Spaces.</li><li><strong>Target:</strong> A creature with eyes.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It is Blinded until the end of its next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Blade of Blood",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You draw your weapon through your own blood, infusing it with your resolve and your hate of your enemies.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the end of your turn, your melee weapon hits deal 1d8 more necrotic damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Sanguine Resolve",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 Hit Die, which you spend.</li><li><strong>Trigger:</strong> You fail a Constitution save.</li><li><strong>Effect:</strong> Roll again and use the new roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Bloody-Minded",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 Hit Die, which you spend.</li><li><strong>Trigger:</strong> You fail an Intelligence or Wisdom save.</li><li><strong>Effect:</strong> Roll again and use the new roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Sanguine Surge",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You infuse your muscles with extra blood, causing your melee attacks to do additional damage as strength floods into you.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the end of your turn, when you hit with a melee weapon, you can spend one Hit Die and add it to the damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Sanguine Dart",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You deal piercing or slashing damage in melee to a creature with blood, or you take some.</li><li><strong>Effect:</strong> Whoever bled takes 1d4 more necrotic damage. Make a ranged attack with the blood against a different creature you can see within 12 Spaces. On a hit, it deals 1d10 + your Intelligence modifier necrotic damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Hostile Transfusion",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You rip the blood out of the target, adding it to your own.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Bloodied, and have a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood that you are Grappling, or that is helpless or willing.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your two Strikes. On a hit, it deals 3d8 more necrotic damage, and you regain half of that in Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Thundering Heartbeat",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You amplify the sound of your heartbeat to the point where it jangles the nerves and disrupts the focus of your enemies.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Until the start of your next turn, creatures in range have Disadvantage on Perception checks to hear, on Concentration checks, and on the first Wisdom save each makes. A creature that fails a save in that time is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Bloody Fury Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>The worse you bleed, the worse they do.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Bloodied. The stance does nothing while you aren't.</li><li><strong>Effect:</strong> Each hit with a piercing or slashing weapon makes the target take 1d4 damage at the start of each of its turns. Two of these can add together. It needs blood.</li><li><strong>Duration:</strong> 1 minute, or until someone spends ◆ to stop all of the bleeding.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Septic Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature with blood that is Bloodied or taking repeating damage.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes 1d12 poison damage, and is Poisoned and Rattled until the end of its next turn.</li><li><strong>On a success:</strong> Half the poison damage, and it is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Arterial Spray",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You slash at a creature's arteries, hoping to exsanguinate it.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> 2 Hit Dice, which you spend, and a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood.</li><li><strong>Effect:</strong> Make one melee Strike. It uses both of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes necrotic damage equal to half of the Hit Points it has left, up to 10 times your Proficiency Bonus.</li><li><strong>On a success:</strong> It is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Sanguine Fusillade",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You steel your resolve, preparing yourself to weaponize any bloodshed that happens in the next few moments.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, each time you deal or take piercing or slashing damage in melee, you can do this for free: whoever bled takes 1d4 more necrotic damage, and you make a ranged attack with the blood against a different creature you can see within 12 Spaces. On a hit, it deals 1d10 + your Intelligence modifier necrotic damage.</li><li><strong>Limit:</strong> 3 times at most. Only a creature with blood can bleed, and nothing else adds damage to these attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

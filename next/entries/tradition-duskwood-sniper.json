@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b56f96ea383702420de47c",
+  "name": "Duskwood Sniper",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Shadow Shot Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Through camouflage, positioning, and cover, you make yourself very difficult to spot with little effort.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your first ranged attack each turn while Hidden doesn't end Hidden. Later attacks do. Your Speed is 2 Spaces.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Thread the Needle",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Free",
+    "description": "<em>Carefully timing your shots, you can aim for a tiny flaw in cover in order to strike your target as though it were not there.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Before a ranged Strike, once a turn.</li><li><strong>Effect:</strong> That Strike ignores half and three-quarters cover.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 1,
+    "name": "Sniper Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Patience pays off, and with careful calculations and an enemy foolish enough to stand still, you can strike with marvelous accuracy at incredible range.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If you and your target haven't moved since your last turn, long range doesn't give you Disadvantage this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Overwatch",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Keeping a watchful eye on an area with a shot prepared while waiting for your target is second nature to you.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> Your weapon's normal range.</li><li><strong>Area:</strong> 2 Spaces by 2 Spaces.</li><li><strong>Effect:</strong> Until the end of your next turn, when a foe you can see enters or leaves the area, you can use your Reaction to make a ranged Strike against it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Quickshot Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Repositioning while under attack is an important skill for most, but for one who favors long range killing it becomes much more important.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once a turn, after you make a ranged Strike at a target within 6 Spaces, spend ◆ to make one more ranged attack with Disadvantage. It doesn't count toward your two Strikes, and you can't use a maneuver with it.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Pinning Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Whether you pin your target by driving a bolt through their body or their clothing to bind them to a wall, your accuracy is frightening.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Dexterity, if you deal damage.</li><li><strong>On a failure:</strong> The target is Restrained until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Split the Arrow",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>With uncanny speed and accuracy, you fire a second shot after a successful strike, targeting the same wound you've just inflicted.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a ranged weapon.</li><li><strong>Effect:</strong> A second shot hits the same target. It takes piercing damage equal to your weapon's ability modifier + your Proficiency Bonus.</li><li><strong>Limit:</strong> This isn't an attack, so it triggers nothing else.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Fade to Darkness",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Carefully timing your shots to spend as little time as possible exposed from cover, you make it almost impossible to locate the source of fire.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Before any attack this turn, while you have cover.</li><li><strong>Effect:</strong> Until the start of your next turn, checks to find you have Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Blinding Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>In some situations disrupting your target is a more reasonable expectation than killing them with one shot.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It has Disadvantage if you scored a Critical Hit.</li><li><strong>On a failure:</strong> The target is Blinded for up to 1 minute, or until someone spends ◆◆ to clean its eyes. If your Narrator agrees, a Critical Hit also costs it an eye.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Silencing Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Spellcasting is one of the most dangerous forms of combat one can employ against you, and you are prepared to punish it harshly.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you can see within 12 Spaces, and within your weapon's normal range, casts a spell.</li><li><strong>Effect:</strong> Make a ranged attack. On a hit, the target takes piercing damage equal to your weapon's ability modifier + your Proficiency Bonus, and makes a Constitution save against your Maneuver DC. On a failure, the spell fails and its Mana is spent.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Vital Shot",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With intense focus and careful aim, you seek to inflict the maximum harm with minimal shots fired.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses both of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless.</li><li><strong>Limit:</strong> Other extra damage is added once. A Critical Hit doubles the dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Driving Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your accuracy and your knowledge of a creature's center of gravity afford you an incredible ability to use ranged attacks to push enemies away by striking them just so.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a ranged attack within normal range.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A Medium or smaller target is pushed up to 3 Spaces. A bigger one is pushed 1 Space.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Headshot",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Striking the brain of a creature can be a lethal shot, but in some cases it disorients, disables, or redirects an enemy to lash out at anyone within range.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Intelligence, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> The target is Confused for up to 1 minute.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Called Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With practice, incredible shots can be made with apparent ease.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Roll 2d20 for the first one. You hit if either die hits, and it is a Critical Hit if both would.</li><li><strong>With Advantage:</strong> Roll 3d20. You hit if any die hits, and it is a Critical Hit if two would.</li><li><strong>With Disadvantage:</strong> Roll 3d20. You hit only if two dice hit, and it is a Critical Hit only if all three would.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Dispatch",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>Your skill and precision allow you to quickly and efficiently eliminate targets that are not a significant threat to you.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses both of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit, the target is Bloodied after the damage, and its Challenge Rating is half your level or lower.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

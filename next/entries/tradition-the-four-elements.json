@@ -1,0 +1,163 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b58b2488b45a944b60f8b7",
+  "name": "The Four Elements",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Fluid Motion (Water/Air)",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>The power of your chosen element carries your strikes farther than your arms can reach.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your unarmed strikes reach 1 Space farther.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Elemental Hammer (Earth/Fire)",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>The power of your chosen element runs through your fists.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your unarmed strikes deal thunder damage (Earth) or fire damage (Fire). Your first hit with one on each of your turns deals 1d4 more.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Four Elements Defense",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You call on your element to protect you.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Effect:</strong> Choose one that fits what is happening.</li><li><strong>Water:</strong> you make a Dexterity save against a maneuver. Gain an Expertise Die on it.</li><li><strong>Earth:</strong> you fail a save against falling Prone. Roll again. Or you are pushed or pulled. Move 1 Space less.</li><li><strong>Fire:</strong> a creature uses Overrun or Press the Attack on you. Attack it in melee.</li><li><strong>Air:</strong> you fail a save or check against being Grappled or Restrained. Roll again.</li></ul>",
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Four Elements Leap",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You run with the four nations at your back.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed. The bonus lasts until the end of your next turn.</li><li><strong>Water or Earth:</strong> your movement doesn't trigger opportunity attacks.</li><li><strong>Fire or Air:</strong> your Speed is 2 Spaces higher, and you jump 2 Spaces farther and higher. This counts for this Move too.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Elemental Defense (Water/Fire)",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You turn a blow aside with water or flame.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Effect:</strong> You take less damage, by 1d10 + your Wisdom modifier. The attacker takes basic melee damage, as cold (Water) or fire (Fire).</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Steady Feet, Steady Mind (Earth/Air)",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Neither stone nor wind is easily stopped.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fail a save that would lower your Speed.</li><li><strong>Effect:</strong> Roll again. You must use the new roll, but your Speed isn't lowered even if you fail.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "The Way is Blocked",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>The ground around you answers your elemental mastery.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You enter a stance.</li><li><strong>Effect:</strong> The Spaces within your reach are Difficult Terrain for your foes until that stance ends.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Clear Space (Water/Earth)",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>A wave of water or stone rolls out from you.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> It takes basic melee damage and is pushed 3 Spaces.</li><li><strong>On a success:</strong> It is pushed 1 Space.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Expel Weapon (Fire/Air)",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Heat or wind tears a weapon out of your foe's hands.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Constitution or Intelligence, whichever it prefers.</li><li><strong>On a failure:</strong> It drops what it is holding up to 3 Spaces away. If you have a free hand, you can catch it.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Four Elements Harmony",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Channeling the elements you know into a powerful hybrid stance, you gain the following benefits based on your chosen element.</em>",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Effect:</strong> Choose an element when you enter this stance.</li><li><strong>Water:</strong> your unarmed strikes reach 2 Spaces farther.</li><li><strong>Earth:</strong> while you fight unarmed, a creature that fails a Strength or Dexterity save against your maneuvers or focus features also falls Prone.</li><li><strong>Fire:</strong> your Critical Hit range is 1 wider, to 17 at best.</li><li><strong>Air:</strong> your Moves don't trigger opportunity attacks, your Speed is 2 Spaces higher, and you jump 2 Spaces farther.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Elemental Impact",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You bring the force of your element down on a distant point.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 12 Spaces.</li><li><strong>Area:</strong> Burst 2.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes damage equal to two hits with your unarmed strike, or half on a success. The type is cold (Water), fire (Fire) or thunder (Earth or Air).</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Unbound Elements",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You call on the elements to move freely and never be trapped. Choose one when you enter this stance.</em>",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Effect:</strong> Choose an element.</li><li><strong>Water:</strong> you ignore Difficult Terrain, can move through foes' Spaces, and don't trigger opportunity attacks.</li><li><strong>Earth:</strong> you have a Burrow Speed equal to your Speed, and Blindsight out to 2 Spaces.</li><li><strong>Fire:</strong> once on each of your turns, you can teleport up to your Speed in place of a Move.</li><li><strong>Air:</strong> you have a Fly Speed equal to your Speed. If you end your turn in the air, you gain 1 Fatigue.</li><li><strong>Duration:</strong> 1 minute.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Inescapable Judgement (Water/Air)",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You pull the air from a creature's lungs or close its head in a ball of water.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 12 Spaces.</li><li><strong>Target:</strong> A creature. One that doesn't need to breathe always succeeds.</li><li><strong>Save:</strong> Constitution. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It takes 6d8 + your Wisdom modifier bludgeoning damage and can't breathe or speak. Each time it fails again, it takes 2d8 more.</li><li><strong>Duration:</strong> 1 minute.</li><li><strong>On the first success:</strong> Half damage only.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Step of Lava",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>The broken ground glows and begins to melt.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You make Difficult Terrain.</li><li><strong>Effect:</strong> A foe that enters it or starts its turn there takes fire damage equal to your basic melee damage, once a turn.</li><li><strong>Duration:</strong> 1 minute, or until the Difficult Terrain ends.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

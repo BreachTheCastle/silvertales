@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5c06fd6cd891b4c8f2496",
+  "name": "Sanguine Knot",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Doubleteam",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Working in tandem with an ally, you fray the defenses of an opponent so your companion can better land a strike.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Effect:</strong> The next ally within 4 Spaces who hits it in melee can Grapple it, or push it 2 Spaces, for free. It makes the usual save.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Legion Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You strike your foes in such a way as to leave an opening for your allies to follow-up.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you score a Critical Hit, an ally who has the target within reach can use their Reaction to attack it.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Shield Wall",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Falling into step with a fellow warrior and putting both of your shields together makes each of you harder to hit.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You and an ally next to you both have shields.</li><li><strong>Effect:</strong> You both have +2 AC while the ally stays next to you and can act. This doesn't add to Guard.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Shoulder Check",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Watching a companion under attack infuriates you and you fling yourself at their opponent with a powerful shove.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach attacks an ally in melee.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It is shoved 2 Spaces, and you follow it up to 2 Spaces without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Back To Back",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>You know how to fight while surrounded by foes and can quickly instruct an ally on how to move in concert to survive against an overwhelming number of foes.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An ally next to you, and neither of you mounted.</li><li><strong>Effect:</strong> You both have +2 AC while the ally stays next to you and can act. This doesn't add to Guard. You each also gain one more Reaction, for an opportunity attack or a maneuver.</li><li><strong>Duration:</strong> Until the start of your next turn.</li><li><strong>Limit:</strong> Extra Reactions from different maneuvers don't add together.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Double Tackle",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You and an ally tackle a foe together, your combined strength forcing them to the ground.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature up to one size bigger than you or your ally.</li><li><strong>Effect:</strong> Move up to 4 Spaces to stand next to it. An ally you can see can use their Reaction to do the same.</li><li><strong>Save:</strong> Strength, if you both reach it.</li><li><strong>On a failure:</strong> It falls Prone.</li><li><strong>All in:</strong> You and your ally can both fall Prone to make it fail.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Dual Grapple",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You join in a grapple instigated by an ally.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature your ally is Grappling, within your reach.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It is Restrained until the grapple ends. You or your ally, your choice, is also Restrained.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Follow-Up Topple",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>As your ally strikes an opponent, you seize the moment of imbalance to knock them down.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An ally within your reach hits a creature in melee.</li><li><strong>Effect:</strong> Make a melee attack against the same creature.</li><li><strong>Save:</strong> Dexterity, if you hit.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Hurl Ally",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You throw your ally at an opponent, lending them extra power.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A willing ally within your reach, smaller than you.</li><li><strong>Effect:</strong> Throw them up to 4 Spaces, next to a creature. They can use their Reaction to make a melee attack against it.</li><li><strong>Save:</strong> Dexterity, if they hit.</li><li><strong>On a failure:</strong> The hit is a Critical Hit. If it already was, it deals the most damage it can.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Look At Me!",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Your strikes make foes hesitate, leaving openings for your allies to move free of danger.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Each time you attack a creature in melee, choose an ally within your reach. They don't trigger opportunity attacks from it until the start of your next turn, and their next melee attack against it before the end of their next turn has an Expertise Die.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Bodyguard",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You interpose yourself to take a hit for your ally.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack hits an ally within your reach.</li><li><strong>Effect:</strong> Swap places with them. It hits you instead, for half damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Brotherhood Stance",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>By focusing on keeping enemies off-balance, you help allies attack more effectively.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once a turn, when you hit in melee, you can also Aid an ally for free.</li><li><strong>On a Critical Hit:</strong> Attacks against that ally have Disadvantage until the start of their next turn.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Doubletime",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You execute a perfect retreat that distracts enemies and allows your companions to fall back beside you.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> You and up to 3 allies within your reach.</li><li><strong>Effect:</strong> Move up to your Speed without triggering opportunity attacks. Each ally can use their Reaction to do the same.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Rallying Cry",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You offer inspiring encouragement to an ally and they gain their second wind.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack damages an ally you can see who can hear you.</li><li><strong>Effect:</strong> They regain Hit Points equal to twice your Proficiency Bonus + your level.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "United We Stand",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<p><em>You and your allies combine forces and attack a single foe with devastating results.</em></p>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make a melee attack against a creature. This uses both of your Strikes. Each willing ally within your reach can use their Reaction to attack it in melee too.</li><li><strong>Two hits:</strong> it takes more damage equal to your Proficiency Bonus.</li><li><strong>Three hits:</strong> double that damage, and it falls Prone.</li><li><strong>Four or more:</strong> the same, and it is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

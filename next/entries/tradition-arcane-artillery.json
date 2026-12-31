@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b463388028ec363b81e18e",
+  "name": "Arcane Artillery",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Artillery Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>It can be incredibly hard to pin down a mystical archer.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once on each of your turns, spend ◆ to teleport up to 2 Spaces to an empty Space you can see. It is 3 Spaces if your Proficiency Bonus is +4 or higher.</li><li><strong>Better than walking:</strong> You can do this while Grappled or Restrained.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Firespark",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a snap of your fingers, your ranged weapon glows red with heat.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals fire damage instead of its own type, and 1d4 more. It lights anything flammable that nobody is holding.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Sentinel Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Even as you strike your foe your ally never leaves the periphery of your vision, that your vigilance does not end.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Someone or something within your weapon's normal range.</li><li><strong>Effect:</strong> Until the start of your next turn, when a foe comes next to it, you can use your Reaction to make a ranged attack against that foe.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Serpent Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Venomous hissing rings out as your attack streaks toward your target and the fangs of the viper find their mark.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals 2d4 more poison damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Gemini Sprint",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Free",
+    "description": "<em>As you rush toward your goal you split into two, each racing forward.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> When you Move, once a turn.</li><li><strong>Effect:</strong> Choose two Spaces you could reach. You are in one, and an illusion of you is in the other until the end of your next turn. It has your AC and 1 Hit Point. The next attack against you before then has Disadvantage.</li><li><strong>Run and shoot:</strong> If you Move again this turn, the illusion moves too, and you can Strike at any point along the way.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 2,
+    "name": "Ramshot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>As your missile flies it is infused with the strength of the charging ram.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes with a ranged weapon.</li><li><strong>Save:</strong> Strength, for each creature you hit.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Seeking Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Your missile curves through the air to strike true.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes with a ranged weapon. Until the start of your next turn, darkness, fog and rain don't give your ranged attacks Disadvantage if you know which Space the target is in.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Smokescreen",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With an explosive pop on impact your attack releases noxious smoke.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, smoke fills 3 by 3 Spaces around the target until the end of your next turn.</li><li><strong>Save:</strong> Constitution, when a creature starts its turn in the smoke or moves through it. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It has Disadvantage on Perception and Investigation checks for 1 minute.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Target Lock",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>After striking a telling blow, your following attacks strike true.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You score a Critical Hit with a ranged weapon.</li><li><strong>Effect:</strong> Until the end of your next turn, your ranged weapon attacks can't miss that target, even on a 1.</li><li><strong>Limit:</strong> This works on 3 attacks at most.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Phasing Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>As your ranged attack leaves your hand it fades to translucency, and returns when it strikes the target.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. It ignores all cover, even total cover, and goes through a wall up to 4 Spaces thick. You must know which Space the target is in.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Piercing Shot",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With a flash of force pressing it onward, your attack drives through your target, and several others.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A line 10 Spaces long and 1 wide.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures in it.</li><li><strong>Effect:</strong> Make a ranged attack against each. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Defensive Shooter",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Responding to aggressive movement, you attack any who draw too near with a binding shot.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When a creature moves into or out of a Space within 3 Spaces of you, you can use your Reaction to make a ranged attack against it.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> Its Speed is 0 until the start of your next turn.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Wind's Rebuke",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>The wake of your arrow drags tempest winds against your foes.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A line 3 Spaces wide, from you to a target within 12 Spaces.</li><li><strong>Target:</strong> Each Large or smaller creature in it.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It takes 6d6 bludgeoning damage and is pushed away from you: 1 Space if Large, 2 if Medium, 3 if Small, 4 if smaller.</li><li><strong>On a success:</strong> Half damage only.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Arrowstorm",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>Firing a single arrow results in a tempest of danger as it splits into dozens in flight.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A cone 6 Spaces long, starting at a point within 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged attack against each creature there. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Arrow of Death",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>With a whisper of death singing behind it, your arrow spells doom for your foes.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged attack. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> The hit is a Critical Hit and deals 6d6 more damage, which isn't doubled. If it would have been a Critical Hit anyway, it deals triple damage instead of double.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

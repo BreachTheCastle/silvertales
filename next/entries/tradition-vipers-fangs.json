@@ -1,0 +1,152 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b59f3786e7d6de14a33166",
+  "name": "Viper's Fangs",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Blinding Dust",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 1d4 poison damage and is Blinded until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Sapping Toxin",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It takes 1d4 poison damage and gains 1 Fatigue for 1 minute. If it already has 2 from this, it is Rattled until the end of your next turn instead.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Liquid Tinnitus",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Poisoned until the end of your next turn, and Deafened for 1 hour.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Virulent Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Named poisons you use, such as curare, have your Maneuver DC if it is higher than their own.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Hampering Riposte",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>In response to an attack, you lash out with a blade poisoned with a toxin that makes your enemy sluggish.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Trigger:</strong> A creature within your reach attacks you.</li><li><strong>Effect:</strong> Make a melee attack against it with Advantage. On a hit, it deals 1 slashing damage instead of its own.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Slowed for 1 minute.</li><li><strong>On the first success:</strong> It is Poisoned and Rattled until the end of your next turn.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Piercing Fangs",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Target:</strong> A creature that is Grappling you.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 2d4 more poison damage, and 1d4 at the start of each of the target's turns for 1 minute or until it is given antitoxin.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It lets go of you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Toxic Goop",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison and a tanglefoot bag, which you use up.</li><li><strong>Range:</strong> 4 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with the bag. It is one of your two Strikes this turn. On a hit, the target is Grappled and Poisoned.</li><li><strong>Getting free ◆:</strong> It makes a Strength save. The goop also has AC 13 and Hit Points equal to your Maneuver DC.</li><li><strong>Duration:</strong> 1 minute.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Shrouding Haze",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison and a smoke bomb, which you use up.</li><li><strong>Area:</strong> Burst 1 around you is Heavily Obscured, and Burst 2 is Lightly Obscured.</li><li><strong>Save:</strong> Constitution, when a creature enters the cloud or starts its turn there. Once a turn. You are immune.</li><li><strong>On a failure:</strong> It is Confused until the end of its next turn.</li><li><strong>Duration:</strong> 1 minute, or until a strong wind blows it away.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Warrior's Bane",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Trigger:</strong> A creature within your reach attacks you.</li><li><strong>Effect:</strong> Make a melee attack against it.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> For 1 minute, it takes 2d6 acid damage the first time each turn that it attacks in melee, Moves, or makes a Strength or Dexterity check. Antitoxin ends it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Disturbing Venom",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom, if you hit.</li><li><strong>On a failure:</strong> It takes 2d6 more psychic damage and gains 1 Strife for 1 minute. If it already has 2 from this, it is Frightened of you for 1 minute instead, and repeats the save at the end of each of its turns.</li><li><strong>On a success:</strong> Half the psychic damage only.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Viper Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You focus, granting yourself the split-second reaction speed of a viper.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once a round, when you have no Reaction left, you can spend 1 Exertion to gain one more.</li><li><strong>Limit:</strong> Extra Reactions from different maneuvers don't add together.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Paralyzing Strike",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of curare, which you use up.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 2d6 more poison damage.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Paralyzed for 1 minute. It has 1 AP, and can only use it to repeat the save.</li><li><strong>On the first success:</strong> It is Slowed for 1 minute instead.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Mind Cracker",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 1 dose of basic poison, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Dexterity. It repeats this as a Constitution save at the end of each of its turns.</li><li><strong>On a failure:</strong> It takes 2d8 poison damage, and has Disadvantage on Intelligence, Wisdom and Charisma checks and saves for 1 minute.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

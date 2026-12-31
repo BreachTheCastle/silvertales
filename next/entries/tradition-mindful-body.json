@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69bf01a84341844e25190238",
+  "name": "Mindful Body",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Always Prepared",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You are always looking for the right opportunity.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Get ready to use your Reaction. Choose a trigger, and one of these to do when it happens: attack once, Move, Aid, Hide, or use an object. You can't ready a spell this way.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Anticipated Intercept",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You intuit your enemy's movements and hamper them.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see a creature start to move.</li><li><strong>Effect:</strong> Move up to your Speed to a Space next to where it started.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Its Speed is 0 for the rest of its turn.</li></ul>",
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Blind Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Even when you can't see, you are able to sense your environment.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have Blindsight out to 2 Spaces, and being Blinded doesn't hurt you against creatures that close.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Gunner's Focus",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Bringing a heightened focus to the gunner's seat, you can make a difficult shot seem easy.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vehicle's direct or indirect fire weapon.</li><li><strong>Effect:</strong> Attack with it with Advantage. It is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Elusive Maneuvering",
+    "prerequisites": "",
+    "exertion_cost": "1 or 2",
+    "action_type": "1 AP",
+    "description": "<em>You are ever-present in the moment, allowing you to evade foes with ease.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> For 1 Exertion, Move up to your Speed without triggering opportunity attacks. For 2, take the Full Defense action for 1 AP. Attacks against you have Disadvantage until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Martial Alacrity",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>With a little quick thinking on your feet, you can adjust your attack strategy to find additional ways to hit an opponent.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Then make two unarmed strikes against the last creature you attacked. They don't count toward your two Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Thoughtful Assistance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Free",
+    "description": "<em>You have a level of awareness and the presence of mind to support an ally in need.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Once on your turn.</li><li><strong>Effect:</strong> Aid an ally.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 3,
+    "name": "Assess Defenses",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>A quick scan reveals weaknesses you can exploit.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your Strikes this turn have Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Calculated Trajectory",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You instantly calculate and adjust your aim.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You make a ranged weapon attack.</li><li><strong>Effect:</strong> You have an Expertise Die on it. With a pistol, a rifle, or a light or medium caster, you can ignore half and three-quarters cover instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Psychosomatic Encouragement",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You can uplift an ally's spirits and boost their endurance.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally within 6 Spaces who can sense you.</li><li><strong>Effect:</strong> They gain temporary Hit Points equal to 1d6 + your Proficiency Bonus + your Wisdom or Charisma modifier, whichever you choose.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Kinesthetic Geometry",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You instinctively identify and leverage the perfect angles and impact points for throwing your weapon.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes with a ranged or thrown weapon. Until the start of your next turn, your thrown weapons have double range and an Expertise Die on attack and damage rolls. A hit that isn't piercing damage brings the weapon back to your hand.</li><li><strong>Follow up:</strong> When it comes back, you can use your Reaction and 1 Exertion to attack a creature within your reach with it.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Pilot's Trance Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You put your game face on as you strap into the pilot's seat.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are piloting a vehicle.</li><li><strong>Effect:</strong> While you do:</li><li>You have an Expertise Die on checks to drive or pilot it.</li><li>You can make it accelerate as a Reaction.</li><li>The first attack each round against you, the vehicle, or anyone or anything in it has Disadvantage, unless the vehicle is Titanic.</li><li>In a collision, roll the damage twice. Your vehicle takes the first roll minus the second. If that is 0, there is no collision.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Tactical Retreat",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>When you realize an expedient exit is needed (perhaps due to the arrival of enemy reinforcements), you can quickly identify the best route and create the space for you and your allies to make a hasty escape.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature's turn starts or ends.</li><li><strong>Effect:</strong> Make a Deception check with Wisdom against a foe's passive Perception. On a success, you and your allies within 6 Spaces can each move up to twice your Speed without triggering opportunity attacks. In a ship battle, this covers the same region, and you can go to astral speed.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Starfield Vision",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>While aboard a great skyship, you can recognize patterns and strategies, then intuit and perform actions that could dynamically tilt the battle in your favor.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are crewing a deck.</li><li><strong>Effect:</strong> Use a system action from that deck. Its attacks have Advantage, and saves against it have Disadvantage. You and each ally you talk to gain an Expertise Die for one attack, check or save before the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Sympathetic Heart Stop",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>By first aligning with then clashing violently against the exact rhythm of your opponent's movements, breath, and even heartbeat, your physical touch interrupts their life force.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A living creature you touch. One that can't be Stunned always succeeds.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 6d8 + your Wisdom modifier psychic damage, and is Stunned until the end of your next turn.</li><li><strong>On a success:</strong> Half damage, and it is Slowed for the same time.</li><li><strong>The price:</strong> You are Rattled until the end of your next turn.</li><li><strong>Limit:</strong> This uses both of your Strikes.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

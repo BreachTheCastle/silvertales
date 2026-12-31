@@ -48,9 +48,10 @@ If an older page and New Core Rules disagree, New Core Rules are right.
 | Ready to play | Still the older text |
 | All the pages in New Core Rules | The other rules pages |
 | Weapons, armor and shields | Magic items, apart from their prices |
-| Equipment, with silver prices and Item Slots | Spells and combat maneuvers |
-| Fighter and Warcaster, with all their archetypes | The other classes |
-| | Heritages, feats and monsters |
+| Equipment, with silver prices and Item Slots | The other classes and their archetypes |
+| Fighter and Warcaster, with their archetypes | Heritages and feats |
+| All combat maneuvers | Monsters |
+| All cantrips, and the spells those two classes can take | The other spells |
 
 ## Changing a character over
 

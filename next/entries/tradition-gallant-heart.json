@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d9f90922ee6ac8cae6a0",
+  "name": "Gallant Heart",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Challenger's Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. The first time you hit, make a Persuasion check against its passive Insight. On a success, it has Disadvantage on attacks against anyone but you until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Engender Doubt",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature misses you in melee.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Socialite Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Persuasion checks in a fight.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Stylish Tumble",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Tumble through a creature's Space. You can make a Charisma save instead of a Dexterity save, with an Expertise Die if you are proficient in Performance. The die is one size bigger if you specialize in acting or dancing.</li><li><strong>On a success:</strong> It can't make opportunity attacks against you until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Honourable Bout",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see or hear you, with a clear path to you.</li><li><strong>Effect:</strong> Make a Persuasion check against its passive Insight. On a success, you are Fixated on each other until the end of your next turn. It must use its Moves to come to you by a safe path, and you both have Disadvantage on attacks against anyone else.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Overconfident Gambit",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You are about to Strike, Tumble or use a basic maneuver.</li><li><strong>Effect:</strong> Boast about it first. You can't use Expertise Dice on it. If your first roll succeeds, each ally within 6 Spaces who saw it has Advantage on their next attack, check or save.</li><li><strong>Duration:</strong> Rounds equal to your Charisma modifier, at least 1. It is 1 minute if you rolled a natural 20.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Wink and Smile",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>A tossed rose, a blown kiss—you acknowledge someone whose eye was caught by your swagger.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see you.</li><li><strong>Effect:</strong> Make a Performance check against its passive Insight. On a success, it is Fixated on you until the end of your next turn, and has Disadvantage on attacks against anyone else.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Formal Introduction",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You announce yourself, why you're here, and what you're about to do. From your opponent's reaction, you can take their measure.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature in the fight that shares a language with you and that you haven't damaged.</li><li><strong>Effect:</strong> Give your name and one important fact, such as a title, a goal or a secret. Make a Persuasion check against its passive Deception. On a success, it tells you the same about itself. On a failure, it misleads you.</li><li><strong>Limit:</strong> Once a fight, and once every 24 hours for each creature.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Sporting Chance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Confident in your ability to prevail, you handicap yourself, granting your opponent a chance at victory and renewing your resolve.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach attacks you or makes you save, before the roll.</li><li><strong>Effect:</strong> Until the end of your next turn, it gains an Expertise Die on attacks against you, and you have Advantage on saves against being Charmed, Fixated, Frightened or Rattled. If you have one of those now, repeat the save against it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "To My Side",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You beckon someone to your side with infectious fervor, be they stranger or comrade-in-arms.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally within 6 Spaces who can see you.</li><li><strong>Effect:</strong> They can use their Reaction to move up to their Speed in a straight line toward you, without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Bravado Taunt",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You open your guard in a brazen display of confidence, daring your foes to strike you.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Each foe you choose that has you within its reach.</li><li><strong>Save:</strong> Charisma.</li><li><strong>On a failure:</strong> It must use its Reaction to attack you.</li><li><strong>After that:</strong> You gain 10 temporary Hit Points for each one that missed, counting up to your Charisma modifier, at least 1. Then make a melee attack against one of them. This uses both of your Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Impeccable Presence",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>The icon of decorum, your presence leaves no doubt of your whereabouts. When you have the attention you seek, you can add extra flourish that makes hearts swoon.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You and your allies within 6 Spaces always know where each other are, and can target each other as if you could see. You also always know where any creature Fixated on you is.</li><li><strong>Ending it:</strong> If you end this on your turn, each creature Fixated on you is also Rattled for as long as that lasts.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Triumphant Return",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Not to be kept down, you return to the battle, defiant and ready for more.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You regain Hit Points at 0.</li><li><strong>Effect:</strong> Stand up for free and keep all your AP on your next turn. Then up to three creatures who can see you gain an Expertise Die on their next attack, check or save within 1 minute. You can do this while Incapacitated.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Captivating Speech",
+    "prerequisites": "",
+    "exertion_cost": "5",
+    "action_type": "2 AP",
+    "description": "<em>Through moving words, you stir the hearts of your allies and captivate your enemies so completely that your allies go unseen.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Target:</strong> Up to six creatures within 6 Spaces that can hear you.</li><li><strong>Effect:</strong> Make a Persuasion check, then choose one of these for each target.</li><li><strong>Captivate:</strong> If your check beats its passive Insight, it makes a Wisdom save. On a failure, it is Fixated on you for 1 minute, with Concentration, while it can hear you. Your allies more than 2 Spaces from you are Hidden from it until they attack, touch it or make a loud noise.</li><li><strong>Inspire:</strong> It gains temporary Hit Points equal to your Proficiency Bonus + your Charisma modifier. Choose Charmed, Fixated or Frightened. It can't be affected by that for rounds equal to your Charisma modifier, at least 1. If it has it already, it is paused.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "To The End",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>A duel is not fittingly dramatic without the proper stakes. You lock blades with a worthy foe, and fight to the bitter end. To the winner goes the glory.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see or hear you, with a clear path to you, and a Challenge Rating of at least half your level.</li><li><strong>Effect:</strong> Make a Persuasion check against its passive Insight.</li><li><strong>Save:</strong> Wisdom, if you succeed. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> You duel, and are Fixated on each other. You both must close in and make at least one melee attack against each other on your turns. Neither can choose to target anyone else, and you both have +4 AC and saves against everyone else.</li><li><strong>It ends early if:</strong> One of you drops to 0 Hit Points or is Incapacitated, one ends a turn out of the other's sight, or you use this again.</li><li><strong>The winner:</strong> If one of you drops to 0, the other gains an Expertise Die on attack and damage rolls for the rest of the fight.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

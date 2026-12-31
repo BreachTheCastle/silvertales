@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5b373106e2bfbf75f0663",
+  "name": "Mist and Shade",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Anticipate Spell",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You make your move while your foe is busy casting a spell.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, when a creature you can see within 1 Space casts a spell, you can use your Reaction to attack it or make a Sleight of Hand check against it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Deceptive Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With practice and training you learn how to shut off your facial reactions amidst battle, taking on a passive countenance from which nothing can be easily gleaned.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Deception and Sleight of Hand checks in a fight.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Painful Pickpocket",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Sometimes a good diversion is presented to you and though a foe might bloody you, your light fingers find opportunity in the exchange.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature hits you in melee.</li><li><strong>Effect:</strong> Make a Sleight of Hand check against it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Perplexing Flurry",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>A rain of short, sharp strikes disorients your enemy.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If all of your attacks this turn are melee attacks on the same creature, it has Disadvantage on attacks against you until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Agile Feint",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You juke left and right, throw sand, whip out your cloak, or otherwise try to distract your opponent and make them vulnerable to attack.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Effect:</strong> You have Advantage on your next weapon attack against it this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Force Hesitation",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>After working your way into an opponent's guard you convince them that every step will lead to a disastrous end, and that to divert their attention away from you for even a moment invites devastation.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Intelligence. It has Advantage if you used this on it already this fight.</li><li><strong>On a failure:</strong> It can't attack anyone but you while you stay within its reach.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Mugging Hit",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>As your enemy howls in pain, you swiftly snatch something away from them.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> If your next melee attack against it hits before the start of your next turn, you can also make a Sleight of Hand check against it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Feinting Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You make a skillful, deceptive strike which your foe doesn't see coming.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Use a Sleight of Hand check as the attack roll.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Pickpocket",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You snatch something from your enemy.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature comes within your reach, or ends its turn there.</li><li><strong>Effect:</strong> Make a Sleight of Hand check against it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Pour",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You quickly dash a container of liquid over your opponent at an opportune moment.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 4 Spaces.</li><li><strong>Effect:</strong> Splash a liquid you hold, such as holy water or a contact poison.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> The liquid hits the target.</li><li><strong>Fires:</strong> You can put out a small fire that isn't magical, up to 1 Space wide.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Blinding Blow Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You pace your attacks in a disruptive flow that makes it easy to follow a strike with maneuvering that temporarily blinds your foes.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you hit in melee, you can spend 1 Exertion to make a Sleight of Hand check against the target's AC. On a success, it is Blinded.</li><li><strong>Save:</strong> Wisdom, at the start of each of its turns.</li><li><strong>On a success:</strong> It can see again.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Spinning Parry",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>A quick step and suddenly you and your foe exchange places.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you in melee.</li><li><strong>Effect:</strong> Make a Sleight of Hand check. If it is higher than the attack roll, the attack misses. You can then swap places with the attacker without triggering opportunity attacks.</li><li><strong>Save:</strong> Wisdom, if you swap.</li><li><strong>On a failure:</strong> The attacker is Stunned until the start of its next turn, so it has no Reaction and attacks against it have Advantage. It keeps its AP.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Steal Momentum",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>A quick jab to a pressure point locks your opponent's joints.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature moves into your reach.</li><li><strong>Effect:</strong> Make a Sleight of Hand check against its AC. On a success, it is Restrained until the start of its next turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Armor Lock",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You swiftly adjust your enemy's armor so that they cannot move.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A creature within your reach in armor.</li><li><strong>Effect:</strong> Make a Sleight of Hand check against its AC. On a success, it is Paralyzed. It has 1 AP, and can only use it to repeat the save.</li><li><strong>Save:</strong> Strength, at the start of each of its turns. It has Disadvantage in heavy armor.</li><li><strong>On a success:</strong> It is free.</li><li><strong>Duration:</strong> 1 minute at most.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Pilfer Object",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You dart forward and snatch an item from a foe just as they start to use it.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within 3 Spaces draws or uses an item.</li><li><strong>Effect:</strong> Move next to it without triggering opportunity attacks.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Take the item, or choose the target it is used on.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

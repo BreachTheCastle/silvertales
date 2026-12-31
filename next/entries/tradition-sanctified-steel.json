@@ -1,0 +1,154 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b4567590cc14afe1d3e1cc",
+  "name": "Sanctified Steel",
+  "description": "<p>Some enemies need special handling. Hunters of werecreatures, the undead, aberrations and fiends have built this tradition out of everything that has ever worked on them. This combat tradition weaves together weapon usage with divine or other radiant power and specialized equipment, often using all three in concert to gain an edge against the most dangerous enemies faced by mortals. Many practitioners are heralds, but any faith, craft, or cause can produce one.</p><p><em>A note on Mana and consumable items: Much like the Cutting Omen combat tradition, the Sanctified Steel tradition has a number of maneuvers that require a practitioner to have a certain amount of unused magical energy available to use them, but the maneuvers themselves do not cause the expenditure of this magical energy. Consumable items such as holy water, silver, and the like are typically expended by the maneuvers in this tradition.</em></p>",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Rapid Silvering",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A silver object at least as big as a coin, which you use up, a metal weapon, at least 2 unspent Mana, and a transmutation spell you can cast.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Your weapon counts as silvered until the start of your next turn. Until then, a creature that silver is made to hurt takes 1d6 more radiant damage from each hit.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Sacred Deluge",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vial of holy water, which you use up, and a bludgeoning weapon.</li><li><strong>Area:</strong> A cone 3 Spaces long.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes 1d8 piercing damage. A fiend or undead also takes 2d6 radiant damage.</li><li><strong>On a success:</strong> Half damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Radiant Salvage",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> You dealt radiant damage this turn.</li><li><strong>Effect:</strong> Make a melee attack. On a hit, it deals 1d4 more radiant damage. This doesn't count toward your two Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Battle Healer Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A healing spell of 1st level or higher you can cast. If you lose it, the stance ends.</li><li><strong>Effect:</strong> The first time each turn you deal melee weapon damage to a foe with a Challenge Rating of at least half your level, you or a conscious ally within 6 Spaces regains Hit Points equal to your Proficiency Bonus.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Turning Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> Turn Undead or a feature like it, with a use left. This doesn't spend it.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> As for that feature, if you hit. Use your spell save DC or Maneuver DC, whichever is higher.</li><li><strong>On a failure:</strong> The target is turned as normal. This affects nobody else.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Stabilizing Critical",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A healing spell you can cast.</li><li><strong>Trigger:</strong> You score a Critical Hit.</li><li><strong>Effect:</strong> A creature at 0 Hit Points within 6 Spaces regains 1d4 + your spellcasting modifier Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Exorcizing Assault",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vial of holy water, which you use up.</li><li><strong>Effect:</strong> Until the end of your turn, your weapon attacks against a possessed creature hurt only the one possessing it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Radiant Arc",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You deal radiant damage with a melee weapon.</li><li><strong>Target:</strong> Two others within 2 Spaces of the target.</li><li><strong>Effect:</strong> Each takes 1d6 radiant damage + your Proficiency Bonus.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Blinding Flash",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A silvered weapon or a polished shield, and a radiant spell you can cast.</li><li><strong>Trigger:</strong> A creature attacks you in melee.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Blinded until the end of its turn, so this attack has Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Escalating Judgment",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vial of holy water, which you use up, and a radiant spell you can cast.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Your first melee hit on it this turn deals 1d4 more radiant damage. Each hit after that uses the next bigger die, up to 1d12.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Radiant Warrior Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A spell that deals radiant damage and that you can cast. If you lose it, the stance ends.</li><li><strong>Effect:</strong> You shed Dim light for 2 Spaces, and:</li><li>Your melee weapons deal 1 more radiant damage, and always count as magical against aberrations, celestials, elementals, fey, fiends and undead.</li><li>When one of those damages you in melee, it takes 1 radiant damage and makes a Constitution save. On a failure, it is Rattled until the end of its next turn. If it fails by 5 or more, it is Blinded too.</li><li>If your weapon has a magic bonus, add it to the DC of your Sanctified Steel maneuvers, up to +2.</li><li><strong>Shine ◆:</strong> Spend 1 Exertion to shed bright light for 6 Spaces and Dim light for 6 more until the start of your next turn. The bright light is sunlight.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Shapeshifter's Bane",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a silvered or magic weapon.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn.</li><li><strong>Save:</strong> Wisdom, for each hit.</li><li><strong>On a failure:</strong> It turns back into its true form. This ends spells such as polymorph and features such as Wild Shape.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Wickedness Breaking Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and Concentration on a radiant spell.</li><li><strong>Effect:</strong> Make one Strike. It uses both of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless. Other extra damage is added once.</li><li><strong>The price:</strong> You then lose Concentration on the spell. On a Critical Hit, you keep it, but the damage isn't doubled.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ],
+  "prerequisites": "Spellcasting, Magic Wielding, Pact Magic, or another feature that gives you Mana"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b59a4dfa14c5a7658225ac",
+  "name": "Surgeon's Precision",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Blooddraw",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>A precise cut can mean the difference between having almost no scar or bleeding to death.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a Strike. It is one of your two Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself.</li><li><strong>Duration:</strong> Rounds equal to your Proficiency Bonus, or until it is healed or someone spends ◆ with a healer's kit.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Get Back",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>When another is wounded, disabled, or compromised, you are able to intervene more rapidly than most.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see an ally within 2 Spaces drop to 0 Hit Points or become Stunned or Paralyzed.</li><li><strong>Effect:</strong> Move into their Space without triggering opportunity attacks. While you stay, they have three-quarters cover, or total cover if you are bigger than them.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Kidney Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>Most people are delightfully unaware of just how many nerves they possess within their internal organs, but you're adept at teaching them.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> The target's Speed is 0, and it has Disadvantage on saves against being Confused or Stunned.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Triage",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a quick and discerning eye, you ascertain how to quickly save your companion.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally at 0 Hit Points within your reach.</li><li><strong>Effect:</strong> They are stable. If you have a healer's satchel or something like it, they regain 1 Hit Point instead.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Adrenal Surge",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By tending to your ally when they need you the most, you allow them to overcome terrible struggles.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Effect:</strong> Make a DC 15 Medicine check. On a success, they ignore 1 Fatigue or 1 Strife for 1 minute. If you have a healer's satchel ready, they can also spend one Hit Die.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Discombobulate",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>While anyone in the world can aim for the head to try and disorient their opponent, those with a knowledge of where nerves lie and the position of the middle ear are more adept at it.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A bludgeoning weapon or an unarmed strike.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Confused for rounds equal to your Intelligence modifier, at least 1.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Undercut Hamstring",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>A swift cut along the back of the knee, or ankle, can severely hamper an enemy's ability to move or even stand.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a slashing weapon.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> The target's Speed is halved until it takes a Long Rest, gets any magical healing, or someone spends ◆◆ to pass a Medicine check against your Maneuver DC.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Medic's Burden",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You are very used to carrying other people off the battlefield.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You can carry one creature up to your size without it slowing you or taking up room.</li><li><strong>Duration:</strong> 10 minutes.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Careful Cleaning",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach that became Blinded, Deafened, Poisoned or diseased in the last minute.</li><li><strong>Effect:</strong> They repeat the save against it, and add your Intelligence modifier, at least +1.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Deep Wounds",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee with a piercing or slashing weapon.</li><li><strong>Effect:</strong> The target takes damage equal to your Intelligence modifier, at least 1, at the start of each of its turns. It doesn't add to itself.</li><li><strong>Duration:</strong> 1 minute, or until magic heals it or someone spends ◆ to stop the bleeding.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Healer's Touch",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A healer's satchel. Use up two of its uses.</li><li><strong>Target:</strong> A willing or Restrained creature within your reach.</li><li><strong>Trigger:</strong> It takes damage, or any turn ends.</li><li><strong>Effect:</strong> It regains 2d8 + twice your Proficiency Bonus Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Create Space",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. In place of one or both, use a healing potion or medicine on an ally within your reach, with its full effect.</li><li><strong>Cover them:</strong> If you attack a creature next to that ally first, attacks against the ally have Disadvantage until the end of their next turn, or they can move without triggering opportunity attacks for that long. You choose.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Emergency Extraction",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see a creature drop to 0 Hit Points.</li><li><strong>Effect:</strong> Move up to half your Speed. If you end within 1 Space of it, move up to half your Speed again and drag it with you. None of this triggers opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Overdose",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> 5 uses of a healer's satchel, 3 doses of poison, or 2 uses of another medicine, which you use up.</li><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Constitution, with Disadvantage if you use poison. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is sick and confused for 1 minute. It has 1 AP on each of its turns and can't use it to attack or cast spells.</li><li><strong>On the first success:</strong> It is Rattled, and its Speed is 2 Spaces lower, until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Resuscitate",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 1 Space that failed its last death save since your last turn.</li><li><strong>Effect:</strong> It has one failed death save fewer, so it lives and can roll again on its next turn. This triggers opportunity attacks.</li><li><strong>Again:</strong> If it fails before the start of your next turn, spend 1 Exertion to do this once more for no AP.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Slash Tendons",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach attacks someone else in melee.</li><li><strong>Effect:</strong> Make an opportunity attack against it.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It can't use that attack for 1 minute. It repeats the save at the end of each of its turns.</li><li><strong>On the first success:</strong> It is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b3b362a492ea8ee8db25a8",
+  "name": "Unerring Hawk",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Pierce the Gap",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "2 AP",
+    "description": "<em>You see through all distractions and obstacles to strike true.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A ranged weapon.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your ranged attacks ignore half cover, and three-quarters cover counts as half.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Harrying Shots",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "1 AP",
+    "description": "<em>Your precise attacks lead an opponent when you want them to go.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, when you hit with a ranged attack, you can deal no damage and push the target 1 Space in a direction you choose instead. This doesn't trigger opportunity attacks.</li><li><strong>Off a cliff:</strong> If the push would send it into danger, it makes a Dexterity save with Advantage to stay put.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Wing Clip",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "1 AP",
+    "description": "<em>You slow your quarry down and keep them from escaping by hobbling their legs or wings.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more damage, and one of the target's Speeds is 2 Spaces lower until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Hunting Stance",
+    "prerequisites": "",
+    "exertion_cost": 3,
+    "action_type": "1 AP",
+    "description": "<em>The hunter must be focused and swift to bring down their prey.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> You have an Expertise Die on attacks against it, and Disadvantage on attacks against anyone else. Your Speed is 2 Spaces higher when you move closer to it, but your passive Perception is 3 lower against others.</li><li><strong>New prey ◆:</strong> Choose a different creature.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Merciless Ambush",
+    "prerequisites": "",
+    "exertion_cost": 3,
+    "action_type": "2 AP",
+    "description": "<em>You've waited until just the right moment to spring your ambush and bring down your quarry.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Hidden from.</li><li><strong>Effect:</strong> Make both of your Strikes. Those against the target have Advantage, even after it sees you, and each hit deals one more weapon die.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "On Task",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "Reaction",
+    "description": "<em>Despite any number of intrusions into your mind or distractions surrounding you, your mind is unimpeded and on task.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An effect makes you Charmed or Confused.</li><li><strong>Effect:</strong> It doesn't.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Oversee",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "Reaction",
+    "description": "<em>Attentive and watchful, you snap off a shot at whatever dared to try and catch you by surprise.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You are surprised and roll Initiative.</li><li><strong>Effect:</strong> Draw a ranged or thrown weapon and make a ranged attack.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Predict Movements",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "1 AP",
+    "description": "<em>Even the swiftest and most erratic quarries have predictable patterns in their movements for the hawk-eyed hunter.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, creatures don't add their Dexterity modifier to AC against your ranged attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Resteady",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "Reaction",
+    "description": "<em>You catch yourself about to blunder, steady yourself, and adjust your aim.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You make an attack roll, before you know if it hits.</li><li><strong>Effect:</strong> Roll again and use the new roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Run Down",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "2 AP",
+    "description": "<em>With your quarry in sight, you make a final sprint to close the distance and strike like a predator pouncing on its prey.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed in a straight line, then make both of your Strikes in melee. The first one has Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Singular Focus",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "1 AP",
+    "description": "<em>No obstacle can impede you, and no noise can distract you—there is only you, your quarry, and your determination to bring it down.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, nothing can give your weapon attacks against it Disadvantage. This includes your second Strike.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Zero In",
+    "prerequisites": "Relentless",
+    "exertion_cost": 3,
+    "action_type": "Reaction",
+    "description": "<em>With one true strike, you are able to rapidly repeat the same movements and land the rest of your strikes on the same exact spot.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Trigger:</strong> You hit with a ranged weapon.</li><li><strong>Effect:</strong> Until the start of your next turn, your attacks against that target have an Expertise Die, and a hit is a Critical Hit. If it would have been one anyway, it deals more damage equal to twice your Proficiency Bonus, and the target falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Stalking Crouch",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "1 AP",
+    "description": "<em>Amidst the chaos of combat, you set your attention on your quarry while keeping yourself hidden from them.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> Hide, with Advantage on the Stealth check. The target's passive Perception is 5 lower against you, and everyone else's is 3 lower. While you stay Hidden and move no more than half your Speed a round, checks to find you have Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Stoic Stance",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "1 AP",
+    "description": "<em>You ignore distractions and focus on the task at hand.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have Advantage on saves against being Frightened or Rattled.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Blood Tracking",
+    "prerequisites": "",
+    "exertion_cost": 2,
+    "action_type": "1 AP",
+    "description": "<em>Every shifted blade of grass and drop of blood tells a story that betrays the prey to the hunter.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 12 Spaces.</li><li><strong>Effect:</strong> You know exactly where every wounded living creature is. Until the start of your next turn, they can't be Hidden from you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

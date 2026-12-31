@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5cc1399b1f746fcbac6f5",
+  "name": "Tooth and Claw",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Bounding Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You leap and bound toward your enemy with animal fury.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Jump up to 3 Spaces in a straight line and make an Acrobatics or Athletics check. If a creature is within your reach when you land, make a melee Strike with that check as your attack roll. It is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Raking Strikes",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You lash out with one strike that sets up another, faster and wilder attack.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, attack the same target once more with Disadvantage.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Ride Enemy",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You leap atop your enemy just as it attacks.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A bigger creature attacks you with a natural weapon.</li><li><strong>Effect:</strong> Use the Grab On basic maneuver. You have Advantage on the save.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Springing Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Every time you step, slide, or turn you do so more quickly than usual and it becomes much easier to hurl yourself about.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You jump 1 Space farther and half a Space higher, and gain an Expertise Die on Acrobatics checks and jumps.</li><li><strong>From 9th level:</strong> You jump 2 Spaces farther and 1 Space higher.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Expert Tumble",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You throw your body across the battlefield, careening around opponents in a route and manner that makes it difficult to anticipate where you'll move next.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> If you move at least your full Speed this turn, you have + your Proficiency Bonus to AC until the start of your next turn. This doesn't add to Guard.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Leaping Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Like a stalking predator you run down your prey and pounce with a lethal attack that throws your opponent to the ground or knocks them back.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Leap up to 8 Spaces in a straight line, then make both of your Strikes.</li><li><strong>Save:</strong> Strength, if your first one hits.</li><li><strong>On a failure:</strong> The target falls Prone or is pushed 2 Spaces, your choice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Primal Intercept",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>The instant you sense an opponent has moved within your guard you immediately attack in response.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you in melee or tries to Grapple you.</li><li><strong>Effect:</strong> Make a melee attack against it first.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Gut Strike",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You instinctively know when you hit an opponent's weak spot and can muster an extra bit of force to devastating effect, causing your foe to suffer momentary fatigue.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a weapon.</li><li><strong>Effect:</strong> The target gains 1 Fatigue for 1 minute, or 2 on a Critical Hit. It can't have more than 2 from this.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Rake",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>With two deft attacks you rend at your opponent, striking at them first to diminish their defenses then delivering a ferocious second blow.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, when you hit a creature in melee more than once in a turn, each hit after the first deals 1d8 more damage.</li><li><strong>Limit:</strong> 2d8 a turn at most.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Wild Capering",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You move through the environment like a cat, running along walls and easily leaping across gaps.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 6 Spaces. Until the start of your next turn, you have a Climb Speed equal to your Speed, and you can always jump at least 3 Spaces far and 2 Spaces high.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Blind Instinct",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You use all your senses to focus your attacks on a single enemy.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have Blindsight out to 6 Spaces.</li><li><strong>Duration:</strong> 1 minute.</li><li><strong>Prey:</strong> When a creature leaves that range, you can use your Reaction to move up to your Speed. Your next melee attack against it before the end of your next turn deals one more weapon die.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Bloody Roar",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>A victorious battle cry strikes fear in the heart of your foes.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. If it hits, you roar. This uses both of your Strikes.</li><li><strong>Area:</strong> Burst 3 around you.</li><li><strong>Target:</strong> Each foe there.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It takes psychic damage equal to three times your Proficiency Bonus, and is Frightened of you until the end of its next turn.</li><li><strong>On a success:</strong> Half damage only.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Mercurial Striking Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By tapping into your basic survival instincts you not only unleash your potential—you make certain that every strike counts.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you roll a 1 or 2 on a damage die of an unarmed strike, a natural weapon or a Light weapon, count it as a 3.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Furious Barrage",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You unleash blow after blow, striking your opponent again and again, oblivious to your surroundings.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Attack one creature in melee, again and again, until you have missed twice or made attacks equal to your Proficiency Bonus. This uses both of your Strikes.</li><li><strong>The price:</strong> Attacks against you have Advantage until the start of your next turn.</li><li><strong>Limit:</strong> 5 attacks at most.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Wounded Animal Gambit",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Playing dead, you surprise your foe with a sudden attack.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You lose Hit Points.</li><li><strong>Effect:</strong> Fall Prone and play dead. Foes who see you believe it. If a creature comes within your reach before your next turn, stand up and use a Tooth and Claw maneuver on it without spending AP. Pay its Exertion as normal. Its melee attacks have Advantage.</li><li><strong>Twice in one fight:</strong> A foe who saw it before makes a Wisdom save. On a success, it knows.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

@@ -19,14 +19,15 @@ If a class or archetype from an older page gives you Exertion but isn't a warrio
 - **Your maneuver DC** is 8 + your Proficiency Bonus + the ability modifier of the weapon you're using.
 - They aren't magical.
 
-| The maneuver's page says | It costs you |
-| Action | {2} |
-| Bonus action | {1} |
-| Reaction | {r} |
-| Part of an attack | The Strike it is part of |
-| Two or more attacks | {2}. It uses both of your Strikes |
+| Cost | What it means |
+| {2} | It uses both of your Strikes, if it says so |
+| {1} | If you attack as part of it, its page says if that is one of your two Strikes |
+| {r} | It needs a Trigger |
+| {f} | You add it to something you already did, once a turn |
 
-If a maneuver costs {1} and lets you attack, that attack doesn't count toward your two Strikes.
+- **Your Strikes:** a maneuver that is one of your two Strikes follows the same rules as any other Strike. If it's your second, it has Disadvantage until you gain Extra Attack.
+- **More Reactions:** if several maneuvers give you an extra Reaction, you only get one.
+- Every maneuver in the combat traditions is already converted.
 
 ## Stances {1}
 

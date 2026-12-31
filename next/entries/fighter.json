@@ -465,7 +465,7 @@
      },
      {
       "count": 1,
-      "name": "Two-Weapon Fighting",
+      "name": "Two weapons",
       "prerequisites": "",
       "description": "<p>When you fight with two weapons, add your ability modifier to the damage of the second one too.</p>"
      },

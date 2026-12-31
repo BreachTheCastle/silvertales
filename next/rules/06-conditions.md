@@ -24,7 +24,7 @@ A Condition takes away part of your turn, and almost never all of it. Two of the
 ## Severe Conditions
 
 | Condition | What it does to you |
-| Confused | You have no Reaction. At the start of your turn roll a d6. On 1 to 3, your first AP must be a Move in a random direction. On 4 to 6, your first AP must be a Strike against the nearest creature |
+| Confused | You have no Reaction. Your first AP each turn moves you 2 Spaces in a random direction |
 | Stunned | You have 1 AP and no Reaction. Attacks against you have Advantage |
 | Paralyzed | You have 1 AP and no Reaction, and you can only use that AP to repeat the save. You fail Strength and Dexterity saves. Attacks against you have Advantage, and a hit from next to you is a Critical Hit |
 | Petrified | You are stone, with no AP and no Reaction. You fail Strength and Dexterity saves. You resist all damage, and don't age |

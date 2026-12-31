@@ -1,0 +1,152 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5a52c7e1437cf77d9fcc0",
+  "name": "Cutting Omen",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Infused Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 2 unspent Mana.</li><li><strong>Use:</strong> Choose a damage type that one of your cantrips or spells deals.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more damage of that type.</li></ul>",
+    "is_stance": false,
+    "description": "<em>You infuse your weapon with latent magical energy and strike with it.</em>",
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Martial Caster Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You steel your resolve and draw on your supernatural power, readying yourself for the battle to come.</em>",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Concentration checks. You can also cast a spell with your Reaction on a turn when you already cast one.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Forceful Defense",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 2 unspent Mana.</li><li><strong>Trigger:</strong> A melee attack hits you.</li><li><strong>Effect:</strong> You have +2 AC against it. If it misses, you can push the attacker 2 Spaces, if it is Large or smaller.</li></ul>",
+    "description": "<em>You respond to an incoming attack with a blast of magical force, driving your opponent back.</em>",
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Magical Reserves",
+    "prerequisites": "",
+    "exertion_cost": "3 or more",
+    "action_type": "1 AP",
+    "description": "<em>You draw upon the strength of your resolve to replenish your magical reserves, albeit at a cost.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Effect:</strong> Regain 1 Mana for every 3 Exertion you spend. You take 1 necrotic damage for each Mana, and nothing can lower it.</li><li><strong>Limit:</strong> Up to half your Proficiency Bonus in Mana, rounded down. Once per Long Rest.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Accursed Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "is_stance": false,
+    "description": "<em>You whisper fell imprecations over your weapon and ready yourself to curse your foes as you wound them.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 2 unspent Mana.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, roll 1d6. The effect lasts until the start of your next turn.</li><li><strong>1:</strong> the target glows. Attacks against it have Advantage, it has Disadvantage on Stealth checks, and it can't be Invisible.</li><li><strong>2:</strong> it is Blinded.</li><li><strong>3:</strong> it has Disadvantage on Intelligence, Wisdom and Charisma checks and saves.</li><li><strong>4:</strong> it has Disadvantage on Strength, Dexterity and Constitution checks and saves.</li><li><strong>5:</strong> it is Poisoned.</li><li><strong>6:</strong> it takes 3d4 psychic damage and is Rattled.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Transform Weapon",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 2 unspent Mana.</li><li><strong>Effect:</strong> Your weapon becomes another weapon you are proficient with. Its magic still works if it fits the new shape. A ranged weapon comes without ammunition.</li><li><strong>Duration:</strong> 1 minute, or until you do this again or let go of it.</li></ul>",
+    "is_stance": false,
+    "description": "<em>You transform your weapon into something more immediately useful.</em>",
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Spellcaster's Jab",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You have learned to flow straight out of the motions of a spell into a weapon attack.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> After you cast a spell with ◆◆ that deals no damage and gives no condition.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your two Strikes.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Ethereal Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "is_stance": false,
+    "description": "<em>You vanish and reappear next to your target, catching them off guard.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 3 unspent Mana, and a movement or teleportation spell you can cast.</li><li><strong>Effect:</strong> Teleport up to 8 Spaces and make a melee Strike with an Expertise Die. It is one of your two Strikes this turn. On a hit, the target is Rattled until the end of its next turn.</li><li><strong>Limit:</strong> Once a turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Dissipating Counter",
+    "prerequisites": "",
+    "exertion_cost": "1 + the spell's level",
+    "action_type": "Reaction",
+    "is_stance": false,
+    "description": "<em>You weave a quick warding symbol with your weapon, cutting hostile magic out of the air.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 5 unspent Mana, and an abjuration spell you can cast.</li><li><strong>Trigger:</strong> A spell you can see flying, such as a ray, bolt or missile, targets you.</li><li><strong>Effect:</strong> The spell has no effect on you. A cantrip costs 1 Exertion.</li><li><strong>Limit:</strong> Doesn't work on spells that fill an area.</li></ul>",
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Battle Mage Stance",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You call upon your latent magical power to infuse your weapon attacks.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Once on each of your turns, you can cast a weaponry cantrip in place of a Strike. Each one after that on the same turn costs 2 Exertion.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Penetrating Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "is_stance": false,
+    "description": "<em>You call upon your magical abilities to pass through an enemy's defenses as if they were not there.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 5 unspent Mana, and a conjuration spell you can cast.</li><li><strong>Effect:</strong> Make a Strike with +20 to hit. It is one of your two Strikes this turn.</li><li><strong>Limit:</strong> It can't be a Critical Hit, and nothing else can add damage or effects to it.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Willful Resilience",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 5 unspent Mana, and an abjuration spell you can cast.</li><li><strong>Effect:</strong> End one condition on you, or one spell of 3rd level or lower. You can do this even if the condition would stop you, or if you are Unconscious with at least 1 Hit Point.</li></ul>",
+    "description": "<em>You summon your will to purge harmful effects from yourself.</em>",
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Absorb Energy",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "is_stance": false,
+    "description": "<em>You can absorb some of the magical energy of spells cast on you for your own purposes.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 6 unspent Mana, and an abjuration spell you can cast.</li><li><strong>Trigger:</strong> A foe's spell of 1st level or higher targets only you.</li><li><strong>Effect:</strong> Regain Mana equal to half the spell's own level, at least 1. The spell still affects you.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+    "ap": "reaction"
+   }
+  ]
+ }
+}

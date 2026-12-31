@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d846f5537bcbce5c3f90",
+  "name": "Comedic Jabs",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Don't Hit Me",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Even a well-told lie of being harmless only works if you're really believing it when you tell it—and in the midst of a pitched fight it's easy to muster some real feeling to briefly fool a foe.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you.</li><li><strong>Effect:</strong> Make a Deception or nonmusical Performance check with Disadvantage against its Insight check. On a success, it attacks someone else it can reach. If there is nobody, it misses.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Jovial Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Just the right amount of lightness to a warrior's step can frustrate an opponent and make them easy to trick.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Acrobatics and nonmusical Performance checks.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Pie To The Face",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>The extremely rapid delivery of food can be not only hilariously satisfying, but also give a warrior an edge in combat.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Something made of food or drink. You are proficient with it.</li><li><strong>Effect:</strong> Make both of your Strikes. Make one of them with the food. If it hits, the target is Blinded until the start of its next turn, or until it uses its Reaction to wipe its eyes.</li><li><strong>Still sticky:</strong> You have an Expertise Die on Intimidation checks against it until it spends ◆ to clean its face.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Quick Spill",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With daring-do and practiced grace you seamlessly fling an obstacle across the floor with surprising swiftness. With some extra effort, you can distract from the violent intent.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Ball bearings, caltrops or oil, which you use up.</li><li><strong>Area:</strong> One Space within your reach.</li><li><strong>Save:</strong> Dexterity, for a creature there. It has Advantage, unless you spend 1 more Exertion.</li><li><strong>On a failure:</strong> On ball bearings or oil, it falls Prone. On caltrops, it takes 1d4 piercing damage, and its Speed is 2 Spaces lower until it regains any Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Pratfall Pull",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Physical comedy resonates best if performed in tandem, and with the right footwork even the unsuspecting can be made into an impromptu stage partner.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fall Prone.</li><li><strong>Target:</strong> A creature next to you.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone with you.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Splash of Humor",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>There's truth to the old adage that practice makes perfect—and you have endlessly practiced splashing people.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Acid, alchemist's fire or something like it, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It is a Critical Hit.</li><li><strong>On a success:</strong> It hits as normal.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "This is Yours",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>A good warrior is ready for anything, but even the most experienced opponents don't expect to receive a gift.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach with a free hand that understands you.</li><li><strong>Effect:</strong> Make a Persuasion or nonmusical Performance check against its Insight check. On a success, it takes what you offer. If you win by 5 or more, it doesn't need to understand you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Just A Giggle",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>Inversion is at the heart of humor, and nothing upends a no-holds barred fight faster than a solid joke.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see you.</li><li><strong>Effect:</strong> Make a nonmusical Performance check against its Insight check. On a success, it laughs until the start of your next turn. It is Stunned. It has 1 AP and no Reaction, and attacks against it have Advantage.</li><li><strong>Old joke:</strong> For the rest of the fight, it has Advantage on this check.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Old Pal",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Sometimes putting on a friendly face and sidling up to an enemy thirsting for your blood is just unexpected enough to work.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see you.</li><li><strong>Effect:</strong> Make a Deception check against its Insight check. On a success, its traits and effects treat you as its ally until the end of your next turn, or until you damage it. It can still attack you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Partner Fall",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>The art of the pratfall is to make the dive to the floor spectacular, and nothing impresses like taking somebody down with you.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature up to one size bigger than you attacks you in melee or uses a basic maneuver on you.</li><li><strong>Effect:</strong> You fall Prone.</li><li><strong>Save:</strong> Dexterity, with Disadvantage.</li><li><strong>On a failure:</strong> It falls Prone too.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Rolling With The Punches",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Suffering in silence is the worst—pain is far easier to bear when you can laugh it off.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You can speak, an ally can hear and answer you, and you cast no spell with spoken words on your last turn.</li><li><strong>Effect:</strong> Once a round, you can take less damage from an attack or spell, by your Proficiency Bonus. If you also fall Prone, it is three times your Proficiency Bonus.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Quick, Drink This",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>No matter how deadly or serious an opponent is, if they can drink, you can splash something down their throat with superlative timing.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Effect:</strong> Make a Persuasion check against its Insight check. On a success, it drinks what you offer, even poison. Something like acid or alchemist's fire deals four times its normal damage, and double its repeating damage.</li><li><strong>Limit:</strong> Once per creature each fight.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Really Very Funny",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>A little bit of slipping, an ungainly flip, or a teetering and unlikely turn disorients even the most perceptive of opponents.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> Burst 12 around you.</li><li><strong>Target:</strong> Each creature that can see you, except allies who know the act.</li><li><strong>Effect:</strong> Until the end of your next turn, it has Disadvantage on Insight checks and on saves against enchantment spells.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Instant Allyship",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>The art of battle is driven as much by the minds of combatants as it is their muscles, and you have made it your business to get into a foe's head, even if only for a brief moment.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you.</li><li><strong>Effect:</strong> Make a Deception check with Advantage against its Insight check. On a success, it attacks someone else it can reach. If there is nobody, it misses. Until the end of your next turn, its traits and effects treat you as its ally, and it can't target you with attacks. This ends if you damage it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Make Them Laugh",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>With unmatched enthusiasm you undertake a fantastic bit of comedic gymnastics—flipping off of walls, slipping into cartwheels, landing in splits, and otherwise making a grand fool of yourself to the absolute delight of those able to see your exhausting display.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a nonmusical Performance check. You draw a crowd equal to half the result, or everyone nearby if that is fewer. Roll 1d20 and add 1 for each of them. On 20 or more, you gain Inspiration. Unless one of the two dice was a natural 20, you gain 1 Fatigue.</li><li><strong>The crowd:</strong> Everyone in it, foes too, has Disadvantage on Insight and Perception checks until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

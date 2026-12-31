@@ -1,0 +1,185 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5c5c84847b061473446ca",
+  "name": "Blazing Starglaive",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Ignition Draw",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": 0,
+    "action_type": "2 AP",
+    "description": "<p><em>You reflexively draw your starglaive and attack with it in one blinding movement.</em></p>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. You draw and light the starglaive for free. It can even fly to your hand from 3 Spaces away, if nobody holds it and the path is clear.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Reactive Re-arm",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<p>When your opponent disarms you, you recall your weapon instantly.</p>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Trigger:</strong> You are disarmed.</li><li><strong>Effect:</strong> Your starglaive teleports back to your hand.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Trusting Stance",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Relaxing your mind, you trust your instincts, allowing your psionic energy to guide your actions.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Effect:</strong> Once on each of your turns, when you roll 9 or lower to attack with it, you can roll again. You must use the new roll.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Blinding Light",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Focusing your mind on your weapon, the illumination from your starglaive intensifies, blinding your foes.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Area:</strong> Burst 2 around you.</li><li><strong>Target:</strong> Each creature there that can see the light.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Blinded until the end of its next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Guided Throw",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You throw your starglaive at your target, and it returns instantly to your hand.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Throw the starglaive to make a melee Strike, and it comes back. It is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "High Ground",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>When you have the high ground, you have the advantage.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Trigger:</strong> A creature at least 1 Space below you, and within your reach, attacks you in melee.</li><li><strong>Effect:</strong> Attack it first.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Imbued Strike",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "2",
+    "action_type": "Free",
+    "description": "<em>You imbue your strike with additional psychic energy.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Use:</strong> When you hit with it, once a turn.</li><li><strong>Effect:</strong> The hit deals 2d6 more psychic damage.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 2,
+    "name": "Pass-Through",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You deactivate your blade momentarily just before it would be blocked by your enemy's, and reactivate it to finish the strike.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive or an energy weapon.</li><li><strong>Effect:</strong> Make a Strike with Advantage. It is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Earthstrike",
+    "prerequisites": "attuned starglaive maul",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You strike the ground with a starglaive maul, causing a psychic shockwave to knock nearby creatures prone.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive maul.</li><li><strong>Area:</strong> Burst 2 around you.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> A creature takes basic melee damage, is pushed 1 Space and falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Psychic Sunder",
+    "prerequisites": "attuned starglaive maul",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<p><em>Focusing your psychic energy, you strike an object with concentrated force.</em></p>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive maul.</li><li><strong>Target:</strong> A Large or smaller object nobody is holding, such as a door.</li><li><strong>Effect:</strong> Make a Strike. It is one of your two Strikes this turn. On a hit, the object breaks. If it is reinforced, you must beat its AC by 4 or more.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Shielded Stance",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You stand firm, deflecting incoming missile attacks.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Effect:</strong> When a ranged weapon attack hits you, you can use your Reaction to add your Wisdom modifier, at least +1, to your AC against ranged attacks until the end of your next turn. This counts against that attack too.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Redirect Bolt",
+    "prerequisites": "Shielded Stance, attuned starglaive",
+    "exertion_cost": "1",
+    "action_type": "Free",
+    "description": "<em>You block a missile and direct it back at your attackers.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Shielded Stance and an attuned starglaive.</li><li><strong>Use:</strong> When your Shielded Stance makes a missile miss you.</li><li><strong>Effect:</strong> Send it at someone else. Make a ranged attack with your Proficiency Bonus and a range of 4 Spaces, or 12 at long range. On a hit, it deals the damage it would have dealt to you.</li><li><strong>Limit:</strong> Times equal to your Proficiency Bonus each round.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 4,
+    "name": "Reeling Strike",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>With a gesture, you telekinetically pull a distant foe towards you and strike them with your starglaive.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Target:</strong> A creature you can sense within 6 Spaces.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It is pulled towards you until it is within your reach or hits something solid. If you can reach it, make both of your Strikes against it now.</li><li><strong>On a success:</strong> You can still make both of your Strikes against anyone you can reach.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Sever Limb",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>With a swift, clean blow you sever the limb of your opponent.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive with a blade or pole.</li><li><strong>Effect:</strong> Make a Strike with Disadvantage. It is one of your two Strikes this turn. It ignores resistance. On a hit, it deals 3d10 more psychic damage.</li><li><strong>Save:</strong> Constitution, if the target is Bloodied after the hit.</li><li><strong>On a failure:</strong> You cut off one limb, but not a head, and it gains 1 Strife.</li><li><strong>On a success:</strong> It is Rattled until the end of its next turn.</li><li><strong>Limit:</strong> Not a creature immune to the damage or two or more sizes bigger than you.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Total Dismemberment",
+    "prerequisites": "Sever Limb, attuned starglaive",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>With a flurry of lightning-fast cuts, you sever all of your opponent's limbs.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Sever Limb, and an attuned starglaive with a blade or pole.</li><li><strong>Effect:</strong> Make a melee attack with Disadvantage. It is one of your two Strikes this turn. It ignores resistance. On a hit, it deals 6d10 more psychic damage.</li><li><strong>Save:</strong> Constitution, if the target is Bloodied after the hit.</li><li><strong>On a failure:</strong> You cut off 1d4 limbs, but not a head, and it gains 1 Strife for each, up to 2.</li><li><strong>On a success:</strong> It gains 1 Strife.</li><li><strong>Limit:</strong> No limb is lost if it is immune to the damage or two or more sizes bigger than you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Unstoppable Attack",
+    "prerequisites": "attuned starglaive",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "Your attacks are ferocious enough that nothing can stop them.",
+    "mechanics": "<ul><li><strong>Needs:</strong> An attuned starglaive.</li><li><strong>Effect:</strong> Until the start of your next turn, your attacks with it ignore resistance and immunity, and the first one has Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

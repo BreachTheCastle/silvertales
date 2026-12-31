@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5b03275bfd4c15202abb5",
+  "name": "Adamant Mountain",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Catch Your Breath",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You have a limited well of stamina that you can draw on to protect yourself from harm.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You regain 1d6 + your Proficiency Bonus + your Constitution modifier Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Cleaving Swing",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>After you slam your weapon into an opponent you work the momentum of the blow into another strike at a second enemy nearby in a devastating display of might.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a Heavy melee weapon.</li><li><strong>Effect:</strong> Attack a second creature within your reach.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Heavy Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You set yourself firmly in place, determined not to move.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Strength Athletics checks and on saves against combat maneuvers. You ignore the first 2 Spaces of Difficult Terrain each time you Move.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Lean Into It ",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Not just committing to an assault, you shoulder into it with all the strength you can bear and deliver hits that resonate in the very bones of your foes.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, each creature you hit with a melee weapon makes a Strength save against your Maneuver DC or falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Reactive Knockdown",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Putting yourself in just the right position as you strike, your unbalancing hit sends a retreating opponent into a reeling stumble and then the ground.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A foe within your reach triggers an opportunity attack.</li><li><strong>Effect:</strong> Strike it.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> It slides 2 Spaces in a straight line and falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Shrug It Off",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Girding yourself when your body is assaulted by more than clenched fists or sharp steel, you defy weakness and overcome.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An effect makes you Frightened, Poisoned or Stunned.</li><li><strong>Effect:</strong> It doesn't.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Warding Wield",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With seeming ease you whirl your weapon about your body, weaving it in a threatening pattern that makes your opponents hesitant to attack.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, you have +2 AC. This adds to Guard.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Battering Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "A powerful blow smashes a weapon from your enemy's grasp.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with a Heavy melee weapon.</li><li><strong>Save:</strong> Strength. A creature two or more sizes bigger than you has Advantage.</li><li><strong>On a failure:</strong> One weapon it holds, your choice, lands in a random Space 2 Spaces away.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Crushing Blow",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>With a bone crushing strike you briefly deprive an opponent of their very ability to move.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one Strike with a Heavy melee weapon. It uses both of your Strikes.</li><li><strong>Save:</strong> Strength, if you deal damage.</li><li><strong>On a failure:</strong> It is Paralyzed until it takes damage or until the end of your next turn. It has 1 AP, and can only use it to repeat the save.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Unbreakable",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>At the edge of death, you cling firmly to life.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fail a death save.</li><li><strong>Effect:</strong> You succeed instead. You can do this while Unconscious.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Stand Tall Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You set yourself firmly against maneuvers.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You count as one size bigger. Creatures smaller than you have Disadvantage on saves against your Adamant Mountain maneuvers.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Unstoppable",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You power through your enemy's special attacks.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An effect makes you Paralyzed, Petrified or Stunned.</li><li><strong>Effect:</strong> It doesn't.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Wild Swing",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You miss with a Heavy weapon.</li><li><strong>Effect:</strong> Attack a different creature within your reach with the same weapon.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Unyielding",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Badly wounded, you force yourself to keep fighting.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You drop to 0 Hit Points.</li><li><strong>Effect:</strong> You regain 1d12 + your Proficiency Bonus + your Constitution modifier Hit Points. You don't gain Fatigue for dropping, and you keep all your AP on your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "World-Shaking Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You smash the ground, knocking down your enemies with a shockwave.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A Heavy weapon.</li><li><strong>Area:</strong> Everything within 3 Spaces of you. It uses both of your Strikes.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> A creature takes damage as if your weapon had hit it, and falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

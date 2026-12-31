@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5be16b2e7645ad07f1deb",
+  "name": "Razor's Edge",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Dangerous Strikes",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>The execution and follow through of your strike is exquisite with not an iota of force wasted.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Exploit Footing",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Deftly surging forward and weaving around your opponent, when their attack fails you quickly move around your foe and force them to stumble.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature misses you in melee, and it had Advantage, or it had Disadvantage and both dice missed.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Iron Will",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Withdrawing into your mind, you focus and concentrate to steel your nerves.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You make a save against being Charmed or Frightened.</li><li><strong>Effect:</strong> You have Advantage on it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Perceptive Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Nothing within your sight is of minor significance and you take in your surroundings with great care even as arrows fly and blades clash upon shields.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Perception checks, and your passive Perception is 3 higher.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Practiced Roll",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a series of low steps and somersaults you expertly maneuver around opponents.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without triggering opportunity attacks from creatures you can see.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Twist the Blade",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>After striking your foe, you twist the blade.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee with a roll of 18 or 19.</li><li><strong>Effect:</strong> It is a Critical Hit.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Use The Pain",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Seizing on the surge of adrenaline that comes from suffering a severe blow, you lash out with a vengeful strike.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature scores a Critical Hit on you in melee.</li><li><strong>Effect:</strong> Make a melee attack against it with Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Drive Back",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You move inexorably forward with an attack which cannot be stopped by blade or shield, forcing your opponent back.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Hit or miss, the target is pushed 2 Spaces.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Instinctive Counterattack",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>Utilizing reflexes perfected by dedicated training, your body flows into a sublime strike almost without a thought.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> At least 1 Exertion left after you pay.</li><li><strong>Trigger:</strong> Another creature within your reach ends its turn.</li><li><strong>Effect:</strong> Make a melee attack against it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Mind Over Body",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Focusing your thoughts inward allows you to rise above the pain of wounds inflicted upon your body.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, all damage you take is lower by your Proficiency Bonus.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Dashing Razor",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You feed off the adrenaline from a solid strike and turn that energy into frenetic movement.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed and make a melee Strike. It is one of your two Strikes this turn. On a hit, your Speed is 2 Spaces higher for 1 minute.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Perfect Edge Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>By relying on your training and countless hours of repetition, you can easily manipulate the battlefield to position yourself where your strikes are able to inflict the most harm.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your weapon attacks score a Critical Hit on 18 to 20.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Sharpened Awareness",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You tune your senses, focusing on the fight at hand.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you.</li><li><strong>Effect:</strong> Make a Perception check. If it is higher than the attack roll, the attack misses, and you have Advantage on attacks against that creature until the end of your next turn. If not, its next attack against you before the end of its next turn has Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Death Blow",
+    "prerequisites": "Relentless",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>All your training culminates in this lethal attack. You deliver the perfect killing blow with a single secret technique.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway and the target is now Bloodied.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Heightened Concentration",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You nearly lose concentration, but you shake your head and stay focused.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You would lose Concentration.</li><li><strong>Effect:</strong> You don't.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

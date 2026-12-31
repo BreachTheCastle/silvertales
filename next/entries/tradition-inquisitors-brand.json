@@ -1,0 +1,185 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b59553e81d0b5eae4dfc57",
+  "name": "Inquisitor's Brand",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Brand of the Sightless Eye Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a subtle invocation of magic, you mark a target with a minor magic.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A foe you can see. You can also use your Reaction to enter this stance when you hit a creature on your turn, and brand that one.</li><li><strong>Effect:</strong> You have Advantage on Insight and Perception checks against it. You know where it is within 3 Spaces, even if it is Invisible. You can brand one creature at a time.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Castigate",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a menacing glare, you invoke your foe's misdeeds and chastise them for their wickedness.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make an Intimidation check against the target's Maneuver DC. On a success, it has Disadvantage on attacks against anyone but you until the end of your next turn.</li><li><strong>Next round:</strong> You can do it again to the same creature for no Exertion.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Judgment of Flame",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With a whispered prayer, your weapon glows red hot.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals basic melee damage instead of its own. The target also takes fire damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher, or until someone adjacent spends ◆◆ to put it out. It doesn't add to itself.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Zealous Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>With blazing eyes and eager movements, you seek to strike down your target before they've a chance to respond.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You Strike on your turn.</li><li><strong>Effect:</strong> Make one more melee or unarmed attack. Don't add your ability modifier to its damage. You can use a basic maneuver with it, such as Grapple.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Strike Fear",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. The first creature you hit is Rattled until the start of your next turn, unless it can't be Frightened. It can't use Reactions or Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Judgment of the Grave",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You strike the fear of eternity into the undead.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Each undead within 3 Spaces.</li><li><strong>Save:</strong> Charisma. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Frightened of you for up to 1 minute.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Strike the Spirit",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You call down a condemnation on spirits that possess the living.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You deal more damage equal to your Charisma modifier to incorporeal fiends and undead. If one possesses somebody, your attacks hurt the spirit and not its host.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Lamentations",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Calling out a lament to the dead, you work to set them to rest with invocations of the afterlife and lamentations of the loss they left in the world.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Each undead within 6 Spaces.</li><li><strong>Save:</strong> Charisma. One with an Intelligence of 12 or more repeats the save at the start of its turn.</li><li><strong>On a failure:</strong> It is Confused until the end of your next turn.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Excoriate",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a baleful glare and a violent rebuke, you burn those whose offenses are great.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make an Intimidation check against the target's Maneuver DC. On a success, it takes 1d4 fire damage at the start of each of its turns for up to 1 minute, or until it spends ◆◆ to repent. It doesn't add to itself.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Strike of Silver",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>With a swift prayer and a violent gesture, your weapon sings through the air with a threatening song.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit with an attack.</li><li><strong>Effect:</strong> The target gains 1 Strife for 1 minute, or 2 on a Critical Hit. It can't have more than 2 from this.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Judgment of Light",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With a whispered prayer, your weapon glows silver-gold.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. It deals radiant damage. On a hit, the target also takes radiant damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher. Nothing can end it early, and it doesn't add to itself.</li><li><strong>Possessed targets:</strong> Only the possessor takes the damage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Baneful Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>After a failed assault, you pour all of your fervor into a single terrible strike.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You miss a fey, fiend or undead in melee.</li><li><strong>Effect:</strong> Attack it again with an Expertise Die. On a hit, the attack deals 3d6 more damage, and all of it is radiant.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Exorcism",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You recite a prayer or mantra that binds and burns otherplanar entities.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Target:</strong> A fey, fiend or undead, even one that possesses somebody.</li><li><strong>Save:</strong> Charisma. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Stunned. It has 1 AP and no Reaction, and attacks against it have Advantage.</li><li><strong>Keeping it up ◆◆:</strong> Recite the prayer on each of your turns, for up to 1 minute. If you last the full minute, the target is sent to its home plane.</li><li><strong>It ends early if:</strong> You or an ally damages the target without using holy water or cold iron.</li></ul>",
+    "is_stance": true,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Sacramental Blade",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You perform a sacrament on your weapon.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the start of your next turn, your weapon deals radiant damage and has Advantage against fey, fiends and undead.</li><li><strong>Answer:</strong> If one of them damages you in melee before then, you can use your Reaction to Strike it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Bring Forth The Slayer",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You bring forth a devastating strike against your foes.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Attack a fey, fiend or undead. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 6d10 more radiant damage, or half on a success.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Final Judgement",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>With a final, decisive, strike, justice is fulfilled.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A Bloodied creature. Each one can suffer this once in 24 hours.</li><li><strong>Effect:</strong> Make a melee attack that deals radiant damage. It is one of your two Strikes this turn. You have Advantage if the target has one of your brands or judgments on it.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 10d6 more radiant damage, or half on a success.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

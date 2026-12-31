@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d290f1321b1e43d15942",
+  "name": "Awakened Mind",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Acute Awareness",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Like most people you have a natural awareness of the intentions of people around you. However your blossoming psychic abilities grant you a boon in that awareness, often allowing you to react to danger more swiftly than others.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You roll Initiative.</li><li><strong>Effect:</strong> Roll again and keep the one you prefer.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Precognitive Defense",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Looking into the immediate future you predict the attacks you will likely face in the next several moments and prepare yourself accordingly. However the future is ever changing and the vision is hazy at best.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Roll 1d4. Once before the start of your next turn, when an attack hits you, add it to your AC against that attack. This can turn a hit into a miss, and it adds to Guard.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Psionic Weapon",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> You gain an Expertise Die on Athletics and Acrobatics checks that use your weapon, and your weapon can deal psychic damage instead of its own type.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Telekinetic Leap",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By drawing your focus to yourself and directing it upward and outward you are able to throw yourself, telekinetically, to a nearby location.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Jump as if you had a running start, up to your Speed. This doesn't trigger opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Celerity",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>While you focus your mind on</em> <strong><em>Celerity</em></strong> <em>and Speed your body follows suit.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> One of your Speeds is 2 Spaces higher, you ignore the first 4 Spaces of a fall, and you gain an Expertise Die on Dexterity saves.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Empty Mind",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>By emptying your mind of all distractions and intrusions you may break mental controls.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You fail an Intelligence, Wisdom or Charisma save that would take control of you.</li><li><strong>Effect:</strong> You succeed instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Telekinetic Blow",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Lashing out with your psionic power against a foolish foe, you attempt to blast them with the ferocity of your mind.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature enters or leaves a Space within your reach.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It takes basic melee damage, moves 2 Spaces in a direction you choose, and falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Extra Sensory Perception",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By trying to hear the whispers of the minds around you, you target unseen foes with surprising accuracy.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Make an Insight check against the passive Deception of a target you can't see. On a success, you know where it is, and your next attack against it before the end of your next turn doesn't have Disadvantage.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Psy-Strike",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A creature within your reach, then others in a 3 by 3 Space area that includes it.</li><li><strong>Effect:</strong> Attack the first with Advantage. Then attack each other creature there. This uses both of your Strikes.</li><li><strong>Limit:</strong> Up to your Proficiency Bonus creatures in all.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Whirling Throw",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Telekinetic control over your weapon allows you to hurl it across the battlefield and recover it without issue.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A one-handed or versatile weapon.</li><li><strong>Effect:</strong> Make both of your Strikes. This turn, the weapon has the thrown property, with a range of 6 Spaces, or 12 at long range, and comes back after each attack. Each hit deals more psychic damage equal to your Intelligence modifier.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Iron Focus",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Your ability to maintain absolute focus reaches its peak as you move against any who oppose your will.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once a round, when you have no Reaction left, you can spend 1 Exertion to gain one more. You also have Advantage on Concentration checks.</li><li><strong>Limit:</strong> Extra Reactions from different maneuvers don't add together.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Psychportation",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>By teleporting across the battlefield you avoid enemy attacks, though you still make your own.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You Move on your turn.</li><li><strong>Effect:</strong> Until the start of your next turn, all your movement is teleportation, in one jump or many. It ignores Difficult Terrain and gaps and doesn't trigger opportunity attacks. You fall if you end in the air.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Steal Thought",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You snatch a thought from your enemy.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Wisdom. On a success, it is immune to this for 24 hours.</li><li><strong>On a failure:</strong> You take one memory you choose, such as its orders or one spell. It can't remember it, or cast it, until it takes a Short Rest or 1 hour passes. You can hold one memory from each creature.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Mind Lock",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>By infiltrating your opponent's mind you are able to freeze them in place.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see within 6 Spaces.</li><li><strong>Save:</strong> Wisdom. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Paralyzed. It has 1 AP, and can only use it to repeat the save.</li><li><strong>Duration:</strong> 1 minute, with Concentration.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Psionic Blast",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>Lashing out with the full force of your mind you attempt to overwhelm your enemies with a powerful burst of psionic power.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A cone 12 Spaces long.</li><li><strong>Save:</strong> Intelligence.</li><li><strong>On a failure:</strong> It takes 5d8 psychic damage and is Rattled until the end of your next turn. One creature you choose that failed is Stunned until then instead.</li><li><strong>On a success:</strong> Half damage only.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

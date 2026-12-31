@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d148edd7493d43e893a4",
+  "name": "Spirited Steed",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Cavalier Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You protect your mount as you ride.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> The mount you are riding has + half your Proficiency Bonus to AC.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Lancer Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You knock your opponent prone with a direct hit from your weapon.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount and a reach weapon, and you have moved at least 4 Spaces this turn.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more damage.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target falls Prone.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Mounted Charge",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You charge your foe using your mount's strength and swiftness to add power to your attack.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to your mount's Speed in a straight line, then make both of your Strikes. The first one has Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Riding Leap",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You coax your mount into making a remarkable leap.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount, and at least 6 Spaces moved in a straight line first.</li><li><strong>Effect:</strong> Your mount can jump 2 Spaces farther and 1 Space higher than usual. Your movement this turn doesn't trigger opportunity attacks.</li><li><strong>From 9th level:</strong> It jumps 2 more Spaces farther.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Rearing Menace",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You rear your mount, intimidating nearby opponents.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make both of your Strikes, and choose up to your Proficiency Bonus creatures within 4 Spaces.</li><li><strong>Save:</strong> Wisdom. A creature your mount's size or bigger has Advantage.</li><li><strong>On a failure:</strong> It is Frightened of you until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Spur Mount",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>In tune with your mount, you guide it to greater heights.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> The mount you are riding makes an ability check or save.</li><li><strong>Effect:</strong> It has Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Trample",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You trample down enemies in your path.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to half your mount's Speed without triggering opportunity attacks, through creatures smaller than your mount.</li><li><strong>Save:</strong> Dexterity, for each one in your path.</li><li><strong>On a failure:</strong> It takes 2d6 bludgeoning damage and falls Prone.</li><li><strong>Limit:</strong> Each creature once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Launched Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You leap from your mount to attack a nearby opponent.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Leap up to 2 Spaces from its back and make a melee Strike before you land. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Sacrifice Mount",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You use your mount as a shield.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Trigger:</strong> A creature attacks you.</li><li><strong>Effect:</strong> Swing down its side. The attack targets your mount instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Saddled Blows",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>From atop your mount, you strike down at your foes with powerful blows.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the end of your next turn, each creature smaller than your mount that you hit in melee makes a save.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> Choose one: it falls Prone, it is Slowed until the end of your next turn, or it is Confused until the start of your next turn.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Prodigious Leap",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Your mount makes an incredible leap, soaring through the air.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> Your mount makes an Athletics check to jump.</li><li><strong>Effect:</strong> It gains a Fly Speed equal to half its Speed until the end of your turn. It must fly in a straight line.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Spirited Whistle",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You summon your mount to your side.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> Your mount, if you can see it and it can hear you.</li><li><strong>Effect:</strong> It uses its Reaction to come to you. It gains 1 Fatigue if that takes more than twice its Speed.</li><li><strong>Climb on:</strong> If it reaches you, you can mount it for free.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Steely Steed Stance",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You focus on a deep and unspoken connection with your mount, lending it strength and working together as one.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you attack a creature in melee, your mount has Advantage on attacks against it until the start of your next turn. Your mount also has Advantage on saves and takes half damage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Reassuring Pat",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Your mount takes comfort from your presence and gains its second wind.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack hits your mount.</li><li><strong>Effect:</strong> It regains Hit Points equal to twice your level. It can use its Reaction to stop being Charmed, Poisoned or Restrained.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Wheeling Charge",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You repeatedly charge your mount at your opponent, attacking again and again.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack and a mount.</li><li><strong>Effect:</strong> Your mount moves up to its Speed, and attacks against it have Disadvantage until the start of your next turn. After it has moved 2 Spaces in a straight line, attack a creature within your reach. After 2 more, you can turn and attack it again.</li><li><strong>Limit:</strong> This uses both of your Strikes, and each attack deals one more weapon die. You must end at least 2 Spaces from the creature.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

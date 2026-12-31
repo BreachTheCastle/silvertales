@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5cae0e5ed386d22a79a7e",
+  "name": "Unending Wheel",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Dangerous Signature",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<p><em>You have mastered a strike that is unmistakably your own.</em></p>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee with Advantage.</li><li><strong>Effect:</strong> Leave your mark on the target. Choose the symbol when you learn this. It stays until the creature is fully healed and takes a Long Rest.</li><li><strong>Use the mark ◆:</strong> A creature that has it and can see you makes a Wisdom save. On a failure, it is Frightened of you until the start of your next turn.</li></ul>",
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Throwing Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<p>You wield your weapon with a practiced familiarity that makes it deadly even when a foe is beyond your reach, able to hurl it as accurately as a thrown dagger.</p>",
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Effect:</strong> While you hold it, it has the rebounding and thrown properties, with a range of 6 Spaces, or 12 at long range.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Victory Pose",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your victory pose spurs your allies.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You score a Critical Hit with a weapon you chose when you learned this.</li><li><strong>Target:</strong> Up to your Proficiency Bonus allies within 6 Spaces.</li><li><strong>Effect:</strong> Each gains an Expertise Die on their next attack or save this fight.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Wounding Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "You open a wound that keeps bleeding.",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Effect:</strong> If your next attack with it this turn hits a living creature, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself.</li><li><strong>Save:</strong> Constitution, after it takes the damage.</li><li><strong>On a success:</strong> The bleeding stops.</li><li><strong>Treat the wound ◆◆:</strong> The target, or someone next to it, makes a Medicine check against your Maneuver DC to stop it.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Deflect Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>With a bit of effort as an opponent strikes at you, you can knock the blow away and divert the attack.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A weapon attack hits you.</li><li><strong>Effect:</strong> It deals less damage, by a number of d6 equal to your Proficiency Bonus. If that brings it to 0, the attack misses.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Instant Strike",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<p><em>You quickly draw and strike with a weapon in the blink of an eye.</em></p>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Effect:</strong> Draw a melee weapon and attack with it. This doesn't count toward your two Strikes.</li><li><strong>Limit:</strong> Once per creature each fight.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Preternatural Strikes",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>By executing your attacks with perfect precision your weapon can slip beneath even supernatural defenses.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, attacks with that weapon ignore resistance to its damage.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Disarming Assault",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>Instead of waiting for an opponent to strike so you can slap their weapon away, you lay into them with attacks that knock it from their hands.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, each creature you hit in melee makes a save.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> One item it holds, your choice, lands in a random Space 2 Spaces away. This can be a shield.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Expert Sidestep",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You respond to an attacker's weapon with a peerless defensive step that displays your prowess as a warrior.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you with a weapon. You can wait to see if it hits.</li><li><strong>Effect:</strong> You have + your Proficiency Bonus to AC against it. This can turn a hit into a miss.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Unsettling Injury",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Your attack unnerves your foe, making it hard for them to concentrate.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Use that weapon.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> The target loses Concentration, any stance it is in ends, and it can't cast spells above a cantrip or use maneuvers until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Any Weapon Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>What you wield isn't what makes you a deadly combatant—you are the weapon. Attaining mastery of some weaponry has taught you how to focus and bring all that practice to bear even with lethal implements you've never seen before.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You are proficient with every weapon, even rare ones.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Mistaken Opportunity",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<p><em>Mastery is making sure even a mistake becomes an opportunity. You follow through on a miss to attack a different enemy.</em></p>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You miss with a melee weapon.</li><li><strong>Effect:</strong> Attack a different creature within your reach with the same weapon and with Advantage. A hit deals more damage equal to your Proficiency Bonus.</li><li><strong>Save:</strong> Constitution, if both dice would hit.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Wind Strike",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You use a melee weapon to strike a foe from a distance.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Range:</strong> 4 Spaces, or 12 at long range.</li><li><strong>Effect:</strong> Cut the air with it to make a Strike with Advantage. It is one of your two Strikes this turn. If both dice would hit, it deals one more weapon die.</li><li><strong>Reading it ◆◆:</strong> A creature you hit can make a Perception check against your Maneuver DC. On a success, this has no Advantage against it for 1 minute.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Heart of the Sword",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You focus on the bond between you and your weapon.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Choose a weapon when you learn this.</li><li><strong>Effect:</strong> Attacks with it score a Critical Hit on 19 or 20 and ignore resistance.</li><li><strong>Duration:</strong> 1 minute.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Perfect Assault",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "3 AP",
+    "description": "<p><em>In a blur of smooth motion, you unleash a sequence of attacks.</em></p>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make twice as many attacks as your Strikes would give you. This uses all of your Strikes this turn. You can use a maneuver that makes a single attack in place of any of them.</li><li><strong>The price:</strong> At the end of your turn, you have 0 Exertion and gain 1 Fatigue.</li></ul>",
+    "ap": 3
+   }
+  ]
+ }
+}

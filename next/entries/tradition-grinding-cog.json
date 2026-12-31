@@ -1,0 +1,152 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b592984a7fa9ba9859924e",
+  "name": "Grinding Cog",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Explosive Shot",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A bag of ball bearings, which you use up, and a loaded ranged weapon.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Target:</strong> Each other creature within 1 Space of the target, hit or miss.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes piercing damage equal to half of what the shot dealt. If you missed, roll the damage as if you had hit.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Lock On",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> Manacles, and no shield or two-handed weapon.</li><li><strong>Trigger:</strong> A creature up to one size bigger or smaller than you misses you within your reach.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> You are chained together, and count as Grappling each other. It gets free by breaking or escaping the manacles.</li><li><strong>Letting go ◆:</strong> You unlock them.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Hurler's Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand.</li><li><strong>Effect:</strong> Once on each of your turns, you can throw an item such as alchemist's fire, acid or a tanglefoot bag for ◆.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Punishing Ground",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A bag of caltrops, which you use up.</li><li><strong>Effect:</strong> Cover two Spaces next to you in caltrops, and take the Full Defense action. Attacks against you have Disadvantage until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Reel In",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A rope with a grappling hook, and no shield or two-handed weapon.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Target:</strong> A Large or smaller creature.</li><li><strong>Effect:</strong> Make a ranged attack with the hook. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> It is pulled next to you, and you can attack it with Advantage at once.</li><li><strong>On a success:</strong> It counts as flanked, and its Speed is 1 Space lower, until the end of its next turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Sharing Swig",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a healing potion, which you use up.</li><li><strong>Target:</strong> An ally next to you.</li><li><strong>Effect:</strong> You both drink. Each of you regains half of the potion's full effect, with no roll.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Blinding Pigment",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, and a paint pot or oil flask, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with it. It is one of your two Strikes this turn. On a hit, it deals 1d6 + your Dexterity modifier bludgeoning damage and splashes the target as normal.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It is Blinded until the end of its next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Brutal Disorientation",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, a flash bomb, which you use up, and a bludgeoning attack.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more fire damage, and you take 1d4 fire damage.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> Until the end of its next turn, the target is Blinded, Confused, Poisoned and Rattled.</li><li><strong>On a success:</strong> It is Poisoned and Rattled for the same time, with Disadvantage on Perception checks.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Pry Open",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a crowbar.</li><li><strong>Target:</strong> A creature within 1 Space that wears armor. Natural armor doesn't count.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your two Strikes. On a hit, it deals 1d4 bludgeoning damage, and the target has -2 AC until it spends 1 minute fixing its armor. This doesn't add to itself.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Battle Gadgeteer's Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your other Grinding Cog maneuvers don't need a free hand, and their ranged attacks reach 6 Spaces if that is longer. Once on each of your turns, you can draw or put away what one of them needs for free.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Suffocating Sap",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a tanglefoot bag, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with the bag. It is one of your two Strikes this turn. On a hit, the target is Blinded and can't breathe while the sap covers its head.</li><li><strong>Getting it off ◆:</strong> The target makes a Strength save, or an ally next to it makes a Medicine check, against your Maneuver DC. Damage can break the sap too, like any tanglefoot bag.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Blazing Conflagration",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, and an oil flask and alchemist's fire, which you use up.</li><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Area:</strong> Burst 2.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes 6d6 fire damage, and 1d6 at the start of each of its turns. Flammable objects catch fire.</li><li><strong>On a success:</strong> Half damage, and it doesn't burn.</li><li><strong>Duration:</strong> 1 minute, or until the creature spends ◆ to pass a DC 14 Dexterity check or is soaked with water.</li></ul>",
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Spike Driver",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Free",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, a hammer and a piercing melee weapon.</li><li><strong>Use:</strong> Right after you hit with the weapon, once a turn.</li><li><strong>Effect:</strong> Hammer it in. It deals 3d6 more piercing damage, and the attack roll counts as 2 higher. A die that showed 18 or more is now a Critical Hit.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   }
+  ]
+ }
+}

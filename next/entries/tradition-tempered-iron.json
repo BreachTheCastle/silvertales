@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5cfdeeeed734cb39e86dc",
+  "name": "Tempered Iron",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Imposing Glare",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>For a moment you unleash your fury forcing your enemy to hesitate.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A foe within 6 Spaces that can see you.</li><li><strong>Save:</strong> Charisma. It has Advantage if you used this on it already this fight.</li><li><strong>On a failure:</strong> It is Frightened of you until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Purge Magic",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>As soon as your senses seize upon the uttering of an incantation or a hand working the gestures of magic your body reflexively reacts with violence.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you can see within your reach casts a spell.</li><li><strong>Effect:</strong> Make a melee attack against it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Striding Swings",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>With supreme confidence you march forward with your attack, stepping heavily into every strike and driving each blow home.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes, and move up to 3 Spaces before, between or after them. You can go through other creatures' Spaces if they are up to one size bigger than you, and they don't slow you.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Zealous Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>By submitting to your fervor you make yourself vulnerable but gain an edge on your opponents.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you make your first attack on your turn, you can choose to gain an Expertise Die on melee attacks until the start of your next turn. If you do, attacks against you have an Expertise Die too.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Faith Within",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>As soon as you spot the workings of magic nearby you can reflexively draw upon your willpower to fortify your mind, body, and soul.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> Your turn starts and magic has you Charmed, Frightened, Poisoned or Stunned.</li><li><strong>Effect:</strong> Repeat the save. You can do this even while Stunned.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Gaze Of Conviction",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You lock eyes with an opponent with a fury so potent that it cannot be ignored.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 6 Spaces that can see you.</li><li><strong>Save:</strong> Wisdom. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It must move towards you and use its attacks on you.</li><li><strong>Duration:</strong> 1 minute, or until you attack someone else or it can't attack you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Stunning Assault",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "<em>You strike your opponent with enough force to stun them.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, each creature you hit in melee makes a save.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn. A creature can be Stunned by this once a round.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Break Spell",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You interrupt a spell to stop it being cast.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you can see within your reach casts a spell.</li><li><strong>Effect:</strong> Make a melee attack against it.</li><li><strong>Save:</strong> Constitution, if you hit. The DC is your Maneuver DC or the damage you dealt, whichever is higher.</li><li><strong>On a failure:</strong> The spell fails, and its Mana is spent.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Defy Magic",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>The potency of magic is dependent upon whoever wields it, and whether arcane or divine most spells and spellcasters pale in comparison to your obsessive conviction.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within 6 Spaces makes a spell attack against you.</li><li><strong>Effect:</strong> It makes a spellcasting ability check against your Maneuver DC. If it fails, the spell attack misses.</li><li><strong>Limit:</strong> Doesn't work on spells of 7th level or higher.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Dispelling Assault",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You attack with such fury that your enemy's magical defenses wither and fail.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20. When you score one, every spell of 3rd level or lower on the target ends.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Devoted Assault",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>The battle around you narrows as you focus your ire on a single opponent, ignoring other threats or enemies.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see within 6 Spaces.</li><li><strong>Effect:</strong> Until the start of your next turn, you have Advantage on weapon attacks against it, and can't attack anyone else.</li><li><strong>On a Critical Hit:</strong> You can use a Tempered Iron maneuver you know on it without spending AP. Pay its Exertion as normal. Do this once.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Disrupting Charge",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You charge a spellcaster in order to interrupt their spell.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you can see casts a spell.</li><li><strong>Effect:</strong> Move up to your Speed. If you end next to it, make a melee attack. On a Critical Hit, the spell fails and its Mana is spent.</li><li><strong>Save:</strong> Constitution, on any other hit.</li><li><strong>On a failure:</strong> The spell fails, and its Mana is spent.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Spell Shattering Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You strike a spellcaster and disrupt their control over magic, fracturing the power behind a spell and transforming the energy so it roots them to the spot.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature you can see within your reach casts a spell.</li><li><strong>Effect:</strong> Make a melee attack against it.</li><li><strong>Save:</strong> Wisdom, if you hit.</li><li><strong>On a failure:</strong> The spell fails, its Mana is spent, and you roll 1d4.</li><li><strong>1:</strong> its Speed is 0 until the end of its next turn.</li><li><strong>2:</strong> it is Confused until the end of its next turn.</li><li><strong>3:</strong> it has Disadvantage on Concentration checks until it passes one.</li><li><strong>4:</strong> it is Stunned until the end of its next turn, then Rattled for 1 minute.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Branding Steel",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You permanently mark your foe with your sword.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Once before the start of your next turn, when you hit a creature in melee.</li><li><strong>Effect:</strong> Brand it. It has Disadvantage on Concentration checks and on attacks against anyone but you.</li><li><strong>Save:</strong> Wisdom, each time it can see you and tries to move closer to you.</li><li><strong>On a failure:</strong> It can't move closer this turn.</li><li><strong>Duration:</strong> Until magic heals it for 30 Hit Points or more at once.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Burning Embers of Faith",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>Digging within, you stave off the call of death and surge renewed towards your foes.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You drop to 0 Hit Points.</li><li><strong>Effect:</strong> You regain Hit Points equal to your level. For 1 minute, you have Advantage on attacks against the creature that dropped you, and your weapons deal more damage to it equal to your Proficiency Bonus.</li><li><strong>Dropped by a spell:</strong> You regain twice your level instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   }
+  ]
+ }
+}

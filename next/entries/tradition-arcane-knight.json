@@ -1,0 +1,185 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b582378b3e1850c3d63c79",
+  "name": "Arcane Knight",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Frigid Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a shivering whisper of clouding breath, you strike at your target and shift the chill onto them.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, the target's Speed is 3 Spaces lower until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Grasp of the Storm",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. It reaches 3 Spaces and deals lightning damage.</li><li><strong>Save:</strong> Strength, even if you miss.</li><li><strong>On a failure:</strong> The target is pulled up to 2 Spaces closer to you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Malicious Mark",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 3 Spaces.</li><li><strong>Effect:</strong> Mark it. Once a round, you or an ally can Aid against it without spending AP.</li><li><strong>Another way in:</strong> Use your Reaction when you deal weapon damage to a creature, and mark that one.</li><li><strong>It ends early if:</strong> The target is more than 6 Spaces away, or you mark someone else.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Warding Flourish",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> One other creature you can see within 3 Spaces.</li><li><strong>Effect:</strong> It has +2 AC while it stays within 3 Spaces of you. This doesn't add to Guard.</li><li><strong>Duration:</strong> 1 minute, or until you are Incapacitated or ward someone else.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Blazing Pursuit",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature leaves your reach.</li><li><strong>Effect:</strong> Move up to 4 Spaces after it without triggering opportunity attacks, and Strike it if you reach it. Until the end of your next turn, your weapons can deal fire damage instead of their own type.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Duelist's Sigil",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Draw a rune on a melee weapon. The next creature you hit with it is marked. The first time each turn it attacks someone other than you, it takes force damage equal to your Intelligence modifier, at least 1.</li><li><strong>It ends early if:</strong> The target is more than 6 Spaces away, or you mark someone else.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Mystic Feint",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks you in melee.</li><li><strong>Effect:</strong> You gain an Expertise Die to AC against it until the start of your next turn. After the attack, you can swap places with it without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Quickening",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You roll Initiative.</li><li><strong>Effect:</strong> You have Advantage on the roll.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Arcane Dismissal",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> Up to three creatures within your reach.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It takes basic melee damage and is pushed 3 Spaces in a straight line.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Groundshatter",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Area:</strong> A line 10 Spaces long and 1 wide, starting next to you. Or a line 8 Spaces long with its center next to you.</li><li><strong>Save:</strong> Strength.</li><li><strong>Effect:</strong> Everything there takes basic melee damage, and a creature that fails falls Prone. The line becomes Difficult Terrain until someone clears it.</li><li><strong>On a thin floor:</strong> A roof or bridge 1 foot thick or less starts to break. Creatures on it make a Dexterity save to jump to a safe edge, or they fall.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Reactive Ward",
+    "prerequisites": "",
+    "exertion_cost": "1-3",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A spell that lasts 1 round or less targets you or an ally within 3 Spaces.</li><li><strong>Effect:</strong> The target has three-quarters cover against it: +5 AC and +5 to Dexterity saves. This can turn a hit into a miss.</li><li><strong>More Exertion:</strong> Each extra 1 protects one more creature in range, up to 3 in all.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Dimensional Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Teleport up to your Speed, then make a Strike with an Expertise Die. It is one of your two Strikes this turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Flame Burst",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You deal damage with a melee weapon.</li><li><strong>Area:</strong> Three Spaces within your reach, until the end of your next turn.</li><li><strong>Save:</strong> Dexterity, when a creature starts its turn there or enters.</li><li><strong>Effect:</strong> The flames are Difficult Terrain. A creature takes fire damage as if your weapon had hit it, or half on a success, once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Grasping Gauntlet",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> A creature up to one size bigger than you.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> It takes basic melee damage and is Grappled by a hand of force. It repeats the save as a Strength save at the start of each of its turns.</li><li><strong>Holding on ◆:</strong> On each of your turns, spend 1 AP to keep the hold and deal basic melee damage again.</li><li><strong>Duration:</strong> Rounds equal to half your level, with Concentration. It ends if you target someone else or move more than 9 Spaces away.</li><li><strong>In the air:</strong> A flying target hangs where it is.</li></ul>",
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Argent Strike",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the start of each of its turns.</li><li><strong>On a failure:</strong> For 1 minute it is Blinded and Deafened, and Blindsight and Tremorsense don't help it.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Stormrider",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Teleport up to your Speed to a Space you can see.</li><li><strong>Target:</strong> Each foe within 2 Spaces of where you land.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It takes lightning damage as if your weapon had hit it, and is pushed 1 Space.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   }
+  ]
+ }
+}

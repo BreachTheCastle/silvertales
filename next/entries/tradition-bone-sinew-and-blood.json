@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5a0b76c7ac29055997d86",
+  "name": "Bone, Sinew, and Blood",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Dole Out the Pain Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You keep an eye out for opportunities to increase your basic maneuver damage.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> When one of your basic maneuvers works, you can use your Reaction to add your Proficiency Bonus to its basic melee damage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Explosive Escape",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You muster a boost of energy to dodge or escape a grapple.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Take the Full Defense action. Attacks against you have Disadvantage until the start of your next turn. If you save against being Grappled before then, you have an Expertise Die on the save, one size bigger than normal.</li><li><strong>On a success:</strong> Attack the creature that tried it twice in melee.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Heady Lock",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You position yourself to increase your accuracy hitting a grappled target.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. Use the Grapple basic maneuver as one of them. The target has Disadvantage on the save. If it is Grappled, you have an Expertise Die on attacks against it until it gets free.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Wrapped Fist",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>You use your speed and practiced movements to increase the damage of a basic maneuver.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> One of your basic maneuvers works.</li><li><strong>Effect:</strong> Add your Dexterity modifier to its basic melee damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Digit Snap",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You deal mind-numbing pain to a grappled enemy.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You Grapple a creature with fingers or toes. Your Narrator can allow pincers and tentacles, but not a creature with no bones or joints.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> Until the end of its next turn, it can't keep Concentration, and it has Disadvantage on Strength, Dexterity and Constitution checks.</li><li><strong>On a success:</strong> It is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Ear Box",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You rattle or deafen an opponent with a single blow.</em>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature that can hear.</li><li><strong>Effect:</strong> Make a Strike or use a basic maneuver. It is one of your two Strikes this turn. If it works, the target is Deafened or Rattled, your choice, until the end of your next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Sleeping Choke",
+    "prerequisites": "",
+    "exertion_cost": "1 to 3",
+    "action_type": "1 AP",
+    "description": "<em>You knock a grappled opponent unconscious.</em>",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Effect:</strong> Use the Grapple basic maneuver. It is one of your two Strikes this turn. If it works, roll 1d10 + 1d10 for each Exertion you spent.</li><li><strong>It has fewer Hit Points than that:</strong> it is Unconscious for 1 minute, until it takes damage or someone spends ◆ to wake it.</li><li><strong>It has more:</strong> it is Rattled while you hold it.</li><li><strong>Squeeze ◆:</strong> On later turns, spend 1 Exertion to add 2d10 to the total while you still hold it.</li><li><strong>Limit:</strong> A creature that doesn't breathe can't be knocked out this way.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Packaged Bundle",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You grapple and restrain an enemy.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. Use the Grapple basic maneuver as one of them. If it works, the target is Restrained while you hold it, and you aren't.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Painful Break",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You make a crippling strike that hampers an enemy's ability to attack.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a melee weapon, even a thrown one. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It has Disadvantage on attacks.</li><li><strong>Duration:</strong> 1 minute, or until it gets any magical healing.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Weaving Retribution",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "<em>You dodge and counter an opponent's attack.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach attacks you in melee.</li><li><strong>Effect:</strong> The attack has Disadvantage. If it misses, attack that creature with Advantage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Exposing Pin",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>You grapple and restrain an enemy in a compromising position.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Use the Grapple basic maneuver. It is one of your two Strikes this turn. If it works, you are both Restrained while you hold it. The first time each turn an attack damages the target, it takes one more damage die as psychic damage, or 1d4 if there were no dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Heads Up Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>You find ways to move up in the initiative count.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> At the start of each round, you can roll Initiative again and keep the higher result. If you have already acted this round, it counts from the next one.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Shin Splinter",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "<em>You impair an enemy's ability to move.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee.</li><li><strong>Effect:</strong> Attack the same creature again.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> Its Speed is halved until it is back at full Hit Points, takes a Long Rest, or is healed by a spell of 3rd level or higher.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Krotonic Charge",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>You charge the enemy and connect multiple times to inspire your allies.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed in a straight line, then make both of your Strikes. If you hit at least twice, you and each ally within 6 Spaces who can see you have an Expertise Die on attacks until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Pinning Cradle",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>You continuously crush a grappled opponent.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Use the Grapple basic maneuver. It is one of your two Strikes this turn. If it works, you are both Restrained while you hold it, and the target gains 1 Fatigue at the start of each of its turns, up to 4. A Short or Long Rest anywhere removes this Fatigue.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

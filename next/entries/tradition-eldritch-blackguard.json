@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5852a0825ae2ded733b44",
+  "name": "Eldritch Blackguard",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Blackguard's Blight",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>With a hissing malediction, you place your curse upon a specific foe.</em>",
+    "mechanics": "<ul><li><strong>Use:</strong> Once before the start of your next turn, when you hit with a melee weapon.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> The target can't have Advantage on attacks against you for rounds equal to your Charisma modifier. You can curse one creature at a time.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Dreadful Edge",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Foul magic makes your strikes unnerving.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom, if you hit.</li><li><strong>On a failure:</strong> The target is Rattled for rounds equal to your Charisma modifier. It can't use Reactions or Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Grasping Shadows",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "<em>At your behest, the shadows themselves grip at your foes, pulling and dragging like quicksand.</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 4 Spaces.</li><li><strong>Area:</strong> 4 Spaces that are Dim or Dark.</li><li><strong>Effect:</strong> They fill with magical Darkness and become Difficult Terrain until the end of your next turn. Only magic can light them.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 1,
+    "name": "Shadowy Feint",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Lashing out at your target gives you a moment to escape amongst concealing shadows.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee.</li><li><strong>Effect:</strong> Deal basic melee damage instead of your weapon's. Then move up to 3 Spaces without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Green-Flame Strike",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Free",
+    "description": "",
+    "mechanics": "<ul><li><strong>Use:</strong> Before a melee Strike, once a turn.</li><li><strong>Effect:</strong> If it hits, choose a second creature within your reach.</li><li><strong>Save:</strong> Dexterity, for the second creature.</li><li><strong>On a failure:</strong> It takes necrotic damage equal to half of what the first one took.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 2,
+    "name": "Living Shadow",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "<em>Severing yourself from your own shadow, you place it at your opponent's back!</em>",
+    "mechanics": "<ul><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Until the start of your next turn, your shadow (AC 10, 1 Hit Point) stands in that Space. It can't attack, but it counts as a flanking partner for you and one other creature you choose.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Necrotic Grip",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>Your grip can wither flesh from bone.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You deal damage to a creature you are Grappling.</li><li><strong>Effect:</strong> Deal 1d8 + your Charisma modifier necrotic damage instead of basic melee damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Fell Spines",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "<em>Flesh and bone obey your command and form spines along your forearm. Flinging your arm out, you launch the bony projectiles into your opponents.</em>",
+    "mechanics": "<ul><li><strong>Area:</strong> A cone 3 Spaces long.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures in it.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>Effect:</strong> Each one is Rattled until the start of its next turn. On a failure, it also takes basic melee damage that counts as both necrotic and piercing.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 3,
+    "name": "Life Drinker",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>With a baleful word and a vicious strike you draw the very lifeforce from your target.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you deal damage.</li><li><strong>On a failure:</strong> You regain Hit Points equal to one of the target's Hit Dice + your Constitution modifier, or two dice on a Critical Hit. If it can spend Hit Dice, it loses the ones you rolled.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Mistfade Retreat",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "<em>As your foe's deadly attack falls upon you, your form becomes mist and shadow.</em>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A melee attack damages you.</li><li><strong>Effect:</strong> Teleport up to 3 Spaces to an empty Space you can see.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Deathgrip",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "<em>A phantasmal force manifests around your weapon, waiting to wrap itself around a foe.</em>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target takes more necrotic damage equal to your basic melee damage, and is Restrained until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Hungry Ghosts",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Ghosts appear in Spaces equal to your Charisma modifier. Each has AC 10 + your Charisma modifier and 10 Hit Points. It vanishes if it is more than 6 Spaces from you.</li><li><strong>They bite:</strong> Each can make one opportunity attack a round with your attack bonus. It deals necrotic damage equal to your Charisma modifier, at least 1. You can spend your Reaction to give one a second attack.</li><li><strong>They feed you:</strong> The first time each round one damages a foe, you regain that many Hit Points.</li><li><strong>Moving them:</strong> When you Move, you can move the ghosts instead and split the distance between them. They can't flank.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Vicious Blade",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Free",
+    "description": "",
+    "mechanics": "<ul><li><strong>Use:</strong> Before a melee Strike, once a turn.</li><li><strong>Save:</strong> Constitution, if you deal damage.</li><li><strong>On a failure:</strong> The target takes necrotic damage equal to your basic melee damage at the start of each of its turns, for rounds equal to your Charisma modifier, at least 1. It doesn't add to itself.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 5,
+    "name": "Darkstalkers",
+    "prerequisites": "Extra Attack",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "is_stance": true,
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Effect:</strong> Spirits appear in Spaces equal to your Charisma modifier. Each has AC 10 + your Charisma modifier, 20 Hit Points, and takes double damage from radiant. Their Spaces are Difficult Terrain to everyone but you. They can't move or flank.</li><li><strong>They strike:</strong> Each can make one opportunity attack a round within 1 Space, with your attack bonus and basic melee damage.</li><li><strong>Through them:</strong> Any of your Strikes can come from a spirit, with your attack bonus and weapon damage.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Skull Taker",
+    "prerequisites": "Relentless",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "<em>Channeling your dark power into a single brutal attack, you attempt to decapitate your target.</em>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway.</li><li><strong>On a failure:</strong> It takes 10d10 more damage, or half on a success.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

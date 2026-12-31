@@ -1,0 +1,175 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b5d573b2ae773916e705b9",
+  "name": "Beast Unity",
+  "description": "These maneuvers use an animal companion: a creature that fights at your side and follows your commands, such as one granted by a class feature or feat, a trained pet, a familiar, or a mount. Constructs, spirits, and other creatures work too if your Narrator agrees. A maneuver here uses your AP or Reaction. It does not use your companion's AP or Reaction unless it says so.",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Bounding Charge",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your companion moves up to its Speed in a straight line towards a creature and attacks it if it can reach. This is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Fetch!",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 4 Spaces of you, up to one size bigger than your companion.</li><li><strong>Effect:</strong> The next time your companion hits it in melee, it can also try to Grapple it for free. If that works, it drags the creature 2 Spaces toward you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Get Back!",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature damages your companion, and your companion can hear you.</li><li><strong>Effect:</strong> It moves up to its Speed straight toward you, and stops when you are between it and the attacker. It doesn't trigger opportunity attacks from creatures it can see.</li><li><strong>Farther:</strong> It can go up to twice its Speed and gain 1 Fatigue.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Vigilant Stance",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your companion has + half your Proficiency Bonus to AC, and - half your Proficiency Bonus to its attack and damage rolls.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Coordinated Trip",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your companion's reach.</li><li><strong>Effect:</strong> Your companion uses the Knockdown basic maneuver on it. If you can reach the creature too, choose one: the DC is 1d4 higher, or your companion can do this to a creature one size bigger than usual.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Goading Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Melee attacks against your companion have an Expertise Die. The first time each turn a creature hits it in melee, that creature takes damage equal to twice your Proficiency Bonus.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 2,
+    "name": "Wild Strikes",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> On its turn, your companion can attack a number of times equal to your Proficiency Bonus with its natural weapons. All of these have Disadvantage. They take the place of its usual attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Howl of Challenge",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your companion attacks a creature in melee and howls.</li><li><strong>Target:</strong> Each foe within 6 Spaces of it.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It has Disadvantage on attacks against anyone but your companion until the start of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Quick Switch",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 1 Space of your companion.</li><li><strong>Trigger:</strong> It or your companion is attacked, or a turn ends.</li><li><strong>Effect:</strong> They swap places without triggering opportunity attacks. An unwilling creature makes a Dexterity save to stay put.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "Warning Cry",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature attacks your companion with a weapon. You can wait to see if it hits.</li><li><strong>Effect:</strong> Your companion has + your Proficiency Bonus to AC against it. This can turn a hit into a miss. It doesn't add to Vigilant Stance. Use the higher one.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Attack in Tandem",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> When you attack a creature in melee, your companion has Advantage on attacks against it until the start of your next turn. Your companion also has Advantage on saves and takes half damage.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Bring the Mighty Low",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature up to one size bigger than your companion attacks it in melee.</li><li><strong>Save:</strong> Dexterity. It has Disadvantage if its attack missed.</li><li><strong>On a failure:</strong> It falls Prone.</li><li><strong>The price:</strong> If the attack hits, it deals one more damage die.</li><li><strong>Much bigger foes:</strong> Against one two sizes bigger, your companion must also take the creature's basic melee damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 4,
+    "name": "Heroic Substitution",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A hit would drop your companion to 0 Hit Points.</li><li><strong>Effect:</strong> Move up to your Speed to get between them, and push your companion 1 Space if you need to. You take the damage instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Fortifying Reassurance",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack hits your companion within 4 Spaces of you, and it can hear you.</li><li><strong>Effect:</strong> It regains Hit Points equal to twice your level. It can spend ◆ on its next turn to stop being Charmed, Poisoned or Restrained.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 5,
+    "name": "Strike from Below",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> A flying creature your companion can reach.</li><li><strong>Effect:</strong> Your companion moves up to 4 Spaces, then leaps up to half its Speed at it. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Dexterity. It has Advantage if it is more than one size bigger than your companion.</li><li><strong>On a failure:</strong> Its Fly Speed is halved until it is healed, and it falls up to 12 Spaces and takes falling damage.</li><li><strong>On a success:</strong> It takes damage equal to twice your Proficiency Bonus.</li><li><strong>Landing:</strong> Your companion lands next to the Space below the target and takes falling damage as normal. If it or the target lands on somebody, both take double falling damage, and the one who fell moves to the nearest empty Space.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

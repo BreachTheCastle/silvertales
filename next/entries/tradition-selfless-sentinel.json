@@ -1,0 +1,174 @@
+{
+ "e": "Tradition",
+ "data": {
+  "id": "69b44bafda1c1ff34588db08",
+  "name": "Selfless Sentinel",
+  "maneuvers": [
+   {
+    "degree": 1,
+    "name": "Bodyguard Stance",
+    "prerequisites": "",
+    "exertion_cost": 1,
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> At the start of each of your turns, choose an ally next to you. When you would give them half cover, you give them three-quarters cover instead, while they stay next to you.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Selfless Shove",
+    "prerequisites": "",
+    "exertion_cost": "1 to 3",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An ally next to you, up to one size bigger than you, has to save against an effect that fills an area.</li><li><strong>Effect:</strong> Take their Space and push them 2 Spaces, plus 1 for each Exertion you spend. This doesn't trigger opportunity attacks. If they are out of the area, it misses them. It affects you instead.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 1,
+    "name": "Stay Close",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally next to you.</li><li><strong>Effect:</strong> Until the end of your turn, they can use their Reaction to move up to their Speed as you move. They can split it up, but must stay next to you.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 1,
+    "name": "Take the Hit",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "You step in and take the blow meant for someone else.",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An attack hits a willing creature next to you.</li><li><strong>Effect:</strong> Swap places with them, and it hits you instead. This doesn't trigger opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "Bond Breaker",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. Use at least one to free a creature that is Grappled or Restrained. Whoever holds it has Disadvantage on the save, and you have Advantage on attacks against chains and other bonds. Until the end of your turn, carrying the creature you freed doesn't slow you.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 2,
+    "name": "Catch Ally",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An ally you can see, up to one size bigger than you, falls.</li><li><strong>Effect:</strong> Move up to your Speed. If you end within 1 Space of where they fall, make a Strength save against the DC of what made them fall, or DC 10 if there wasn't one. On a success, you catch them, and they take no damage.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 2,
+    "name": "LOOK OUT!",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Reaction",
+    "description": "",
+    "mechanics": "<ul><li><strong>Trigger:</strong> An ally within 6 Spaces is attacked or has to save against an effect you can see.</li><li><strong>Effect:</strong> They can use their Reaction to dodge. Attacks against them have Disadvantage, and they have Advantage on Dexterity saves, until the start of their next turn. This counts against the attack or save that triggered it.</li></ul>",
+    "is_stance": false,
+    "ap": "reaction"
+   },
+   {
+    "degree": 3,
+    "name": "On Duty",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "Free",
+    "description": "",
+    "mechanics": "<ul><li><strong>Use:</strong> At the start of your turn.</li><li><strong>Effect:</strong> Stop being Charmed, Frightened, Rattled or Stunned. Choose one. You can do this even while Incapacitated.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "is_stance": false,
+    "ap": 0
+   },
+   {
+    "degree": 3,
+    "name": "Not Another Step",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally you can see within 6 Spaces.</li><li><strong>Save:</strong> Charisma, the first time each round a foe tries to move within 3 Spaces of them. On a success, it is immune to this for 24 hours.</li><li><strong>On a failure:</strong> It can't move closer to them until the start of your next turn.</li><li><strong>Duration:</strong> 1 minute, or until you are Incapacitated.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 3,
+    "name": "Evacuate",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see that aren't hostile, not counting you.</li><li><strong>Effect:</strong> Each can use its Reaction to move up to its Speed towards safety, without triggering opportunity attacks.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 4,
+    "name": "Patient Stance",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> If you don't move on your turn, you gain one more Reaction. Use it before the start of your next turn.</li><li><strong>Limit:</strong> Extra Reactions from different maneuvers don't add together.</li></ul>",
+    "is_stance": true,
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Prevent Passage",
+    "prerequisites": "",
+    "exertion_cost": "2",
+    "action_type": "1 AP",
+    "description": "",
+    "is_stance": false,
+    "mechanics": "<ul><li><strong>Effect:</strong> Until the end of your next turn, you have Advantage on saves against falling Prone or being moved, and creatures have Disadvantage on saves to get through your Space.</li><li><strong>Long watch:</strong> Until the start of your next turn, your reach is 2 Spaces longer for opportunity attacks, and a creature that enters your reach triggers one too. You can move up to 2 Spaces to make it. On a hit, the creature's Speed is 0 until the end of its turn.</li></ul>",
+    "ap": 1
+   },
+   {
+    "degree": 4,
+    "name": "Always Watching",
+    "prerequisites": "",
+    "exertion_cost": "1",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have Blindsight and Tremorsense out to 6 Spaces until the end of your next turn.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   },
+   {
+    "degree": 5,
+    "name": "Go Through Me",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "2 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally within 2 Spaces.</li><li><strong>Save:</strong> Charisma, the first time each turn a creature attacks them or targets them with a harmful spell.</li><li><strong>On a failure:</strong> It must target you if it can. If not, it chooses someone else or loses the attack or spell. This lasts for that turn.</li><li><strong>Duration:</strong> 1 minute, or until you use this on someone else, are Incapacitated, or are more than 6 Spaces from them.</li><li><strong>Limit:</strong> Doesn't stop effects that fill an area.</li></ul>",
+    "is_stance": false,
+    "ap": 2
+   },
+   {
+    "degree": 5,
+    "name": "Make Them Pay",
+    "prerequisites": "",
+    "exertion_cost": "3",
+    "action_type": "1 AP",
+    "description": "",
+    "mechanics": "<ul><li><strong>Needs:</strong> A foe dropped an ally you can see to 0 Hit Points since the end of your last turn.</li><li><strong>Effect:</strong> You have Advantage on weapon attacks this turn, and your hits are Critical Hits.</li></ul>",
+    "is_stance": false,
+    "ap": 1
+   }
+  ]
+ }
+}

@@ -24,7 +24,8 @@ async function loadNext() {
     const [{ E, power }, cl, su, he, cu, fe, pw] = await Promise.all([newText(), ...["Class", "Subclass", "Heritage", "Culture", "Feat", "PsionicPower"].map(load)]), k = x => plain(x.name).toLowerCase(), by = a => new Map(a.map(x => [k(x), x])), pub = (a, T) => a.filter(x => E[T][x.id]);
     const set = (a, T) => new Map(pub(a, T).map(x => [k(x), { id: x.id, was: new Set(list(x.features).map(k)), now: list(overlay(x, E[T][x.id]).features) }])), traits = (a, T) => new Map(pub(a, T).map(x => { const o = overlay(x, E[T][x.id]); return [x.id, by([...list(o.traits), ...list(o.options).flatMap(y => list(y.traits))])]; }));
     powers(cl.map(c => ({ name: c.name, power: power[c.id] || "none" })), su.filter(x => list(x.features).some(f => /^(tertiary )?spellcasting$/i.test(plain(f.name)))).map(x => x.name));
-    NX = { c: set(cl, "Class"), s: set(su, "Subclass"), sp: by(Object.values(E.Spell)), ft: by(pub(fe, "Feat").map(x => overlay(x, E.Feat[x.id]))), pw: by(pub(pw, "PsionicPower").map(x => overlay(x, E.PsionicPower[x.id]))), kn: by(Object.values(E.MartialKnack).map(x => ({ ...x, description: x.feature || x.description }))), tr: new Map([...traits(he, "Heritage"), ...traits(cu, "Culture")]), named: new Map([...he, ...cu].map(x => [k(x), x.id])),
+    const cols = c => list(c.class_table && c.class_table.columns).map(x => plain(x.name).toLowerCase()), pools = new Map(pub(cl, "Class").map(c => { const n = E.Class[c.id].class_table ? cols(E.Class[c.id]) : cols(c); return [k(c), { psi: n.includes("psionic points"), gone: cols(c).filter(x => !n.includes(x)) }]; }));
+    NX = { pools, c: set(cl, "Class"), s: set(su, "Subclass"), sp: by(Object.values(E.Spell)), ft: by(pub(fe, "Feat").map(x => overlay(x, E.Feat[x.id]))), pw: by(pub(pw, "PsionicPower").map(x => overlay(x, E.PsionicPower[x.id]))), kn: by(Object.values(E.MartialKnack).map(x => ({ ...x, description: x.feature || x.description }))), tr: new Map([...traits(he, "Heritage"), ...traits(cu, "Culture")]), named: new Map([...he, ...cu].map(x => [k(x), x.id])),
       man: by(Object.values(E.Tradition).flatMap(t => list(t.maneuvers)).map(m => ({ name: m.name, ap: m.ap, activation: m.action_type, exertion: num(m.exertion_cost), prerequisites: m.prerequisites, description: (m.description ? `<p>${m.description}</p>` : "") + m.mechanics }))) };
   } catch (e) { console.warn(e); NX = null; }
 }
@@ -58,8 +59,11 @@ function useHero() {
   return { ...st, id, look, char: R.char, s: shown, raw: R.sheet, camp: R.camp, can: R.can, state, change, setChar, undo, past: R.past && R.past.length, save, locks: R.locks };
 }
 
-/* psionic points are the same pool as Mana under the new rules, so they are shown once, by the name that fits */
-const mind = s => RULES.mana && list(s.psionic_powers).length > 0 && !list(s.spell_list).length, pool = s => mind(s) ? "Psionic points" : RULES.mana ? RULES.mana.n : "Spell points", double = (s, r) => RULES.mana && num(s.spell_points_max) > 0 && list(s.psionic_powers).length > 0 && /^psionic points$/i.test(plain(r.name));
+/* psionic points are the same pool as Mana under the new rules, so they are shown once, by the name that fits.
+   A counter the builder made from a class table is left out when the new table no longer has it. */
+const poolsOf = s => isNext() && NX ? list(s.classes_list).map(c => NX.pools.get(plain(c.name).toLowerCase())).filter(Boolean) : [];
+const mind = s => RULES.mana && !list(s.spell_list).length && (list(s.psionic_powers).length > 0 || poolsOf(s).some(p => p.psi)), pool = s => mind(s) ? "Psionic points" : RULES.mana ? RULES.mana.n : "Spell points";
+const double = (s, r) => { if (!RULES.mana) return false; const n = plain(r.name).toLowerCase(), P = poolsOf(s); return n === "psionic points" ? num(s.spell_points_max) > 0 && (list(s.psionic_powers).length > 0 || P.some(p => p.psi)) : /^r/.test(r._b || "") && P.some(p => p.gone.includes(n)); };
 
 /* ================= what a character can do, from every part of the sheet ================= */
 /* distances are in Spaces under the new rules */

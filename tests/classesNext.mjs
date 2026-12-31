@@ -6,6 +6,7 @@ const L=await p.evaluate(async()=>{const H=await import('./js/heroContent.js'),D
  localStorage.setItem('st_rules','next');return out});
 let i=0;await Promise.all(Array.from({length:6},async()=>{while(i<L.length){const [n,id]=L[i++],was=JSON.stringify((await q('select data d from app.records where id=$1',[id])).rows[0].d.sheet_data),x=await c.newPage(),er=watch(x);await x.goto(URLB+'#CharacterSheet-'+id);await x.waitForSelector('.hs-tabs',{timeout:15000}).catch(()=>er.push('did not open'));await x.waitForTimeout(1200);
  const r=await x.evaluate(()=>{const a=[...document.querySelectorAll('.hs-mid .hs-rn')].map(e=>e.innerText.trim());return{res:[...document.querySelectorAll('.hs-res li')].map(e=>e.innerText.replace(/\s+/g,' ').trim()).join('; '),n:a.length,twice:a.filter((v,i)=>a.indexOf(v)!==i),old:/bonus action|spell slot|\d+ (feet|gp)\b|undefined|<\w+>/i.exec(document.querySelector('.hs-mid')?.innerText||'')?.[0]}});
+ if(/^(Esper|Psion) /.test(n)&&(r.res.match(/psionic points|\bmana\b/gi)||[]).length!==1)er.push('psionic pool not shown once: '+r.res);if(/^Wielder /.test(n)&&/artifact charges/i.test(r.res))er.push('old artifact charges shown');
  if(JSON.stringify((await q('select data d from app.records where id=$1',[id])).rows[0].d.sheet_data)!==was)er.push('saved something by itself');
  if(er.length||r.twice.length){bad++;console.log('FAIL',n,er.slice(0,3),r.twice)}else console.log('ok  ',n,r.n+' rows',r.res,r.old?'OLD: '+r.old:'');await x.close()}}));
 console.log(bad?bad+' failed':L.length+' sheets, all passed');await done();

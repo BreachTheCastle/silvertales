@@ -34,7 +34,7 @@ TERMS = [
  ("Heavily obscured", r"heavily obscured", "The Environment", ["An area that is heavily", "Darkness creates a heavily"]),
  ("Opportunity attack", r"opportunity attacks?", "Making an Attack", ["You can use your reaction to attempt an opportunity", "An opportunity attack is"]),
  ("Surprised", r"surprised", "Surprise and Sudden Actions", ["A surprised creature rolls initiative", "A creature counts as surprised"]),
- ("Hacking", r"hackers?(?! Drone)|hackable|hacking (?:DC|maneuvers?|attempts?)|contested hacks?", "Hacking", ["Hacking is breaking into runes", "A person who does this"]),
+ ("Hacking", r"(?<!Brasswing )(?<!brasswing )hackers?|hackable|hacking (?:DC|maneuvers?|attempts?)|contested hacks?", "Hacking", ["Hacking is breaking into runes", "A person who does this"]),
  ("Exertion", r"exertion(?: points?)?", "Combat Maneuvers", ["To use a combat maneuver, you must expend", "You have a maximum number of exertion", "You regain any spent exertion"]),
  ("Stance", r"(?:combat )?stances?", "Combat Maneuvers", ["Activating a combat stance", "Once activated, a combat stance"]),
  ("Proficiency bonus", r"proficiency bonus", "Ability Checks", ["Every creature has a proficiency bonus", "When applicable, you add your proficiency", "If two different rules say you can add"]),

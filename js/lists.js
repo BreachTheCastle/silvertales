@@ -30,7 +30,7 @@ function Facet({ f, opts, on, toggle }) {
 
 const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, owner, showArt }) {
   const art = showArt && d.art(r), lock = r.is_locked && !owner, line = d.line(r), sum = view === "rows" && line && !d.read ? "" : summary(d, r), pos = r.image_position;
-  const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c))), src = r.content_type && r.content_type !== "Official" ? r.content_type : "";
+  const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c))), src = r.content_type && r.content_type !== "Official" ? r.content_type === "Voidrunner" ? "Skyfarer" : r.content_type : "";
   const body = [
     art && h("span", { key: "a", className: "stl-art", style: d.tint && d.tint(r) ? { "--tint": d.tint(r) } : undefined }, h("img", { src: art, alt: "", loading: "lazy", decoding: "async", style: pos && pos.x != null ? { objectPosition: `${pos.x}% ${pos.y}%` } : undefined })),
     h("span", { key: "b", className: "stl-txt" }, h("span", { className: "stl-t" }, r.name), line && h("span", { className: "stl-l" }, line),

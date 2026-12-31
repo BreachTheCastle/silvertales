@@ -49,5 +49,6 @@ def main():
     if go and done:
         for E, m in data.items(): shards[E] = bake.write(E, list(m.values()))
         open(bake.path("baked.json"), "w").write(bake.dump({**b, "v": re.sub(r"\D", "", now)[:17], "shards": shards}))
+        import glossary; glossary.main()
         print("Written. Commit and push to put it online.")
 if __name__ == "__main__": main()

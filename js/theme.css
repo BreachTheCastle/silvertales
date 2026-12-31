@@ -48,7 +48,7 @@ html:not([data-edit]) main [data-stlead]{font-size:1.15em!important;font-weight:
 #st-toc button.i.on{background:color-mix(in srgb,var(--st-accent) 10%,#fff);color:var(--st-accent);font-weight:700}
 #st-toc li:not(.open)>ol{display:none}
 #st-tocb,#st-toc .x{display:none}
-@media (min-width:1280px){html[data-toc] main,html[data-toc] main~footer{padding-left:264px}}
+@media (min-width:1280px){html[data-toc] main,html[data-toc] footer{padding-left:264px}}
 @media (max-width:1279px){
  #st-tocb{display:inline-flex;align-items:center;gap:8px;position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;padding:12px 18px;border-radius:999px;background:var(--st-ink);color:#fff;font-weight:700;font-size:15px;box-shadow:0 8px 24px rgba(20,12,40,.3)}
  #st-toc{top:auto;left:0;right:0;width:auto;max-height:72vh;z-index:60;border:0;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(20,12,40,.25);padding:20px 14px 30px;display:none;font-size:16px}
@@ -204,3 +204,28 @@ html:not([data-edit]) main :is(.prose,.rule-content) :is(p,span)[style*="backgro
  .sheet-container [data-so="abilities"] .space-y-1>.flex.gap-1:has(select){margin-top:6px}
 }
 main .school-chip-tome{font-size:11.5px!important;letter-spacing:.02em;padding:2px 7px}
+
+/* ---------- 6. Rules words, quick facts, stat blocks ---------- */
+::highlight(st-term){text-decoration:underline dotted;text-decoration-color:var(--st-brand);text-decoration-thickness:1.5px;text-underline-offset:3px}
+#st-tip{position:fixed;z-index:80;width:min(360px,calc(100vw - 20px));max-height:min(62vh,440px);overflow-y:auto;overscroll-behavior:contain;padding:14px 16px 13px;background:#fff;color:var(--st-body);border:1px solid var(--st-line);border-top:3px solid var(--st-brand);border-radius:10px;box-shadow:0 12px 36px rgba(28,18,56,.22);font-size:14.5px;line-height:1.5}
+#st-tip[hidden]{display:none}
+#st-tip .h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
+#st-tip .h b{font-size:16.5px;color:var(--st-ink)}#st-tip .h span{font-size:13px;color:var(--st-soft)}
+#st-tip ul{list-style:disc;margin:0;padding-left:1.15em}#st-tip li{margin:.28em 0}#st-tip li::marker{color:#a99fc4}
+#st-tip ul:has(>li:only-child){list-style:none;padding:0}
+#st-tip a{display:inline-block;margin-top:8px;font-weight:650;color:var(--st-brand)}#st-tip a:hover{text-decoration:underline}
+main .st-facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px;padding:0}
+.st-facts li{padding:3px 10px;border-radius:6px;background:var(--st-wash);border:1px solid var(--st-line);color:var(--st-ink);font-size:13.5px;line-height:1.45;font-weight:600}
+.st-facts li[data-k=act]{background:var(--st-ink);border-color:var(--st-ink);color:#fff}
+[data-sthide]{display:none!important}
+[data-stlv]::before{content:attr(data-stlv);color:var(--st-accent)}
+[data-stcol]{display:flex;flex-direction:column}[data-stcol]>[data-sttop]{order:-1;margin-top:0!important}[data-stcol]>[data-sttop]+*{margin-top:0}[data-stcol]>:first-child{margin-top:28px}
+[data-sttop]>.shrink-0:first-child{display:none}[data-sttop]>h3{margin-bottom:14px}
+[data-stsave]::after{content:attr(data-stsave);display:block;margin-top:6px;padding-top:6px;border-top:1px solid var(--st-line);font-size:14px;color:var(--st-body)}
+[data-stsave][data-stprof]::after{font-weight:750;color:var(--st-ink)}
+@media (max-width:640px){:is(main,#root) .grid-cols-6:has(>[data-stsave]){grid-template-columns:repeat(3,minmax(0,1fr))}#st-tip{font-size:15.5px}}
+[data-ststats]{display:flex;flex-direction:column;gap:20px}[data-ststats]>*{margin:0!important}
+[data-ststats]>[data-stat="1"]{order:1}[data-ststats]>[data-stat="2"]{order:2}[data-ststats]>[data-stat="3"]{order:3}[data-ststats]>[data-stat="4"]{order:4}[data-ststats]>[data-stat="hr"]{display:none}
+[data-stat="3"]{font-size:15px;padding-bottom:20px;border-bottom:1px solid var(--st-line)}
+[data-stat="1"] p.text-2xl{font-size:20px;line-height:1.3}
+@media (max-width:640px){[data-stat="1"]{gap:8px}[data-stat="1"]>div{padding:9px 12px!important}[data-stat="3"]{gap:9px!important}}

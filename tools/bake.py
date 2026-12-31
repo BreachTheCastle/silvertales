@@ -63,4 +63,7 @@ def main():
     t = max(r["t"] for r in rows)
     open(path("baked.json"), "w").write(dump({"v": re.sub(r"\D", "", t)[:17], "t": t, "shards": shards}))
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    try: main()
+    finally:
+        import glossary; glossary.main()

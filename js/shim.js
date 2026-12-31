@@ -87,7 +87,12 @@ const API = window.__ST.api, KEY = window.__ST.key, SK = "st_session";
 let ses = null; try { ses = JSON.parse(localStorage.getItem(SK)); } catch {}
 const keep = s => { ses = s; try { s ? localStorage.setItem(SK, JSON.stringify(s)) : localStorage.removeItem(SK); } catch {} };
 window.addEventListener("storage", e => { if (e.key !== SK) return; const was = ses && ses.uid; try { ses = JSON.parse(e.newValue); } catch { ses = null; } if ((ses && ses.uid) !== was) changed(); });
+const writes = window.__stWrites = { open: 0, failed: 0 };   // version.js waits for these before it refreshes
 async function http(path, o, token) {
+  if (!/rpc\/(rec_(create|update|delete)|pub_save|version_save|camp_join|people_link)|storage\//.test(path)) return ask(path, o, token);
+  writes.open++; try { return await ask(path, o, token); } catch (e) { writes.failed++; throw e; } finally { writes.open--; }
+}
+async function ask(path, o, token) {
   const c = new AbortController(), k = setTimeout(() => c.abort(), 30000); let r;
   try { r = await fetch(API + path, { ...o, signal: c.signal, headers: { apikey: KEY, ...(token ? { Authorization: "Bearer " + token } : {}), ...(o.body && !(o.body instanceof Blob) ? { "Content-Type": "application/json" } : {}), ...(o.headers || {}) } }); }
   catch { throw Object.assign(new Error("Couldn't reach the site's database. Check your connection and try again."), { offline: true }); }

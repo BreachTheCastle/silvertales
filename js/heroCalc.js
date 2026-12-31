@@ -10,7 +10,9 @@ export const AB = RULES.abilities.map(a => a[0]), ABN = Object.fromEntries(RULES
 export const abKey = v => { const s = String(v || "").toLowerCase().slice(0, 3); return AB.includes(s) ? s : ""; };
 const NAMES = { ...ABN, prof: "Proficiency bonus", "8": "Base", "10": "Base" };
 
-export const level = (s, char) => list(s.classes_list).reduce((n, c) => n + (parseInt(c.level) || 0), 0) || num(s.total_level) || (char && num(char.level)) || 1;
+/* a commoner's 8th level doesn't count against character level (Common No More) */
+const freeLevel = (s, lv) => lv > 8 && list(s.classes_list).some(c => c && /^commoner$/i.test(String(c.name || "").trim()) && parseInt(c.level) >= 8) ? 1 : 0;
+export const level = (s, char) => { const n = list(s.classes_list).reduce((n, c) => n + (parseInt(c.level) || 0), 0); return n - freeLevel(s, n) || num(s.total_level) || (char && num(char.level)) || 1; };
 let POWER = {};
 export const powers = classes => { POWER = Object.fromEntries(list(classes).filter(c => c.power).map(c => [String(c.name).trim().toLowerCase(), { half: "half_caster" }[c.power] || c.power])); };
 export function vars(s, char) {
@@ -50,7 +52,7 @@ const total = p => p.reduce((n, x) => n + x[1], 0);
 export function settle(s, campaign, char, locked) {
   const p = {}, put = (k, v) => { if (locked && locked.has(k)) return; if (String(s[k] ?? "") !== String(v)) p[k] = v; }, now = k => k in p ? p[k] : s[k];
   const lv = list(s.classes_list).reduce((n, c) => n + (parseInt(c.level) || 0), 0); put("total_level", lv ? String(lv) : s.total_level ?? "");
-  if (s.prof_auto && lv) put("proficiency_bonus", store(sum(RULES.prof, { level: lv })));
+  if (s.prof_auto && lv) put("proficiency_bonus", store(sum(RULES.prof, { level: lv - freeLevel(s, lv) })));
   if (s.auto_calculate_modifiers) for (const a of AB) { const n = parseInt(s[a + "_score"]); put(a + "_mod", isNaN(n) ? "" : store(sum(RULES.mod, { score: n }))); }
   const w = { ...s, ...p }, v = vars(w, char), save = house(campaign, "save", v), skill = house(campaign, "skill", v);
   if (s.auto_calculate_saves) for (const a of AB) put(a + "_save", store(v[a] + (s[a + "_save_prof"] || RULES.saves.all ? v.prof : 0) + save));

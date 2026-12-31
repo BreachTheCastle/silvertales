@@ -37,7 +37,7 @@ function traitSkills(desc) {
 /* ---------- tables ---------- */
 const val = v => { const s = plain(v); return s && !/^[—–_-]+$/.test(s) ? s : ""; };
 const columns = c => { const t = [...list(c.class_table && c.class_table.columns)]; for (const f of list(c.features)) for (const x of [...list(f.spell_ability_tables), f.spell_ability_table_v2]) if (x && list(x.columns)[0] && /^level$/i.test(plain(x.columns[0].name))) t.push(...x.columns); return t; };
-export const cell = (c, name, lv) => { for (const k of columns(c)) if (name.test(plain(k.name))) { const v = val(list(k.values)[lv - 1]); if (v) return v; } return ""; };
+export const cell = (c, name, lv) => { for (const k of columns(c)) if (name.test(plain(k.name))) { const v = val(list(k.values)[Math.min(lv, list(k.values).length) - 1]); if (v) return v; } return ""; };
 export const slots = (c, lv) => { const o = {}; for (let i = 1; i <= 9; i++) { const n = parseInt(cell(c, new RegExp("^" + nth(i) + "$", "i"), lv)); if (n) o[i] = n; } return o; };
 export const row = (c, lv) => list(c.class_table && c.class_table.columns).filter(k => !/^(level|proficiency bonus|prof bonus|features|\d(st|nd|rd|th))$/i.test(plain(k.name))).map(k => [plain(k.name), val(list(k.values)[lv - 1]), lv > 1 ? val(list(k.values)[lv - 2]) : ""]).filter(x => x[1]);
 export function caster(c, lv) {
@@ -131,7 +131,7 @@ export function choices(b, C) {
   return out;
 }
 /* "Tricks Known" in the class table tells how many of the "Skill Tricks" you get */
-function known(c, name, lv) { const w = low(name).split(/[^a-z]+/).filter(x => x.length > 3).map(x => x.replace(/(ies|s)$/, "")); for (const k of list(c.class_table && c.class_table.columns)) { const n = low(k.name); if (/known|^[a-z' ]+$/.test(n) && w.some(x => n.includes(x)) && !/maneuver|spell|cantrip/.test(n)) { const v = val(list(k.values)[lv - 1]); if (/^\d+$/.test(v)) return +v; } } return 0; }
+function known(c, name, lv) { const w = low(name).split(/[^a-z]+/).filter(x => x.length > 3).map(x => x.replace(/(ies|s)$/, "")); for (const k of list(c.class_table && c.class_table.columns)) { const n = low(k.name); if (/known|^[a-z' ]+$/.test(n) && w.some(x => n.includes(x)) && !/maneuver|spell|cantrip/.test(n)) { const v = val(list(k.values)[Math.min(lv, list(k.values).length) - 1]); if (/^\d+$/.test(v)) return +v; } } return 0; }
 const heritageTraits = (b, h) => [...list(h.traits), ...list((list(h.compound_variants).find(v => plain(v.variant_name) === (b.picks.var || [])[0]) || {}).variant_traits)];
 export const left = (b, x) => { const p = list(b.picks[x.id]); return x.soft ? 0 : Math.max(0, x.n - (x.kind === "raise" ? (p[0] && (p[0] !== "feat" ? p.length > 1 : p[1]) ? 1 : 0) : p.length)); };
 

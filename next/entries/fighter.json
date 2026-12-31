@@ -1,0 +1,1193 @@
+{
+ "e": "Class",
+ "data": {
+  "id": "699b34edf8c1542b118f2528",
+  "name": "Fighter",
+  "class_table": {
+   "levelCount": 20,
+   "columns": [
+    {
+     "name": "Level",
+     "id": "level",
+     "values": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "7th",
+      "8th",
+      "9th",
+      "10th",
+      "11th",
+      "12th",
+      "13th",
+      "14th",
+      "15th",
+      "16th",
+      "17th",
+      "18th",
+      "19th",
+      "20th"
+     ]
+    },
+    {
+     "name": "Proficiency Bonus",
+     "id": "prof",
+     "values": [
+      "+2",
+      "+2",
+      "+2",
+      "+2",
+      "+3",
+      "+3",
+      "+3",
+      "+3",
+      "+4",
+      "+4",
+      "+4",
+      "+4",
+      "+5",
+      "+5",
+      "+5",
+      "+5",
+      "+6",
+      "+6",
+      "+6",
+      "+6"
+     ]
+    },
+    {
+     "name": "Features",
+     "id": "col_1772936804756",
+     "values": [
+      "Fighting Style, Combat Maneuvers, Opportunity Attack, Soldiering Knacks",
+      "Surge, Steely Mien",
+      "Martial Archetype, Maneuver Specialization",
+      "Ability Score Improvement",
+      "Extra Attack",
+      "Size Up, Martial Lore",
+      "Sweeping Blow, Archetype Feature, Maneuver Specialization",
+      "Ability Score Improvement",
+      "Indomitable, Feat of Arms",
+      "Archetype Feature, Reputation",
+      "Relentless, Maneuver Specialization",
+      "Ability Score Improvement, Finishing Blow, Feat of Arms",
+      "Unbowed, Heavy Hand",
+      "War's Toll",
+      "Archetype Feature, Maneuver Specialization",
+      "Ability Score Improvement",
+      "Whirlwind, Feat of Arms",
+      "Archetype Feature, Martial Legacy",
+      "Ability Score Improvement, Maneuver Specialization",
+      "Warmaster"
+     ]
+    },
+    {
+     "name": "Knacks Known",
+     "id": "col_1772936805292",
+     "values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "2",
+      "2",
+      "2",
+      "2",
+      "3",
+      "3",
+      "3",
+      "3",
+      "4",
+      "4",
+      "4",
+      "4",
+      "5",
+      "5",
+      "5",
+      "5"
+     ]
+    },
+    {
+     "name": "Maneuvers Known",
+     "id": "col_1772936807764",
+     "values": [
+      "3",
+      "4",
+      "4",
+      "5",
+      "6",
+      "7",
+      "7",
+      "8",
+      "9",
+      "10",
+      "10",
+      "11",
+      "12",
+      "13",
+      "13",
+      "14",
+      "15",
+      "16",
+      "16",
+      "17"
+     ]
+    },
+    {
+     "name": "Maneuver Degree",
+     "id": "col_1772936807940",
+     "values": [
+      "1st",
+      "1st",
+      "1st",
+      "2nd",
+      "2nd",
+      "2nd",
+      "2nd",
+      "3rd",
+      "3rd",
+      "3rd",
+      "3rd",
+      "4th",
+      "4th",
+      "4th",
+      "4th",
+      "5th",
+      "5th",
+      "5th",
+      "5th",
+      "5th"
+     ]
+    },
+    {
+     "name": "Exertion",
+     "id": "nr_exertion",
+     "values": [
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "9",
+      "9",
+      "10",
+      "10",
+      "11",
+      "11",
+      "12",
+      "12",
+      "13"
+     ]
+    }
+   ]
+  },
+  "equipment_packages": [
+   {
+    "name": "Brigand's Set",
+    "items": "2 dueling daggers, garrotte, rapier, 5 throwing daggers, leather brigandine, burglar's pack, vial of basic poison",
+    "cost": "114 silver"
+   },
+   {
+    "name": "Guard's Set",
+    "items": "Longbow and 20 arrows, pike, shortsword, medium shield, padded leather, backpack, bell, lantern (standard), manacles, signal whistle",
+    "cost": "107 silver"
+   },
+   {
+    "name": "Scout's Set",
+    "items": "Greatsword, 4 javelins, hide, medium shield, climbing gear, explorer's pack",
+    "cost": "117 silver"
+   },
+   {
+    "name": "Squire's Set",
+    "items": "Shortbow and 20 arrows, shortsword, leather brigandine, pony with padded cloth barding, sewing kit, smith's tools",
+    "cost": "128 silver"
+   }
+  ],
+  "features": [
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Fighting Style",
+    "description": "<p>You fight in a way that is yours. Choose one style. You can't take the same one twice.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Archery",
+      "prerequisites": "",
+      "description": "<p>You have +2 to attack rolls with ranged weapons.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Arsenal",
+      "prerequisites": "",
+      "description": "<p>When you Strike with a weapon you drew this turn, the attack gains an Expertise Die.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Battle Ready ◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Enter up to two combat stances you know, for no Exertion.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Back Alley Brawler",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> Brass knuckles, punching daggers, or one of each</li><li><strong>Use:</strong> Once a turn, when you hit the same creature for the second time that turn</li><li><strong>Effect:</strong> Make one more melee attack against it. It doesn't count as a Strike.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Bayonetter",
+      "prerequisites": "",
+      "description": "<p>You can Strike in melee with a musket, shotgun or carbine. It deals 1d6 slashing damage.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Blowgunner",
+      "prerequisites": "",
+      "description": "<p>Blowguns don't need reloading. You can put a poison you have on the dart as part of the Strike.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Buckler Duelist",
+      "prerequisites": "",
+      "description": "<p>While you use a light shield, any weapon you hold gains the Parrying property, and you can parry even though you hold a shield.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Bulwark",
+      "prerequisites": "",
+      "description": "<p>Your heavy and tower shields count as weapons that deal 1d6 bludgeoning damage. When you hit a creature with one, you can also use the Shove basic maneuver on it.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Concussive Iron",
+      "prerequisites": "",
+      "description": "<p>When you hit with a mace or morningstar, the target is Rattled until the start of your next turn. It can't use Reactions or Expertise Dice.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Crossbower",
+      "prerequisites": "",
+      "description": "<p>Your Strikes with light, hand and heavy crossbows gain an Expertise Die. You can spend ◆ to make the next one this turn a d6.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Defense",
+      "prerequisites": "",
+      "description": "<p>You have +1 AC while you wear armor.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Dueling",
+      "prerequisites": "",
+      "description": "<p>You deal 2 more damage with a melee weapon when you hold it in one hand and have no other weapon.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Darting Shadow",
+      "prerequisites": "",
+      "description": "<p>Darts you throw while Hidden deal 2 more damage. Throwing one doesn't end Hidden, but foes can still Search for you.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Fencer ↺",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Short Rest</li><li><strong>Trigger:</strong> A creature misses you with a melee attack while you hold a rapier</li><li><strong>Effect:</strong> Strike it with the rapier. The attack gains an Expertise Die.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Flail Fighting",
+      "prerequisites": "",
+      "description": "<p>Once a turn, when you hit with a flail, you can also use the Knockdown basic maneuver to trip the target.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Foilist",
+      "prerequisites": "",
+      "description": "<p>When you parry, the AC bonus against that creature lasts until the start of your next turn.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Giant-Bane",
+      "prerequisites": "",
+      "description": "<p>Once a turn, when you hit a Large or bigger creature with a handaxe, battleaxe or greataxe, you can also use the Knockdown basic maneuver to trip it.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Groundshaker ◆◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> A warhammer or maul</li><li><strong>Target:</strong> Each Medium or smaller creature within 2 Spaces of you</li><li><strong>Save:</strong> Dexterity, against your Maneuver DC</li><li><strong>Effect:</strong> On a failure, it falls Prone.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Great Weapon Fighting",
+      "prerequisites": "",
+      "description": "<p>When you hold a melee weapon in two hands, treat any 1 or 2 on its damage dice as a 3. The weapon must be Two-Handed or Versatile.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Harvester",
+      "prerequisites": "",
+      "description": "<p>When you kill a hostile creature with a sickle or scythe, you gain 1d8 Temporary Hit Points.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Heart Piercer",
+      "prerequisites": "",
+      "description": "<p>When you score a Critical Hit with piercing damage on a creature with a body, it makes a Constitution save against your Maneuver DC. On a failure, it gains 1 Fatigue, up to 3 this way.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Heron Blade ◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> A glaive or halberd</li><li><strong>Use:</strong> Once a turn</li><li><strong>Effect:</strong> Vault to an empty Space within 3 Spaces, then Strike with that weapon. The attack gains an Expertise Die. The vault doesn't trigger opportunity attacks.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Immovable Object",
+      "prerequisites": "",
+      "description": "<p>In heavy armor, nothing can move you or knock you Prone against your will.</p><ul><li><strong>As a Reaction ↺:</strong> When an attack targets you, you have +2 AC against it.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Iron Swan ◆◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> A bastard sword or greatsword</li><li><strong>Effect:</strong> Strike once with Disadvantage. On a hit, it is a Critical Hit, and the target makes a Strength save against your Maneuver DC. On a failure, it is pushed 2 Spaces and falls Prone. This counts as two Strikes.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Javelinier",
+      "prerequisites": "",
+      "description": "<p>Your javelins score a Critical Hit on a 19 or 20. If something else already improves this, it improves by 1 more, to 17 at best. When you throw a javelin and score a Critical Hit, it sticks. The target takes 1d4 piercing damage at the start of each of its turns until someone pulls it free (◆◆, Strength check against your Maneuver DC).</p>"
+     },
+     {
+      "count": 1,
+      "name": "Mounted Combatant",
+      "prerequisites": "",
+      "description": "<p>While mounted, your attacks against unmounted creatures of Medium size or smaller gain an Expertise Die. So do your saves against being knocked off.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Mage Knight ○",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> Once a turn, after you cast a spell or use a wand for ◆◆</li><li><strong>Effect:</strong> Strike once with a Light weapon in your other hand. Don't add your ability modifier to the damage.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Mighty Lightweight",
+      "prerequisites": "",
+      "description": "<p>Being Small doesn't stop you using Heavy weapons. You deal 2 more damage with them against creatures bigger than you.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Protection ↺",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> A shield</li><li><strong>Trigger:</strong> A creature you can see attacks someone else who is adjacent to you</li><li><strong>Effect:</strong> The attack has Disadvantage.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Reaper",
+      "prerequisites": "",
+      "description": "<p>When you parry with a scythe and the attack misses, Strike the attacker with the scythe as part of the same Reaction. On a hit, it is Frightened of you until the end of your next turn.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Retiarius",
+      "prerequisites": "",
+      "description": "<p>The DC to escape your nets is your Maneuver DC. Your trident scores a Critical Hit on an 18 to 20 against a Restrained or Grappled creature. If something else already improves this, it improves by 1 more, to 17 at best.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Royal Games Veteran",
+      "prerequisites": "",
+      "description": "<p>You can use a lance on an adjacent target with no penalty. If you moved at least 6 Spaces this turn, your lance deals 2 more damage.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Sling Sniper ◆",
+      "prerequisites": "",
+      "description": "<p>Wind up your sling. Your next Strike with it this turn deals 1d4 more damage and has no Disadvantage for long range.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Stick Fighter",
+      "prerequisites": "",
+      "description": "<p>Your quarterstaff gains Parrying Immunity, Reach, Trip and Versatile.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Strangler",
+      "prerequisites": "",
+      "description": "<p>Your garrotte's special attack has no Disadvantage and deals 1d4 slashing damage. A creature you start your turn Grappling with it takes 1d4 more.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Subtle Striker",
+      "prerequisites": "",
+      "description": "<p>When you attack with Advantage with an assassin's gauntlet or boot dagger, you deal 1d6 more damage.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Technical Fighting",
+      "prerequisites": "",
+      "description": "<p>Attacks that are part of a combat maneuver deal 2 more damage. Your Maneuver DC goes up by 1.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Thrown Weapon Fighting",
+      "prerequisites": "",
+      "description": "<p>You draw a Thrown weapon as part of the Strike. When you throw one, it deals 2 more damage.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Tendon Slasher",
+      "prerequisites": "",
+      "description": "<p>When you score a Critical Hit with slashing damage on a creature with a body, it is Slowed until the end of your next turn. It has 1 fewer AP.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Tireless Fighting",
+      "prerequisites": "",
+      "description": "<p>The first time each fight that Momentum gives you Exertion, you gain extra Exertion equal to your Proficiency Bonus. You can't go above your maximum.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Two-Weapon Fighting",
+      "prerequisites": "",
+      "description": "<p>When you fight with two weapons, add your ability modifier to the damage of the second one too.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Truncheon",
+      "prerequisites": "",
+      "description": "<p>When you score a Critical Hit with a club or greatclub, the target makes a Constitution save against your Maneuver DC. On a failure, it is Stunned until the end of your next turn. It has 1 AP and no Reaction, and attacks against it have Advantage.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Unarmed Fighting",
+      "prerequisites": "",
+      "description": "<p>Your unarmed Strikes deal 1d6 bludgeoning damage, or 1d8 if you hold no weapon or shield. When you start your turn Grappling a creature, you can deal your unarmed damage to it.</p>"
+     },
+     {
+      "count": 1,
+      "name": "War Miner",
+      "prerequisites": "",
+      "description": "<p>Your light hammers and warpicks deal double damage to objects and constructs, and ignore resistance to nonmagical bludgeoning or piercing damage. If the weapon is magical, it ignores resistance to magical damage of those types too.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Whip Swinger ◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> After you hit with a whip this turn</li><li><strong>Target:</strong> The creature you hit and everything adjacent to it</li><li><strong>Save:</strong> Constitution, against your Maneuver DC</li><li><strong>Effect:</strong> On a failure, a creature takes 1d4 thunder damage and is Deafened until the end of your next turn.</li><li><strong>Tricks:</strong> If the Narrator agrees, your whip gives an Expertise Die on checks to swing, climb or jump, and helps you reach holds you otherwise couldn't.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Whirling Dervish ◆◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Needs:</strong> A scimitar in each hand</li><li><strong>Effect:</strong> Strike every adjacent creature once. This counts as all of your Strikes this turn. Until your next turn, opportunity attacks against you have Disadvantage.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Wit Smasher",
+      "prerequisites": "",
+      "description": "<p>When you score a Critical Hit with bludgeoning damage, the target makes a Wisdom save against your Maneuver DC. On a failure, it is Confused until the end of your next turn.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Combat Maneuvers",
+    "description": "<p>You know tricks that turn a swing into a plan.</p><ul><li><strong>Traditions:</strong> You gain proficiency in two combat traditions of your choice.</li><li><strong>Maneuvers:</strong> You know three from your traditions. The Fighter table shows when you learn more, and their highest degree. When you learn one, you can also swap one you know for another of the same degree.</li><li><strong>Exertion:</strong> You have 3 + half your fighter level. A Short Rest gives it all back. The first time you hit a real threat on each of your turns, you gain 1. That is your Momentum.</li><li><strong>Maneuver DC:</strong> 8 + your Proficiency Bonus + the modifier of the score your weapon uses</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Opportunity Attack ↺",
+    "description": "<ul><li><strong>Trigger:</strong> A foe leaves your reach</li><li><strong>Effect:</strong> Strike it. A creature that Moves at half Speed avoids this.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Soldiering Knacks",
+    "description": "<p>You pick up useful habits on the road. You know one soldiering knack. The <strong>Knacks Known</strong> column of the Fighter table shows when you learn more. They are listed at the end of the class.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Surge ○",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest, on your turn</li><li><strong>Effect:</strong> You gain 1 AP this turn. The limit of two Strikes a turn still applies.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     2
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Steely Mien",
+    "description": "<p>Battle has changed how people see you, or how you see them. Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Closed Helm",
+      "prerequisites": "",
+      "description": "<p>Your face gives nothing away. Creatures have Disadvantage on Insight checks against you. You gain an Expertise Die on saves against being Charmed or Frightened.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Dogged Persistence",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Add an Expertise Die to a Deception or Persuasion check.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Emboldening Speaker",
+      "prerequisites": "",
+      "description": "<p>You gain proficiency in Performance. When you give a rousing speech in a settlement, you draw a crowd at least as large as your Maneuver DC, even if you fail the check. They listen and don't turn hostile unless you roll a critical failure.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Heroic Flair",
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Persuasion checks with friendly creatures whose Challenge Rating is lower than your fighter level.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Impressive Athlete",
+      "prerequisites": "",
+      "description": "<p>After you beat a DC 12 or higher with Acrobatics or Athletics, you gain an Expertise Die on Intimidation and Persuasion checks with anyone who saw it. This lasts 10 minutes.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Watchful Eye",
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Insight checks to notice that someone means harm. Your passive Perception goes up by 5.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     2
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Maneuver Specialization",
+    "description": "<p>Choose a combat maneuver you know and master it. You choose another at 7th and 11th level, and at 15th and 19th in the variant. You can't master the same one twice.</p><ul><li><strong>Cost:</strong> 1 less Exertion, to a minimum of 1</li><li><strong>Maneuver DC:</strong> 1 higher</li><li><strong>Damage:</strong> Attacks that are part of it, or that trigger it, deal 2 more</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     3,
+     7,
+     11,
+     15,
+     19
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Martial Archetype",
+    "description": "<p>Choose the kind of fighter you want to be. Your archetype gives you features at 3rd, 7th and 10th level. In the variant for levels 13 to 20, it also does at 15th and 18th.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Ability Score Improvement",
+    "description": "<p>Increase one ability score by 2, or two ability scores by 1. You can't go above 20 this way.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     4,
+     8,
+     12,
+     16,
+     19
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Extra Attack",
+    "description": "<ul><li><strong>Effect:</strong> Your second Strike each turn no longer has Disadvantage.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     5
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Size Up",
+    "description": "<ul><li><strong>Effect:</strong> Once a turn, you can Study a creature without spending AP. You add your Proficiency Bonus even if you aren't trained.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Martial Lore",
+    "description": "<p>You know war the way a scholar knows books. Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Battle Intuition",
+      "prerequisites": "",
+      "description": "<p>Spend 10 minutes thinking about a fight you know should happen within 24 hours. You get an omen about it, like the <strong>Augury</strong> spell.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Martial Art Critic",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on saves against maneuvers from combat traditions you know.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Military Traditions",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Intelligence checks about war and armies, and on Charisma checks with soldiers, guards and other organized fighters.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Security Details",
+      "prerequisites": "",
+      "description": "<p>Watch guards at work for 10 minutes. You learn their routes and shifts, and you gain an Expertise Die on Stealth checks against them.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Know the Threat",
+      "description": "<p>When you use Size Up, you also learn the creature's Challenge Rating and its Maneuver DC.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Weapon Lore",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Intelligence checks about weapons, armor and war gear. For ◆◆, you can handle such an item and learn its magical properties: what it does, how to use it, its charges, whether it needs attunement, and whether it has a mind or a curse.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Sweeping Blow",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a Strike, once a turn</li><li><strong>Target:</strong> A different creature within your reach</li><li><strong>Effect:</strong> It takes half the damage of that Strike. You don't roll again.</li><li><strong>With a ranged weapon:</strong> The second creature must be adjacent to the first, and it takes a quarter of the damage.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Indomitable",
+    "description": "<p>You refuse.</p><ul><li><strong>Trigger:</strong> You fail a saving throw</li><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Roll again and add your fighter level.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     9
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Feat of Arms",
+    "description": "<p>You can do one thing no ordinary person can. Choose one now, a second at 12th level, and a third at 17th in the variant.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Cut the Spell ◆",
+      "description": "<ul><li><strong>Target:</strong> A magical barrier or lasting spell you can see within reach</li><li><strong>Effect:</strong> Make an attack roll against DC 10 + the spell's level. On a hit, it ends.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Break the Wall ◆◆",
+      "description": "<ul><li><strong>Effect:</strong> You smash a hole one Space wide through stone or iron up to 2 feet thick.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Impossible Leap",
+      "description": "<p>Your jumps go as far as your full Speed, in any direction, and you take no damage from the landing.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Voice of War ◆◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> A crowd or an army that can hear you stops and listens for 1 minute.</li></ul>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     9,
+     12,
+     17
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Reputation",
+    "description": "<p>Your name gets there before you do. Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Beloved",
+      "prerequisites": "",
+      "description": "<p>Your Prestige rating goes up by half your Proficiency Bonus. You gain an Expertise Die on Persuasion checks and on Prestige checks to call in favors. Common people bring you small gifts, and nobles want to be seen with you.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Feared",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Intimidation checks. You can also use Intimidation in place of Prestige to call in favors. If the Narrator agrees, this works even on people who don't share your goals, though it may cost you later.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Inspiring",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Persuasion checks.</p><ul><li><strong>Use ◆:</strong> Spend 1 Exertion on a creature that can hear you. Make a Persuasion check against its Insight check.</li><li><strong>On a success:</strong> An indifferent creature becomes friendly. A friendly one sees you as an ally and may tell you local secrets. This lasts until you do something that breaks its trust, such as lying, stealing, harming its friends or running away.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Intimidating",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Intimidation checks.</p><ul><li><strong>Use ◆:</strong> Spend 1 Exertion on a creature you can see. It makes a Wisdom save against DC 8 + your Proficiency Bonus + your Charisma modifier.</li><li><strong>On a failure:</strong> It is Frightened of you for 1 minute. It repeats the save at the end of each of its turns.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Lawkeeper",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Insight checks.</p><ul><li><strong>Use:</strong> Spend 1 Exertion on a creature you can see, that can see or hear you, and whose Challenge Rating is lower than your level. It makes a Wisdom save against your Maneuver DC.</li><li><strong>On a failure:</strong> Ask it questions equal to half your Proficiency Bonus. It must answer honestly, though not always fully. Or stay silent, and it blurts out the worst thing it thinks it has done. This lasts up to 1 minute.</li><li><strong>The price:</strong> Criminals may try to bribe or stop you, and officials will want your approval.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Legendary",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Deception checks. Spend 1 Exertion to work your deeds, real or invented, into a Persuasion or Deception check. You then have Advantage on it.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Relentless",
+    "description": "<ul><li><strong>Effect:</strong> The first time you Strike each turn, you make two Strikes for the same ◆. You can still Strike once more.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     11
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Finishing Blow ◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Target:</strong> A Bloodied creature within your reach, or within range of the ranged weapon you hold</li><li><strong>Effect:</strong> Make a Strike. A hit is a Critical Hit.</li></ul><p><strong>Edge case:</strong> It counts toward your limit of Strikes, and Relentless doesn't double it.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     12
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Unbowed",
+    "description": "<p>You can use Indomitable twice per Short Rest. You can also use it in these two ways.</p><ul><li><strong>Endure ↺:</strong> When you take damage, reduce it by 2d8 + your fighter level.</li><li><strong>Answer ↺:</strong> When a creature finishes an attack against you, Strike it.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     13
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Heavy Hand",
+    "description": "<p>Each of your Strikes deals 1d6 more damage of your weapon's type. Sweeping Blow doesn't count this extra damage.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     13
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "War's Toll",
+    "description": "<p>You carry everyone who fell, on both sides. Choose how you live with it.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Battle Scarred",
+      "prerequisites": "",
+      "description": "<p>When you drop to 0 Hit Points, you gain a new scar and Inspiration, once per Long Rest. On your next turn after you are healed, you have your full 3 AP.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Carouser",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Drinking:</strong> You can't be Poisoned by alcohol. When you Camp, you can spend 4 hours drinking with the others. You then also regain all your Hit Dice and lose 1 Strife.</li><li><strong>Secrets:</strong> For each hour you drink with a willing creature, make opposed Constitution checks. If you win, it answers one question truthfully. This doesn't work on creatures that can't be Poisoned.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "One Eye Open",
+      "prerequisites": "",
+      "description": "<p>You are never Surprised, and you notice everything around you while you sleep. You gain an Expertise Die on Initiative.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     14
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Whirlwind",
+    "description": "<p>Sweeping Blow now hits every other creature of your choice within your reach, or adjacent to the target if you use a ranged weapon. Each takes half the damage of the Strike.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     17
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Martial Legacy",
+    "description": "<ul><li><strong>Teach:</strong> After 8 hours of practice together, a willing creature learns one maneuver you've mastered. It must know a combat tradition and already have a maneuver of that degree. The maneuver counts toward its maneuvers known.</li><li><strong>Lead:</strong> Once per Short Rest, when you use a maneuver you've mastered, an ally within 6 Spaces who can see you can use the same maneuver as a Reaction, for no Exertion.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     18
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Warmaster",
+    "description": "<p>Nobody alive does this better.</p><ul><li><strong>Master of Combat:</strong> You have mastered every maneuver you know, and every one you learn.</li><li><strong>Second nature:</strong> Choose one maneuver of 3rd degree or lower that has a fixed cost and doesn't make anyone Stunned. It costs you no Exertion.</li><li><strong>Perfect finish:</strong> You can use Finishing Blow twice per Short Rest. If it misses, it hits instead. Every foe who sees it makes a Wisdom save against your Maneuver DC or is Frightened of you for 1 minute.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     20
+    ]
+   }
+  ],
+  "multiclass_rules": "<p>To multiclass into the Fighter class, you need 13 or higher in the ability score your weapon uses.</p><p>You gain proficiency in light armor, medium armor, shields, simple weapons and martial weapons.</p>",
+  "options": [
+   {
+    "prerequisites": "",
+    "notes": "",
+    "traits": [
+     {
+      "name": "Amphibious Combatant",
+      "description": "<p>You can swim at your full Speed. Spend 1 Exertion to reroll a failed Strength, Dexterity or Constitution check in water, and keep either roll. You can hold your breath for extra minutes equal to your Proficiency Bonus, and for that many again for each Exertion you spend.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Built in a Day",
+      "description": "<p>You gain proficiency with carpenter's tools, or an Expertise Die if you have it. With tools and materials you can build a simple wooden bridge, barricade or perch.</p><ul><li><strong>Time:</strong> 10 minutes for Medium, 1 hour for Large, 8 hours for Huge</li><li><strong>Lasts:</strong> 24 hours. The same time again keeps it standing another day.</li></ul>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Burst of Strength",
+      "description": "<p>Spend 1 Exertion to add your Proficiency Bonus to a Strength check, even if you already add it.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Campaigner",
+      "description": "<p>You have 5 more Item Slots, and you can lift, push and drag twice as much. On a forced march you can go extra hours equal to your Proficiency Bonus before you risk Fatigue.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Clearsight Sentinel",
+      "description": "<p>You gain Darkvision to 12 Spaces, which treats Dark as Dim. Dim light doesn't give you Disadvantage on Perception checks.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Commando",
+      "description": "<p>You gain proficiency with a sewing kit, or an Expertise Die if you have it. In 1 hour you can give bone, cloth, hide or leather armor the Camouflaged property for one kind of terrain. It lasts 1 week, or longer if you spend the hour again. You can do this during a Camp.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Defensive Driver",
+      "description": "<p>You gain proficiency with one kind of vehicle, or an Expertise Die if you have it. Spend 1 Exertion to reroll a failed check about a vehicle, such as repairing it, balancing on it or calming its animals. While you drive, spend 2 Exertion to reroll the vehicle's save. Keep either roll.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Drill the Recruits",
+      "description": "<p>Spend 10 minutes teaching a skill or tool you know.</p><ul><li><strong>One creature:</strong> It has proficiency on its next check with it within 1 hour.</li><li><strong>A group, up to twice your Proficiency Bonus:</strong> They all have proficiency on their next group check with it within 1 hour.</li></ul><p>A creature can benefit once per Short Rest.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Extreme Leap",
+      "description": "<p>When you Move at least 4 Spaces and then jump, you jump twice as far. Spend 1 Exertion to jump three times as far. The jump can take you past your Speed, but not past 12 Spaces.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Fraternize",
+      "description": "<p>You gain proficiency in Culture, or an Expertise Die if you have it. Spend 1 hour talking to people in a community. You learn its mood, its gossip, its rivalries, who matters there, and what big events are coming. How much you hear depends on how they see you.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Hand Signals",
+      "description": "<p>Choose one of your companions with an Intelligence of 4 or less. It understands the signed form of one language you know.</p>",
+      "prerequisites": "Heroic companion with an Intelligence of 4 or less",
+      "is_prominent": false,
+      "content_type": "Pets & Sidekicks",
+      "choices": []
+     },
+     {
+      "name": "If All You Have is a Hammer",
+      "description": "<p>Spend 1 Exertion to make an attack roll in place of an Athletics, Engineering, Sleight of Hand or tool check, if a weapon could do the job. You might pry a door open with a sword or pick a lock with a dagger.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Instruments of War",
+      "description": "<p>You gain proficiency with one musical instrument. With it, you can send simple messages up to a mile, such as \"enemies on the move\" or \"rally to me\". Your allies always understand them. You also understand the calls and alarms of others.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Mountaineer",
+      "description": "<p>You can climb at your full Speed. Spend 1 Exertion to reroll a failed Athletics check to climb, and keep either roll. Nonmagical Difficult Terrain doesn't slow you.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Nightwatch",
+      "description": "<p>When you Camp or take a Long Rest, you can keep watch or do light work for extra hours equal to your Proficiency Bonus. One of those hours can be hard work or a fight near the camp, without ruining your rest.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Stable Footing",
+      "description": "<p>You have Advantage on checks and saves to stay on your feet or cross bad ground. Falling never leaves you Prone. Count a fall as shorter by 2 Spaces for each point of your Proficiency Bonus.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Tunnel Rat",
+      "description": "<p>With a shovel, you dig a safe tunnel 1 Space wide through earth, mud, sand or snow, at 1 Space every 15 minutes. It doesn't work on solid rock. Open pits and trenches take half the time. When you rest in a hole or trench, weather and rough ground don't affect you.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Watch Discipline",
+      "description": "<p>Choose one of your companions. It also benefits from <strong>Clearsight Sentinel</strong> and <strong>Nightwatch</strong>, if you have them.</p>",
+      "prerequisites": "Heroic companion",
+      "is_prominent": false,
+      "content_type": "Pets & Sidekicks",
+      "choices": []
+     },
+     {
+      "name": "Weather Beaten",
+      "description": "<p>You have Advantage on saves against hot and cold weather, and against bad effects from wind, rain and snow.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     }
+    ],
+    "color": "",
+    "name": "Soldiering Knacks",
+    "variant": "original",
+    "description": "<p>Each time you learn a soldiering knack, choose one of these.</p>"
+   }
+  ],
+  "primary_ability": "Any one. Pick the weapon that uses it",
+  "starting_equipment": "You start with 140 silver to spend on weapons, armor and gear. You can choose one of the packages below instead. Your background may suggest gear too."
+ }
+}

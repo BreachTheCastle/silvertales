@@ -19,7 +19,9 @@ export const frac = v => { const m = /^(\d+)\/(\d+)$/.exec(v); return m ? m[1] /
 const coin = { cp: .01, sp: .1, ep: .5, gp: 1, pp: 10 };
 const cost = v => { const m = /([\d,.]+)\s*(cp|sp|ep|gp|pp)/i.exec(plain(v)); return m ? parseFloat(m[1].replace(/,/g, "")) * coin[m[2].toLowerCase()] : Infinity; };
 const PRICES = [["Under 10 gp", 10], ["10 to 99 gp", 100], ["100 to 999 gp", 1000], ["1,000 to 9,999 gp", 10000], ["10,000 gp or more", Infinity]];
-const price = v => { const c = cost(v); return c === Infinity ? "No set price" : PRICES.find(p => c < p[1] || p[1] === Infinity)[0]; };
+const silver = () => !!window.stRules && stRules() === "next", SILVER = PRICES.map(p => p[0].replace(/gp/g, "sp"));   // the new rules count in silver
+const price = v => { const c = cost(v) * (silver() ? 10 : 1); return c === Infinity ? "No set price" : (silver() ? SILVER : PRICES.map(p => p[0]))[PRICES.findIndex(p => c < p[1] || p[1] === Infinity)]; };
+const load = r => r.slots === null ? "" : r.slots !== undefined ? r.slots + (r.slots === 1 ? " slot" : " slots") : r.weight > 0 ? r.weight + " lb." : "";
 const short = s => plain(s).split(/,| \(|;/)[0];
 const RARITY = ["Common", "Uncommon", "Rare", "Very Rare", "Legendary", "Artifact", "Varies"], SIZES = ["Tiny", "Small", "Medium", "Large", "Huge", "Gargantuan", "Titanic"];
 const ABIL = ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"];
@@ -102,17 +104,17 @@ export const KINDS = {
     title: "Magic Items", one: "magic item", many: "magic items", sub: "Enchanted artifacts and wondrous items", edit: "MagicItemEdit", page: "MagicItemDetail", read: true, art: r => r.banner_image,
     line: r => `${rar(r).join(" or ").toLowerCase()} ${cats(r).join(", ").toLowerCase()}`.trim().replace(/^./, c => c.toUpperCase()), chips: r => [plain(r.cost), ...list(r.tags)],
     sorts: [byName, up("rar", "Rarity, common first", rarN, r => rar(r)[0] || "No rarity"), down("rard", "Rarity, rarest first", rarN, r => rar(r)[0] || "No rarity"), up("cost", "Cost, low to high", r => cost(r.cost)), down("costd", "Cost, high to low", r => cost(r.cost)), up("cat", "Type", r => cats(r)[0] || "~", r => cats(r)[0] || "Other"), newest],
-    facets: [{ k: "rar", l: "Rarity", get: rar, ord: RARITY }, { k: "cat", l: "Type", get: cats }, { k: "tag", l: "Details", all: 1, get: r => [...list(r.tags), !list(r.tags).includes("Attunement") && "No attunement"].filter(Boolean), ord: ["Attunement", "No attunement"] }, { k: "cost", l: "Cost", get: r => [price(r.cost)], ord: PRICES.map(p => p[0]) }, source],
+    facets: [{ k: "rar", l: "Rarity", get: rar, ord: RARITY }, { k: "cat", l: "Type", get: cats }, { k: "tag", l: "Details", all: 1, get: r => [...list(r.tags), !list(r.tags).includes("Attunement") && "No attunement"].filter(Boolean), ord: ["Attunement", "No attunement"] }, { k: "cost", l: "Cost", get: r => [price(r.cost)], ord: [...PRICES.map(p => p[0]), ...SILVER] }, source],
     facts: r => [["Cost", r.cost], ["Weight", r.weight > 0 ? r.weight + (r.weight == 1 ? " lb." : " lbs.") : ""], ["Details", list(r.tags).map(t => t + (r.tag_contexts && r.tag_contexts[t] ? ` (${plain(r.tag_contexts[t])})` : "")).join(", ")], ["Kind", r.subcategory]],
     body: r => [["", r.description], ...list(r.variants).map(v => [[v.variant_name, [v.rarity, v.cost].filter(Boolean).join(", ")].filter(Boolean).join(" · "), v.description]), ["Crafting components", r.crafting_components]]
   },
   MundaneEquipment: {
     title: "Equipment", one: "item", many: "items", sub: "Everyday tools, gear, and supplies", edit: "MundaneEquipmentEdit", page: "MundaneEquipmentDetail", read: true, art: r => r.banner_image,
-    line: r => r.type || "", chips: r => [plain(r.cost), r.weight > 0 && r.weight + " lb."],
+    line: r => r.type || "", chips: r => [plain(r.cost), load(r)],
     sorts: [byName, up("type", "Type", r => r.type || "~", r => r.type || "Other"), up("cost", "Cost, low to high", r => cost(r.cost)), down("costd", "Cost, high to low", r => cost(r.cost)), up("wt", "Weight, light to heavy", r => r.weight > 0 ? +r.weight : Infinity), newest],
-    facets: [{ k: "type", l: "Type", get: r => list(r.type) }, { k: "cost", l: "Cost", get: r => [price(r.cost)], ord: PRICES.map(p => p[0]) }, source],
-    facts: r => [["Cost", r.cost], ["Weight", r.weight > 0 ? r.weight + (r.weight == 1 ? " lb." : " lbs.") : ""]],
-    body: r => [["", r.description], ...list(r.variants).map(v => [[v.variant_name, [v.cost, v.weight > 0 && v.weight + " lbs."].filter(Boolean).join(", ")].filter(Boolean).join(" · "), v.description])]
+    facets: [{ k: "type", l: "Type", get: r => list(r.type) }, { k: "cost", l: "Cost", get: r => [price(r.cost)], ord: [...PRICES.map(p => p[0]), ...SILVER] }, source],
+    facts: r => [["Cost", r.cost], r.slots !== undefined ? ["Item Slots", r.slots === null ? "" : String(r.slots)] : ["Weight", r.weight > 0 ? r.weight + (r.weight == 1 ? " lb." : " lbs.") : ""]],
+    body: r => [["", r.description], ...list(r.variants).map(v => [[v.variant_name, [v.cost, v.slots !== undefined ? v.slots !== null && load(v) : v.weight > 0 && v.weight + " lbs."].filter(Boolean).join(", ")].filter(Boolean).join(" · "), v.description])]
   },
   ExplorationChallenge: {
     title: "Exploration Challenges", one: "challenge", many: "challenges", sub: "Environmental hazards, obstacles, and encounters for your adventures", edit: "ExplorationChallengeEdit", page: "ExplorationChallengeDetail", read: true,

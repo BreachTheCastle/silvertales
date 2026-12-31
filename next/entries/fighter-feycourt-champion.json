@@ -1,0 +1,100 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "a501ae36e6bd74f87dda5f32",
+  "name": "Feycourt Champion",
+  "features": [
+   {
+    "name": "Courtly Training",
+    "icon": "",
+    "description": "<p>You gain proficiency in Deception, Performance and the poisoner's kit, and you know Sylvan.</p>",
+    "choices": [],
+    "levels": [
+     3
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Courtly Traditions",
+    "icon": "",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Mirror's Glint</strong>, <strong>Mist and Shade</strong>, or <strong>Razor's Edge</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p><p>If your Narrator agrees, you can choose another tradition built on tricks, or on magic and swordplay.</p>",
+    "choices": [],
+    "levels": [
+     3
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Malleable Stature ◆◆",
+    "icon": "",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your Intelligence modifier, at least 1. A Short Rest gives them back</li><li><strong>Effect:</strong> Cast <strong>Enlarge/Reduce</strong> on yourself for free. While you are enlarged, you have Advantage on Intimidation checks. While you are reduced, you have Advantage on Stealth checks.</li></ul>",
+    "choices": [],
+    "levels": [
+     7
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Feystepper",
+    "icon": "",
+    "description": "<p>Once a turn, when you Move, you can teleport the distance instead, to an empty Space you can see.</p>",
+    "choices": [],
+    "levels": [
+     7
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Infused Attack",
+    "icon": "",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a melee Strike, once a turn</li><li><strong>Cost:</strong> Any amount of Exertion, up to your Proficiency Bonus</li><li><strong>Effect:</strong> Deal 1d8 more fire, lightning, cold or poison damage for each Exertion.</li></ul>",
+    "choices": [],
+    "levels": [
+     10
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Fomor's Gaze ◆",
+    "icon": "",
+    "description": "<p>Malleable Stature now works as if you had spent 4 Mana on it.</p><ul><li><strong>Use:</strong> While you are enlarged by it</li><li><strong>Target:</strong> A creature within 12 Spaces</li><li><strong>Save:</strong> Wisdom, against DC 8 + your Proficiency Bonus + your Intelligence modifier</li><li><strong>Effect:</strong> On a failure, it is Restrained by magic for 1 minute. It repeats the save at the end of each of its turns. Once it succeeds, or the effect ends, it is immune to this and to a fomorian's Mesmerizing Gaze for 24 hours.</li></ul>",
+    "choices": [],
+    "levels": [
+     15
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   },
+   {
+    "name": "Fey Apotheosis",
+    "icon": "",
+    "description": "<p>You are now a fey. You have Truesight to 6 Spaces. You don't need to sleep, and nothing can put you to sleep. You can't be Charmed, Paralyzed or Poisoned.</p>",
+    "choices": [],
+    "levels": [
+     18
+    ],
+    "notes": null,
+    "ability_statblock_id": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": []
+   }
+  ]
+ }
+}

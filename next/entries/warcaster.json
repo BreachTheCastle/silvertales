@@ -1,0 +1,1031 @@
+{
+ "e": "Class",
+ "data": {
+  "id": "699f6304284f31b37356dd31",
+  "name": "Warcaster",
+  "class_table": {
+   "levelCount": 20,
+   "columns": [
+    {
+     "name": "Level",
+     "id": "level",
+     "values": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th",
+      "7th",
+      "8th",
+      "9th",
+      "10th",
+      "11th",
+      "12th",
+      "13th",
+      "14th",
+      "15th",
+      "16th",
+      "17th",
+      "18th",
+      "19th",
+      "20th"
+     ]
+    },
+    {
+     "name": "Proficiency Bonus",
+     "id": "prof",
+     "values": [
+      "+2",
+      "+2",
+      "+2",
+      "+2",
+      "+3",
+      "+3",
+      "+3",
+      "+3",
+      "+4",
+      "+4",
+      "+4",
+      "+4",
+      "+5",
+      "+5",
+      "+5",
+      "+5",
+      "+6",
+      "+6",
+      "+6",
+      "+6"
+     ]
+    },
+    {
+     "name": "Features",
+     "id": "col_1772656409884",
+     "values": [
+      "Spellcasting, Battle Casting, Warcaster's Edge, Casting Style, Initiation",
+      "Empowered Casting, Legerdemain",
+      "Warcaster Archetype, Standing Shield",
+      "Ability Score Improvement, Scout Training",
+      "Splitcast, Overcast",
+      "Archetype Feature",
+      "Redirected Power",
+      "Ability Score Improvement, Legacy of War",
+      "Broadened Horizons",
+      "Casting Style Improvement",
+      "Splitcast (improved), Archetype Feature",
+      "Ability Score Improvement, Voice of Authority, Broadened Horizons, Power Unleashed",
+      "Reflected Power",
+      "Archetype Feature",
+      "Broadened Horizons",
+      "Ability Score Improvement",
+      "Arcane Denial, Heavy Casting",
+      "Archetype Feature",
+      "Ability Score Improvement, Cantrip Mastery",
+      "Power Unleashed (improved)"
+     ]
+    },
+    {
+     "name": "Cantrips Known",
+     "id": "col_1772656410268",
+     "values": [
+      "4",
+      "4",
+      "5",
+      "5",
+      "5",
+      "6",
+      "6",
+      "6",
+      "7",
+      "7",
+      "7",
+      "8",
+      "8",
+      "8",
+      "9",
+      "9",
+      "9",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "name": "Legerdemain",
+     "id": "col_1772656410748",
+     "values": [
+      "—",
+      "2",
+      "2",
+      "3",
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "9",
+      "9",
+      "10",
+      "10",
+      "10"
+     ]
+    },
+    {
+     "name": "Combat Maneuvers",
+     "id": "col_1772656410908",
+     "values": [
+      "2",
+      "2",
+      "2",
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "9",
+      "9",
+      "10",
+      "10",
+      "11",
+      "11"
+     ]
+    },
+    {
+     "name": "Maneuver Degree",
+     "id": "col_1772658325508",
+     "values": [
+      "1st",
+      "1st",
+      "1st",
+      "2nd",
+      "2nd",
+      "2nd",
+      "2nd",
+      "3rd",
+      "3rd",
+      "3rd",
+      "3rd",
+      "4th",
+      "4th",
+      "4th",
+      "4th",
+      "5th",
+      "5th",
+      "5th",
+      "5th",
+      "5th"
+     ]
+    },
+    {
+     "name": "Exertion",
+     "id": "nr_exertion",
+     "values": [
+      "3",
+      "4",
+      "4",
+      "5",
+      "5",
+      "6",
+      "6",
+      "7",
+      "7",
+      "8",
+      "8",
+      "9",
+      "9",
+      "10",
+      "10",
+      "11",
+      "11",
+      "12",
+      "12",
+      "13"
+     ]
+    }
+   ]
+  },
+  "description": "<p><em>The shield does not waver under the massive boulder's impact, and the soldiers under the dome rise, slowly, from their instinctive crouch. They look to the rail-thin warcaster with the scraggly beard and the deep-set eyes, then look down over the wall at the distant trebuchet already readying another shot. \"What are you waiting for? An invitation?!\" His voice is tense with concentration and irritation as arrows tumble off the shield. \"Get out there and fight back!\"</em></p><p><em>It was practically math at this point. The two warcasters looked to their allies rushing into battle and the forces arrayed against them. Listened to the marshal's shouted orders and watched the priest cast his blessing over the front-line fighters as ever. But the twins knew their task and did it well. While warriors kept the stronger foes busy, it was up to them to subtract minions from the field of battle, and so half a dozen firebolts streaked out, lighting the dim chamber to silence the droning of the cultists, to keep the devils from being drawn forth.</em></p><h2>Tactical Mysticism</h2><p>When a military needs magic, adventurers are often sought through bounties, quests, and grand favors. But some societies look to a different solution to the need of magic on the battlefield. These kingdoms and nations build up academies to train <strong>warcasters</strong> with just enough magic to be dangerous to the various monsters that shrug off swords and axes, arrows and hammers. After all, a band of warcasters may be slightly more expensive than a band of archers, but they can fulfill the same role on a battlefield while also providing many other tactical benefits.</p><h2>Martial Casting</h2><p>Not all warcasters are focused on long-range spellcasting, and though lightly armored, it isn't unusual to see them hovering near, or even being a part of, the front lines in a given conflict. A risk and reward calculation, to be sure, but the benefits of using weapon-based cantrips can't really be overstated, since doing more damage more quickly can turn a fight in one's favor fairly fast. That said, <em>the wisest warcasters understand that discretion is the better part of valor</em>, and are prepared to slip away under magical covering fire when things get intense.</p><h2>Targeted Destruction</h2><p>While a warcaster can act as little more than a long-range fighter using magic rather than a crossbow, the various functions of their cantrips allow them to do a lot more than simply hit things with interesting damage types. A <strong>Pestilence</strong> cast in a doorway can give enemies pause. A <strong>Ray of Frost</strong> can delay the arrival of additional enemies on the frontlines. And splitcasting <strong>Ghastly Touch</strong> can absolutely ruin an adventuring party's day by making even a spell as powerful as <strong>Mass Heal</strong> a waste of Mana.</p><h2>Creating a Warcaster</h2><p>When making a warcaster, it's really important to consider <em>how and why your character took up this path</em>. Your initiation can help give you a broad idea of how your warcaster took up the profession, but why did they do it? Are they fascinated by magic but unable to perform greater magics? Do they see magic as little more than a weapon, and choose to simply master the first one they picked up? Or maybe they aspire to become a wizard in time, and this is just a first step on a long path…</p>",
+  "equipment_packages": [
+   {
+    "name": "Studious Caster's Set",
+    "items": "Dagger, sickle, padded cloth, grimoire arcane focus, scholar's pack",
+    "cost": "73 silver"
+   },
+   {
+    "name": "Inconspicuous Traveler's Set",
+    "items": "Quarterstaff, padded cloth, crystal arcane focus, dice set, explorer's pack, donkey",
+    "cost": "49 silver"
+   },
+   {
+    "name": "Battlefield Scout's Set",
+    "items": "Dagger, light crossbow and 20 bolts, padded leather, component pouch, dungeoneer's pack",
+    "cost": "100 silver"
+   }
+  ],
+  "features": [
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Spellcasting",
+    "description": "<p>You know a few simple spells, and you use them better than anyone alive.</p><ul><li><strong>Cantrips:</strong> You know four cantrips from the warcaster spell list. The <strong>Cantrips Known</strong> column of the Warcaster table shows when you learn more.</li><li><strong>Swapping:</strong> When you gain a warcaster level, you can replace one warcaster cantrip with another.</li><li><strong>Spellcasting ability:</strong> Intelligence or Charisma. Your Initiation decides which.</li><li><strong>Spell save DC:</strong> 8 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Spell attack:</strong> d20 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Focus:</strong> Any arcane focus, component pouch, or weapon you hold.</li></ul><p>You have no Mana. Your big effects cost <strong>Exertion</strong>.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Battle Casting ◆",
+    "description": "<p>You can cast a warcaster cantrip as fast as a soldier swings a sword.</p><ul><li><strong>Use:</strong> When you Strike, you can cast a warcaster cantrip instead of using a weapon. It counts as a Strike, so the limit of two a turn applies.</li><li><strong>Which cantrips:</strong> One that makes an attack roll, or makes one creature roll a save, or has you make a weapon attack.</li><li><strong>Damage:</strong> One damage die, whatever your level. A weapon cantrip deals your weapon's damage plus the cantrip's 1st-level effect.</li><li><strong>Second Strike:</strong> It has Disadvantage. If the cantrip uses a save, the target has Advantage on the save instead.</li></ul><p><strong>Edge case:</strong> You can still cast a cantrip the normal way for ◆◆. It then deals its full damage for your level, with one roll. You can't use Battle Casting on the same turn.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Warcaster's Edge",
+    "description": "<p>You fight as part of a line, with magic for a blade.</p><ul><li><strong>Exertion:</strong> You have 3 + half your warcaster level. A Short Rest gives it all back. The first time on each of your turns that you hit a real threat, or it fails a save against your damaging cantrip, you gain 1. That is your Momentum.</li><li><strong>Combat Maneuvers:</strong> You learn one of these traditions: Arcane Knight, Duskwood Sniper, Eldritch Blackguard, or Inquisitor's Brand. You know two maneuvers from it. The Warcaster table shows when you learn more, and their highest degree.</li><li><strong>Maneuvers with cantrips:</strong> You can use these maneuvers with Battle Casting. Your Maneuver DC uses your spellcasting modifier. Melee maneuvers need a touch or weapon cantrip. Ranged maneuvers need a ranged cantrip.</li><li><strong>Opportunity Attack ↺:</strong> When a foe leaves a Space within 2 Spaces of you, you can use Battle Casting against it.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Casting Style",
+    "description": "<p>Choose how you cast in a fight.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Defensive",
+      "prerequisites": "",
+      "description": "<p>You have +1 AC while you wear armor or are under the Mage Armor spell.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Deflection ↺",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Trigger:</strong> A creature you can see hits you with an attack, and you have a free hand</li><li><strong>Effect:</strong> Add your Proficiency Bonus to your AC against that attack and every other attack until the end of the turn. This can turn the hit into a miss.</li></ul>"
+     },
+     {
+      "count": 1,
+      "name": "Long Range",
+      "prerequisites": "",
+      "description": "<p>You have +1 to ranged spell attack rolls against targets at least 6 Spaces away.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Offhand",
+      "prerequisites": "",
+      "description": "<p>While you hold a weapon or focus in one hand, adjacent foes don't give you Disadvantage on ranged spell attacks.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Overwhelming",
+      "prerequisites": "",
+      "description": "<p>Once a turn, you can reroll one damage die of your cantrip. You must use the new roll.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Spellbinding",
+      "prerequisites": "",
+      "description": "<p>Your warcaster cantrips and Overcast have +1 to their save DC.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Initiation",
+    "description": "<p>Few warcasters start in an academy. Choose how you first learned magic. It sets your spellcasting ability and gives you two extra cantrips.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Adventurers",
+      "prerequisites": "",
+      "description": "<p>You learned by watching adventurers. You know <strong>Prestidigitation</strong> and <strong>Mage Hand</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Circus Folk",
+      "prerequisites": "",
+      "description": "<p>You learned from entertainers. You know <strong>Minor Illusion</strong> and <strong>Vicious Mockery</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Eldritch Encounter",
+      "prerequisites": "",
+      "description": "<p>Something that shouldn't exist touched you. You know <strong>Dancing Lights</strong> and <strong>Pestilence</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Hedge Witch",
+      "prerequisites": "",
+      "description": "<p>A hedge witch or the fey taught you. You know <strong>Druidcraft</strong> and <strong>Produce Flame</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Priesthood",
+      "prerequisites": "",
+      "description": "<p>You learned in a temple or monastery. You know <strong>Sacred Flame</strong> and <strong>Spare the Dying</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Scholastics",
+      "prerequisites": "",
+      "description": "<p>You studied with care, in a school or under a mentor. You know <strong>Light</strong> and <strong>Message</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Unholy Power",
+      "prerequisites": "",
+      "description": "<p>Necromancy soaked into you when you were young. You know <strong>Ghastly Touch</strong> and <strong>Thaumaturgy</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Warmaster",
+      "prerequisites": "",
+      "description": "<p>Combat casters trained you. You know <strong>Arcane Muscles</strong> and <strong>Fire Bolt</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     1
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Empowered Casting",
+    "description": "<ul><li><strong>Damaging cantrips:</strong> Add your spellcasting modifier to the damage your warcaster cantrip deals when you cast it. This doesn't apply to later damage, to weapon cantrips, or on top of another feature that adds an ability modifier.</li><li><strong>Other cantrips:</strong> Double their area, weight limit and duration. If a cantrip has none of these, its range becomes 6 Spaces.</li></ul><p><strong>Examples:</strong></p><ul><li><strong>Mage Hand</strong> lifts 20 pounds and lasts 2 minutes.</li><li><strong>Light</strong> gives 8 Spaces of Bright light and 8 more of Dim light, for 2 hours.</li><li><strong>Spare the Dying</strong> has a range of 6 Spaces.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     2
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Legerdemain",
+    "description": "<p>You learn two legerdemains, which are small tricks between magic and craft. The Warcaster table shows when you learn more. When you do, you can also replace one you know. They are listed at the end of the class.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     2
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Standing Shield ◆",
+    "description": "<p>You are the wall the others stand behind.</p><ul><li><strong>Range:</strong> 6 Spaces</li><li><strong>Effect:</strong> You raise a see-through wall of force, 3 Spaces long and 1 Space high. When a foe's attack or effect crosses it, your side has +2 AC and +2 to Dexterity saves against it.</li><li><strong>Duration:</strong> Until the start of your next turn</li><li><strong>In zones:</strong> It covers up to 3 allies who are close together.</li><li><strong>At 9th level:</strong> The wall is 6 Spaces long, or it covers up to 6 allies.</li></ul><p><strong>Edge cases:</strong></p><ul><li>Everyone can walk through it, and your side attacks through it freely.</li><li>The bonus doesn't add to the bonus from Guard or from cover. Use the best one.</li><li>You can have one at a time.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Warcaster Archetype",
+    "description": "<p>Choose the kind of warcaster you become. Your archetype gives you features at 3rd, 6th and 11th level. In the variant for levels 13 to 20, it also does at 14th and 18th.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Ability Score Improvement",
+    "description": "<p>Increase one ability score by 2, or two ability scores by 1. You can't go above 20 this way.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     4,
+     8,
+     12,
+     16,
+     19
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Scout Training",
+    "description": "<p>Difficult Terrain doesn't slow you on a journey. Choose one as well.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Physical",
+      "prerequisites": "",
+      "description": "<p>You gain proficiency in Stealth and in either Acrobatics or Athletics. If you already have one, you gain an Expertise Die in it instead. On a forced march, you can go extra hours equal to your Constitution modifier before you roll to avoid Fatigue.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Mystical ◆◆",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> You make a tiny invisible sensor in your Space. It flies at Speed 6 and can go up to 24 Spaces from you. You see and hear through it as well as through your own senses.</li><li><strong>Moving it:</strong> Free, once on each of your turns</li><li><strong>Duration:</strong> 10 minutes, with Concentration</li><li><strong>Walls:</strong> It passes through 1 Space of earth, 1 foot of wood or 6 inches of stone. An inch of lead stops it, and Dispel Magic destroys it.</li></ul>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     4
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Splitcast",
+    "description": "<p>One spell becomes two before it leaves your hand.</p><ul><li><strong>Effect:</strong> Your second Battle Casting each turn no longer has Disadvantage, and its target no longer has Advantage on the save. This doesn't add to Extra Attack.</li><li><strong>At 11th level:</strong> Your first Battle Casting each turn becomes two for the same ◆. You can aim each at a different target, and you can still Strike once more. This doesn't add to Relentless.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     5
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Overcast ◆◆",
+    "description": "<p>You pour everything into a small spell until it isn't small.</p><ul><li><strong>Cost:</strong> 2 Exertion or more, up to your Proficiency Bonus</li><li><strong>Range:</strong> The cantrip's range, up to 20 Spaces</li><li><strong>Target:</strong> Everything in a Burst 2. In zones, up to 3 creatures close together</li><li><strong>Save:</strong> Dexterity. If the cantrip already uses a save, use that one</li><li><strong>Effect:</strong> Pick a warcaster cantrip that deals damage and isn't a weapon cantrip. It deals 1 damage die for each Exertion you spent, or half on a success. A creature that fails also suffers the cantrip's other effect.</li></ul><p><strong>Edge cases:</strong></p><ul><li>It counts as all of your Strikes for the turn.</li><li>With a touch cantrip, the area must include a Space adjacent to you. You can leave yourself out of it.</li><li>Empowered Casting doesn't apply. A Casting Style does.</li><li>You can use it once a turn.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     5
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Redirected Power ↺",
+    "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Trigger:</strong> A foe's spell or magical effect targets a creature or object within 2 Spaces of you, and it isn't an area</li><li><strong>Effect:</strong> Make a spell attack roll against DC 10 + the spell's level. If it isn't a spell, use its save DC. On a success, you choose a new target for it within 2 Spaces of you. If there is no other target, it fades.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Legacy of War",
+    "description": "<p>People have heard of you. Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "name": "Dangerous",
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Intimidation and Persuasion checks against anyone who has seen you use magic. Guards get an Expertise Die on Insight checks against your lies.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Mastermind",
+      "prerequisites": "",
+      "description": "<p>Your Prestige rating goes up by 1. You have Advantage on checks to gain an audience with someone within 2 Prestige ratings of yours.</p>"
+     },
+     {
+      "count": 1,
+      "name": "Unwavering Duty",
+      "prerequisites": "",
+      "description": "<p>Soldiers, sailors and guards treat you better than they would a stranger. The DC of your Persuasion and Deception checks against them is 5 lower.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     8
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Broadened Horizons",
+    "description": "<p>You learn magic built for armies, not duels. You also learn two cantrips that don't deal damage, from any class.</p><p><strong>At 9th level</strong> choose one of the works below, and choose a second at 12th. <strong>At 15th level</strong> (variant) choose a third, which can be a great work.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Siege Breaker ◆◆",
+      "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Range:</strong> 12 Spaces</li><li><strong>Effect:</strong> You blow a hole up to 2 Spaces wide through a wall or gate of wood, stone or iron up to 3 feet thick. Or you destroy one Large or smaller object nobody is holding.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Unravel ◆◆",
+      "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Range:</strong> 12 Spaces</li><li><strong>Effect:</strong> Pick a lasting spell or a magical barrier you can see. Make a spell attack roll against DC 10 + its level. On a success, it ends.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "The Long March",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest. It takes 10 minutes</li><li><strong>Effect:</strong> You and up to 8 willing creatures step from where you are to a place you've marked, up to 100 miles away. Marking a place takes 1 hour there, and you can keep marks equal to your Proficiency Bonus.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Company Aloft ◆◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Target:</strong> You and up to 5 allies within 6 Spaces</li><li><strong>Effect:</strong> Each gains a flying Speed of 6 for 10 minutes, with your Concentration. If it ends early, everyone floats down safely.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Field Bastion",
+      "description": "<ul><li><strong>Use:</strong> Once per Camp. It takes 10 minutes</li><li><strong>Effect:</strong> You raise a dome of force with room for 10 people. Nobody outside can see in, and weather stops at its edge. It lasts 8 hours or until you leave. It fills 3 slices of the Clock to make a Safe Haven.</li><li><strong>If attacked:</strong> The dome has AC 10 and 50 Hit Points, and it falls at 0.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Great Work: Open the Way ◆◆",
+      "description": "<ul><li><strong>Needs:</strong> 15th level</li><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> You open a door 2 Spaces wide to a place you have been, on the same world. Anyone can walk through either way for 1 minute, with your Concentration.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Great Work: Raise the Fort",
+      "description": "<ul><li><strong>Needs:</strong> 15th level</li><li><strong>Use:</strong> Once per Long Rest. It takes 10 minutes</li><li><strong>Effect:</strong> Stone walls, a gate and one tower rise from the ground, up to 24 Spaces on a side. They last 7 days. The fort counts as a Safe Haven.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Great Work: Silence the Field ◆◆",
+      "description": "<ul><li><strong>Needs:</strong> 15th level</li><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> No magic works within 2 Spaces of you for 1 minute, with your Concentration. Your own warcaster features still work.</li></ul>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     9,
+     12,
+     15
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Casting Style Improvement",
+    "description": "<p>The style you chose at 1st level gets better.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 0,
+      "name": "Defensive",
+      "prerequisites": "",
+      "description": "<p>Allies within 2 Spaces of you also have +1 AC, while you wear magical armor or are under the Mage Armor spell.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Deflection",
+      "prerequisites": "",
+      "description": "<p>When you use Deflection, you can spend 1 Exertion to keep the bonus until the start of your next turn.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Long Range",
+      "prerequisites": "",
+      "description": "<p>When Momentum gives you Exertion for a foe at least 12 Spaces away, you gain 2 instead of 1. You can do this twice per Short Rest.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Offhand",
+      "prerequisites": "",
+      "description": "<p>When you hit with Battle Casting while a foe is adjacent to you, you gain Temporary Hit Points equal to your spellcasting modifier + your Proficiency Bonus. They last until the end of your next turn.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Overwhelming",
+      "prerequisites": "",
+      "description": "<p>You can reroll every 1 or 2 on your cantrip's damage dice. You must use the new rolls. This also works on Overcast.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Spellbinding",
+      "prerequisites": "",
+      "description": "<p>When a creature fails its save against your cantrip or Overcast, it can't use its Reaction until the end of its next turn.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Voice of Authority",
+    "description": "<p>You learn one of these cantrips: Druidcraft, Glamour, Prestidigitation or Thaumaturgy.</p><ul><li><strong>Use:</strong> Once per Short Rest, or twice if you already know all four</li><li><strong>Effect:</strong> When you use one of them to draw attention, you have Advantage on one Deception, Intimidation or Persuasion check while it lasts.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     12
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Power Unleashed ◆◆◆",
+    "description": "<p>For one breath, you are the whole artillery line.</p><ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Target:</strong> Any number of creatures you can see within the cantrip's range</li><li><strong>Save:</strong> Intelligence or Charisma, your choice when you cast</li><li><strong>Effect:</strong> Pick a warcaster cantrip that deals damage and isn't a weapon cantrip. It deals 4 damage dice + your spellcasting modifier, or half on a success. Your Casting Style applies.</li><li><strong>At 20th level (variant):</strong> It deals 8 damage dice, and you can use it once per Short Rest. Your spellcasting ability also increases by 4, to a maximum of 24.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     12,
+     20
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Reflected Power",
+    "description": "<p>Redirected Power gets better.</p><ul><li><strong>Trigger:</strong> It now works on any foe's spell or magical effect whose target or area is within 6 Spaces of you.</li><li><strong>Cost:</strong> 4 Exertion for an area, or for a new target outside your 2 Spaces</li><li><strong>Effect:</strong> On a success, you choose new targets or a new area, as if you had cast it from your Space.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     13
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Arcane Denial ◆◆",
+    "description": "<p>You decide what gets in.</p><ul><li><strong>Use:</strong> Once per Long Rest, or again for 4 Exertion</li><li><strong>Effect:</strong> A dome of force covers a Burst 2 around you. It stays where you made it.</li><li><strong>Duration:</strong> 1 minute, with Concentration</li><li><strong>What it stops:</strong> Foes can't cross it in either direction. Attacks and magic from outside don't reach anyone inside.</li><li><strong>What it lets through:</strong> Your allies can leave, but nobody can enter. Your own cantrips pass through both ways.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     17
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Heavy Casting",
+    "description": "<p>Each Battle Casting deals 2 damage dice instead of 1. This doesn't apply to weapon cantrips.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "optional_rules": [],
+    "levels": [
+     17
+    ]
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Cantrip Mastery",
+    "description": "<p>The style you chose at 1st level reaches its peak.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "count": 0,
+      "name": "Defensive",
+      "prerequisites": "",
+      "description": "<p>You and every ally within 2 Spaces of you add your spellcasting modifier to saves against spells.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Deflection",
+      "prerequisites": "",
+      "description": "<p>When Deflection turns a hit into a miss, the attacker takes the damage that attack would have dealt you.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Long Range",
+      "prerequisites": "",
+      "description": "<p>Your ranged cantrips reach any target you can see.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Offhand",
+      "prerequisites": "",
+      "description": "<ul><li><strong>Use:</strong> A number of times equal to your spellcasting modifier per Short Rest</li><li><strong>Effect:</strong> After you use Battle Casting, you can cast a weapon cantrip without spending AP. It doesn't count toward your limit of Strikes.</li></ul>"
+     },
+     {
+      "count": 0,
+      "name": "Overwhelming",
+      "prerequisites": "",
+      "description": "<p>Every 1 or 2 on your cantrip's damage dice counts as a 6, or as the die's highest number if that is lower.</p>"
+     },
+     {
+      "count": 0,
+      "name": "Spellbinding",
+      "prerequisites": "",
+      "description": "<p>When a creature fails its save against your cantrip or Overcast, you can move it up to 4 Spaces in any direction.</p>"
+     }
+    ],
+    "optional_rules": [],
+    "levels": [
+     19
+    ]
+   }
+  ],
+  "multiclass_rules": "<p>To multiclass into the Warcaster class, you need Intelligence or Charisma of 13 or higher.</p><p>You gain proficiency in light armor and the Arcana skill.</p>",
+  "options": [
+   {
+    "prerequisites": "",
+    "notes": "",
+    "traits": [
+     {
+      "name": "Aerial Assault ◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> You gain a flying Speed of 12 for 10 minutes, as if you had cast <strong>Fly</strong> on yourself.</li></ul>",
+      "prerequisites": "Level 10, Hovering Artillery",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Airdrop ↺",
+      "description": "<p>You can cast <strong>Feather Fall</strong> as often as you like, for free.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Battlefield Repairs ◆◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> You repair one broken object, up to Huge. Most of its pieces, or enough material to replace them, must be within 3 Spaces.</li></ul>",
+      "prerequisites": "Level 7",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Burst of Speed ◆",
+      "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> You teleport to a Space you can see within 6 Spaces.</li></ul>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Cavalry Call",
+      "description": "<p>You can cast <strong>Find Steed</strong> for 2 Exertion.</p>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Ceaseless Trudging",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Target:</strong> Up to 5 creatures within 6 Spaces</li><li><strong>Effect:</strong> For 8 hours they ignore Fatigue on a normal journey. Or they make a forced march of up to 8 hours with no saves until the end. Each then makes a Constitution save against DC 10 + the hours marched, and gains Fatigue equal to half those hours on a failure.</li></ul>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Civilian Guise ◆◆",
+      "description": "<p>You can cast <strong>Disguise Self</strong> for 1 Exertion.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Deep Well",
+      "description": "<p>You have 1 more Exertion. This becomes 2 at 9th level, 3 at 13th and 4 at 17th.</p>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Demolition Assisted Entry ◆◆",
+      "description": "<ul><li><strong>Effect:</strong> You blast a door or gate open. Make an Arcana check with your spellcasting modifier against the highest of these: the lock's DC, the DC to break it, or the DC to push away what blocks it.</li><li><strong>On a success:</strong> The door is destroyed, and anyone within 60 Spaces can hear it. Creatures pressed against the far side are pushed 2 Spaces and make a Dexterity save against your spell save DC or fall Prone.</li></ul>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Fog of War ◆◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> You cast <strong>Fog Cloud</strong>. It can be fog or smoke.</li></ul>",
+      "prerequisites": "Level 3",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Highstep ◆◆",
+      "description": "<p>You can cast <strong>Jump</strong> for 1 Exertion.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Hovering Artillery ◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> You cast <strong>Levitate</strong> on yourself for free.</li></ul>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Illusory Army ◆◆",
+      "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Target:</strong> Up to 5 creatures within 2 Spaces</li><li><strong>Effect:</strong> You cast <strong>Mirror Image</strong> on all of them at once. It lasts while you keep Concentration.</li></ul>",
+      "prerequisites": "Level 13",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Instant Crenelations ◆",
+      "description": "<ul><li><strong>Range:</strong> 6 Spaces</li><li><strong>Effect:</strong> A stone battlement rises from the ground in one empty Space. It gives half cover. You can have as many as your Proficiency Bonus, and each lasts 1 minute.</li><li><strong>As a Reaction ↺:</strong> Spend 1 Exertion when a ranged attack or an area spell targets you. The battlement rises first, so you have half cover against it.</li></ul>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Larian's Environmental Disturbance ◆◆",
+      "description": "<ul><li><strong>Range:</strong> The cantrip's range</li><li><strong>Effect:</strong> Cast a damaging cantrip at the ground. It makes one Burst 1 of Difficult Terrain for each damage die the cantrip has at your level. They last 1 minute.</li><li><strong>How it looks:</strong> Cold leaves ice, fire leaves burnt ground, acid or poison leaves burning mud, and necrotic magic leaves grasping hands.</li></ul>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Occult Weapons and Lore",
+      "description": "<p>You gain the <strong>Rite Master</strong> feat.</p>",
+      "prerequisites": "Level 5",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Personal Defense Force",
+      "description": "<p>You are always under the <strong>Mage Armor</strong> spell.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Portalfall ◆◆",
+      "description": "<ul><li><strong>Cost:</strong> 4 Exertion</li><li><strong>Target:</strong> You and one Large or smaller creature within 1 Space</li><li><strong>Effect:</strong> A portal opens under you both. You arrive on solid ground up to 100 Spaces away. You don't need to see the place, but you must be able to describe it.</li><li><strong>Unwilling creature:</strong> It makes a Dexterity save against your spell save DC. On a failure it comes with you and lands Prone.</li></ul>",
+      "prerequisites": "Level 10, Burst of Speed",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Proportionate Response ↺",
+      "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Trigger:</strong> A creature hits you with a melee attack</li><li><strong>Effect:</strong> Use Battle Casting against it, with a touch or weapon cantrip.</li></ul>",
+      "prerequisites": "Level 3",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Quickstep ◆",
+      "description": "<p>You can cast <strong>Expeditious Retreat</strong> for 1 Exertion.</p>",
+      "prerequisites": "",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Redirect Arrows ↺",
+      "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Trigger:</strong> A ranged weapon attack targets you or a creature within 2 Spaces of you</li><li><strong>Effect:</strong> Make a spell attack roll against the attacker's Maneuver DC. On a success, you choose a new target within 2 Spaces of you, for this and every other ranged attack that attacker makes this turn.</li><li><strong>Too big:</strong> You can't redirect catapult stones or a giant's boulder.</li></ul>",
+      "prerequisites": "Level 7",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Siege Defense",
+      "description": "<p>Redirect Arrows also works on siege weapons and thrown boulders. For 3 Exertion, you can also use Reflected Power against a breath weapon or another nonmagical area. Roll against the attacker's Maneuver DC.</p>",
+      "prerequisites": "Level 13, Redirect Arrows",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     },
+     {
+      "name": "Stekart's Personal Defense Force",
+      "description": "<p>Your Mage Armor gives you AC 10 + your Proficiency Bonus + your Dexterity modifier, if that is better.</p>",
+      "prerequisites": "Level 13, Personal Defense Force",
+      "is_prominent": false,
+      "content_type": "Official",
+      "choices": []
+     }
+    ],
+    "color": "",
+    "name": "Legerdemain",
+    "variant": "original",
+    "description": "<p>Each legerdemain is a small trick, at least partly magical. Unless it casts a spell or uses a magic item, it works even where magic doesn't.</p>"
+   }
+  ],
+  "starting_equipment": "You start with 100 silver to spend on weapons, armor and gear. You can choose one of the packages below instead. Your background may suggest gear too."
+ }
+}

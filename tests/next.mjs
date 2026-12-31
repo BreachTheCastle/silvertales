@@ -1,0 +1,28 @@
+/* The new rules preview: off changes nothing, on shows it everywhere, and nothing converted is ever saved. Needs no database. */
+import {createRequire} from 'module';const {chromium}=createRequire('/opt/node22/lib/node_modules/')('playwright');
+import http from 'http';import fs from 'fs';import path from 'path';
+const S=path.resolve(import.meta.dirname,'..'),T={html:'text/html',js:'text/javascript',css:'text/css',json:'application/json',webp:'image/webp'};
+import {execFileSync} from 'child_process';import os from 'os';const tmp=fs.mkdtempSync(os.tmpdir()+'/nx');execFileSync('python3',['-c','import sys;sys.path.insert(0,sys.argv[1]);import lookup;lookup.main(sys.argv[2])',S+'/tools',tmp]);
+const srv=http.createServer((r,w)=>{const n=new URL(r.url,'http://x').pathname,f=n==='/d/lookup.json'?tmp+'/lookup.json':S+n.replace(/\/$/,'/index.html');if(!fs.existsSync(f)){w.writeHead(404);return w.end()}w.writeHead(200,{'content-type':T[path.extname(f).slice(1)]||'text/plain'});w.end(fs.readFileSync(f))});await new Promise(r=>srv.listen(0,r));
+const U='http://127.0.0.1:'+srv.address().port+'/',br=await chromium.launch(),saved=[];let bad=0;const ok=(n,v,x)=>{console.log((v?'ok   ':'FAIL ')+n+(v||x===undefined?'':' '+JSON.stringify(x)));if(!v)bad++};
+async function ctx(own){const c=await br.newContext({viewport:{width:1280,height:900}});await c.route('**supabase.co/**',r=>{const u=r.request().url();if(/pub_save/.test(u))saved.push(r.request().postDataJSON());r.fulfill({json:/pub_since/.test(u)?{rows:[]}:/rpc\/me$/.test(u)?own?{id:'u',role:'owner',username:'x'}:null:[],headers:{'access-control-allow-origin':'*','access-control-allow-headers':'*'}})});if(own)await c.addInitScript(()=>localStorage.setItem('st_session',JSON.stringify({at:'T',rt:'R',ex:Date.now()+3e6,uid:'u'})));return c}
+const N=JSON.parse(fs.readFileSync(S+'/d/next.json')),eq=JSON.parse(fs.readFileSync(S+'/d/MundaneEquipment.0.json')).find(r=>/^\d+ gp$/.test(r.cost)&&/action/.test(r.description)),F=Object.keys(N.entries.Class||{})[0];
+const open=async(c,h,w=1800)=>{const p=await c.newPage();p.er=[];p.on('pageerror',e=>p.er.push(String(e)));p.on('response',x=>x.status()>=400&&p.er.push(x.status()+x.url()));p.rq=[];p.on('request',r=>p.rq.push(r.url()));await p.goto(U+h);await p.waitForTimeout(w);return p};
+const see=(p,id)=>p.evaluate(async([id,F])=>{const E=__stClient.entities,[r]=await E.MundaneEquipment.filter({id}),R=await E.Rule.list(),[c]=await E.Class.filter({id:F});return {cost:r.cost,d:r.description,n:R.filter(x=>x.nx).length,all:R.length,power:c.power,f:JSON.stringify(c.features),old:R.filter(x=>x.name==='Weapons').length}},[id,F]);
+// off
+let c=await ctx(),p=await open(c,'#Home');const a=await see(p,eq.id);
+ok('off: text is the saved text',a.cost===eq.cost&&a.d===eq.description&&!a.n&&a.power===undefined&&a.old===1);ok('off: a player sees no button or bar',await p.evaluate(()=>!document.querySelector('#nx-b,#nx-bar')));ok('off: the preview file is never loaded',!p.rq.some(x=>/d\/next/.test(x)));
+// on by link, and off again without reloading
+c=await ctx();p=await open(c,'?rules=next#Rules');const b=await see(p,eq.id);
+ok('on: silver, AP, class kinds, new pages in, old ones out',/sp$/.test(b.cost)&&/AP/.test(b.d)&&b.n===N.rules.length&&!!b.power&&b.f!==a.f&&!b.old,{...b,d:0,f:0});ok('on: the address is clean',!(await p.url()).includes('rules='));
+ok('on: pages in reading order',await p.evaluate(()=>/New Core Rules[\s\S]*Start Here[\s\S]*The Roll[\s\S]*Ability Scores/.test(document.querySelector('main').innerText)));
+await p.keyboard.press('/');await p.keyboard.type('strike');await p.waitForTimeout(1500);ok('on: quick lookup knows the new words',await p.evaluate(()=>/At most 2 a turn/.test(document.querySelector('dialog.st-look').innerText)));await p.keyboard.press('Escape');
+await p.click('#nx-bar button:last-child');await p.waitForTimeout(1200);const d=await see(p,eq.id);ok('turned off: everything is back',d.cost===eq.cost&&d.f===a.f&&!d.n&&await p.evaluate(()=>!document.querySelector('#nx-bar')));ok('no errors',!p.er.length,p.er);
+// the owner saves while it is on: only the real text goes in
+c=await ctx(1);p=await open(c,'?rules=next#Home');await p.evaluate(([id,F])=>Promise.all([__stClient.entities.MundaneEquipment.update(id,{weight:7}),__stClient.entities.Class.update(F,{sort_order:3})]),[eq.id,F]);
+const s1=saved.find(x=>x.p_id===eq.id).p_data,s2=saved.find(x=>x.p_id===F).p_data;ok('saving keeps the real text',s1.cost===eq.cost&&s1.description===eq.description&&!('nx' in s1)&&!('power' in s2)&&JSON.stringify(s2.features)===a.f);
+p=await open(c,'#MundaneEquipmentEdit-'+eq.id);ok('editors show the real text',await p.evaluate(async id=>(await __stClient.entities.MundaneEquipment.filter({id}))[0].cost,eq.id)===eq.cost&&!await p.$('#nx-bar'));
+// every new page and rewritten entry opens
+c=await ctx();await (await open(c,'?rules=next#Home')).close();const L=[...N.rules.map(r=>['RuleDetail-'+r.id,r.name]),...Object.entries(N.entries).flatMap(([E,x])=>Object.values(x).map(r=>[E+'Detail-'+r.id,r.name]))];let i=0;
+await Promise.all(Array.from({length:6},async()=>{while(i<L.length){const [h,n]=L[i++],q=await open(c,'#'+h,300);await q.waitForFunction(n=>document.querySelector('main')?.innerText.includes(n),n,{timeout:9000}).catch(()=>q.er.push('name missing'));await q.waitForTimeout(500);const w=await q.evaluate(()=>[document.documentElement.scrollWidth>innerWidth,/\{[f12r]\}|\*\*/.test(document.querySelector('main').innerText)]);if(q.er.length||w[0]||w[1])ok(n,false,[q.er,w]);await q.close()}}));ok('opened '+L.length+' pages',true);
+await br.close();srv.close();console.log(bad?bad+' failed':'All good');process.exit(bad?1:0);

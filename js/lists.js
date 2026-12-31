@@ -86,7 +86,7 @@ function List({ d, cid }) {
       opts[f.k] = [...c].sort((a, b) => f.num ? frac(a[0].replace(/ .*/, "")) - frac(b[0].replace(/ .*/, "")) : (a[0] === "Official" ? -1 : b[0] === "Official" ? 1 : 0) || i(a[0]) - i(b[0]) || a[0].localeCompare(b[0]));
     }
     let out = kept.filter(r => d.tab(r) === now), cmp = S.cmp;
-    if (S.ctx) { const top = {}; for (const r of rows || []) { const k = S.head(r), t = top[k] || (top[k] = [1, 1e9]); if (r.parent_category_pinned) t[0] = 0; if (typeof r.parent_category_sort_order === "number") t[1] = Math.min(t[1], r.parent_category_sort_order); } cmp = (a, b) => { const x = S.head(a), y = S.head(b); return top[x][0] - top[y][0] || top[x][1] - top[y][1] || x.localeCompare(y) || !!b.is_pinned - !!a.is_pinned; }; }
+    if (S.ctx) { const top = {}; for (const r of rows || []) { const k = S.head(r), t = top[k] || (top[k] = [1, 1e9]); if (r.parent_category_pinned) t[0] = 0; if (typeof r.parent_category_sort_order === "number") t[1] = Math.min(t[1], r.parent_category_sort_order); } cmp = (a, b) => { const x = S.head(a), y = S.head(b); return top[x][0] - top[y][0] || top[x][1] - top[y][1] || x.localeCompare(y) || !!b.is_pinned - !!a.is_pinned || (a.nx && b.nx ? a.sort_order - b.sort_order : 0); }; }
     out = out.sort((a, b) => cmp(a, b) || a.name.localeCompare(b.name));
     if (words.length && S.k === "name") { const w = words.join(" "), rank = r => { const m = fold(r.name); return m === w ? 0 : m.startsWith(w) ? 1 : m.includes(w) ? 2 : 3; }; out = out.map(r => [rank(r), r]).sort((a, b) => a[0] - b[0]).map(x => x[1]); }
     return { tabs, live, now, opts, out };

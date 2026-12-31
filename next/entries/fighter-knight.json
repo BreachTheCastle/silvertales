@@ -1,0 +1,92 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69accd249e46133eb8286c76",
+  "name": "Knight",
+  "features": [
+   {
+    "name": "Armory Training",
+    "description": "<ul><li>A helm or visored helm doesn't lower your passive Perception.</li><li>Wearing armor, or sleeping in it, never gives you Fatigue.</li><li>You put armor on and take it off in half the time.</li><li>Armor and heavy shields never give you Disadvantage on Acrobatics or Stealth checks.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Chivalrous Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Adamant Mountain</strong>, <strong>Sanguine Knot</strong>, or <strong>Spirited Steed</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Honor Bound",
+    "description": "<p>You have sworn an oath. Choose one.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "name": "Loyal to the Crown",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Choose a nation, lord or group. While you are in good standing with it and in its lands, you and your allies easily find free food and beds. People loyal to it, with a Challenge Rating lower than your level, do simple tasks for you. You lose good standing if you act against its wishes. The Narrator decides what those are, and how you earn it back.</p>"
+     },
+     {
+      "name": "Loyal to the Code",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You gain an Expertise Die on Persuasion checks. If you break your code, you gain 1 Strife and have Disadvantage on Persuasion checks for 7 days instead. Choose a code:</p><ul><li>I will never harm a creature that has surrendered.</li><li>I will never steal from a living soul.</li><li>I will never let a lie pass my lips.</li></ul>"
+     }
+    ],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Inspiring Charge ◆◆",
+    "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> You or your mount Moves up to its Speed in a straight line. You then Strike twice, and both attacks gain an Expertise Die. This counts as two Strikes, and Relentless still applies.</li><li><strong>For your allies:</strong> Until the end of your next turn, attacks by you and by allies within 2 Spaces of you gain an Expertise Die.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Additional Fighting Style",
+    "description": "<p>Choose another Fighting Style from this list: Battle Ready, Defense, Dueling, Great Weapon Fighting, Mounted Combatant, Protection, or Tireless Fighting.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Ever-Ready",
+    "description": "<p>When a fight starts and you have less Exertion than your Proficiency Bonus, you go up to that number.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Knight of Renown",
+    "description": "<p>Your Inspiring Charge helps allies within 12 Spaces instead of 2. An ally who starts a turn there, or enters it, gains Inspiration, once per Long Rest.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

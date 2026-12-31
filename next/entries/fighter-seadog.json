@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acce071971b68c106f6bca",
+  "name": "Seadog",
+  "features": [
+   {
+    "name": "Adaptable Combatant",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Long Rest. From 10th level, a Short Rest gives them back</li><li><strong>Effect:</strong> Use a maneuver you don't know, from any tradition, of a degree you can learn. It costs twice its Exertion. From 18th level it costs the normal amount.</li><li><strong>Any ground:</strong> After 10 minutes in a place that limits your weapons, such as underwater, you ignore those limits.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Adaptive Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Mirror's Glint</strong>, <strong>Tooth and Claw</strong>, or <strong>Rapid Current</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Sand in the Eyes",
+    "description": "<ul><li><strong>Trigger:</strong> You would trigger an opportunity attack from a creature you can see</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> The attack has Disadvantage. Until the end of your next turn, attacks against that creature by you or an ally within 2 Spaces of you gain an Expertise Die.</li><li><strong>On purpose:</strong> You can also spend ◆ and 1 Exertion on an adjacent creature that has no opportunity attack. It makes a Dexterity save against your Maneuver DC. On a failure, it can't use its Reaction and your side gains the same Expertise Die.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Ever More Adaptable",
+    "description": "<p>Choose another Fighting Style from this list: Dueling, Technical Fighting, Thrown Weapon Fighting, Two-Weapon Fighting, or Unarmed Fighting. You can change it when you finish a Short Rest or a Long Rest.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Hard to Catch ↺",
+    "description": "<ul><li><strong>Trigger:</strong> A foe scores a Critical Hit on you</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> Move up to your Speed without triggering opportunity attacks. Until the end of your next turn, attacks against you have Disadvantage.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Blindside ◆◆",
+    "description": "<ul><li><strong>Use:</strong> Once a turn</li><li><strong>Effect:</strong> Make one melee Strike with Advantage. A hit is a Critical Hit. This counts as two Strikes, and Relentless doesn't double it. You can still use the extra Strike from Relentless on a normal attack.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

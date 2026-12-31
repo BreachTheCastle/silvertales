@@ -1,0 +1,92 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69accbf4d52717b31baf1687",
+  "name": "Gladiator",
+  "features": [
+   {
+    "name": "Arena Training",
+    "description": "<p>You gain proficiency in Acrobatics, Athletics, Intimidation or Performance.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Gladiatorial Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Mist and Shade</strong>, <strong>Razor's Edge</strong>, or <strong>Tooth and Claw</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Bloodsport Flourishes",
+    "description": "<p>Your weapons and armor all count as Flamboyant.</p><ul><li><strong>Trigger:</strong> You score a Critical Hit with a weapon</li><li><strong>Effect:</strong> Choose one flourish, for free.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "name": "Bloody Flourish",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Make an Intimidation check. Each foe within 4 Spaces makes a Wisdom save against your result. On a failure, it is Frightened of you until the end of your next turn.</p>"
+     },
+     {
+      "name": "Glorious Flourish",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Make a Performance check. Each foe within 4 Spaces makes a Charisma save against your result. On a failure, it is Charmed by you until the end of your next turn.</p>"
+     }
+    ],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Champion of the Arena",
+    "description": "<p>Your weapons score a Critical Hit on a 19 or 20. If something else already improves this, it improves by 1 more, to 17 at best.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Gladiatorial Reputation",
+    "description": "<p>You gain every option of the Reputation feature, not just one.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Unmistakable Presence",
+    "description": "<p>Your Bloodsport Flourishes reach 12 Spaces.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Effortless Flourishes ◆",
+    "description": "<ul><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> Use a Bloodsport Flourish without a Critical Hit. A creature that saves is immune to flourishes you make this way for 24 hours.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

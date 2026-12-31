@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69ac9a5b366262d77b7c58f3",
+  "name": "Bladeseer",
+  "features": [
+   {
+    "name": "Divination Training",
+    "description": "<p>You gain proficiency in Arcana, or an Expertise Die if you have it. You learn the <strong>Benediction</strong> and <strong>True Strike</strong> cantrips.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Bloody Prophecy ◆",
+    "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> Focus on a melee weapon you hold and gain a <strong>prophecy die</strong>, a d6. At the start of each turn, choose whether you add it to your attack rolls or your damage rolls with that weapon.</li><li><strong>If you miss with it:</strong> It steps up one size, to a d8 at most.</li><li><strong>If you hit, or add it to damage:</strong> It steps down one size, to a d4 at least.</li><li><strong>Duration:</strong> Rounds equal to your Proficiency Bonus</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Weave Sight ↺",
+    "description": "<ul><li><strong>Cost:</strong> 2 Exertion, while you have a prophecy die</li><li><strong>Effect:</strong> You can see invisible creatures and objects, as with <strong>See Invisibility</strong>, for as long as the die lasts.</li><li><strong>Better die:</strong> Your prophecy die starts as a d8 and can reach a d10.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Sight Beyond Sight ◆◆",
+    "description": "<ul><li><strong>Cost:</strong> 3 Exertion, while you have a prophecy die</li><li><strong>Effect:</strong> You see and hear a distant place, as with <strong>Clairvoyance</strong>, for as long as the die lasts.</li><li><strong>Better die:</strong> Your prophecy die can reach a d12.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Prophetic Defense ↺",
+    "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Trigger:</strong> An attack hits you while you have a prophecy die</li><li><strong>Effect:</strong> Roll the die and add it to your AC until the start of your next turn, including against that attack.</li><li><strong>Better die:</strong> Your prophecy die starts as a d10.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Omen of Victory",
+    "description": "<ul><li><strong>Use:</strong> Once per Long Rest, when you use Bloody Prophecy</li><li><strong>Target:</strong> One creature you can see</li><li><strong>Effect:</strong> For as long as the die lasts, it has Disadvantage on attacks against you, you have Advantage on saves against it, and your prophecy die is always a d12 against it.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

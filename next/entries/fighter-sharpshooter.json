@@ -1,0 +1,100 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acce87eba22be1744843c1",
+  "name": "Sharpshooter",
+  "features": [
+   {
+    "name": "Crack Shot",
+    "description": "<p>Your ranged Strikes have no Disadvantage from adjacent foes or from long range. They ignore half and three-quarters cover.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Sharpshooting Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Biting Zephyr</strong>, <strong>Razor's Edge</strong>, or <strong>Unending Wheel</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Focus Shot ◆",
+    "description": "<p>You breathe out, and the world gets very small.</p><ul><li><strong>Use:</strong> Once a turn</li><li><strong>Effect:</strong> Make one ranged Strike with an Expertise Die. On a hit, add one effect below. This counts as two Strikes. From 11th level, you still get the extra Strike from Relentless as a normal shot.</li><li><strong>Save:</strong> Against your Maneuver DC. A creature repeats it as a Constitution save at the end of each of its turns, and the effect ends on a success. Anyone adjacent can also end it for ◆◆ with a Medicine check against your Maneuver DC.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Aim for the Eyes",
+      "description": "<p>Dexterity save, or it is Blinded.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Bring It Down",
+      "description": "<p>Constitution save, or its Speed is halved.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Center of Mass",
+      "description": "<p>No save. The shot scores a Critical Hit on a 19 or 20. If something else already improves this, it improves by 1 more, to 17 at best.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Vein Slice",
+      "description": "<p>Constitution save, or it takes 1d6 damage at the start of each of its turns.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Wing Clip",
+      "description": "<p>Dexterity save, or its flying Speed is halved and it drops 12 Spaces at once. It takes falling damage if it lands.</p>"
+     }
+    ],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Hawkeye",
+    "description": "<p>You gain an Expertise Die on Investigation checks, Perception checks and Initiative.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Reflexive Shot ↺",
+    "description": "<ul><li><strong>Trigger:</strong> A foe you can see within 12 Spaces, and within your weapon's range, Moves 2 Spaces or more by choice. Moving at half Speed avoids this</li><li><strong>Effect:</strong> Make a ranged Strike against it.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Critical Shot ◆◆",
+    "description": "<ul><li><strong>Use:</strong> Once a turn</li><li><strong>Effect:</strong> Make one ranged Strike with Advantage. A hit is a Critical Hit. This counts as two Strikes, and Relentless doesn't double it. You can still use the extra Strike from Relentless on a normal shot.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

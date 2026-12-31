@@ -1,0 +1,94 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd4e27979b2da310c1209",
+  "name": "Penitent",
+  "features": [
+   {
+    "name": "Prayer of Battle ◆",
+    "description": "<p>You ask to be forgiven, and then you ask to be spared.</p><ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Choose nonmagical bludgeoning, piercing or slashing damage. You have resistance to it. At the start of each of your turns, you gain Temporary Hit Points equal to your Proficiency Bonus, until your next turn.</li><li><strong>Duration:</strong> 1 minute, with Concentration. You make at most one Concentration check a round.</li><li><strong>It ends early if:</strong> You are Incapacitated, or you can't pray with your voice or hands.</li><li><strong>From 15th level:</strong> You can choose magical bludgeoning, piercing or slashing damage instead.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Tenets of Faith",
+    "description": "<p>You gain proficiency in Religion, or a specialty in it if you have it. Choose a vow. If you break it, you lose its benefit until you take a Long Rest and pray for forgiveness. You can change your vow when you gain a fighter level.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "name": "Chastity",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Avoid drink, drugs and romance. You gain an Expertise Die on saves against being Charmed or Fascinated.</p>"
+     },
+     {
+      "name": "Integrity",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Always be honest, and never start a fight. You can't be Rattled.</p>"
+     },
+     {
+      "name": "Mercy",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Never kill or be cruel. When a foe drops to 0 Hit Points, you leave it alive. You gain an Expertise Die on death saves and on checks to survive massive damage. Only damage of 20 + four times your level or more counts as massive for you.</p>"
+     },
+     {
+      "name": "Poverty",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Live poorly. You gain an Expertise Die on saves against poison and disease.</p>"
+     }
+    ],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Merciful Swiftness",
+    "description": "<p>Once a turn, when a combat maneuver that costs Exertion deals damage, it deals 1d4 more radiant damage for each Exertion you spent. When you drop a creature to 0 Hit Points with radiant damage, it is knocked out instead of killed, even at range or with a spell.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Beg Forgiveness ↺",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Trigger:</strong> You drop a foe to 0 Hit Points</li><li><strong>Effect:</strong> You can use Prayer of Battle again. You also gain Temporary Hit Points equal to your level, which last until you rest. They add to the ones from Prayer of Battle.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Exhort Allies",
+    "description": "<p>While you use Prayer of Battle, allies within 2 Spaces of you have the same resistance. An ally who starts a turn there can spend ◆ to join your prayer. They then gain resistance to one more of your damage types.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Find Redemption",
+    "description": "<p>Your weapons deal 1d4 more radiant damage, unless you choose otherwise. While you use Prayer of Battle, you ignore the penalties of Fatigue and Strife, and you can't be Charmed, Frightened or Dominated.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

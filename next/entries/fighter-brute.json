@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69aca2fb0c7e63c5bfd8b735",
+  "name": "Brute",
+  "features": [
+   {
+    "name": "Brute Strength",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a melee Strike</li><li><strong>Cost:</strong> Any amount of Exertion, up to your Proficiency Bonus</li><li><strong>Effect:</strong> Deal 1d8 more bludgeoning damage for each Exertion.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Brutish Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Adamant Mountain</strong>, <strong>Tempered Iron</strong>, or <strong>Tooth and Claw</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Tough as Nails",
+    "description": "<p>When you finish a Short Rest or a Long Rest, you gain Temporary Hit Points equal to twice your Strength or Constitution modifier. At 15th level, you gain the whole score instead.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Overpowering Strike",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a melee Strike, once a turn</li><li><strong>Save:</strong> Strength, against your Maneuver DC</li><li><strong>Effect:</strong> On a failure, the target falls Prone or is pushed 1 Space. You choose.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Unstoppable",
+    "description": "<p>You have Advantage on saves against being Paralyzed, Petrified, Restrained or knocked Prone, and against compulsion magic.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Overwhelming Onslaught",
+    "description": "<ul><li><strong>Trigger:</strong> You hit the same creature with two or more melee Strikes in a turn, once a turn</li><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> It takes 2d8 + your Strength or Constitution modifier bludgeoning damage and makes a Constitution save against your Maneuver DC. On a failure, it is Stunned until the end of your next turn. It has 1 AP and no Reaction, and attacks against it have Advantage.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

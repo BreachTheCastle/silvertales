@@ -107,15 +107,17 @@ function sheet() {
 /* ---------- rules words: point at (or tap) one to read what it means ---------- */
 /* d/glossary.json is built from the site's own rule entries (tools/glossary.py). Words are only
    painted, never wrapped in new tags, so nothing here can end up in saved text. */
-const DETAIL = /Detail$/, hits = new WeakMap(); let words2 = null, terms = [], tip = null, tipOf = null, tipT = 0;
+const DETAIL = /Detail$/; let hits = new WeakMap(), words2 = null, terms = [], tip = null, tipOf = null, tipT = 0;
 const paint = window.Highlight && CSS.highlights ? new Highlight() : null; if (paint) CSS.highlights.set("st-term", paint);
-fetch("d/glossary.json").then(r => r.ok ? r.json() : []).then(g => { terms = g; const any = l => l.length ? l.map(x => `(?<t${x.i}>${x.m})`).join("|") : "(?!)"; const all = g.map((x, i) => ({ ...x, i })).sort((a, b) => b.m.length - a.m.length); words2 = [new RegExp(`(?<![\\w-])(?:${any(all.filter(x => !x.c))})(?![\\w])`, "gi"), new RegExp(`(?<![\\w-])(?:${any(all.filter(x => x.c))})(?![\\w])`, "g")]; soon(); }).catch(() => {});
+const NEXT = () => !!window.stRules && stRules() === "next";
+const terms2 = () => fetch(NEXT() ? "d/next-glossary.json" : "d/glossary.json").then(r => r.ok ? r.json() : []).then(g => { terms = g; hits = new WeakMap(); const any = l => l.length ? l.map(x => `(?<t${x.i}>${x.m})`).join("|") : "(?!)"; const all = g.map((x, i) => ({ ...x, i })).sort((a, b) => b.m.length - a.m.length); words2 = [new RegExp(`(?<![\\w-])(?:${any(all.filter(x => !x.c))})(?![\\w])`, "gi"), new RegExp(`(?<![\\w-])(?:${any(all.filter(x => x.c))})(?![\\w])`, "g")]; soon(); }).catch(() => {});
+terms2(); addEventListener("st_rules", () => { symbols(); terms2(); });
 function find(n) {
   const old = hits.get(n); if (old && old.d === n.data) return old.h; const h = [];
   if (n.data.length > 3) for (const re of words2) for (const m of n.data.matchAll(re)) { const k = Object.keys(m.groups).find(k => m.groups[k] !== undefined); if (k) h.push({ a: m.index, b: m.index + m[0].length, g: +k.slice(1) }); }
   h.sort((x, y) => x.a - y.a); hits.set(n, { d: n.data, h }); return h;
 }
-const NOTERM = "a,button,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
+const NOTERM = "a,button,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
 function glossary() {
   if (!words2 || !paint) return; const p = page(); paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
   const here = location.hash + location.search;
@@ -176,6 +178,10 @@ function facts(text) {   // which kinds of action the text lets you take
 function easy(p) { if (window.easyRead && (DETAIL.test(p) || p === "CharacterSheet")) for (const e of $(p === "CharacterSheet" ? ".sheet-container .prose" : "main :is(.prose,.rule-content)")) if (!editing(e)) easyRead(e); }
 /* The action symbols. To change the action system, change this list: name shown, rules word it explains, picture. */
 const SYM = { act: ["Action", "Action", '<path d="M8 1.2 14.8 8 8 14.8 1.2 8z"/>'], bonus: ["Bonus action", "Bonus action", '<path d="M8 2 15 14H1z"/>'], react: ["Reaction", "Reaction", '<path d="M6.6 1.6v3.1h2.6a5 5 0 0 1 0 10H4.4v-2.6h4.8a2.4 2.4 0 0 0 0-4.8H6.6v3.1L1.6 6z"/>'], free: ["Free object interaction", "Free object interaction", '<path fill-rule="evenodd" d="M8 1.2 14.8 8 8 14.8 1.2 8zM8 4.4 4.4 8 8 11.6 11.6 8z"/>'] };
+/* with the new rules on (js/next.js), an action is two points and a bonus action is one */
+const NOWSYM = { act: SYM.act, bonus: SYM.bonus, free: SYM.free };
+function symbols() { Object.assign(SYM, NEXT() ? { act: ["2 Action Points", "Action", '<path d="M4.6 2.6 8.4 8 4.6 13.4.8 8zM11.4 2.6 15.2 8l-3.8 5.4L7.6 8z"/>'], bonus: ["1 Action Point", "Bonus action", NOWSYM.act[2]], free: ["No Action Points", "Free object interaction", NOWSYM.free[2]] } : NOWSYM); }
+symbols();
 const symOf = t => { t = String(t || "").trim().toLowerCase(); return /^(?:1 |an? )?bonus action/.test(t) ? "bonus" : /^(?:1 |an? )?reaction/.test(t) ? "react" : /^(?:1 |an? )?action\b/.test(t) ? "act" : /object interaction/.test(t) ? "free" : ""; };
 const symHTML = k => `<button type="button" class="st-sym" data-act="${k}" aria-label="${SYM[k][0]}"><svg viewBox="0 0 16 16" aria-hidden="true">${SYM[k][2]}</svg></button>`;
 window.stSym = t => { const k = symOf(t); return k && symHTML(k); };
@@ -188,7 +194,7 @@ function chips(p) {
   for (const e of $("main .prose")) {
     if (e.closest("[data-stopt]") || editing(e) || e.parentElement.closest(".prose")) continue;
     const pr = e.previousElementSibling, first = lead; lead = false; let h = pr && /^H[3-5]$/.test(pr.tagName) ? pr : first ? document.querySelector("main h1") : null;
-    if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
+    if (h && /[◆↺○]/.test(words(h))) continue; if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
     const t = e.innerHTML.replace(/<\/?(?:p|li|ul|div|br|h\d|tr|td)[^>]*>/g, ". ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
     const ks = facts(t).map(symOf).filter(Boolean); if (/free object interaction/i.test(t)) ks.push("free"); put(h, ["act", "bonus", "react", "free"].filter(k => ks.includes(k)));
   }

@@ -1,0 +1,81 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69c86545d66a4999f3fdfccf",
+  "name": "Militant",
+  "features": [
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Universal Arsenal",
+    "description": "<p>You gain proficiency with four rare weapons of your choice and with improvised weapons. Your unarmed Strikes deal 1d4 damage.</p>",
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Varied Traditions",
+    "description": "<p>You gain proficiency in one more combat tradition of your choice. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Lightning Hands ○",
+    "description": "<p>Once a turn, even between Strikes, swap everything in your hands for other weapons or a shield you carry.</p><ul><li><strong>After you swap:</strong> Your next Strike this turn with a weapon you just drew deals more damage equal to your Proficiency Bonus.</li></ul>",
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Advanced Training",
+    "description": "<p>You gain one of these feats: Combat Thievery, Deadeye, Fear Breaker, Martial Scholar, Monster Hunter, Mounted Warrior, Natural Warrior, Powerful Attacker, Spellbreaker, Surgical Combatant, or Swift Combatant.</p>",
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Lethal Versatility",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a weapon Strike, once a turn</li><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Short Rest</li><li><strong>Effect:</strong> Deal more damage equal to twice the number of combat traditions you know a maneuver from.</li></ul>",
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Master of the Arsenal",
+    "description": "<p>You are proficient with every weapon, armor and shield. A weapon you've never seen takes you 1 minute of practice. At the start of each turn, you can give a weapon you hold one of these properties until your next turn: Breaker, Compounding, Defensive (any), Parrying, Parrying Immunity, Thrown, or Vicious.</p>",
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

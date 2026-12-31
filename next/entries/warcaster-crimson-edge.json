@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69a8b472b4ba9900215a0f3c",
+  "name": "Crimson Edge",
+  "features": [
+   {
+    "name": "Bonus Proficiencies",
+    "description": "<p>You gain proficiency in Intimidation and Medicine.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Burn Bright ○",
+    "description": "<ul><li><strong>Use:</strong> Once a turn, before you use Battle Casting or Overcast</li><li><strong>Cost:</strong> 1 Hit Die. Roll it and take that much damage, which nothing can reduce. Or take 1 level of Fatigue or Strife</li><li><strong>Effect:</strong> Add 2 damage dice to one target of that Battle Casting, or 1 damage die to the whole Overcast. If you paid with Fatigue or Strife, add twice as many.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Careful Recovery",
+    "description": "<ul><li><strong>Use:</strong> Once per Long Rest, during a Short Rest</li><li><strong>Effect:</strong> Make a DC 15 Medicine check. On a success, choose one: regain Hit Points equal to a number of d8s equal to your spellcasting modifier, or lose 1 level of Fatigue or Strife.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "name": "Sanguine Offering",
+    "description": "<p>When you Burn Bright, you can pay 2 Hit Dice instead of 1, and take the damage of both. You then add 4 damage dice to a Battle Casting, or 2 to an Overcast.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     11
+    ]
+   },
+   {
+    "name": "Burdened Power",
+    "description": "<p>You ignore the penalties of your first 2 levels of Fatigue and your first 2 levels of Strife. When you Burn Bright, you can take 2 levels of Fatigue or Strife. You then add 8 damage dice to a Battle Casting, or 4 to an Overcast.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     14
+    ]
+   },
+   {
+    "name": "Shared Suffering",
+    "description": "<p>When you Burn Bright, each creature your cantrip damages takes 2d8 more damage of the same type, once a turn. This damage ignores resistance. A creature that is immune to that type counts as resistant instead, against all of the cantrip's damage.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

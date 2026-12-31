@@ -1,0 +1,125 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acc6ab4341857b2b27c5ee",
+  "name": "Dungeoneer",
+  "features": [
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Close-Quarters Fighting",
+    "description": "<p>You fight best with a wall at your back. A wall counts if it is at least 1 Space high and wasn't made by a spell or carried by a creature. Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "name": "Back to the Wall",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>While you are next to a solid wall, add your Proficiency Bonus to the damage of your weapon attacks.</p>"
+     },
+     {
+      "name": "Tunnel Guardian",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>While you are next to a solid wall, you have +2 AC. This doesn't add to Guard.</p>"
+     }
+    ],
+    "levels": [
+     3
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Dungeoneering Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Adamant Mountain</strong>, <strong>Razor's Edge</strong>, or <strong>Tempered Iron</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     3
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Dungeon Crawler",
+    "description": "<p>Choose one.</p>",
+    "spell_ability_tables": [],
+    "choices": [
+     {
+      "name": "Aggressive Delving",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Dexterity saves against traps and on checks to break doors and chests. Your attacks deal double damage to objects and constructs.</p>"
+     },
+     {
+      "name": "Defensive Delving",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Constitution saves against traps. You can hold your breath for 5 minutes + your Constitution modifier. You take half damage from falling.</p>"
+     }
+    ],
+    "levels": [
+     7
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Shadow Sense",
+    "description": "<p>You have Blindsight to 2 Spaces. While you are in the Dark, your attacks gain an Expertise Die.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     10
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Close-Quarters Veteran",
+    "description": "<p>You gain the Close-Quarters Fighting option you didn't take. The one you chose at 3rd level gets better. Back to the Wall deals 2 more damage, or Tunnel Guardian gives +3 AC.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     15
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Dauntless Delver ↺",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Long Rest</li><li><strong>Trigger:</strong> You take damage</li><li><strong>Effect:</strong> Until the start of your next turn, including against that damage, you have resistance to bludgeoning, piercing, slashing, acid, necrotic and poison damage.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     18
+    ],
+    "linked_entities": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69a8b5965fea57a01f0f6614",
+  "name": "Tactician",
+  "features": [
+   {
+    "name": "Bonus Proficiencies",
+    "description": "<ul><li><strong>Traditions:</strong> Choose two: Adamant Mountain, Biting Zephyr, Duskwood Sniper, Mirror's Glint, Sanguine Knot, or Thundering Bombard.</li><li><strong>Maneuvers:</strong> You learn three 1st degree maneuvers from them. They don't count toward your maneuvers known. When you learn or replace one, it can be of any degree in the Maneuver Degree column.</li><li><strong>With cantrips:</strong> You can use these maneuvers only with Battle Casting. A ranged maneuver, such as Countershot, needs a cantrip with a ranged spell attack roll. A melee maneuver, such as Lean Into It, needs a touch or weapon cantrip.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Adapt to Circumstance",
+    "description": "<ul><li><strong>Trigger:</strong> A foe drops an ally within 6 Spaces of you to 0 Hit Points</li><li><strong>Effect:</strong> You gain 2 Exertion. This can happen once a round.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Tactical Training",
+    "description": "<p>You learn one more Tactician maneuver, and you can swap any of the ones you know. You learn another at 9th level.</p><p>When you raise your Standing Shield, one ally behind it can Move up to half their Speed without spending AP.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "name": "Protected Assets ↺",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to half your Proficiency Bonus per Short Rest</li><li><strong>Trigger:</strong> An ally within 2 Spaces of you, or behind your Standing Shield, fails a Strength or Dexterity save</li><li><strong>Effect:</strong> They roll again.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     11
+    ]
+   },
+   {
+    "name": "Redeploy ◆◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest. You can use it again if you take 1 level of Strife</li><li><strong>Target:</strong> You and up to 5 willing creatures within 6 Spaces</li><li><strong>Effect:</strong> You all teleport up to 24 Spaces, to empty Spaces within 6 of each other.</li></ul><p>When you gain this feature, you can also replace two maneuvers you know.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     14
+    ]
+   },
+   {
+    "name": "Master Tactician ◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> You gain 1d6 Exertion and lose 1 level of Fatigue or Strife.</li><li><strong>Maneuver:</strong> You learn one more maneuver.</li><li><strong>Arcane Denial:</strong> When you raise the dome, each ally inside it gains 3d8 Temporary Hit Points for 1 minute.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

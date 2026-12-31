@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd3317f354a6624e3d20c",
+  "name": "Psi Knight",
+  "features": [
+   {
+    "name": "Psionic Awakening",
+    "description": "<p>Your mind pushes your body past where it should stop.</p><ul><li><strong>Psionic Points:</strong> You have half your fighter level + 2. A Short Rest gives back half and a Long Rest gives back all.</li><li><strong>Driven Strike:</strong> When an attack that is part of a combat maneuver hits, spend 1 point to deal 1d6 more damage. You can do this once for each attack.</li><li><strong>Driven Effort:</strong> Spend 1 point to add 1d6 to an Athletics or Investigation check.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Psychic Combat",
+    "description": "<p>You gain proficiency in the Awakened Mind combat tradition. When you use one of its maneuvers, you can spend 1 Psionic Point in one of these ways instead of on Driven Strike.</p><ul><li><strong>Guided:</strong> Add 1d6 to one attack roll in the maneuver.</li><li><strong>Forceful:</strong> The maneuver's save DC is 1 higher.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Psionic Shielding ↺",
+    "description": "<ul><li><strong>Trigger:</strong> You take damage</li><li><strong>Cost:</strong> 1 Psionic Point. You can spend up to 2 from 12th level, and up to 3 from 17th</li><li><strong>Effect:</strong> Reduce the damage by 1d6 for each point.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Body Fuel ○",
+    "description": "<p>Once a turn, spend 2 Exertion to gain 1 Psionic Point.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Unrelenting Mind",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Trigger:</strong> Magic or psionics leaves you Restrained, Stunned or Paralyzed</li><li><strong>Effect:</strong> Until it ends, you have your full AP each turn, but you can only use them to attack the creature that did it, as if you weren't held. You meet it in the mindscape.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Mind and Body as One",
+    "description": "<p>When you would drop to 0 Hit Points, you can take 1 level of Strife and stay at 1 Hit Point instead. You can do this once per Short Rest.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

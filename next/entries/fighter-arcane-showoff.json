@@ -1,0 +1,189 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd10fa99bcf0a12ce465f",
+  "name": "Arcane Showoff",
+  "features": [
+   {
+    "name": "Battlefield Spectacle",
+    "description": "<p>You gain proficiency in Performance or Intimidation, and in the Cutting Omen combat tradition. In 10 minutes, you can decorate weapons you wield so that they count as Flamboyant.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Spellcasting",
+    "description": "<p>You like spells that make you fight better, and that people talk about afterwards.</p><ul><li><strong>Cantrips:</strong> You know two from these schools: attack, movement, prismatic, sound, transformation, and weaponry. You learn a third at 10th level.</li><li><strong>Spells:</strong> You know three 1st-level spells from the same schools. The table shows when you learn more, and the highest level you can learn. When you gain a fighter level, you can replace one.</li><li><strong>Mana:</strong> You have a third of your fighter level + 2, rounded down. A spell costs its own level. A Short Rest gives back half and a Long Rest gives back all.</li><li><strong>Spellcasting ability:</strong> Charisma</li><li><strong>Spell save DC:</strong> 8 + your Proficiency Bonus + your Charisma modifier</li><li><strong>Spell attack:</strong> d20 + your Proficiency Bonus + your Charisma modifier</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": {
+     "table_name": "Arcane Showoff Spellcasting Table",
+     "columns": [
+      {
+       "name": "Level",
+       "values": [
+        "3rd",
+        "4th",
+        "5th",
+        "6th",
+        "7th",
+        "8th",
+        "9th",
+        "10th",
+        "11th",
+        "12th",
+        "13th",
+        "14th",
+        "15th",
+        "16th",
+        "17th",
+        "18th",
+        "19th",
+        "20th"
+       ]
+      },
+      {
+       "name": "Cantrips Known",
+       "values": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+       ]
+      },
+      {
+       "name": "Spells Known",
+       "values": [
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "6",
+        "6",
+        "7",
+        "8",
+        "8",
+        "9",
+        "10",
+        "10",
+        "11",
+        "11",
+        "11",
+        "12",
+        "13"
+       ]
+      },
+      {
+       "name": "Mana",
+       "values": [
+        "3",
+        "3",
+        "3",
+        "4",
+        "4",
+        "4",
+        "5",
+        "5",
+        "5",
+        "6",
+        "6",
+        "6",
+        "7",
+        "7",
+        "7",
+        "8",
+        "8",
+        "8"
+       ]
+      },
+      {
+       "name": "Highest Spell Level",
+       "values": [
+        "1st",
+        "1st",
+        "1st",
+        "1st",
+        "2nd",
+        "2nd",
+        "2nd",
+        "2nd",
+        "2nd",
+        "2nd",
+        "2nd",
+        "3rd",
+        "3rd",
+        "3rd",
+        "3rd",
+        "3rd",
+        "4th",
+        "4th"
+       ]
+      }
+     ],
+     "rowCount": 18
+    },
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Demoralizing Prowess",
+    "description": "<ul><li><strong>Trigger:</strong> You hit with a melee Strike, once a turn</li><li><strong>Effect:</strong> The target takes 1d6 more fire, lightning, radiant or thunder damage, and makes a Wisdom save against your Maneuver DC. On a failure, it is Rattled until the end of its next turn. It can't use Reactions or Expertise Dice.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Dazzling Spellsword ◆",
+    "description": "<ul><li><strong>Cost:</strong> 2 Exertion, as well as the spell's Mana</li><li><strong>Use:</strong> Once a turn, in place of a Strike</li><li><strong>Effect:</strong> Cast a spell that normally costs ◆◆. It counts toward your limit of Strikes.</li><li><strong>Flash:</strong> Each foe within 2 Spaces of you makes a Constitution save against your spell save DC. On a failure, it is Poisoned and Deafened until the end of its next turn.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Center of Attention ◆",
+    "description": "<ul><li><strong>Cost:</strong> 3 Exertion</li><li><strong>Target:</strong> Every foe within 6 Spaces</li><li><strong>Save:</strong> Intelligence, against your spell save DC</li><li><strong>Effect:</strong> On a failure, it has Disadvantage for 1 minute on attacks against anyone but you, and on checks to find anyone but you. It repeats the save at the end of each of its turns.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Fireworks ○",
+    "description": "<ul><li><strong>Use:</strong> When a fight starts</li><li><strong>Effect:</strong> You have Advantage on Performance and Intimidation checks until the fight ends.</li><li><strong>The price:</strong> You can't Hide or benefit from being Invisible, everyone within 60 Spaces hears you, and you give off Bright light for 6 Spaces and Dim light for 6 more.</li><li><strong>Grand finale ◆:</strong> Spend 2 Exertion. Until the end of your turn, every melee Strike you hit with uses Demoralizing Prowess, with a different damage type each time. A creature that fails a second save in the same round is also Blinded until the end of its next turn. If it fails a third, it is also Stunned for that long. It has 1 AP and no Reaction.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

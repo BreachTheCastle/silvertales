@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69accdaa55cfc0e1ecfba8b1",
+  "name": "Militarist",
+  "features": [
+   {
+    "name": "Courtly Training",
+    "description": "<p>You gain proficiency in two of these: Culture, History, or Insight. If you already have one, you gain an Expertise Die in it instead.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Prior Tactics ◆",
+    "description": "<p>You won this fight last night, over a map.</p><ul><li><strong>Preparing:</strong> Your allies talk tactics with you for 10 minutes each week. The materials cost silver equal to twice your Proficiency Bonus.</li><li><strong>Use:</strong> Once a turn</li><li><strong>Cost:</strong> 1 Exertion for each ally</li><li><strong>Target:</strong> Up to your Proficiency Bonus allies within 6 Spaces who can see and hear you</li><li><strong>Effect:</strong> Each one's next weapon hit deals 1d8 more damage. An ally can hold only one of these at a time.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Adept Coordinator",
+    "description": "<p>The allies you choose also gain an Expertise Die on their next weapon or spell attack. An attack with this bonus damage counts as magical.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Commander of Armies",
+    "description": "<p>You learn a marshal <strong>lesson of war</strong>. When you learn or replace a soldiering knack, you can choose a lesson of war instead.</p><ul><li><strong>Prior Tactics:</strong> It costs 1 less Exertion in total, to a minimum of 1. The bonus damage can be acid, fire or poison.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Lead from the Front",
+    "description": "<p>When you use Indomitable, you can use Prior Tactics at once, for no AP and no Exertion. It reaches 10 Spaces, and allies don't need to hear you. You have Advantage on saves against compulsion magic.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Master Coordinator",
+    "description": "<p>Prior Tactics deals 2d8 more damage instead of 1d8, and the Expertise Die is a d6.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

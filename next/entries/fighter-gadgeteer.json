@@ -1,0 +1,158 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acc9c7de10b0286d7873ec",
+  "name": "Gadgeteer",
+  "features": [
+   {
+    "name": "Utility Items",
+    "description": "<p>Your pockets are full of things that shouldn't exist yet.</p><ul><li><strong>Known gadgets:</strong> You know three of the gadgets below, written in your codex. You invent one more at 7th, 10th, 15th and 18th level. You can also learn one from another inventor, for 1 day and 100 silver of materials.</li><li><strong>Preparing:</strong> When you finish a Short Rest or a Long Rest, prepare 3 + your Intelligence modifier gadgets. You can prepare copies of the same one. Old ones are replaced.</li><li><strong>Using:</strong> Each works once unless it says otherwise. The symbol beside its name is its cost. You can use one gadget a turn, even with a weapon in your hands. They work only for you, and fall apart if they are away from you for more than a minute.</li><li><strong>Save DC:</strong> 8 + your Proficiency Bonus + your Intelligence modifier</li><li><strong>Weapon gadgets:</strong> Throw or use one for ◆, as a Strike. It counts toward your limit of Strikes, and you are proficient.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "name": "Adaptable Antitoxin Applicator ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Inject yourself or an adjacent creature. It can't be Poisoned for 1 round, and has Advantage on saves against poison for 1 hour.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Alchemist's Phlogiston (weapon) ◆",
+      "description": "<ul><li><strong>Range:</strong> 4 Spaces</li><li><strong>Effect:</strong> On a hit, the target takes 1d10 fire damage at the start of each of its turns. Anyone can put it out for ◆◆.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Alkahest (weapon) ◆",
+      "description": "<ul><li><strong>Range:</strong> 4 Spaces</li><li><strong>Effect:</strong> On a hit, the target takes 2d8 + your Intelligence modifier acid damage.</li></ul>"
+     },
+     {
+      "name": "Animal Repellent Spray ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Spray yourself or an adjacent creature for 10 minutes. A living creature that comes within 2 Spaces makes a Constitution save. On a failure, it is Poisoned until the end of its next turn. Each creature rolls only once. Animals usually stay away.</p>"
+     },
+     {
+      "name": "Arcanoinveigling Rod ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Plant this rod in something solid and choose acid, cold, fire, force, lightning, necrotic, psychic, radiant or thunder. For 10 minutes, everyone within 2 Spaces of it has resistance to that damage. It stops if it is moved. You can have one at a time.</p>"
+     },
+     {
+      "name": "Ascension Gear ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<ul><li><strong>Reusable:</strong> Yes</li><li><strong>Range:</strong> 12 Spaces</li><li><strong>Effect:</strong> Fire a hook at a surface. The spool pulls you up to 6 Spaces toward it, now and once on each of your turns for free. It can also pull a much lighter object to you. If you weigh about the same, you both move.</li><li><strong>Swinging:</strong> A DC 10 Acrobatics check swings you across a gap up to 12 Spaces wide.</li><li><strong>Limit:</strong> You can't hook a held or worn object, or a creature that is awake and unwilling.</li></ul>"
+     },
+     {
+      "name": "Autootolarynx ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Put on a mask. For 10 minutes, you can smell where creatures within 6 Spaces are, and you can easily follow a scent.</p>"
+     },
+     {
+      "name": "Bespoke Bane ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>When you prepare this, choose a creature type whose resistances and immunities you know.</p><ul><li><strong>Effect:</strong> Hold it, or throw it up to 4 Spaces. Creatures of that type within 2 Spaces of it lose their resistances, and their immunities become resistances. It lasts 1 minute.</li><li><strong>On a creature:</strong> It makes a Dexterity save. On a failure, the device sticks to it until it spends ◆◆ to pull it off.</li></ul>"
+     },
+     {
+      "name": "Chiaroscuro Bomb ◆◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<ul><li><strong>Range:</strong> 4 Spaces</li><li><strong>Area:</strong> 2 Spaces by 2 Spaces</li><li><strong>Flash:</strong> Each creature makes a Constitution save or is Blinded until the start of your next turn.</li><li><strong>Or smoke:</strong> The area hides whoever is in it for 1 minute. Strong wind clears it.</li></ul>"
+     },
+     {
+      "name": "Cloak of Gliding ↺",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<ul><li><strong>Reusable:</strong> Yes</li><li><strong>Trigger:</strong> You fall 2 Spaces or more</li><li><strong>Effect:</strong> You stop falling. At the end of each of your turns you sink 2 Spaces, or more if you like. For each Space you sink, you can glide 2 Spaces sideways. You take no falling damage.</li></ul>"
+     },
+     {
+      "name": "Instant Contrivance ◆◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<ul><li><strong>Reusable:</strong> Yes</li><li><strong>Effect:</strong> When you prepare this, choose a set of tools that weighs 10 pounds or less. This unfolds into those tools until you fold it up again. It can't become something fixed, like a forge.</li></ul>"
+     },
+     {
+      "name": "Locative Lantern ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>For 1 minute, the lantern gives Bright light for 4 Spaces. In that light, nothing can teleport in or out or move through solid things, and ethereal creatures can be touched. A creature that tries to leave the light makes a Strength save. On a failure, its Move ends. You can hang the lantern on your belt.</p>"
+     },
+     {
+      "name": "Nocturnal Goggles ◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>You have Darkvision to 12 Spaces for 10 minutes. It treats Dark as Dim.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Redoubled Reaction Ram (weapon) ◆",
+      "description": "<p>Shove an adjacent creature. It has Disadvantage on its save. On a failure, it takes force damage equal to your Intelligence modifier, and it falls Prone or is pushed 2 Spaces.</p><ul><li><strong>On a door or object:</strong> Make a Strength check to break it with Advantage and a d6 Expertise Die.</li></ul>"
+     },
+     {
+      "name": "Splattering Lubricant ◆◆",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<ul><li><strong>Range:</strong> 12 Spaces</li><li><strong>Area:</strong> 2 Spaces by 2 Spaces, for 10 minutes</li><li><strong>Effect:</strong> The ground is Difficult Terrain. A creature that is there when it lands, enters it, or ends its turn there makes a Dexterity save or falls Prone.</li></ul>"
+     },
+     {
+      "name": "Synthetic Peril ○",
+      "count": 0,
+      "prerequisites": "",
+      "description": "<p>Wear this under your clothes. If you start your turn Charmed, it jabs you, and your mind takes it as an attack by the creature that charmed you. This often gives you a new save. It keeps jabbing at the start of your turns for 1 minute.</p>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Tanglegrim Bag (weapon) ◆",
+      "description": "<ul><li><strong>Range:</strong> 4 Spaces</li><li><strong>Effect:</strong> On a hit, the target takes 1d8 + your Intelligence modifier necrotic damage and makes a Strength save. For 10 minutes its Speed is halved, or 0 if it failed. It can spend ◆◆ on a DC 10 Strength check to break free.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Thunderstone (weapon) ◆",
+      "description": "<ul><li><strong>Range:</strong> 4 Spaces</li><li><strong>Area:</strong> 2 Spaces by 2 Spaces</li><li><strong>Save:</strong> Constitution</li><li><strong>Effect:</strong> On a failure, a creature takes 1d4 + your Intelligence modifier thunder damage, is pushed 1 Space and is Deafened for 1 minute. On a success, it takes 1 thunder damage.</li></ul>"
+     }
+    ],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "My Own Design ◆◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> You build one device that copies a spell of 2nd level or lower, from any class. Choose the spell when you gain this feature. It uses your gadget save DC. If the spell takes longer than an action to cast, the device takes that long.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Signature Item",
+    "description": "<p>Choose one gadget you know. You always have one ready, and it doesn't count toward the number you can prepare. You choose another at 18th level.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Ready for Anything",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Use any gadget in your codex, even if you didn't prepare it.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   }
+  ]
+ }
+}

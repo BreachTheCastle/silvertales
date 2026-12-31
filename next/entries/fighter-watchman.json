@@ -1,0 +1,89 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd2ab0f69221d4f073c26",
+  "name": "Watchman",
+  "features": [
+   {
+    "name": "Tireless Protector",
+    "description": "<p>You gain the Watchful Eye option of Steely Mien. If you have it, choose another. You gain proficiency in Perception and Insight, or an Expertise Die in any you already have.</p><ul><li><strong>Push on ◆◆:</strong> Spend 1 Exertion to ignore levels of Fatigue equal to your Proficiency Bonus for 1 hour.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Get Behind Me ↺",
+    "description": "<p>You gain proficiency in Sanguine Knot, or in another tradition if you have it. You learn one 1st degree maneuver from it, which doesn't count toward your maneuvers known.</p><ul><li><strong>Trigger:</strong> A creature attacks someone adjacent to you</li><li><strong>Effect:</strong> The attack targets you instead.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Quick Reaction Force",
+    "description": "<p>You put armor on and take it off in half the time. You have Advantage on Initiative.</p><ul><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Short Rest</li><li><strong>Effect:</strong> Once a turn, Move without spending AP.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Bring 'Em Back Alive",
+    "description": "<p>The DC to escape your nets and the manacles you put on becomes your Maneuver DC, if that is higher.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Advanced Training",
+    "description": "<p>You gain proficiency in Medicine and Investigation.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Iron Dedication",
+    "description": "<p>Wisdom becomes one of your good saves. You add an Expertise Die to it.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Nothing Escapes Me",
+    "description": "<p>You have Blindsight and Tremorsense to 4 Spaces.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Living Fortress ◆",
+    "description": "<ul><li><strong>Target:</strong> A number of creatures you can see equal to your Wisdom modifier, at least 1. They are your charges for 1 minute</li><li><strong>Trigger:</strong> Something attacks a charge within 2 Spaces of you</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> You step next to the charge and use Get Behind Me without spending your Reaction.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

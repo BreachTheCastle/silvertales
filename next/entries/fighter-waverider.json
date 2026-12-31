@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69accf6959e7ea42099c107a",
+  "name": "Waverider",
+  "features": [
+   {
+    "name": "Unusual Swimming Mount",
+    "description": "<p>You ride a giant frog, a giant poisonous snake or a reef shark, and it likes you.</p><ul><li><strong>Its stats:</strong> Its normal ones, with your Proficiency Bonus. Its maximum Hit Points are the normal number or 5 × your fighter level, whichever is higher.</li><li><strong>Riding:</strong> It can carry you even if it is no bigger than you. It acts on your turn, and it Moves when you spend ◆ to Move. It can also use Guard or Full Defense if you spend the AP. It doesn't attack.</li><li><strong>If it dies:</strong> Spend 8 hours where such beasts live to bond with a new one.</li><li><strong>Tradition:</strong> You gain proficiency in Spirited Steed. You can swap one maneuver you know for one from it, of the same degree or lower. Your unusual mount can't make the attacks in these maneuvers, but another mount can.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Against the Current",
+    "description": "<p>While you ride it, your mount adds your Proficiency Bonus to its AC, and Strength, Dexterity and Constitution are its good saves.</p><ul><li><strong>Protect it:</strong> When it takes damage, spend 1 Exertion to reduce the damage by 1d10 + your fighter level. From 15th level, this is free once a round.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Fluid Disruption ◆",
+    "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Target:</strong> Each creature within 2 Spaces of your mount</li><li><strong>Save:</strong> Wisdom, against your Maneuver DC</li><li><strong>Effect:</strong> On a failure, attacks against it have Advantage until the end of your next turn.</li><li><strong>Friends:</strong> Spend 1 hour during a Camp or a Long Rest to teach allies the trick. They are then immune.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Diving Experience",
+    "description": "<p>You and your mount can hold your breath for minutes equal to your fighter level, and water pressure doesn't harm you. You can swim at your full Speed.</p><ul><li><strong>Towing:</strong> Your mount can pull Medium or smaller creatures equal to your Proficiency Bonus at full Speed. Each extra one costs 1 Exertion for 1 minute, up to its Strength modifier. A rope holds two creatures for each Space of its length.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Lessons of the Waves",
+    "description": "<p>You and your mount have Advantage on saves against being Paralyzed, Stunned, Rattled, Frightened or Restrained.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Aquatic Mastery",
+    "description": "<p>While you ride your mount in or on water, your attacks gain an Expertise Die and deal 1d4 more damage. Creatures have Disadvantage on attacks against you both.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acc79406abb328387a1193",
+  "name": "Duelist",
+  "features": [
+   {
+    "name": "Dueling Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Mirror's Glint</strong>, <strong>Mist and Shade</strong>, or <strong>Rapid Current</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Panache",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your Charisma modifier, at least 1. A Short Rest gives back 1 use and a Long Rest gives back all</li><li><strong>Effect:</strong> A duelist feature, or a Mirror's Glint, Mist and Shade or Rapid Current maneuver, costs you 1 less Exertion. It can cost 0.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Quick-Witted Defense",
+    "description": "<p>Without armor or a shield, your AC is 10 + your Dexterity modifier + your Charisma modifier. You have +1 AC while you hold a Defensive, Finesse or Parrying weapon.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Parry and Thrust",
+    "description": "<p>Your Finesse weapons also count as Parrying.</p><ul><li><strong>Trigger:</strong> You parry and the attack misses</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> Strike the attacker as part of the same Reaction.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Duelist's Challenge ◆",
+    "description": "<ul><li><strong>Cost:</strong> 1 use of Panache</li><li><strong>Target:</strong> A creature within 6 Spaces</li><li><strong>Effect:</strong> You each have Disadvantage on attacks against anyone but the other.</li><li><strong>It ends when:</strong> One of you is Incapacitated or dies, one of you ends a turn out of the other's sight, a third creature challenges either of you, or you challenge someone else.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Elusive",
+    "description": "<p>Your movement never triggers opportunity attacks. When you parry, the Expertise Die you add to AC is one step bigger.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Master Duelist",
+    "description": "<p>You have Advantage on melee Strikes against the creature you have challenged with Duelist's Challenge.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

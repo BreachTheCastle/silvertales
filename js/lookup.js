@@ -6,11 +6,11 @@ const SHOW = { PsionicPower: "Power" }, LABEL = { PsionicPower: "Psionic power",
 const el = (t, p, ...k) => { const e = document.createElement(t); for (const n in p) n in e && n !== "list" ? e[n] = p[n] : e.setAttribute(n, p[n]); e.append(...k.filter(x => x != null)); return e; };
 const low = s => s.toLowerCase().replace(/[’‘]/g, "'"), strip = h => { const t = document.createElement("template"); t.innerHTML = String(h || "").replace(/<(?=\/?(?:p|br|li|div|h\d)\b)/g, " <"); return t.content.textContent.replace(/\s+/g, " ").trim(); };
 let got = null, all = [];
-const load = () => got || (got = Promise.all([fetch("d/lookup.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), fetch("d/glossary.json").then(r => r.ok ? r.json() : []).catch(() => [])]).then(async ([x, g]) => {
+const load = () => got || (got = Promise.all([fetch("d/lookup.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), fetch(window.stRules && stRules() === "next" ? "d/next-glossary.json" : "d/glossary.json").then(r => r.ok ? r.json() : []).catch(() => [])]).then(async ([x, g]) => {
   const E = x.e.map(([n, k, id, l, s, h]) => ({ n, q: low(n), E: x.k[k], id, l, s, h })), have = new Set(E.filter(e => !e.h).map(e => e.id));
   const T = g.map(t => ({ n: t.n, q: low(t.n), E: "Term", id: t.r, l: t.k === "Condition" || t.k === "Skill" ? t.k : "Rules word", t: t.t, s: t.t.join(" "), h: t.n }));
   if (window.__stNewer) await Promise.all(x.k.map(k => window.__stNewer(k).then(a => a.forEach(r => { const o = have.has(r.id) && E.find(e => e.id === r.id && !e.h), s = strip(k === "Spell" || k === "Feat" || !r.summary ? r.description || r.feature : r.summary).slice(0, 260); if (o) { o.n = r.name; o.q = low(r.name || ""); o.s = s; } else E.push({ n: r.name, q: low(r.name || ""), E: k, id: r.id, l: (LABEL[k] || k) + (r.friends_only ? ", friends only" : ""), s }); })).catch(() => {})));
-  const terms = new Set(T.map(t => t.q)); all = [...T, ...E.filter(e => !(e.h && terms.has(e.q)))]; return all;
+  const terms = new Set(T.map(t => t.q)), gone = window.stNext ? await stNext.hidden() : new Set(); all = [...T, ...E.filter(e => !(e.h && terms.has(e.q)) && !gone.has(e.id))]; return all;
 }).catch(e => { got = null; throw e; }));
 addEventListener("__st_remount", () => { got = null; all = []; names = null; });   // someone signed in or out
 const href = e => "#" + (e.E === "Term" ? "Rule" : SHOW[e.E] || e.E) + "Detail-" + e.id;

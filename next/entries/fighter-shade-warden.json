@@ -1,0 +1,114 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "6a1e19e4491ce467c15e7ef4",
+  "name": "Shade Warden",
+  "features": [
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Phantom Projection ◆",
+    "description": "<p>The you that might have been steps out and stands beside you.</p><ul><li><strong>Use:</strong> A number of times equal to your Proficiency Bonus per Short Rest</li><li><strong>Effect:</strong> A see-through copy of you appears in an empty Space within 3 Spaces. It lasts until it is destroyed, you dismiss it for free, you make another, or you are Incapacitated.</li><li><strong>The phantom:</strong> It has AC 14 + your Proficiency Bonus, 1 Hit Point and your saves. It is immune to every Condition.</li><li><strong>Moving it:</strong> Once on each of your turns, it moves up to 6 Spaces for free. If it ends your turn more than 6 Spaces from you, it is destroyed.</li><li><strong>Phantom Step ◆:</strong> You and the phantom swap places.</li><li><strong>Distributed Strikes:</strong> Each of your Strikes can come from your Space or the phantom's.</li><li><strong>Spectral Rebuke:</strong> You can make opportunity attacks from the phantom's Space.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     3
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Phantasmal Tradition",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Mirror's Glint</strong>, <strong>Mist and Shade</strong>, or <strong>Rapid Current</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     3
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Incarnate Fury",
+    "description": "<ul><li><strong>Use:</strong> Once a turn, after you Strike</li><li><strong>Cost:</strong> 2 Exertion</li><li><strong>Effect:</strong> Your phantom makes one more melee attack. It doesn't count as a Strike and costs no AP.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     7
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Phantom Sight ◆◆",
+    "description": "<ul><li><strong>Effect:</strong> You see and hear through your phantom, and you are Blinded and Deafened in your own body.</li><li><strong>Duration:</strong> Up to 10 minutes. You can stop for free</li><li><strong>Range:</strong> The phantom can go up to 200 Spaces away. You can't use Phantom Step.</li><li><strong>When it ends:</strong> The phantom appears within 3 Spaces of you, or is destroyed if there is no room.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     7
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Shadow Interception ↺",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your Charisma modifier, at least 1. A Short Rest gives back 1 use and a Long Rest gives back all</li><li><strong>Trigger:</strong> A creature within 12 Spaces that you can see is about to be attacked</li><li><strong>Effect:</strong> Your phantom appears next to it, and the attack is made against the phantom instead.</li></ul>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     10
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Harvest the Fading",
+    "description": "<p>When damage destroys your phantom, you gain 2d6 + your Charisma modifier Temporary Hit Points, if you have none.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     15
+    ],
+    "linked_entities": []
+   },
+   {
+    "reminders": [],
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Phantom Legion",
+    "description": "<p>When you use Phantom Projection, you make two phantoms for one use. Anything you can do from one, you can do from the other. If you make a third, the first two are destroyed.</p>",
+    "spell_ability_tables": [],
+    "choices": [],
+    "levels": [
+     18
+    ],
+    "linked_entities": []
+   }
+  ]
+ }
+}

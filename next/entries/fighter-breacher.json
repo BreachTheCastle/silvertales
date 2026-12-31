@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd38b1094c5ddcdc888cf",
+  "name": "Breacher",
+  "features": [
+   {
+    "name": "Sword and Shot",
+    "description": "<p>You gain the Archery or Dueling Fighting Style, as well as the one you have.</p><ul><li><strong>Dueling:</strong> It works even with a one-handed firearm in your other hand.</li><li><strong>Sword and gun:</strong> While you hold a melee weapon, adjacent foes don't give you Disadvantage with a light caster or firearm. When you fight with two weapons, your second one can be a light caster or firearm.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Boarder Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Rapid Current</strong>, or <strong>Thundering Bombard</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Riposte",
+    "description": "<ul><li><strong>Trigger:</strong> You use your Reaction to raise your AC, for example with a Parrying weapon or the Shield spell</li><li><strong>Effect:</strong> Attack the creature with a light caster or firearm, as part of the same Reaction.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Braced for Impact ◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest, or twice from 15th level</li><li><strong>Effect:</strong> Gain Temporary Hit Points equal to your Proficiency Bonus now, and again at the start of each of your next 3 turns.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Quick on the Draw",
+    "description": "<p>You can make opportunity attacks with a hand crossbow or light firearm, against foes who leave a Space within 6 Spaces of you. You can reload these weapons with your hands full, and the first reload each turn is free.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Devastating Riposte",
+    "description": "<ul><li><strong>Trigger:</strong> You use your Reaction to raise your AC and the attack misses</li><li><strong>Effect:</strong> Your next attack against that creature before the end of your next turn deals double damage. On a Critical Hit, it deals four times the damage.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

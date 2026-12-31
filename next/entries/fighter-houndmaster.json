@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69accc7e5cf34360a567d96e",
+  "name": "Houndmaster",
+  "features": [
+   {
+    "name": "Hunting Companion",
+    "description": "<p>A dog or wolf fights at your side, and it understands you better than most people do.</p><ul><li><strong>Its stats:</strong> A wolf's, with your Proficiency Bonus added to its AC, attack rolls and damage rolls. You follow the rules of the <strong>Beast Friend</strong> ranger knack, except that your companion must be a dog or wolf.</li><li><strong>Tougher:</strong> When a fight starts, and when you finish a Short Rest or a Long Rest, it gains Temporary Hit Points equal to your fighter level × your Proficiency Bonus.</li><li><strong>Its turn:</strong> It acts on yours. It can Move once each turn for free.</li><li><strong>Order ◆:</strong> It makes one attack, or it uses Guard, Aid, Search or Hide. You can order one attack a turn. This isn't one of your Strikes.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Tracking Preparedness",
+    "description": "<p>Your companion has proficiency in Perception and Survival, using your Proficiency Bonus. It has Advantage on Survival checks to track or find food. On a journey, it can do the Hunt and Gather activity by itself, and it brings back only game.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Fanged Tradition",
+    "description": "<p>Your companion's attacks count as magical.</p><ul><li><strong>Exertion:</strong> It has its own pool, equal to your Proficiency Bonus. A Short Rest gives it back.</li><li><strong>Maneuvers:</strong> It knows a number of Tooth and Claw maneuvers equal to your Proficiency Bonus, of degrees you can learn. It must know one of each degree before the next. It uses its bite for any melee weapon, and your Maneuver DC.</li><li><strong>Use:</strong> Order ◆ can be a maneuver instead of an attack. If the maneuver needs a Reaction, spend yours. It can use one maneuver a round.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Takedown",
+    "description": "<p>When your companion hits with an attack or maneuver you ordered, it can also use the Knockdown basic maneuver on the target, once a turn. It uses your Maneuver DC.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Superb Training",
+    "description": "<p>Your companion now uses the stats of a dire wolf. Choose whether it is Medium or Large.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Team Effort",
+    "description": "<p>You can replace any of your Strikes with an attack by your companion. These don't count toward the one attack a turn you can order.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

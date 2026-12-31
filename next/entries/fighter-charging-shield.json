@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69aca3fe5e3c4b96dde7e875",
+  "name": "Charging Shield",
+  "features": [
+   {
+    "name": "Shield Fighting",
+    "description": "<p>You are proficient with shields as weapons, and yours deals 1d8 bludgeoning damage. You also know the <strong>Charge</strong> maneuver.</p><ul><li><strong>Shield Charge ◆:</strong> Once a turn, while you hold a shield and no other weapon, Move up to your Speed in a straight line and Strike with it, all for 1 AP and no Exertion. It counts as a Strike.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Inspiring Traditions",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Biting Zephyr</strong>, <strong>Rapid Current</strong>, or <strong>Tempered Iron</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Shield Throwing",
+    "description": "<p>You can throw any shield except a tower shield.</p><ul><li><strong>Light:</strong> 12 Spaces, or 20 with Disadvantage</li><li><strong>Medium:</strong> 10 Spaces, or 20 with Disadvantage</li><li><strong>Heavy:</strong> 8 Spaces, or 16 with Disadvantage</li></ul><p>It comes back to your hand. You also know the <strong>Ricochet</strong> maneuver, and it costs you no Exertion when you use a shield.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Galvanizing Charger",
+    "description": "<ul><li><strong>Trigger:</strong> You use Shield Charge or Charge with a shield</li><li><strong>Target:</strong> One creature within 12 Spaces that can see you</li><li><strong>Effect:</strong> It gains Temporary Hit Points equal to your fighter level, and an Expertise Die on its next save. Each creature can gain this once per Short Rest.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Stalwart Aegis",
+    "description": "<p>You have Advantage on saves against being Charmed or Frightened, and against compulsion magic. Your shield and unarmed Strikes deal 1d6 more bludgeoning damage.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Epic Charge ◆◆",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Move at least 4 Spaces, up to twice your Speed. You can go through creatures and objects up to one size bigger than you, and you don't trigger opportunity attacks.</li><li><strong>Save:</strong> Each creature you go through makes a Dexterity save against your Maneuver DC. It has Disadvantage if it is your size or smaller.</li><li><strong>On a failure:</strong> It takes 8d8 bludgeoning damage and falls Prone. On a success, it takes half.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

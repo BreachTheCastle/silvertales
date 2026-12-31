@@ -1,0 +1,69 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69a8b506d7d44464ef58ab83",
+  "name": "Swordsage",
+  "features": [
+   {
+    "name": "Bonus Proficiencies",
+    "description": "<p>You gain proficiency in medium armor and martial weapons. In light or medium armor, you can use your spellcasting modifier for AC in place of Dexterity, up to the armor's usual limit.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Spellstrike",
+    "description": "<p>Steel first, and then the spell inside it.</p><ul><li><strong>Blade:</strong> You can use your spellcasting modifier for attack and damage with melee weapons.</li><li><strong>Splitcast:</strong> From 5th level, Splitcast improves your melee weapon Strikes as well as your Battle Casting. You still get each of its benefits only once a turn.</li><li><strong>Use:</strong> Once a turn, when you hit with a melee weapon Strike</li><li><strong>Effect:</strong> You deliver a warcaster cantrip that deals damage and isn't a weapon cantrip. The target takes 1 of its damage dice and suffers its other effect. If that effect needs a save, it still rolls. Empowered Casting doesn't apply.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Multistrike",
+    "description": "<p>You can use Spellstrike twice a turn, as long as each hits a different creature. Your weapon's damage can also be the cantrip's type.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "name": "Redirect Aggression ↺",
+    "description": "<ul><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Trigger:</strong> A foe within 2 Spaces of you makes a melee attack against your ally</li><li><strong>Effect:</strong> Make a spell attack roll against its Maneuver DC. On a success, it has Disadvantage on attacks against that ally until the start of your next turn, including this one.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     11
+    ]
+   },
+   {
+    "name": "Carving a Path ◆◆",
+    "description": "<ul><li><strong>Effect:</strong> Move up to your Speed and Strike up to three different creatures with a melee weapon along the way. You can use Spellstrike on one of them. This counts as all of your Strikes this turn.</li><li><strong>Save:</strong> Each creature you hit makes a Strength save against your spell save DC. On a failure, it can't use its Reaction until the start of its next turn.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     14
+    ]
+   },
+   {
+    "name": "Shatter the Line",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to your spellcasting modifier per Short Rest</li><li><strong>Trigger:</strong> You hit with a melee weapon Strike</li><li><strong>Save:</strong> Intelligence, against your spell save DC</li><li><strong>Effect:</strong> On a failure, the target is thrown 4 Spaces away and falls Prone.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

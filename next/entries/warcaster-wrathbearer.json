@@ -1,0 +1,106 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69a8b833bc872286ee5e3037",
+  "name": "Wrathbearer",
+  "features": [
+   {
+    "name": "Bonus Proficiencies",
+    "description": "<p>You gain proficiency in Engineering.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Explosive Wrath",
+    "description": "<p>Other warcasters aim. You remove the need to.</p><ul><li><strong>Early start:</strong> You gain Overcast now, two levels early.</li><li><strong>More power:</strong> Your Overcast deals 1 more damage die than the Exertion you spend.</li><li><strong>Shapes:</strong> You know two of the shapes below. When you Overcast, you can use one in place of the Burst 2. It uses the save listed here, and a creature takes the damage only once a turn.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Blast (ranged cantrips)",
+      "description": "<ul><li><strong>Area:</strong> Burst 2 within the cantrip's range</li><li><strong>Save:</strong> Dexterity</li><li><strong>Extra:</strong> You choose one creature in the area that takes no damage.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Burst (melee cantrips)",
+      "description": "<ul><li><strong>Area:</strong> Everything adjacent to you</li><li><strong>Save:</strong> Strength</li><li><strong>Extra:</strong> On a failure, a creature is also pushed 2 Spaces.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Cloud (ranged cantrips)",
+      "description": "<ul><li><strong>Area:</strong> Burst 2 within the cantrip's range, until the end of your next turn</li><li><strong>Save:</strong> Constitution</li><li><strong>Extra:</strong> The damage happens when a creature enters the cloud or ends its turn there, not when you cast it.</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Cone (any cantrip)",
+      "description": "<ul><li><strong>Area:</strong> A cone 4 Spaces long, starting from you</li><li><strong>Save:</strong> Dexterity</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Line (melee cantrips)",
+      "description": "<ul><li><strong>Area:</strong> A line 6 Spaces long and 1 wide, starting from you</li><li><strong>Save:</strong> Dexterity</li></ul>"
+     },
+     {
+      "count": 1,
+      "prerequisites": "",
+      "name": "Wall (ranged cantrips)",
+      "description": "<ul><li><strong>Area:</strong> 3 empty Spaces in a connected line within the cantrip's range, until the end of your next turn</li><li><strong>Save:</strong> Wisdom</li><li><strong>Extra:</strong> The damage happens when a creature passes through the wall, or starts or ends its turn next to it.</li></ul>"
+     }
+    ],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Greater Devastation",
+    "description": "<p>You learn one more shape. Your Overcast deals double damage to objects and structures.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     6
+    ]
+   },
+   {
+    "name": "Wrathful Retaliation ↺",
+    "description": "<ul><li><strong>Use:</strong> A number of times equal to half your Proficiency Bonus per Short Rest. You can use it again if you take 1 level of Strife</li><li><strong>Trigger:</strong> A foe within 6 Spaces of you hits an ally within 2 Spaces of you</li><li><strong>Effect:</strong> The foe has Disadvantage on its next save.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     11
+    ]
+   },
+   {
+    "name": "Comprehensive Destruction",
+    "description": "<p>You know every shape, and each one is bigger.</p><ul><li><strong>Blast:</strong> Burst 3</li><li><strong>Burst:</strong> everything within 2 Spaces of you</li><li><strong>Cloud:</strong> Burst 4</li><li><strong>Cone:</strong> 6 Spaces long</li><li><strong>Line:</strong> 10 Spaces long</li><li><strong>Wall:</strong> 6 Spaces</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     14
+    ]
+   },
+   {
+    "name": "Ultimate Wrath ◆◆◆",
+    "description": "<ul><li><strong>Cost:</strong> 4 Exertion. After the first use each Long Rest, also take 1 level of Strife</li><li><strong>Effect:</strong> You make up to four shaped areas at once. Each deals 5 damage dice + your spellcasting modifier.</li><li><strong>Save:</strong> A creature rolls once, whatever covers it. In two or more areas with the same save, it has Disadvantage. If the saves differ, you choose which it makes.</li><li><strong>Damage:</strong> A creature takes the damage only once.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69c904d53abce08d2b1e4f4e",
+  "name": "Legendkind",
+  "features": [
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Legend Dice",
+    "description": "<ul><li><strong>Pool:</strong> You have d4s equal to your Proficiency Bonus. They become d6s at 10th level and d10s at 20th. A Short Rest gives back half, rounded down, and a Long Rest gives back all.</li><li><strong>Strike harder:</strong> When you use a combat maneuver, spend a die to add it to the damage, or to raise the DC by 1.</li><li><strong>Turn it aside ↺:</strong> When a weapon attack hits you, spend a die and add it to your AC until the start of your next turn. This can turn the hit into a miss.</li><li><strong>Not yet ↺:</strong> When you would drop to 0 Hit Points, spend a die to stay at 1. You can do this once per Short Rest.</li></ul>",
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Heroic Tradition",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Gallant Heart</strong>, <strong>Tempered Iron</strong>, or <strong>Adamant Mountain</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Mythic Fable",
+    "description": "<p>Your legend takes a shape. Choose one. You can also make your own with your Narrator.</p>",
+    "choices": [
+     {
+      "name": "The Ember Knight",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have resistance to fire damage.</p><ul><li><strong>Burning Reversal ↺:</strong> When an adjacent creature hits you in melee, spend a Legend Die. It takes that much fire damage and makes a Dexterity save against your Maneuver DC. On a failure, it burns for 1d6 fire damage at the start of each of its turns, for 1 minute or until someone spends ◆◆ to put it out.</li></ul>"
+     },
+     {
+      "name": "The Crimson Shadow",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Stealth checks, and you can move freely through the Space of a Large or bigger creature.</p><ul><li><strong>Vengeful Echo ↺:</strong> When a creature within 6 Spaces damages you or an ally, spend a Legend Die to mark it. The next time you hit it before the end of your next turn, add the die to the damage. It then has Disadvantage on attacks until the end of its next turn.</li></ul>"
+     },
+     {
+      "name": "The Flame-Wrought Prince",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You and allies within 2 Spaces of you have +1 to saves.</p><ul><li><strong>Royal Edict ↺:</strong> When a creature within 6 Spaces that can see or hear you makes an attack roll or a save, spend a Legend Die and add it to the roll.</li></ul>"
+     },
+     {
+      "name": "The Last Giant-Slayer",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Against creatures bigger than you, you have Advantage on Athletics checks to shove or grapple, and your attacks gain an Expertise Die.</p><ul><li><strong>Titan's Fall:</strong> When you hit in melee, spend a Legend Die. The target makes a Strength save against your Maneuver DC. On a failure, it falls Prone and takes that much more damage.</li></ul>"
+     },
+     {
+      "name": "The Thunderous Banner",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You and each ally within 12 Spaces add your Proficiency Bonus to Initiative.</p><ul><li><strong>Shout of the Story ◆:</strong> Spend a Legend Die. Each ally within 3 Spaces gains that many Temporary Hit Points, and an Expertise Die on a save made before the end of their next turn.</li></ul>"
+     },
+     {
+      "name": "The Frost-Marked Pariah",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have resistance to cold damage, and ice and snow don't slow you.</p><ul><li><strong>Winter Requital ↺:</strong> When a creature ends its turn adjacent to you, spend a Legend Die. It makes a Constitution save against your Maneuver DC. On a failure, it takes that much cold damage and its Speed is halved until the end of its next turn.</li></ul>"
+     },
+     {
+      "name": "The Sky-Sundered Meteor",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You can fall up to 6 Spaces without damage. You gain proficiency in Acrobatics or Performance.</p><ul><li><strong>Meteoric Momentum:</strong> When you Move at least 4 Spaces in a straight line before a melee Strike, spend a Legend Die. Your Speed goes up by 1 for 1 minute, and you can Move once more this turn without spending AP. This Speed bonus adds to itself, up to a Speed of 12.</li></ul>"
+     }
+    ],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Momentum of the Myth",
+    "description": "<ul><li>Your Prestige rating goes up by half your Proficiency Bonus.</li><li>When a fight starts and you have no Legend Dice, you gain one.</li><li>When you spend a Legend Die on a combat maneuver, you can reroll the maneuver's damage once. You must use the new roll.</li></ul>",
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Legendary Fable",
+    "description": "<p>Your myth grows again. Choose one. It doesn't have to match your Mythic Fable, and you can make your own with your Narrator.</p>",
+    "choices": [
+     {
+      "name": "Saves the World",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have resistance to radiant and necrotic damage.</p><ul><li><strong>Heroic Defiance ↺:</strong> When you fail a save, spend a Legend Die to roll again.</li></ul>"
+     },
+     {
+      "name": "Avenges the Fallen",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>When a foe drops an ally you can see to 0 Hit Points, you have Advantage on attacks against it until the end of your next turn.</p><ul><li><strong>Blood Oath:</strong> When a creature damages you or an ally, spend a Legend Die to mark it. Until the end of its next turn, attacks against it gain an Expertise Die, and anyone who damages it can reroll the damage once. They must use the new roll.</li></ul>"
+     },
+     {
+      "name": "Becomes the Flame",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You give off Bright light for 6 Spaces and Dim light for 6 more. You can turn it on or off for free on your turn.</p><ul><li><strong>Mythic Radiance:</strong> When you drop a foe to 0 Hit Points, spend a Legend Die. Each ally within 3 Spaces regains twice that many Hit Points.</li></ul>"
+     },
+     {
+      "name": "Breaks the Chains",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You can't be Grappled or Restrained unless you allow it.</p><ul><li><strong>Liberating Strike:</strong> When you hit with a weapon, spend a Legend Die. One other creature within 3 Spaces loses one Condition of your choice, except Unconscious or Doomed.</li></ul>"
+     },
+     {
+      "name": "Bears the Burden",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>You have Advantage on Constitution saves. When you are healed, you regain the most the dice could give.</p><ul><li><strong>Steadfast Legend:</strong> When you or an ally within 6 Spaces fails a save, spend a Legend Die and add it to the roll.</li></ul>"
+     }
+    ],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "ability_statblock_id": null,
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "feature_connections": [],
+    "name": "Signature Deed ○",
+    "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> Choose a deed below. While it lasts, you add your Charisma modifier to all saves, and your aura of mythic flame gives Bright light for 2 Spaces.</li><li><strong>Duration:</strong> 1 minute, or until you are Incapacitated</li></ul>",
+    "choices": [
+     {
+      "name": "No One Falls Today",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Each ally in your aura who would drop to 0 Hit Points from an attack stays at 1 instead, once each. If one makes a death save there and rolls 15 or more, they regain 1 Hit Point.</p>"
+     },
+     {
+      "name": "By My Name Alone",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Once a round, mark a creature for free. It has Disadvantage on attacks against anyone but you, and you have resistance to its damage.</p>"
+     },
+     {
+      "name": "This Blade Ends the Tale",
+      "count": 1,
+      "prerequisites": "",
+      "description": "<p>Once a turn, when you hit a Bloodied creature with a weapon, it rolls a d20 and adds nothing. On a 1 or 2 it is Doomed. It dies at the end of its next turn, unless it knocks you Unconscious or kills you first.</p>"
+     }
+    ],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

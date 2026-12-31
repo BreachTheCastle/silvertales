@@ -1,0 +1,79 @@
+{
+ "e": "Subclass",
+ "data": {
+  "id": "69acd203fd8d739a877c4c64",
+  "name": "Enforcer",
+  "features": [
+   {
+    "name": "Surreptitious",
+    "description": "<p>You gain proficiency in Stealth, the disguise kit, improvised weapons and one rare weapon of your choice.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Back-Alley Lethality",
+    "description": "<p>You gain proficiency in one combat tradition of your choice: <strong>Adamant Mountain</strong>, <strong>Mist and Shade</strong>, <strong>Mirror's Glint</strong>, or <strong>Viper's Fangs</strong>. You can swap one maneuver you know for one from it, of the same degree or lower.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Wrecking Machine",
+    "description": "<p>Objects and structures take double damage from your weapons, as long as the weapon suits the job, like a hammer for bricks or a blade for rope. This adds to the Breaker property.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     3
+    ]
+   },
+   {
+    "name": "Vicious Wounds",
+    "description": "<p>You gain proficiency with the poisoner's kit.</p><ul><li><strong>Trigger:</strong> You hit with a weapon Strike</li><li><strong>Effect:</strong> The target takes 1d4 damage of the weapon's type at the start of each of its turns, for 1 minute. Each hit adds another d4, up to half your Proficiency Bonus (rounded up), and starts the minute again.</li><li><strong>Ending it:</strong> Any magical healing, or ◆◆ and a DC 15 Medicine check by someone adjacent.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     7
+    ]
+   },
+   {
+    "name": "Guerrilla Tricks",
+    "description": "<ul><li>After you hit with a Strike, you can Hide once that turn without spending AP, if you have somewhere to Hide.</li><li>Spend 1 Exertion to Move without spending AP, once a turn.</li><li>You gain an Expertise Die on Deception and Sleight of Hand checks to hide things on your body.</li><li>Medium armor doesn't give you Disadvantage on Stealth checks.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     10
+    ]
+   },
+   {
+    "name": "Unbreakable",
+    "description": "<p>You have Advantage on saves against being Charmed, compelled or Frightened, against poison and disease, and against Fatigue and Strife. You also have Advantage on saves and checks against interrogation and mind reading.</p>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     15
+    ]
+   },
+   {
+    "name": "Shadow Warrior",
+    "description": "<ul><li><strong>Trigger:</strong> You hit a creature that doesn't know you are there</li><li><strong>Effect:</strong> It takes 1d8 more damage, and you score a Critical Hit on a 17 to 20.</li><li><strong>On a Critical Hit:</strong> It makes a Wisdom save against your Maneuver DC or is Rattled for 1 minute. If it fails by more than 5, it is also Stunned until the end of its next turn. It has 1 AP and no Reaction.</li></ul>",
+    "notes": null,
+    "spell_ability_table_v2": null,
+    "choices": [],
+    "levels": [
+     18
+    ]
+   }
+  ]
+ }
+}

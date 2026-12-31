@@ -47,7 +47,8 @@ const rh = window.history, ORIGIN = "https://silvertales.local"; let cur = "/", 
 const clean = u => { const x = new URL(String(u), ORIGIN + cur); return x.pathname + x.search + x.hash; };
 try { const s = rh.state; if (s && s.__v) { cur = s.__v; st = s.s; } else cur = fromHash(location.hash) || "/"; } catch {}
 const write = (m, s, u) => { if (u != null) cur = clean(u); st = s; try { rh[m]({ __v: cur, s }, "", toHash(cur)); } catch {} };
-const pop = () => pops.forEach(f => { try { f({ type: "popstate", state: st }); } catch (e) { console.error(e); } });
+const spot = () => { const u = new URL(cur, ORIGIN); return [u.pathname, u.searchParams.get("id")]; }; let was = spot();
+const pop = () => { const [p, i] = spot(), again = /Detail$/.test(p) && p === was[0] && i !== was[1]; was = [p, i]; pops.forEach(f => { try { f({ type: "popstate", state: st }); } catch (e) { console.error(e); } }); if (again) remount(); };   // from one rule to another: the page has to load again
 function nav(u) { write("pushState", { idx: ((st && st.idx) || 0) + 1, key: Math.random().toString(36).slice(2, 8) }, u); pop(); window.scrollTo(0, 0); }
 window.addEventListener("popstate", e => {
   if (e.state && e.state.__v) { cur = e.state.__v; st = e.state.s; }
@@ -137,7 +138,7 @@ const rpcAnon = (fn, args) => http("/rest/v1/rpc/" + fn, { method: "POST", body:
 const hid = new Map();                         // full text of locked entries, owner only
 const hidden = async E => { if (!await isOwner()) return new Map(); if (!hid.has(E)) hid.set(E, rpc("hidden_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { hid.delete(E); throw e; })); return hid.get(E); };
 const fri = new Map();                         // friends-only entries: the database gives them to the owner and approved accounts only
-window.__stNewer = E => overlay(E, []);        // for the quick lookup: edits newer than the files, and friends-only entries for those allowed
+window.__stNewer = async E => [...await overlay(E, []), ...window.stNext ? await stNext.extra(E) : []];        // for the quick lookup: edits newer than the files, and friends-only entries for those allowed
 const friends = async E => {
   let m = null; try { m = ses && await who(); } catch {} if (!m || !(m.friend || m.role === "owner")) return new Map();
   if (!fri.has(E)) fri.set(E, rpc("friends_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { fri.delete(E); console.warn("Friends-only entries not loaded:", e.message); return new Map(); }));
@@ -252,19 +253,20 @@ setInterval(async () => {
 }, 6000);
 const mine = new Set();
 
+const nx = window.stNext || { rows: async (E, a) => a, one: async (E, id, r) => r };   // js/next.js: shows the new rules over the text. Never used when saving.
 function entity(E) {
   if (!PUB.has(E) && E !== "VersionHistory") return people(E);
   const api = {
-    async list(sort, lim, skip) { return fin(await all(E, FULL_ROUTES.has(page())), sort, lim, skip); },
+    async list(sort, lim, skip) { return fin(await nx.rows(E, await all(E, FULL_ROUTES.has(page()))), sort, lim, skip); },
     async filter(q, sort, lim, skip) {
       q = q || {};
       if (E === "VersionHistory") return !q.entity_id || !await isOwner() ? [] : fin(await rpc("hidden_list", { p_e: E, p_k: q.entity_id }), sort, lim, skip);
-      if (typeof q.id === "string" && Object.keys(q).length === 1) { const r = await byId(E, q.id); return r ? [strip(r)] : []; }
-      let a = (await all(E, !LIGHT.has(E))).filter(r => hit(r, q));
-      if (LIGHT.has(E)) a = (await Promise.all(a.map(r => r._t ? byId(E, r.id) : r))).filter(Boolean);
+      if (typeof q.id === "string" && Object.keys(q).length === 1) { const r = await nx.one(E, q.id, await byId(E, q.id)); return r ? [strip(r)] : []; }
+      let a = (await nx.rows(E, await all(E, !LIGHT.has(E)))).filter(r => hit(r, q));
+      if (LIGHT.has(E)) a = (await Promise.all(a.map(async r => r._t ? nx.one(E, r.id, await byId(E, r.id)) : r))).filter(Boolean);
       return fin(a, sort, lim, skip);
     },
-    async get(id) { const r = await byId(E, id); if (!r) throw Object.assign(new Error("Not found"), { status: 404 }); return strip(r); },
+    async get(id) { const r = await nx.one(E, id, await byId(E, id)); if (!r) throw Object.assign(new Error("Not found"), { status: 404 }); return strip(r); },
     async create(d) {
       if (cutIn(d)) throw new Error("Open this entry first, then copy it.");
       const t = now(), r = { ...clone(d), id: hex(), created_date: t, updated_date: t }; delete r.created_by; delete r.created_by_id;

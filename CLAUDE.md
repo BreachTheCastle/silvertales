@@ -4,4 +4,5 @@
 - `js/*.js` other than `shim.js` is compiled app code with small patches: edit in place with exact string replacements, then run the tests.
 - All database access goes through the functions in `supabase/schema.sql`, each checking who asks. Compare nullable ids with `coalesce(... , false)`: a bare `user_id = auth.uid()` once let players edit ownerless records.
 - Tests (`tests/`): `roles.mjs` checks privacy and campaigns, `crawl.mjs owner|player|anon` clicks through every page. They need a local Postgres and private seed data, so they don't run in CI.
+- `credits.html` and the footer in `index.html` carry the licence credits. Keep them, and never reword the Open Game License or its copyright notice; add to the notice when content from another OGL book goes in.
 - The version in the header is `1.<number of commits>`, written by `tools/stamp.py` when the site is published, so every push raises it and shows players the update notice. Never set it by hand, and don't rewrite or squash the history of main. Batch small pushes together: each one shows the notice. `tests/version.mjs` checks that Refresh never loses work.

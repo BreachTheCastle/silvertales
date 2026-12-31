@@ -22,7 +22,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add d && git commit -m "Fold in the newest edits" && git push
           fi
-      - run: mkdir _site && cp -r index.html js d i _site/ && python3 tools/stamp.py _site
+      - run: mkdir _site && cp -r index.html credits.html js d i _site/ && python3 tools/stamp.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: go

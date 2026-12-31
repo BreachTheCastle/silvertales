@@ -26,9 +26,6 @@ const ABIL = ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom",
 const from = (words, s) => words.filter(w => new RegExp("\\b" + w + "\\b").test(s));
 const ROMAN = ["Reflex", "I", "II", "III", "IV", "V", "VI", "VII"], psi = r => ROMAN[r.power_level || 0] || String(r.power_level);
 const die = r => (/d(\d+)/.exec(plain(r.hit_die)) || [])[1];
-const extra = r => !!(r.is_playtest || r.is_extra);
-const PLAY = ["Playtest / In-Development Content", "The content listed here is largely incomplete, may heavily reuse features from other sources as placeholders, and is subject to major changes. It is NOT officially approved by Silver Tales. You must check with your Dungeon Master before attempting to use anything listed here!"];
-
 /* pieces of an entry that hold smaller pieces: traits with choices, options with traits, tables to roll on */
 const trait = t => ({ name: t.name || t.title, star: t.is_prominent, pre: t.prerequisites, html: t.description, pick: list(t.choices).length ? t.choices[0].count === 0 ? 0 : t.choices[0].count || 1 : 0, items: list(t.choices).map(c => ({ name: c.name, pre: c.prerequisites, html: c.description })) });
 const option = o => ({ t: o.name, src: o.content_type, pre: o.prerequisites, html: o.description, more: o.notes, items: list(o.traits).map(trait) });
@@ -56,7 +53,7 @@ const crea = { art: r => null, line: r => [r.size, r.type].filter(Boolean).join(
 export const KINDS = {
   Spell: {
     title: "Spells", one: "spell", many: "spells", sub: "Arcane knowledge and divine miracles", edit: "SpellEdit", page: "SpellDetail", read: true, hint: "Search by name, text or class",
-    tabs: ["Standard", "Multiclass", "Playtest"], tab: r => extra(r) ? "Playtest" : list(r.schools).includes("Multiclass") ? "Multiclass" : "Standard",
+    tabs: ["Standard", "Multiclass"], tab: r => list(r.schools).includes("Multiclass") ? "Multiclass" : "Standard",
     line: r => lvl(r) ? `${nth(lvl(r))}-level ${(r.school || "").toLowerCase()}` : `${r.school || ""} cantrip`.trim(),
     chips: r => [short(r.casting_time), plain(r.range), r.concentration && "Concentration", r.ritual && "Ritual"], also: r => list(r.classes).join(" "),
     sorts: [up("level", "Level, low to high", lvl, spellHead), down("leveld", "Level, high to low", lvl, spellHead), byName, up("school", "School", r => r.school || "~", r => r.school || "No school"), newest],
@@ -69,7 +66,7 @@ export const KINDS = {
       { k: "tags", l: "Tags", all: 1, get: r => list(r.schools).filter(t => t !== "Multiclass") }, source],
     facts: r => [["Casting time", plain(r.casting_time) + (r.ritual ? " (ritual)" : "")], ["Range", r.range], ["Target", r.target], ["Area", plain(r.area) && /\b(sphere|circle|cube|cone|line|cylinder|square|hemisphere|emanation|wall|radius|special|building)\b/i.test(plain(r.area)) ? r.area : [plain(r.area), plain(r.area_shape)].filter(Boolean).join(", ")], ["Components", parts(r)], ["Duration", lasts(r)], ["Saving throw", /^none$/i.test(plain(r.saving_throw)) ? "" : r.saving_throw], ["Classes", list(r.classes).slice().sort((a, b) => a.localeCompare(b)).join(", ")], ["Tags", list(r.schools).join(", ")], ["Association", r.association], ["Prerequisites", r.prerequisites]],
     body: r => [["", r.flavor_text, "lead"], ["", r.description], ["At higher levels", r.at_higher_levels], ["Level scaling", r.level_scaling], ...list(r.optional_rules).map(o => [o.title || "Optional rule", o.content]), ...list(r.rare_variants).map(v => ["Rare variant: " + (v.name || ""), v.description]), ["Lore", r.lore]],
-    quick: [["level", "Level", ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]], ["school", "Classical School", ["Abjuration", "Conjuration", "Divination", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation"]], ["addClass", "Add Class"], ["content_type", "Content Type", ["Official", "Voidrunner", "ZELGEIST", "Veranthea", "Planestrider", "Pets & Sidekicks", "Homebrew", "Ecology of Gravitas", "Martial Artistry", "Mike Mylers Modules"]], ["ritual", "Ritual", ["true", "false"]], ["concentration", "Concentration", ["true", "false"]], ["is_playtest", "Playtest", ["true", "false"]], ["is_public", "Public", ["true", "false"]]]
+    quick: [["level", "Level", ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"]], ["school", "Classical School", ["Abjuration", "Conjuration", "Divination", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation"]], ["addClass", "Add Class"], ["content_type", "Content Type", ["Official", "Voidrunner", "ZELGEIST", "Veranthea", "Planestrider", "Pets & Sidekicks", "Homebrew", "Ecology of Gravitas", "Martial Artistry", "Mike Mylers Modules"]], ["ritual", "Ritual", ["true", "false"]], ["concentration", "Concentration", ["true", "false"]], ["is_public", "Public", ["true", "false"]]]
   },
   Feat: {
     title: "Feats", one: "feat", many: "feats", sub: "Special abilities to customize your character", edit: "FeatEdit", page: "FeatDetail", read: true, hint: "Search by name, text or prerequisite",
@@ -83,7 +80,7 @@ export const KINDS = {
       { k: "syn", l: "Synergy", get: r => [r.has_synergy ? "Has synergy" : "No synergy"], ord: ["Has synergy", "No synergy"] }, source],
     facts: r => [["Prerequisites", needs(r).join("; ")], ["Ability score increase", r.ability_score_increase]],
     body: r => [["", r.description], ...list(r.notes).map(n => [n.title || "Note", n.content])],
-    quick: [["level", "Stage (Level)", ["0", "1", "2", "3", "4"]], ["content_type", "Content Type", ["Official", "Voidrunner", "ZELGEIST", "Veranthea", "Planestrider", "Pets & Sidekicks", "Homebrew", "Ecology of Gravitas", "Martial Artistry", "Mike Mylers Modules"]], ["is_playtest", "Playtest", ["true", "false"]], ["is_public", "Public", ["true", "false"]]]
+    quick: [["level", "Stage (Level)", ["0", "1", "2", "3", "4"]], ["content_type", "Content Type", ["Official", "Voidrunner", "ZELGEIST", "Veranthea", "Planestrider", "Pets & Sidekicks", "Homebrew", "Ecology of Gravitas", "Martial Artistry", "Mike Mylers Modules"]], ["is_public", "Public", ["true", "false"]]]
   },
   PsionicPower: {
     title: "Powers", one: "power", many: "powers", sub: "Reflexes are free. Every other power costs psionic points equal to its level.", edit: "PowerEdit", page: "PowerDetail", read: true,
@@ -137,8 +134,8 @@ export const KINDS = {
   },
   Class: {
     title: "Classes", one: "class", many: "classes", sub: "Classes define your core abilities and combat role in the world.", edit: "ClassEdit", page: "ClassDetail", art: r => r.cover_image, tint: r => r.class_color,
-    tabs: ["Standard", "Motif", "Prestige", "Traditional", "Playtest"], tab: r => r.is_playtest ? "Playtest" : r.is_traditional ? "Traditional" : r.is_prestige ? "Prestige" : r.is_motif ? "Motif" : "Standard",
-    notes: { Motif: ["About Motif Classes", "Motif classes typically only go up to 8th level and are intentionally very strong — granting powerful abilities early on. Always consult your Narrator before taking a motif class, and verify the source material."], Prestige: ["About Prestige Classes", "Most prestige classes do not originate from the official system and are mainly sourced from Adventures in ZEITGEIST and other supplements. They typically only go up to 3 levels and require specific prerequisites (feats, class levels, skills, etc.). Always consult your Narrator before taking a prestige class, and verify the source material."], Traditional: ["About Traditional Classes", "Traditional classes can go to any level and follow whatever rules apply to them — they fit more closely with classic 2014 (or 2024) D&D 5e."] },
+    tabs: ["Standard", "Motif", "Prestige"], tab: r => r.is_prestige ? "Prestige" : r.is_motif ? "Motif" : "Standard",
+    notes: { Motif: ["About Motif Classes", "Motif classes typically only go up to 8th level and are intentionally very strong — granting powerful abilities early on. Always consult your Narrator before taking a motif class, and verify the source material."], Prestige: ["About Prestige Classes", "Most prestige classes do not originate from the official system and are mainly sourced from Adventures in ZEITGEIST and other supplements. They typically only go up to 3 levels and require specific prerequisites (feats, class levels, skills, etc.). Always consult your Narrator before taking a prestige class, and verify the source material."] },
     line: r => r.tagline, chips: r => [die(r) && "d" + die(r) + " Hit Die", dot(r.primary_ability)],
     sorts: [byName, up("die", "Hit Die, small to large", r => +die(r) || 0, r => die(r) ? "d" + die(r) : "No Hit Die"), down("died", "Hit Die, large to small", r => +die(r) || 0, r => die(r) ? "d" + die(r) : "No Hit Die"), bySource, newest],
     facets: [{ k: "abil", l: "Primary ability", get: r => from(ABIL, plain(r.primary_ability)), ord: ABIL }, { k: "die", l: "Hit Die", grid: 1, get: r => die(r) ? ["d" + die(r)] : [], ord: ["d6", "d8", "d10", "d12"] }, { k: "save", l: "Saving throws", get: r => from(ABIL, plain(r.saving_throws)), ord: ABIL }, { k: "armor", l: "Armor", get: r => { const s = plain(r.armor_proficiencies).toLowerCase(); return s ? /all armor/.test(s) ? ["Light", "Medium", "Heavy"] : [["light", "Light"], ["medium", "Medium"], ["heavy", "Heavy"], ["shield", "Shields"]].filter(a => s.includes(a[0])).map(a => a[1]) : []; }, ord: ["Light", "Medium", "Heavy", "Shields"] }, source]
@@ -149,7 +146,7 @@ export const KINDS = {
   },
   Heritage: {
     title: "Heritages", one: "heritage", many: "heritages", sub: "Unique species and reimagined ancestries", edit: "HeritageEdit", page: "HeritageDetail", art: r => r.cover_image, line: r => "", chips: r => [from(SIZES, plain(r.size)).join(" or "), (/(\d+) (?:feet|ft)/.exec(plain(r.speed)) || [])[1] && "Speed " + /(\d+) (?:feet|ft)/.exec(plain(r.speed))[1] + " ft.", r.is_extra && "Alt: " + (r.extra_original || "Original")],
-    tab: r => r.is_playtest ? "Playtest" : "Standard",
+    tab: r => "Standard",
     sorts: [byName, bySource, newest], read: true,
     facts: r => [["Prerequisites", r.prerequisites]],
     body: r => [["", r.description], ...[[has(r.creature_type_label) ? r.creature_type_label : "Creature Type", r.creature_type], ["Size", r.size], ["Speed", r.speed], ["Ability Score Increase", r.ability_score_increase], ["Languages", r.bonus_language], ["Age", r.age], ["Alignment", r.alignment], ["Society", r.race_culture], ["Suggested Cultures", r.suggested_cultures], ["Variant Cultures", r.variant_cultures], ...list(r.named_variant_cultures).map(v => [v.name, v.content]), ...list(r.custom_fields).map(v => [v.label, v.content])],
@@ -172,13 +169,13 @@ export const KINDS = {
     body: r => [["", r.description], ...[...new Set(list(r.maneuvers).map(m => m.degree || 1))].sort((a, b) => a - b).map(n => ({ t: nth(n) + "-degree maneuvers", items: r.maneuvers.filter(m => (m.degree || 1) === n).sort((a, b) => a.name.localeCompare(b.name)).map(m => ({ name: m.name, chips: [m.exertion_cost && m.exertion_cost + " exertion", m.action_type, m.is_stance && "Stance"], pre: m.prerequisites, html: [m.description, m.mechanics].filter(has).join("\n") })) }))], facets: [{ k: "pre", l: "Prerequisites", get: r => [has(r.prerequisites) ? "Has a prerequisite" : "No prerequisites"], ord: ["No prerequisites", "Has a prerequisite"] }, source] },
   Rule: {
     title: "Rules", one: "rule", many: "rules", sub: "Game rules and mechanics", edit: "RuleEdit", page: "RuleDetail", line: r => r.rule_category && r.rule_category !== r.parent_category ? r.rule_category : r.parent_category || "", chips: r => [r.is_pinned && "Start here"],
-    tabs: ["Rules", "Custom Rules", "Playtest"], tab: r => r.is_playtest ? "Playtest" : r.category === "Custom" ? "Custom Rules" : "Rules",
+    tabs: ["Rules", "Custom Rules"], tab: r => r.category === "Custom" ? "Custom Rules" : "Rules",
     sorts: [{ k: "topic", l: "Topic", ctx: 1, head: r => r.parent_category || "General" }, byName, newest], facets: [{ k: "topic", l: "Topic", get: r => [r.parent_category || "General"] }, { k: "sec", l: "Section", get: r => r.rule_category && r.rule_category !== r.parent_category ? [r.rule_category] : [] }, source]
   },
   Tool: { title: "Tools & Resources", one: "tool", many: "tools", sub: "Helpful links and external resources", edit: "ToolEdit", href: r => r.url, line: r => { try { return new URL(r.url).hostname; } catch { return ""; } }, chips: r => [], sorts: [byName, newest], facets: [] },
   Condition: { title: "Conditions", one: "condition", many: "conditions", sub: "Status effects, tracked conditions, and mental stress effects", edit: "ConditionEdit", page: "ConditionDetail", line: r => r.category || r.type || "", chips: r => [], sorts: [byName], facets: [source] }
 };
-for (const k in KINDS) { const d = KINDS[k]; d.E = k; d.tabs = d.tabs || ["Standard", "Playtest"]; d.tab = d.tab || (r => extra(r) ? "Playtest" : "Standard"); d.notes = { Playtest: PLAY, ...d.notes }; }
+for (const k in KINDS) { const d = KINDS[k]; d.E = k; d.tabs = d.tabs || ["Standard"]; d.tab = d.tab || (() => "Standard"); d.notes = { ...d.notes }; }
 export const summary = (d, r) => { if (d.noSum) return ""; const s = plain(r.summary) || plain(r.description) || plain(r.feature); return s.length > 260 ? s.slice(0, 260).replace(/\s\S*$/, "") + "…" : s; };
 
 export const Rich = ({ html, className }) => h("div", { className: "prose prose-sm max-w-none " + (className || ""), dangerouslySetInnerHTML: { __html: html } });

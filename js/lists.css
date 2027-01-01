@@ -5,6 +5,7 @@
 .stl-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin-bottom:20px}
 .stl-head h1{font-size:40px;line-height:1.1;font-weight:850;letter-spacing:-.02em;color:var(--st-ink);margin:0 0 6px}
 .stl-head p{max-width:70ch;font-size:17px;color:var(--st-soft);margin:0}
+.stl-head p.stl-in{margin-top:8px}.stl-in button{font:inherit;font-weight:700;color:var(--st-ink);text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:4px 0;cursor:pointer}
 .stl-back{flex:1 0 100%;display:inline-flex;align-items:center;gap:4px;font-weight:650;color:var(--st-brand)}.stl-back:hover{text-decoration:underline}
 .stl-own{display:flex;flex-wrap:wrap;gap:10px}
 .stl-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 16px;border:1.5px solid #cfc9de;border-radius:10px;background:var(--st-paper);font-weight:650;color:var(--st-ink)!important;white-space:nowrap}

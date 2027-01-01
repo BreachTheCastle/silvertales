@@ -351,6 +351,7 @@ function signin(mode) {
   };
 }
 window.__stAccount = {
+  signedIn: () => !!ses, signin: () => signin(),
   password() {
     const [al, a] = field("New password", { type: "password", minLength: 8, autocomplete: "new-password" }), err = el("p", { className: "__err" }), ok = el("button", { type: "submit", className: "ok", textContent: "Change password" }), f = el("form", {}, al, err, ok), d = sheet("Change password", f);
     f.onsubmit = async e => { e.preventDefault(); ok.disabled = true; try { await http("/auth/v1/user", { method: "PUT", body: JSON.stringify({ password: a.value }) }, await token()); d.close(); toast("Password changed."); } catch (x) { err.textContent = x.message; ok.disabled = false; } };

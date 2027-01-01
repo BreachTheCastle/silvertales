@@ -17,9 +17,8 @@ const load = () => got || (got = fetch("d/next.json", { cache: "no-cache" }).the
 /* the rewritten entries of one kind, fetched the first time a page needs them */
 const kind = (d, E) => !d.has[E] ? Promise.resolve() : kinds.get(E) || (kinds.set(E, fetch(`d/next-${E}.json`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The rules didn't load."); return r.json(); }).then(x => { d.entries[E] = x; }).catch(e => { kinds.delete(E); throw e; })), kinds.get(E));
 
-/* the broad heritages and the Callings: entries that only the new rules have. The older ones they gather are marked as Library */
-let freshP = null; const fresh = (d, E) => !d.library[E] ? Promise.resolve() : freshP || (freshP = fetch("d/next-new.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The rules didn't load."); return r.json(); }).then(x => { d.fresh = x; }).catch(e => { freshP = null; throw e; }));
-const shelf = (d, E, r) => { const k = d.library[E] && d.library[E][r.id]; return k ? { ...r, library: k } : r; };
+/* the broad heritages and the Callings are retired: no list, search or builder offers them. They still load by id, for characters made with one and for old links */
+let freshP = null; const OLD = /^(Heritage|Subclass)$/, fresh = (d, E) => !OLD.test(E) ? Promise.resolve() : freshP || (freshP = fetch("d/next-new.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The rules didn't load."); return r.json(); }).then(x => { d.fresh = x; }).catch(e => { freshP = null; throw e; }));
 
 /* friends-only entries have their rewritten text in the database too, for the same people */
 const own = async (d, E) => { d.fr[E] = window.__stFriendsNext ? await __stFriendsNext(E) : {}; };
@@ -110,18 +109,18 @@ function show(d, E, r) {
   if (!p) return r; p = { ...r, ...p, name: r.name }; if (E === "Monster" && Array.isArray(p.actions)) p.actions = p.actions.map(a => ({ ...a, name: a.ap === undefined || a.ap === null || /[◆↺○]/.test(a.name) ? a.name : `${a.name} ${SIGN[a.ap] || ""}`.trim() })); return p;
 }
 window.stNext = {
-  async rows(E, a) { if (!active()) return a; const d = await load(); await fresh(d, E); if (!a.every(r => r._t)) await kind(d, E); if (a.some(r => r.friends_only)) await own(d, E); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : d.library[E] ? [...Object.values(d.fresh[E]), ...a.map(r => shelf(d, E, r))] : a; },
-  async one(E, id, r) { if (!active()) return r; const d = await load(); if (E === "Class" && r && d.front[id]) r = { ...r, front: d.front[id] }; if (!r && d.library[E]) { await fresh(d, E); if (d.fresh[E][id]) return d.fresh[E][id]; } if (d.has[E] && d.has[E].has(id)) await kind(d, E); if (r && r.friends_only) await own(d, E); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
+  async rows(E, a) { if (!active()) return a; const d = await load(); if (!a.every(r => r._t)) await kind(d, E); if (a.some(r => r.friends_only)) await own(d, E); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : a; },
+  async one(E, id, r) { if (!active()) return r; const d = await load(); if (E === "Class" && r && d.front[id]) r = { ...r, front: d.front[id] }; if (!r && OLD.test(E)) { await fresh(d, E); if (d.fresh[E][id]) return d.fresh[E][id]; } if (d.has[E] && d.has[E].has(id)) await kind(d, E); if (r && r.friends_only) await own(d, E); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
   /* an edit, sorted: what the person didn't touch is left out, and a changed part that reads differently here than in the classic text goes to nxt */
   async split(E, id, r, d) {
     if (!active() || r.nx) return d; const seen = await this.one(E, id, r), eq = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null), o = {}, nxt = { ...r.nxt };
-    for (const k in d) if (k !== "nxt" && k !== "library" && k !== "front" && !eq(d[k], seen[k])) { if (eq(seen[k], r[k])) o[k] = d[k]; else nxt[k] = d[k]; }
+    for (const k in d) if (k !== "nxt" && k !== "front" && !eq(d[k], seen[k])) { if (eq(seen[k], r[k])) o[k] = d[k]; else nxt[k] = d[k]; }
     return Object.keys(nxt).length ? { ...o, nxt } : o;
   },
   fresh: () => active() ? { nx: 1 } : {},          // a new entry is written in these rules already
-  extra: async E => { if (!on) return []; const d = await load(); if (d.library[E]) { await fresh(d, E); return Object.values(d.fresh[E]).map(r => ({ ...r, summary: r.summary + (r.was ? " Includes " + r.was + "." : "") })); } return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
+  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
   /* for the character pages, which show the new text beside the saved one: { Kind: { id: entry } }, plus class kinds and ready-made origins */
-  async entries(E) { const d = await load(); if (E.length) await fresh(d, "Heritage"); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles, library: d.library, fresh: d.fresh }; },
+  async entries(E) { const d = await load(); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles }; },
   async broad() { const d = await load(); await fresh(d, "Heritage"); return d.fresh; },
   /* role and routine at the top of a monster */
   top(m) { const e = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); if (!m.nx || !m.role) return ""; return `<div class="nx-role"><p><b>${e(m.role)}</b>${m.guardian ? " <span>Has opportunity attacks ↺</span>" : ""}${m.initiative_score ? ` <span>Initiative score ${e(m.initiative_score)}</span>` : ""}</p>${Array.isArray(m.routine) && m.routine.length ? "<dl>" + m.routine.map(([k, v]) => `<div><dt>${e(k)}</dt><dd>${v}</dd></div>`).join("") + "</dl>" : ""}</div>`; }
@@ -140,7 +139,7 @@ window.stPlay = v => { if (v) turn(v === "next"); return stRules(); };
 async function draw() {
   H.toggleAttribute("data-nx", on); const E = (/^(Rule|Heritage|Subclass)Detail$/.exec(page()) || [])[1]; if (!on || !E) { H.removeAttribute("data-nxp"); return; }
   if (E === "Rule" && OPT.length) rules(); const id = new URLSearchParams(__vwin.location.search).get("id"); let d; try { d = await load(); await fresh(d, E); } catch { return; }
-  H.toggleAttribute("data-nxp", on && page() === E + "Detail" && (d.byId.has(id) || !!(d.library[E] && d.fresh[E][id])));
+  H.toggleAttribute("data-nxp", on && page() === E + "Detail" && (d.byId.has(id) || !!(OLD.test(E) && d.fresh[E][id])));
 }
 let t = 0; const soon = () => { if (!t) t = setTimeout(() => { t = 0; draw(); }, 60); };
 new MutationObserver(soon).observe(H, { subtree: true, childList: true }); addEventListener("popstate", soon); H.toggleAttribute("data-nx", on);

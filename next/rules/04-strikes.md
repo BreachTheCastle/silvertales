@@ -38,12 +38,12 @@ If you hold two weapons, neither is Heavy, and at least one is Light, your first
 
 ## Opportunity attacks {r}
 
-- **Who has one:** the front-line classes listed below, anyone with a feat that gives it, and monsters marked Guardian.
+- **Who has one:** the front-line classes listed below, anyone with a feat that gives it, and monsters whose page says so.
 - **Trigger:** a foe you can see leaves your reach.
 - **Effect:** Strike it once, just before it leaves.
 - Moving at half Speed, teleporting and being pushed don't trigger it.
 
-Until their pages are converted, these classes have it: Berserker, Fighter, Herald, Marshal, Vanguard and Warcaster. Any monster whose job is to protect others can be a Guardian.
+These classes have it: Berserker, Fighter, Herald, Legionnaire, Marshal, Sentinel, Vanguard and Warcaster. Any monster whose job is to protect others can be a Guardian, which has one too.
 
 ?> When everyone has opportunity attacks, nobody moves. Keeping them for the front line means a shield wall still works and everyone else can use the room.
 

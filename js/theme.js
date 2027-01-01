@@ -41,6 +41,8 @@ function colours() {
 }
 
 /* ---------- class pages ---------- */
+/* how many option cards share a row, so that the last row is full or nearly */
+const abreast = n => n < 4 ? n : n % 3 !== 1 ? 3 : n > 4 && n % 4 % 3 === 0 ? 4 : 2;
 function classPage() {
   const pill = $("main .rounded-full.inline-block").find(e => /^Level \d+/.test(e.textContent)), c = pill && rgb(getComputedStyle(pill).backgroundColor);
   const acc = c ? readable(c, [255, 255, 255], 4.5) || c.slice(0, 3) : null;
@@ -53,7 +55,7 @@ function classPage() {
   for (const l of $("main [data-stlevel]")) { const n = /\d+/.exec(l.textContent)[0], c = [...l.parentElement.querySelectorAll("h4")].filter(h => h.closest(".border-l-4") && !h.closest(".prose")); c.forEach(h => set(h, "data-stlv", "Level " + n + ": ")); l.toggleAttribute("data-sthide", c.length > 0); }
   for (const p of $("main p.uppercase")) {
     if (!/^choose/i.test(p.textContent.trim())) continue; const box = p.parentElement, os = [...box.children].filter(k => k !== p && k.classList.contains("rounded-xl") && k.firstElementChild && k.firstElementChild.tagName === "P");
-    if (os.length < 2) continue; set(box, "data-st", "options"); os.forEach(o => set(o, "data-stopt", ""));
+    if (os.length < 2) continue; set(box, "data-st", "options"); box.style.setProperty("--stn", abreast(os.length)); os.forEach(o => set(o, "data-stopt", ""));
     if (os.length > 4) { set(box, "data-stfold", ""); os.forEach(o => { const t = o.firstElementChild; if (!t.hasAttribute("aria-expanded")) { set(t, "aria-expanded", "false"); } if (phone.matches) { set(t, "role", "button"); set(t, "tabindex", "0"); } }); }
   }
 }

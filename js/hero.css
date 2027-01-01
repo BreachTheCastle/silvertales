@@ -112,3 +112,4 @@
 @media(prefers-reduced-motion:reduce){.hb-cards>button{transition:none}.hb-cards>button:hover{translate:none}}
 .hs .hb-group>p{margin-bottom:12px}
 .hs-usage{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0}.hs-usage>div{display:grid;gap:8px;align-content:start}
+.hs-pipr .hs-pips{width:max-content;max-width:100%;flex-wrap:nowrap}.hs-pipr .hs-pips+.hs-pips{margin-top:2px}

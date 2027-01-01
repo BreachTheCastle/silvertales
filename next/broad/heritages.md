@@ -5,13 +5,13 @@ good: being good at anything, and getting back up.
 size: Medium or Small
 speed: 6
 body: Born to Try | You are proficient in one more skill of your choice. Once per Short Rest, when you fail a D20 Test, you can reroll it.
-Ready for This ○ | Once per Short Rest, when a fight starts, you can treat your Initiative roll as a 20.
+Ready for This (no AP) | Once per Short Rest, when a fight starts, you can treat your Initiative roll as a 20.
 Extra Training | You gain a feat of your choice at 1st level. It can't be one that raises an ability score.
 Spirit ◆ | Once per Short Rest, each ally within 6 Spaces who can hear you gains Temporary Hit Points equal to your level + your Proficiency Bonus.
 Know a Guy | In any town, you can find someone who owes you a small favor. Once per Long Rest, it is a big one.
 Fast Learner | At each Long Rest, choose a skill, tool, language or weapon. You are proficient with it until the next one.
-Won't Stay Down ○ | Once per Long Rest, when you would drop to 0 Hit Points, you drop to 1 instead.
-high: Our Finest Hour ○ | Once per Long Rest, you and each ally within 6 Spaces gain 1 AP.
+Won't Stay Down (no AP) | Once per Long Rest, when you would drop to 0 Hit Points, you drop to 1 instead.
+high: Our Finest Hour (no AP) | Once per Long Rest, you and each ally within 6 Spaces gain 1 AP.
 high: Never Again | When you fail a save, you have Advantage on saves against that same effect until your next Long Rest.
 high: Legend | People have heard of you. You have Advantage on Persuasion and Intimidation checks with anyone who knows your name.
 looks: any people of your world, tall or short, desert or coast.
@@ -45,7 +45,7 @@ Iron Gut | You resist Poison damage and gain an Expertise Die on saves against b
 Won't Budge | You can't be Shoved or knocked Prone while you are awake, unless you allow it. Allies next to you gain an Expertise Die on saves against both.
 Maker's Hands | You are proficient with two kinds of artisan's tools. At each Long Rest, improve one weapon or suit of armor. Until the next one, its wearer adds 1 to damage rolls with it, or reduces each hit by 1.
 Stone Sense | You feel footsteps through the ground. You know where anything touching the ground within 6 Spaces is, unless it stands still.
-Grudge ○ | Once per Short Rest, choose a foe that has hurt you or an ally. You deal extra damage to it equal to your Proficiency Bonus, once a turn, until it drops.
+Grudge (no AP) | Once per Short Rest, choose a foe that has hurt you or an ally. You deal extra damage to it equal to your Proficiency Bonus, once a turn, until it drops.
 Deep Breath ◆ | Once per Short Rest, spend up to two Hit Dice and regain that many Hit Points. Add your Constitution modifier for each.
 high: Shake the Mountain ◆◆ | Once per Short Rest, each creature you choose on the ground within 4 Spaces makes a Strength save against your gift DC. If it fails, it takes 6d6 Bludgeoning damage and falls Prone. If it succeeds, it takes half.
 high: Statue | While you Guard, you resist Bludgeoning, Piercing and Slashing damage.
@@ -65,7 +65,7 @@ Pass the Luck ↺ | Twice per Short Rest, when an ally within 6 Spaces fails a D
 Good Arm | You are proficient with slings and all thrown weapons. You throw them twice as far, and they deal one size bigger die.
 Good Meal | At each Short Rest, you can cook. Up to six creatures who eat regain extra Hit Points equal to your level.
 Too Small to Hit ↺ | Twice per Short Rest, when a larger foe attacks you, the attack has Disadvantage.
-high: Charmed Life ○ | Once per Long Rest, when something would kill you or take you to 0 Hit Points, it misses you completely. Say how.
+high: Charmed Life (no AP) | Once per Long Rest, when something would kill you or take you to 0 Hit Points, it misses you completely. Say how.
 high: Under the Table | When a larger foe misses you with a melee attack, you can use your Reaction to make it hit another creature in its reach instead. Use the same roll.
 high: Everybody's Friend | Any village or camp of ordinary people counts as a Safe Haven for you and your group.
 looks: river, hill, stout or city halfling.
@@ -82,7 +82,7 @@ Vanish ↺ | Once per Short Rest, when you take damage, you become Invisible unt
 Clockwork Friend | You have a Tiny helper, such as a brass mouse. It can fetch, carry a note, open a latch or Aid you for ◆. If it breaks, you fix it at your next Short Rest.
 Little Bombs ◆ | Twice per Short Rest, throw a bomb up to 8 Spaces. Each creature in a Burst 1 makes a Dexterity save against your gift DC. It takes 2d6 Fire damage, or half on a success. This is 3d6 from 5th level and 4d6 from 9th.
 Talk to Small Things | You can talk with any Tiny or Small animal, and they like you.
-I Read About This ○ | Twice per Short Rest, you gain an Expertise Die on an Arcana, Engineering, History, Nature or Religion check.
+I Read About This (no AP) | Twice per Short Rest, you gain an Expertise Die on an Arcana, Engineering, History, Nature or Religion check.
 high: Bigger Illusion ◆◆ | Once per Short Rest, you make an illusion as large as a house. It lasts 10 minutes and looks real until someone touches it.
 high: Not Today, Magic ↺ | Once per Short Rest, when you succeed on a save against a spell, it also has no effect on your allies.
 high: Improved Helper | Your helper can use magic items for you, and it has 2 AP of its own.
@@ -95,15 +95,15 @@ good: hitting hard, refusing to fall and leading the charge.
 size: Medium
 speed: 6
 body: Not Done Yet | Once per Short Rest, when you would drop to 0 Hit Points, you drop to 1 instead.
-Charge ○ | Once a turn, when you use a Move to go straight toward a foe, you have +2 Speed for it. If you Strike that foe this turn, you gain an Expertise Die on the roll.
+Charge (no AP) | Once a turn, when you use a Move to go straight toward a foe, you have +2 Speed for it. If you Strike that foe this turn, you gain an Expertise Die on the roll.
 Brutal | When you score a Critical Hit with a melee weapon, roll all of its dice once more and add them after doubling.
 War Cry ◆ | Once per Short Rest, each ally within 6 Spaces who hears you gains an Expertise Die on attacks until your next turn.
 Big Frame | You count as one size larger for Grapples, Shoves and carrying. You gain an Expertise Die on Strength checks.
-Blood Up ○ | Once per Short Rest, when you are Bloodied, you gain 1 AP.
+Blood Up (no AP) | Once per Short Rest, when you are Bloodied, you gain 1 AP.
 Old Songs | You are proficient in History and Performance. At a Short Rest, one ally who listens loses the Frightened, Charmed or Poisoned Condition.
 high: Come and Get Me ◆ | Each foe of your choice within 4 Spaces makes a Wisdom save against your gift DC. If it fails, it has Disadvantage on attacks against anyone but you until your next turn.
 high: Unstoppable | You can't be Grappled, Restrained or Slowed while you are Bloodied.
-high: Everyone Gets Up ○ | Once per Long Rest, each ally at 0 Hit Points within 6 Spaces regains Hit Points equal to your level.
+high: Everyone Gets Up (no AP) | Once per Long Rest, each ally at 0 Hit Points within 6 Spaces regains Hit Points equal to your level.
 looks: orc, half-orc, green, gray or red, tusks or none.
 
 # Goblinkin
@@ -112,7 +112,7 @@ hook: Nobody saw you coming. They never look down, or up, or behind them.
 good: fighting dirty, running away and working as a pack.
 size: Small or Medium
 speed: 6
-body: Slippery ○ | Once each turn, you can Hide, or Move up to half your Speed without triggering opportunity attacks. Dark counts as Dim for you within 12 Spaces.
+body: Slippery (no AP) | Once each turn, you can Hide, or Move up to half your Speed without triggering opportunity attacks. Dark counts as Dim for you within 12 Spaces.
 Pack Tactics | You gain an Expertise Die on attacks against a foe that is next to one of your allies.
 Pick on the Big One | Twice per Short Rest, when you hit a creature larger than you, it takes extra damage equal to your level.
 Long Arms | Your melee attacks reach 1 Space further on your turn, and you gain an Expertise Die on Grapple attempts.
@@ -149,12 +149,12 @@ good: speed, sneaking and scaring people.
 size: Small or Medium
 speed: 6
 body: Cat's Body | Your claws are natural weapons with Finesse that deal 1d6 Slashing damage. Dark counts as Dim for you within 12 Spaces. You take no damage from falls of 6 Spaces or less.
-Zoom ○ | You Move. You can't use this again until you end a turn without having moved.
+Zoom (no AP) | You Move. You can't use this again until you end a turn without having moved.
 Roar ◆ | Once per Short Rest, each foe within 2 Spaces that hears you makes a Wisdom save against your gift DC. If it fails, it is Frightened of you for 1 minute: Disadvantage on D20 Tests while it sees you, and it can't move closer. It repeats the save at the end of each of its turns.
 Thick Coat | You resist Cold damage. While you wear no armor, your AC is 13 + your Dexterity modifier.
 Fury | When you or your target is Bloodied, you have Advantage on melee attacks. The first one that hits each creature deals extra damage equal to twice your Proficiency Bonus. Each creature can take this once per Short Rest.
 Night Hunter | You are proficient in Stealth, or gain an Expertise Die on it if you already are. You climb at your full Speed.
-Ninth Life ○ | Once per Long Rest, when you would drop to 0 Hit Points, you drop to 1 instead.
+Ninth Life (no AP) | Once per Long Rest, when you would drop to 0 Hit Points, you drop to 1 instead.
 high: Whiskers | You notice everything within 6 Spaces, even in the Dark or if it is Invisible.
 high: Wall-Walker | You walk on walls and ceilings at your full Speed.
 high: Pride | You and each ally who can see or hear you can add an Expertise Die to one D20 Test per Short Rest.
@@ -185,7 +185,7 @@ good: charging, carrying the group and never getting lost.
 size: Medium
 speed: 7
 body: Horns and Hooves | Your horns or hooves are natural weapons that deal 1d8 Bludgeoning or Piercing damage. You have twice as many Item Slots.
-Stampede ○ | Once a turn, when you Move at least 3 Spaces straight at a foe and hit it with a melee Strike, it makes a Strength save against your gift DC. If it fails, you push it 2 Spaces and it falls Prone.
+Stampede (no AP) | Once a turn, when you Move at least 3 Spaces straight at a foe and hit it with a melee Strike, it makes a Strength save against your gift DC. If it fails, you push it 2 Spaces and it falls Prone.
 Four Legs | Your Speed is 8. A willing ally of your size or smaller can ride you. Climbing costs you 3 for each Space.
 Never Lost | You always know which way is north and the way you came. You gain an Expertise Die on Survival and Investigation checks.
 Thick Hide | While you wear no armor, your AC is 13 + your Constitution modifier, up to 3. You can use a shield with it.
@@ -221,7 +221,7 @@ good: surviving anything, venom and ambushes.
 size: Small or Medium
 speed: 6
 body: Scales | While you wear no armor, your AC is 13 + your Dexterity modifier. You can use a shield with it. You hold your breath for 15 minutes.
-Venom ○ | As often as your Proficiency Bonus, when you hit with a weapon or bite, the target makes a Constitution save against your gift DC. If it fails, it takes 1d10 Poison damage and is Poisoned until the end of its next turn. All uses return on a Short Rest.
+Venom (no AP) | As often as your Proficiency Bonus, when you hit with a weapon or bite, the target makes a Constitution save against your gift DC. If it fails, it takes 1d10 Poison damage and is Poisoned until the end of its next turn. All uses return on a Short Rest.
 Grow It Back ◆ | Once per Short Rest, spend up to two Hit Dice and regain that many Hit Points. Lost fingers, tails and limbs grow back in a day.
 Coils | You have a long tail instead of legs, and can't be knocked Prone. You gain an Expertise Die on Grapple attempts, and a creature you Grapple takes 1d6 Bludgeoning damage at the end of each of your turns.
 Still as Stone | If you don't Move on your turn, you can Hide with nothing to hide behind. You gain an Expertise Die on Stealth checks.
@@ -316,7 +316,7 @@ Bend the Light ↺ | Twice per Short Rest, when a ranged attack or ray would hit
 Heavy Hands | Your unarmed strikes deal 1d8 Bludgeoning damage and count as magical.
 Stone Sleep ◆◆ | You look exactly like a statue or a boulder. While you hold still, nobody can tell.
 Rune Memory | You store one spell of 1st or 2nd level in your body. Someone must cast it into you. You can release it once for ◆◆, with your gift DC.
-Rolling Stone ○ | Once a turn, when you Move at least 3 Spaces downhill or straight, the next creature you enter makes a Strength save against your gift DC or falls Prone.
+Rolling Stone (no AP) | Once a turn, when you Move at least 3 Spaces downhill or straight, the next creature you enter makes a Strength save against your gift DC or falls Prone.
 high: Shards ↺ | When a melee Critical Hit strikes you, it becomes a normal hit and the attacker takes 4d6 Piercing damage.
 high: Diamond | Your AC can't be lower than 18. Each hit against you deals less damage, equal to your Proficiency Bonus.
 high: One With Stone ◆◆ | You shape stone you touch as if it were clay, up to a Cube 2, as often as you like.
@@ -331,7 +331,7 @@ speed: 6
 body: Made, Not Born | You are a Construct, and healing works on you as normal. You are immune to Poison damage and can't be Poisoned. You don't need to eat, sleep or breathe.
 Plating | You have +1 AC. You can rest in any armor.
 Built-In Tool | One weapon or tool kit is part of your body. Nobody can disarm it, and it takes no Item Slots.
-Overdrive ○ | Once per Short Rest, you gain 1 AP. At the end of the turn you take damage equal to your level.
+Overdrive (no AP) | Once per Short Rest, you gain 1 AP. At the end of the turn you take damage equal to your level.
 Spare Parts | At each Long Rest, choose one: +2 Speed, climb at your full Speed, swim at your full Speed, or Dark counts as Dim within 20 Spaces.
 Orders Are Orders | You have Advantage on saves against being Charmed, Frightened or put to sleep.
 Repair ◆ | Once per Short Rest, you or another Construct next to you regains 2d8 Hit Points. This is 4d8 from 5th level and 6d8 from 9th. It also mends broken objects.
@@ -347,8 +347,8 @@ good: not dying, draining life and the dark.
 size: Medium or Small
 speed: 6
 body: Past Dying | You resist Necrotic damage. You don't need to eat or breathe. Dark counts as Dim for you within 12 Spaces. Healing works on you as normal.
-Bite ○ | Once a turn, when you hit a living creature in melee, you drink. You regain Hit Points equal to your Proficiency Bonus. This works as often as your Proficiency Bonus, and all uses return on a Short Rest.
-Get Back Up ○ | Once per Long Rest, when you drop to 0 Hit Points, you stand up at the start of your next turn with Hit Points equal to twice your level.
+Bite (no AP) | Once a turn, when you hit a living creature in melee, you drink. You regain Hit Points equal to your Proficiency Bonus. This works as often as your Proficiency Bonus, and all uses return on a Short Rest.
+Get Back Up (no AP) | Once per Long Rest, when you drop to 0 Hit Points, you stand up at the start of your next turn with Hit Points equal to twice your level.
 Spider Climb | You walk on walls and ceilings at your full Speed.
 Loose Parts ◆ | You take off a hand, an eye or your head, and it still works. It moves 4 Spaces a turn, and you see and hear through it.
 Cold Charm | You are proficient in Persuasion and Intimidation. Once per Short Rest, cast *charm person* for no Mana. It uses your gift DC.
@@ -401,7 +401,7 @@ good: disguises, squeezing through gaps and adapting.
 size: Small or Medium
 speed: 6
 body: New Face ◆ | You look like any person of about your size, as often as you like. Clothes and voice change too. Only magic or a careful search of your body shows the truth.
-Grow a Weapon ○ | Your hand becomes any simple or martial melee weapon, and you are proficient with it. Nobody can disarm it.
+Grow a Weapon (no AP) | Your hand becomes any simple or martial melee weapon, and you are proficient with it. Nobody can disarm it.
 Ooze Body | You fit through any gap a mouse could use, without slowing down. You gain an Expertise Die on checks to escape a Grapple.
 Copy That ↺ | Once per Short Rest, when a creature within 6 Spaces uses a maneuver, or casts a spell of 1st or 2nd level, you learn it. You can use it once before your next Short Rest for no Mana or Exertion.
 Shape for the Job ◆ | Once per Short Rest, for 10 minutes, choose two: climb at full Speed, swim at full Speed and breathe water, +2 Speed, a natural weapon that deals 1d8, or +1 AC.

@@ -175,7 +175,7 @@
     ]
    },
    {
-    "name": "Fireworks ○",
+    "name": "Fireworks (no AP)",
     "description": "<ul><li><strong>Use:</strong> When a fight starts</li><li><strong>Effect:</strong> You have Advantage on Performance and Intimidation checks until the fight ends.</li><li><strong>The price:</strong> You can't Hide or benefit from being Invisible, everyone within 60 Spaces hears you, and you give off Bright light for 6 Spaces and Dim light for 6 more.</li><li><strong>Grand finale ◆:</strong> Spend 2 Exertion. Until the end of your turn, every melee Strike you hit with uses Demoralizing Prowess, with a different damage type each time. A creature that fails a second save in the same round is also Blinded until the end of its next turn. If it fails a third, it is also Stunned for that long. It has 1 AP and no Reaction.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,

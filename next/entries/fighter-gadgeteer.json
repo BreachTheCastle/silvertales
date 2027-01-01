@@ -101,7 +101,7 @@
       "description": "<ul><li><strong>Range:</strong> 12 Spaces</li><li><strong>Area:</strong> 2 Spaces by 2 Spaces, for 10 minutes</li><li><strong>Effect:</strong> The ground is Difficult Terrain. A creature that is there when it lands, enters it, or ends its turn there makes a Dexterity save or falls Prone.</li></ul>"
      },
      {
-      "name": "Synthetic Peril ○",
+      "name": "Synthetic Peril (no AP)",
       "count": 0,
       "prerequisites": "",
       "description": "<p>Wear this under your clothes. If you start your turn Charmed, it jabs you, and your mind takes it as an attack by the creature that charmed you. This often gives you a new save. It keeps jabbing at the start of your turns for 1 minute.</p>"

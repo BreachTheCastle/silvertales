@@ -17,7 +17,7 @@ good: hitting groups, scaring them and flying away.
 was: Berserker:Deathrager;Cleric:Necrophant,Necropomp,Undertaker;Druid:Blighter,Rot Sower,Decomposer;Herald:Grave Knight,Grimwarden,Deliverer;Ranger:Death's Guide,Darkslayer;Rogue:Gravewarden;Sorcerer:Defiler,Necromaster;Warlock:Deathwalker,Enervator;Witch:Gray Watcher;Wizard:Necromancer,Necroscope;Arcanist:Twilight Sage;Adept:Deathless Master,Ghostly Soul
 hook: The dead know you, and they mostly do as you ask.
 good: draining life, raising help and refusing to die.
-3 Grave Touch ○ | Once a turn, when you hurt a creature with a Strike or spell, deal 1d6 extra Necrotic damage to it. This is 2d6 from 9th level. If it drops, you gain Temporary Hit Points equal to your level.
+3 Grave Touch (no AP) | Once a turn, when you hurt a creature with a Strike or spell, deal 1d6 extra Necrotic damage to it. This is 2d6 from 9th level. If it drops, you gain Temporary Hit Points equal to your level.
 3 Speaker for the Dead | A corpse answers three questions for you, once. You resist Necrotic damage.
 3 Your Way with the Dead | Choose one.
 * Raise ◆◆ | You raise a fresh corpse as a servant with your AC and Hit Points equal to four times your level. For ◆ of yours it Moves and hits with your attack bonus for 1d8 + your Proficiency Bonus. You have one at a time, until your next Long Rest.
@@ -37,7 +37,7 @@ good: getting anywhere unseen, and hitting before they know.
 6 Your Shadow Moves | Choose one.
 * Grab ◆ | Twice per Short Rest, a creature within 6 Spaces makes a Strength save. If it fails, its own shadow holds it: Restrained until the end of its next turn.
 * Spy ◆◆ | Your shadow leaves you for 1 hour. It slides under doors, and you see and hear through it. It can't touch anything.
-* Cut ○ | Once a turn, when you hit with Advantage, deal 1d8 extra Cold or Necrotic damage.
+* Cut (no AP) | Once a turn, when you hit with Advantage, deal 1d8 extra Cold or Necrotic damage.
 10 Cloak of Night ◆ | Once per Short Rest, you are Invisible for 1 minute. Attacking doesn't end it while you stand in Dim light or Dark.
 14 Long Night ◆◆ | Once per Long Rest, Dark fills everything within 20 Spaces for 10 minutes. You choose who can see in it.
 
@@ -45,7 +45,7 @@ good: getting anywhere unseen, and hitting before they know.
 was: Cleric:Sun Priest;Herald:Voice of Dawn;Sorcerer:Empyrean-Touched,Exalted;Warlock:Empyreal Sage,Glorified
 hook: You carry the dawn with you, and it goes where you point.
 good: burning evil, curing allies and lighting the way.
-3 Daylight ○ | You shed Bright light for 4 Spaces, or stop. Foes can't be Hidden or Invisible in it. You resist Radiant damage.
+3 Daylight (no AP) | You shed Bright light for 4 Spaces, or stop. Foes can't be Hidden or Invisible in it. You resist Radiant damage.
 3 Sunburst ◆◆ | Twice per Short Rest, light bursts within 2 Spaces of you, or in a Burst 2 within 12 Spaces. Each foe there makes a Constitution save. It takes 3d6 Radiant damage, or half on a success. Each ally there regains Hit Points equal to your level. The damage is 4d6 from 5th level, 5d6 from 7th, 6d6 from 9th and 7d6 from 11th.
 6 Your Light | Choose one.
 * Healing | When you give a creature Hit Points, it also loses the Blinded, Poisoned or Frightened Condition.
@@ -59,7 +59,7 @@ was: Sorcerer:Fiendblood,Ichorblooded;Warlock:Diabolist;Slayer:Damned;Adept:Forb
 hook: You signed something, or someone in your family did.
 good: fire, fear and getting more than your share.
 3 Devil's Skin | You resist Fire damage. You can see in Dark as if it were Dim, for 24 Spaces.
-3 Pay in Blood ○ | Once a turn, when you hurt a creature with a Strike or spell, you can take damage equal to your Proficiency Bonus to deal 1d8 extra Fire or Necrotic damage to it. This is 2d6 from 9th level. Nothing can lower the damage you take.
+3 Pay in Blood (no AP) | Once a turn, when you hurt a creature with a Strike or spell, you can take damage equal to your Proficiency Bonus to deal 1d8 extra Fire or Necrotic damage to it. This is 2d6 from 9th level. Nothing can lower the damage you take.
 3 Hellfire Answer ↺ | Once per Short Rest, when a foe within 12 Spaces hurts you, it makes a Dexterity save. It takes 2d10 Fire damage, or half on a success. This is 3d10 from 7th level.
 6 The Deal | Choose what you got for it.
 * Imp | You have a Tiny imp. It flies, turns Invisible and runs errands. In a fight it can Aid you once a turn for no AP.
@@ -92,7 +92,7 @@ good: extra damage of your kind, and moving the battlefield.
 * Storm | Lightning damage. Surge also hurts a second creature within 2 Spaces of the first for half as much.
 * Stone | Bludgeoning damage. A creature you hit with Surge is pushed 2 Spaces.
 * Sea | Cold damage. When you Surge, an ally within 6 Spaces regains Hit Points equal to your Proficiency Bonus.
-3 Surge ○ | Once a turn, when you hurt a creature with a Strike or spell, deal 1d6 extra damage of your element. This is 2d6 from 9th level.
+3 Surge (no AP) | Once a turn, when you hurt a creature with a Strike or spell, deal 1d6 extra damage of your element. This is 2d6 from 9th level.
 6 Shape the Field ◆ | Twice per Short Rest, your element fills a Burst 2 within 12 Spaces for 1 minute. It is Difficult Terrain for your foes. A foe that ends its turn there takes 2d6 damage of your element, or 3d6 from 9th level.
 10 Become It ◆ | Once per Short Rest, for 1 minute, you are your element. You resist Bludgeoning, Piercing and Slashing damage, pass through gaps, and move through foes. Each one you enter takes your Surge damage, once a turn.
 14 Disaster ◆◆◆ | Once per Long Rest, a Burst 8 within 20 Spaces takes 14d6 damage of your element. A Dexterity save halves it.
@@ -134,7 +134,7 @@ hook: You were never any good at walking.
 good: speed, charges and never falling off.
 3 Your Mount | You have a mount: a horse, wolf, lizard, giant beetle, broom or machine. It is one size larger than you, moves 10 Spaces, and has your AC and Hit Points equal to five times your level. It comes when you whistle. If it drops, it or another is back after a Long Rest.
 3 In the Saddle | Getting on or off costs no AP. You can't be knocked off while awake. A foe can't choose to hit your mount instead of you unless you allow it.
-3 Ride-By ○ | Once a turn, when your mount Moves at least 3 Spaces and you then hit with a Strike or spell, deal 1d8 extra damage. This is 2d8 from 9th level. You don't trigger opportunity attacks on that Move.
+3 Ride-By (no AP) | Once a turn, when your mount Moves at least 3 Spaces and you then hit with a Strike or spell, deal 1d8 extra damage. This is 2d8 from 9th level. You don't trigger opportunity attacks on that Move.
 6 It Goes Anywhere | Choose one. You can choose another at 10th level.
 * Sky | It flies, but can't stay in one place in the air.
 * Wall | It climbs walls and ceilings at its full Speed.
@@ -164,7 +164,7 @@ good: confusing everyone, strange limbs and breaking rules.
 3 Wrong Shape ◆ | For 1 minute, you grow tentacles, mouths or extra eyes. Use it twice per Short Rest. Your melee attacks reach 1 Space further, you see all around you so nobody flanks you, and once a turn your hit or spell deals 1d8 extra Psychic damage. This is 2d8 from 9th level.
 3 Whispers | You understand every language, including those nobody speaks any more. You gain an Expertise Die on saves against being Charmed or Confused.
 6 Don't Look ◆◆ | Once per Short Rest, each creature of your choice within 4 Spaces that sees you makes a Wisdom save. If it fails, it takes 5d6 Psychic damage and is Confused until the end of its next turn: no Reaction, and its first AP moves it 2 Spaces in a random direction. If it succeeds, it takes half. This is 7d6 from 9th level.
-10 Fold Space ○ | Once a turn, you treat two places within 12 Spaces as if they touched. You step through, or your next attack does. Use it as often as your Proficiency Bonus. All uses return on a Short Rest.
+10 Fold Space (no AP) | Once a turn, you treat two places within 12 Spaces as if they touched. You step through, or your next attack does. Use it as often as your Proficiency Bonus. All uses return on a Short Rest.
 14 It Answers ◆◆◆ | Once per Long Rest, something huge reaches through a Burst 6 within 20 Spaces for 1 minute. Foes there are Restrained, and take 20 Psychic damage at the end of each of their turns. A Strength save for ◆ gets one out.
 
 # Fate
@@ -174,19 +174,19 @@ good: changing dice, for your friends and against your foes.
 3 Foretell | After each Short Rest, roll two d20s and write them down. You roll three from 9th level. Before a creature within 12 Spaces makes a D20 Test, you can replace its roll with one of these for no AP. Each works once.
 3 Reading ◆◆ | You use cards, bones, stars or tea. Once per Long Rest, ask if a plan will go well or badly. The Narrator answers truthfully.
 3 How You See It | Choose one.
-* Cards ○ | When one of your written numbers is 10 or lower and you use it on a foe, you also deal 2d6 Force damage to it.
+* Cards (no AP) | When one of your written numbers is 10 or lower and you use it on a foe, you also deal 2d6 Force damage to it.
 * Dreams | You can't be Surprised, and you always act before the enemies in the first round.
 * Dice | At a Short Rest you can reroll one of the numbers. You must keep the new one.
 6 Not Like This ↺ | Once per Short Rest, when an ally within 12 Spaces fails a save or is hit by a Critical Hit, time jumps back a moment. The save succeeds, or the hit misses.
 10 Written | Choose a foe when a fight starts. The first time it would score a Critical Hit, it misses instead. The first time you hit it each round, you deal 2d6 extra Force damage.
-14 Choose the Ending ○ | Once per Long Rest, before a roll, you say what the d20 shows.
+14 Choose the Ending (no AP) | Once per Long Rest, before a roll, you say what the d20 shows.
 
 # Faith
 was: Adept:Sacred Protector,Exalted Athlete;Arcanist:Divine Scholar;Bard:Psalmist;Berserker:Fanatic;Fighter:Penitent;Magus:Vanquisher;Marshal:Ecclesiarch;Rogue:Divine Avenger,Sacred Agent
 hook: You believe in something, and it has started to believe in you.
 good: smiting, standing firm and holding others up.
 3 Creed | Say what you believe in: a god, a cause, a person or an idea. You gain an Expertise Die on Religion checks, and on saves while you act for your Creed.
-3 Smite ○ | Once a turn, when you hit with a Strike or spell, deal 2d8 extra Radiant or Necrotic damage. Use it twice per Short Rest. This is 3d8 from 7th level and 4d8 from 11th.
+3 Smite (no AP) | Once a turn, when you hit with a Strike or spell, deal 2d8 extra Radiant or Necrotic damage. Use it twice per Short Rest. This is 3d8 from 7th level and 4d8 from 11th.
 3 Blessing ◆ | Twice per Short Rest, choose up to three allies within 6 Spaces. For 1 minute, each can add an Expertise Die to one attack or save on each of its turns.
 6 Your Duty | Choose one.
 * Shield ↺ | When an ally within 1 Space is hit, you take half the damage in their place.
@@ -215,7 +215,7 @@ hook: Other casters stand at the back. You brought a sword.
 good: armor, weapons and magic in the same turn.
 3 Trained for War | You are proficient with medium armor, shields and martial weapons. Your weapon can be your spell focus. If you already have all of these, choose a feat instead.
 3 Spell Weapon | Your weapon attacks can use your spellcasting ability, or your highest of Intelligence, Wisdom and Charisma if you have none. They count as magical.
-3 Flow ○ | When you spend ◆◆ on a spell or cantrip, you can make one Strike for no AP. It doesn't count toward your two Strikes. Do this once a turn, as often as your Proficiency Bonus. All uses return on a Short Rest.
+3 Flow (no AP) | When you spend ◆◆ on a spell or cantrip, you can make one Strike for no AP. It doesn't count toward your two Strikes. Do this once a turn, as often as your Proficiency Bonus. All uses return on a Short Rest.
 6 Extra Attack | Your second Strike each turn no longer has Disadvantage. If you already have this, each hit with your weapon deals extra damage equal to your Proficiency Bonus, once a turn.
 6 Hold the Line | You gain an Expertise Die on saves to keep Concentration. You have opportunity attacks.
 10 Spell in the Steel ◆ | Cast a spell of 3rd level or lower into your weapon, and pay its Mana. Within the next minute, the next creature you hit is its target, with Disadvantage on its save.
@@ -226,7 +226,7 @@ was: Adept:Focused Archer,Gun Dancer,Way of the Gun;Fighter:Sharpshooter,Breache
 hook: You only need the one shot. You have plenty more, though.
 good: hitting from very far away, past anything in between.
 3 Steady Hands | You are proficient with all ranged and thrown weapons. You have no Disadvantage for a foe next to you. Your ranged attacks and spells ignore Half cover.
-3 Trick Shot ○ | As often as your Proficiency Bonus, when you hit with a ranged Strike, add one of these. All uses return on a Short Rest. Each needs a Strength or Dexterity save.
+3 Trick Shot (no AP) | As often as your Proficiency Bonus, when you hit with a ranged Strike, add one of these. All uses return on a Short Rest. Each needs a Strength or Dexterity save.
 * Pin | Its Speed is 0 until the end of its next turn.
 * Knock | It falls Prone, or drops what it holds.
 * Burst | It and every creature next to it take 1d8 more damage, or 2d8 from 9th level. A save halves it.
@@ -256,7 +256,7 @@ good: fighting one foe beautifully, and never being where they swing.
 3 Challenge ◆ | Choose a foe within 12 Spaces. For 1 minute, once a turn when you hit it, deal 1d8 extra damage. This is 2d6 from 9th level. It has Disadvantage on attacks against anyone but you while you are next to it. If it drops, you can choose another for no AP.
 3 Light on Your Feet | While you wear light armor or none and use no shield, you have +1 AC and +1 Speed.
 6 Riposte ↺ | When a foe misses you with a melee attack, Strike it once.
-6 Flourish ○ | Twice per Short Rest, when you hit, add one.
+6 Flourish (no AP) | Twice per Short Rest, when you hit, add one.
 * Disarm | It makes a Strength or Dexterity save, or drops its weapon up to 2 Spaces away.
 * Turn | You trade places with it.
 * Humiliate | It makes a Charisma save. If it fails, it has Disadvantage on its next attack, and everyone sees why.
@@ -285,7 +285,7 @@ good: healing in the middle of a fight, with magic or without.
 3 Bedside Manner | You gain an Expertise Die on Medicine checks. When creatures rest with you, each Hit Die they spend restores 2 more.
 6 Your Medicine | Choose one.
 * Calm | When you Mend a creature, one Condition on it ends. It can't be Stunned, Paralyzed or Petrified.
-* Sharp ○ | Twice per Short Rest, when you hurt a living creature, deal 2d6 extra Poison or Necrotic damage, and add two dice to your pool.
+* Sharp (no AP) | Twice per Short Rest, when you hurt a living creature, deal 2d6 extra Poison or Necrotic damage, and add two dice to your pool.
 * Strong | When Mend heals someone past their maximum, the rest becomes Temporary Hit Points.
 10 Up You Get | When Mend wakes a creature at 0 Hit Points, it has all its AP on its next turn. You can Mend two creatures at once with the same dice each.
 14 Too Soon ◆◆ | Once per Long Rest, a creature that died in the last minute returns with half its Hit Points.
@@ -296,7 +296,7 @@ hook: They've all met you. None of them could describe you.
 good: lies, disguises and winning before the fight begins.
 3 New Face | You are proficient in Deception and with the disguise kit, or gain an Expertise Die on both if you already are. You can become someone else in 1 minute. A face you have studied for an hour is good enough to fool their friends.
 3 Misdirect ◆ | A creature within 6 Spaces makes a Wisdom save. If it fails, your attacks against it have Advantage until the end of your turn, and it can't use its Reaction on you. Use this as often as your Proficiency Bonus. All uses return on a Short Rest.
-3 Low Blow ○ | Once a turn, when you hit a creature that is Charmed, Surprised, or doesn't think you're a threat, or that failed a save against Misdirect, deal 2d6 extra damage. This is 3d6 from 9th level.
+3 Low Blow (no AP) | Once a turn, when you hit a creature that is Charmed, Surprised, or doesn't think you're a threat, or that failed a save against Misdirect, deal 2d6 extra damage. This is 3d6 from 9th level.
 6 It Was Him ↺ | Twice per Short Rest, when a foe attacks you, choose another creature next to you. If the foe fails a Wisdom save, it attacks that creature instead.
 10 I Know Everyone | In any town, you have a hiding place and a second identity with papers. Once per session, call in a Favor there without owing anyone. You learn one secret about anyone you talk with for 10 minutes.
 14 You Were Never Here | Once per Long Rest, after a scene, everyone who saw you remembers someone else.
@@ -346,7 +346,7 @@ good: making foes worse at everything.
 new: 1
 hook: You've had this conversation before. It went badly the first time.
 good: extra moments, undoing mistakes and being early.
-3 Borrowed Moment ○ | Twice per Short Rest, you or an ally within 6 Spaces gains 1 AP this turn. Whoever takes it has 1 fewer AP on their next turn.
+3 Borrowed Moment (no AP) | Twice per Short Rest, you or an ally within 6 Spaces gains 1 AP this turn. Whoever takes it has 1 fewer AP on their next turn.
 3 Again ↺ | Once per Short Rest, when a creature within 12 Spaces makes a D20 Test, it goes back a second and rolls again. It must keep the new roll. You can do this twice from 9th level.
 3 Always Early | You have Advantage on Initiative rolls. You can make a small object that isn't magical years older or newer: a cup mends, a lock rusts.
 6 Slow Them ◆ | Twice per Short Rest, a creature within 12 Spaces makes a Wisdom save. If it fails, it is Slowed until the end of its next turn: it has 1 fewer AP. Either way it takes 2d8 Force damage, from a blow it gets tomorrow. This is 3d8 from 9th level.
@@ -385,7 +385,7 @@ hook: Nobody dies on an empty stomach. Not on my watch.
 good: food that makes the group stronger, and a pan that hits back.
 3 Good Cooking | You are proficient with cook's utensils. Your meals cost no Supply. At a Camp or Long Rest, up to eight creatures each get one dish you choose. It lasts until their next one.
 * Hearty Stew | Their Hit Points and maximum Hit Points go up by your level.
-* Hot Pepper ○ | Twice, they can add 1d8 Fire damage to a hit.
+* Hot Pepper (no AP) | Twice, they can add 1d8 Fire damage to a hit.
 * Sweet Bun | Once, they can reroll a failed save.
 * Strong Tea | They gain an Expertise Die on Initiative and Perception.
 3 Snack ◆ | Feed yourself or an ally, next to you or up to 6 Spaces away. They regain 1d8 Hit Points + your level. Use this as often as your Proficiency Bonus. All uses return on a Short Rest.
@@ -406,5 +406,5 @@ good: a loyal crew, favors and always having a way out.
 * Lights | Every small light within 12 Spaces goes out, or smoke fills a Burst 2.
 3 My Town | In any town you find your sort of people, and know where to sell anything. You gain an Expertise Die on Intimidation and Persuasion checks with them.
 6 You Work for Me Now | A person you beat without killing can join your crew. You lead up to six, and one has an Expertise Die on two skills or tools.
-10 The Plan ○ | Once per Long Rest, say what you secretly arranged beforehand: a bribed guard, a hidden blade, a waiting boat. It is true, if it could have been.
+10 The Plan (no AP) | Once per Long Rest, say what you secretly arranged beforehand: a bribed guard, a hidden blade, a waiting boat. It is true, if it could have been.
 14 The Whole City ◆◆ | Once per Long Rest, thirty people show up. Each foe within 12 Spaces takes 8d6 Piercing damage and is Slowed until the end of its next turn. A Dexterity save halves the damage.

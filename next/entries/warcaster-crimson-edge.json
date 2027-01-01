@@ -15,7 +15,7 @@
     ]
    },
    {
-    "name": "Burn Bright ○",
+    "name": "Burn Bright (no AP)",
     "description": "<ul><li><strong>Use:</strong> Once a turn, before you use Battle Casting or Overcast</li><li><strong>Cost:</strong> 1 Hit Die. Roll it and take that much damage, which nothing can reduce. Or take 1 level of Fatigue or Strife</li><li><strong>Effect:</strong> Add 2 damage dice to one target of that Battle Casting, or 1 damage die to the whole Overcast. If you paid with Fatigue or Strife, add twice as many.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,

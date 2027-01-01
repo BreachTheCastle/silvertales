@@ -7,7 +7,6 @@ next/terms.txt          tooltips
 next/power.json         class name -> warrior, caster, half or none
 next/optional.md        every rule a group can switch on or off; fills {{switches}} and {{optional}}
 next/bundles.txt        ready-made origins; fills {{bundles}}
-next/spell-themes.json  signature spells per theme; fills {{themes}}. Without it that page and its rule stay out
 next/entries/*.json     rewritten entries, one or a list per file: {"e": "Class", "data": {id, name and every changed field}}.
                         Several files for one entry are merged field by field. They go to d/next-<Kind>.json, one for each kind
 """
@@ -99,12 +98,6 @@ def bundles(out):
     a = lambda E, i, n: f'<a href="#{E}Detail-{i}">{html.escape(n)}</a>'
     t = "<table><thead><tr><th>Origin</th><th>Heritage</th><th>Culture</th><th>Background</th><th>Good for</th></tr></thead><tbody>" + "".join(f"<tr><td><strong>{x['name']}</strong><br>{html.escape(x['who'])}</td><td>{a('Heritage', x['heritage'], x['names'][0])}</td><td>{a('Culture', x['culture'], x['names'][1])}</td><td>{a('Background', x['background'], x['names'][2])}</td><td>{', '.join(x['good'])}</td></tr>" for x in B) + "</tbody></table>"
     return B, [t], warn
-def themes(out, T, done):
-    sp = {r["id"]: r for p in glob.glob(os.path.join(out, "Spell.[0-9]*.json")) for r in json.loads(read(p))}; sp = {i: {**r, **done.get(i, {})} for i, r in sp.items()}; o = []
-    for n, t in T.items():
-        rows = "".join(f'<tr><td>{"Cantrip" if int(l) == 0 else "Level " + str(l)}</td><td><a href="#SpellDetail-{i}">{html.escape(sp[i]["name"])}</a></td><td>{html.escape(re.sub("<[^>]+>", "", sp[i].get("summary") or ""))}</td></tr>' for l, i in sorted(((l, i) for l, i in ((l, x["id"]) for l, x in t["signature"].items()) if i in sp), key=lambda x: int(x[0])))
-        o += ["## " + n, t["about"], f"<table><thead><tr><th>Level</th><th>Signature spell</th><th>What it does</th></tr></thead><tbody>{rows}</tbody></table>"]
-    return o
 
 def main(out=None):
     out = out or D; old = [r for p in sorted(glob.glob(os.path.join(out, "Rule.[0-9]*.json"))) for r in json.loads(read(p))]
@@ -124,8 +117,7 @@ def main(out=None):
     half = [i for i, x in entries.get("Class", {}).items() if "features" not in x]     # only a knack list so far: not a converted class yet
     for i in half: del entries["Class"][i]
     if half: print(f"  {len(half)} classes have only their knacks converted, so they still show today's text.")
-    O = options(); tp = os.path.join(N, "spell-themes.json"); T = json.loads(read(tp)) if os.path.exists(tp) else None
-    if not T: O = [o for o in O if o["id"] != "themes"]   # until the spells have their themes
+    O = options()
     new, w = broad.build(os.path.join(N, "broad"), out, rid); warn += w
     front = {}; classes_ = {c["name"].strip(): c["id"] for p in sorted(glob.glob(os.path.join(out, "Class.json")) + glob.glob(os.path.join(out, "Class.[0-9]*.json"))) for c in json.loads(read(p))}
     for l in open(os.path.join(N, "broad", "classes.txt"), encoding="utf-8"):
@@ -135,10 +127,9 @@ def main(out=None):
         else: warn.append(f"classes.txt: no class called {n}")
     warn += [f"{n} has no short introduction" for n, i in classes_.items() if i not in front]
     B, table_, w = bundles(out); warn += w
-    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_, "themes": themes(out, T, entries.get("Spell", {})) if T else []}
+    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_}
     for p in sorted(glob.glob(os.path.join(N, "rules", "*.md"))):
-        if not T and "themes" in p: continue
-        L = [y for x in read(p).rstrip().split("\n") for y in (fill[x[2:-2]] if re.fullmatch(r"\{\{\w+\}\}", x) else [x if T else x.replace(", Spell themes", "")])]; key = os.path.basename(p)[:2]; h = {"name": L[0][2:].strip()}; i = 1
+        L = [y for x in read(p).rstrip().split("\n") for y in (fill[x[2:-2]] if re.fullmatch(r"\{\{\w+\}\}", x) else [x])]; key = os.path.basename(p)[:2]; h = {"name": L[0][2:].strip()}; i = 1
         while (m := re.match(r"(summary|badge|replaces): (.*)", L[i])): h[m[1]] = m[2]; i += 1
         pages.append((key, h, L[i:]))
         for n in filter(None, (x.strip() for x in h.get("replaces", "").split(";"))):
@@ -192,7 +183,7 @@ def check(*files):
             if not live: say("not public"); continue
             for k, v in d.items():
                 if live.get(k) and v and type(v) is not type(live[k]) and {type(v), type(live[k])} & {list, dict}: say(f"{k} is a {type(v).__name__}, the site has a {type(live[k]).__name__}")
-                if k not in live and k not in ("ap", "mana", "theme", "points", "role", "guardian", "routine", "initiative_score"): say(f"new field {k}")
+                if k not in live and k not in ("ap", "mana", "points", "role", "guardian", "routine", "initiative_score"): say(f"new field {k}")
                 for f, t in ((k, v),): seen.setdefault((E, d["id"], f), []).append(p)
             old = re.findall(OLD, json.dumps({k: v for k, v in d.items() if k not in ("name", "id")}, ensure_ascii=False)); 
             if old: say("old words: " + ", ".join(sorted(set(old))[:8]))

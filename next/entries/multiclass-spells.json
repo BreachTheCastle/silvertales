@@ -13,7 +13,6 @@
    "at_higher_levels": "1d6 less damage for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Protection",
    "ap": "reaction"
   }
  },
@@ -31,7 +30,6 @@
    "at_higher_levels": "The chain holds for 1 more round for each extra Mana. The target repeats the save at the end of each of its turns.",
    "target": "You",
    "mana": 1,
-   "theme": "Force",
    "ap": 1
   }
  },
@@ -48,8 +46,7 @@
    "casting_time": "10 minutes",
    "at_higher_levels": "The spell can be 1 level higher for each extra Mana, up to the highest level you can learn.",
    "target": "You",
-   "mana": 1,
-   "theme": "Knowledge"
+   "mana": 1
   }
  },
  {
@@ -66,7 +63,6 @@
    "at_higher_levels": "1 more for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Change",
    "ap": 1
   }
  },
@@ -84,7 +80,6 @@
    "at_higher_levels": "1d6 more for every 2 extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Mind",
    "ap": 1
   }
  },
@@ -102,7 +97,6 @@
    "at_higher_levels": "One more spell for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Illusion",
    "ap": 1
   }
  },
@@ -120,7 +114,6 @@
    "at_higher_levels": "With 1 extra Mana, it also gains an Expertise Die on the check.",
    "target": "One willing creature within range",
    "mana": 1,
-   "theme": "Knowledge",
    "ap": "reaction"
   }
  },
@@ -138,7 +131,6 @@
    "at_higher_levels": "1 more Space of reach for every 2 extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Change",
    "ap": 1
   }
  },
@@ -156,7 +148,6 @@
    "at_higher_levels": "1d4 more for every 2 extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Healing",
    "ap": 1
   }
  },
@@ -174,7 +165,6 @@
    "at_higher_levels": "1 hour with 1 extra Mana, and 8 hours with 2.",
    "target": "One weapon you hold",
    "mana": 1,
-   "theme": "Force",
    "ap": 1
   }
  },
@@ -192,7 +182,6 @@
    "at_higher_levels": "1 more Space for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Travel",
    "ap": 1
   }
  },
@@ -210,7 +199,6 @@
    "at_higher_levels": "With 2 extra Mana, it also works after any other spell you spend AP on.",
    "target": "You",
    "mana": 1,
-   "theme": "Force",
    "ap": 1
   }
  },
@@ -228,7 +216,6 @@
    "at_higher_levels": "2 more Temporary Hit Points each time for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Protection",
    "ap": 1
   }
  },
@@ -246,7 +233,6 @@
    "at_higher_levels": "1d8 more damage of the same type for each extra Mana.",
    "target": "One weapon",
    "mana": 1,
-   "theme": "Force",
    "ap": 1
   }
  },
@@ -263,8 +249,7 @@
    "casting_time": "1 minute",
    "at_higher_levels": "One more skill or tool for each extra Mana.",
    "target": "You",
-   "mana": 1,
-   "theme": "Knowledge"
+   "mana": 1
   }
  },
  {
@@ -280,8 +265,7 @@
    "casting_time": "10 minutes",
    "at_higher_levels": "Trade one more for each extra Mana.",
    "target": "You",
-   "mana": 1,
-   "theme": "Change"
+   "mana": 1
   }
  },
  {
@@ -298,7 +282,6 @@
    "at_higher_levels": "One more creature or attack roll for each extra Mana.",
    "target": "You",
    "mana": 1,
-   "theme": "Mind",
    "ap": 1
   }
  },
@@ -316,7 +299,6 @@
    "at_higher_levels": "2 charges with 2 extra Mana, and 3 charges with 4.",
    "target": "One magic item",
    "mana": 1,
-   "theme": "Change",
    "ap": 2
   }
  }

@@ -41,7 +41,7 @@ function choose(id, v) {
 }
 const changed = () => OPT.filter(o => uses()[o.id] !== o.on && !(o.on && by(o)));
 const link = () => { const q = Object.entries(mine).map(([k, v]) => (v ? "" : "-") + k).join("."); return location.origin + location.pathname + "?rules=next" + (q ? "&use=" + q : ""); };
-const WAYS = [["Easy and quick", { slots: false, flank: false, supply: false, milestones: true, themes: true }], ["The full game", {}], ["Grim and dangerous", { trust: false, injuries: true, weekrest: true, usage: true }]];
+const WAYS = [["Easy and quick", { slots: false, flank: false, supply: false, milestones: true }], ["The full game", {}], ["Grim and dangerous", { trust: false, injuries: true, weekrest: true, usage: true }]];
 function rules() {     // the switches on "Which Rules You Use", and the line on each page a choice changes
   const R = document.querySelector("main .rule-content"); if (!R) return; const list = R.querySelectorAll(".nx-sw"), u = uses(), id = new URLSearchParams(__vwin.location.search).get("id");
   for (const li of list) {

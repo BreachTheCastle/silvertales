@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A creature within your reach, then others in a 3 by 3 Space area that includes it.</li><li><strong>Effect:</strong> Attack the first with Advantage. Then attack each other creature there. This uses both of your Strikes.</li><li><strong>Limit:</strong> Up to your Proficiency Bonus creatures in all.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A creature within your reach, then others in a 3 by 3 Space area that includes it.</li><li><strong>Effect:</strong> Attack the first with Advantage. Then attack each other creature there. This uses two of your Strikes.</li><li><strong>Limit:</strong> Up to your Proficiency Bonus creatures in all.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Telekinetic control over your weapon allows you to hurl it across the battlefield and recover it without issue.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A one-handed or versatile weapon.</li><li><strong>Effect:</strong> Make both of your Strikes. This turn, the weapon has the thrown property, with a range of 6 Spaces, or 12 at long range, and comes back after each attack. Each hit deals more psychic damage equal to your Intelligence modifier.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A one-handed or versatile weapon.</li><li><strong>Effect:</strong> Make two Strikes. This turn, the weapon has the thrown property, with a range of 6 Spaces, or 12 at long range, and comes back after each attack. Each hit deals more psychic damage equal to your Intelligence modifier.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

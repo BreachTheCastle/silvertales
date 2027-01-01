@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Bracing your firearm in the crook of your elbow, you line up your sights carefully.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A one-handed firearm.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. Long range doesn't give it Disadvantage, and it can reach 10 Spaces past the weapon's longest range.</li><li><strong>Limit:</strong> This can go past the usual limit of 20 Spaces.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A one-handed firearm.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. Long range doesn't give it Disadvantage, and it can reach 10 Spaces past the weapon's longest range.</li><li><strong>Limit:</strong> This can go past the usual limit of 20 Spaces.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>An old trick with a cruel streak; you fire at a target's feet to make them move where you desire.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature within your firearm's normal range.</li><li><strong>Effect:</strong> Fire at its feet. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It moves 1 Space in a direction you choose. If you have Extra Attack, you can spend more ammunition to move it 1 more Space for each shot, up to 3 in all.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your firearm's normal range.</li><li><strong>Effect:</strong> Fire at its feet. This is one of your Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It moves 1 Space in a direction you choose. If you have Extra Attack, you can spend more ammunition to move it 1 more Space for each shot, up to 3 in all.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>A leaping dive propels you forward as you fire on your target in mid-air.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Dive 1 Space for each point of your Strength or Dexterity modifier, at least 1. Make both of your Strikes along the way. You end Prone. Ranged attacks against you have Disadvantage until the start of your next turn.</li><li><strong>On your feet:</strong> If you are still Prone when your next turn starts, you stand up for free.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Dive 1 Space for each point of your Strength or Dexterity modifier, at least 1. Make two Strikes along the way. You end Prone. Ranged attacks against you have Disadvantage until the start of your next turn.</li><li><strong>On your feet:</strong> If you are still Prone when your next turn starts, you stand up for free.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>By holding the trigger and repeatedly drawing the hammer of a revolver back with your free hand as quickly as possible, you trade accuracy for speed.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A revolver and an empty hand.</li><li><strong>Effect:</strong> Make up to 6 attacks. They all have Disadvantage, and nothing can remove it. This uses both of your Strikes. Don't add your ability modifier to the damage after the first three hits.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A revolver and an empty hand.</li><li><strong>Effect:</strong> Make up to 6 attacks. They all have Disadvantage, and nothing can remove it. This uses two of your Strikes. Don't add your ability modifier to the damage after the first three hits.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Sometimes the solution is just more bullets.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Two shots for each attack.</li><li><strong>Effect:</strong> Make both of your Strikes with a firearm. Darkness, concealment and Invisible targets don't give them Disadvantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Two shots for each attack.</li><li><strong>Effect:</strong> Make two Strikes with a firearm. Darkness, concealment and Invisible targets don't give them Disadvantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>By rushing out of cover, you can briefly take your enemies by surprise.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> You are in cover.</li><li><strong>Effect:</strong> Move up to 2 Spaces without triggering opportunity attacks and make both of your Strikes. While you are out of cover, your firearm attacks this turn have an Expertise Die.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are in cover.</li><li><strong>Effect:</strong> Move up to 2 Spaces without triggering opportunity attacks and make two Strikes. While you are out of cover, your firearm attacks this turn have an Expertise Die.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

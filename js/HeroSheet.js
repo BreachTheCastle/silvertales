@@ -19,7 +19,7 @@ const putAt = (s, k, a) => k.startsWith("tab:") ? { features_tabs: s.features_ta
 const kindOf = k => LISTS[k.startsWith("tab:") ? "items" : k];
 
 /* The new rules: which classes are warriors or casters, and the rewritten class features. Those are only shown, never saved. */
-let NX = null; const MARK = { 0: " ○", 1: " ◆", 2: " ◆◆", 3: " ◆◆◆", reaction: " ↺" };
+let NX = null; const MARK = { 0: " (no AP)", 1: " ◆", 2: " ◆◆", 3: " ◆◆◆", reaction: " ↺" };
 async function loadNext() {
   try {
     const [{ E, power }, cl, su, he, cu, fe, pw] = await Promise.all([newText(), ...["Class", "Subclass", "Heritage", "Culture", "Feat", "PsionicPower"].map(load)]), k = x => plain(x.name).toLowerCase(), by = a => new Map(a.map(x => [k(x), x])), pub = (a, T) => a.filter(x => E[T][x.id]);

@@ -88,7 +88,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>A wave of water or stone rolls out from you.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> It takes basic melee damage and is pushed 3 Spaces.</li><li><strong>On a success:</strong> It is pushed 1 Space.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers.</li><li><strong>On a failure:</strong> It takes basic melee damage and is pushed 3 Spaces.</li><li><strong>On a success:</strong> It is pushed 1 Space.</li><li><strong>Limit:</strong> This is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Heat or wind tears a weapon out of your foe's hands.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Constitution or Intelligence, whichever it prefers.</li><li><strong>On a failure:</strong> It drops what it is holding up to 3 Spaces away. If you have a free hand, you can catch it.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Constitution or Intelligence, whichever it prefers.</li><li><strong>On a failure:</strong> It drops what it is holding up to 3 Spaces away. If you have a free hand, you can catch it.</li><li><strong>Limit:</strong> This is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

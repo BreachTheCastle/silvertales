@@ -33,7 +33,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Patience pays off, and with careful calculations and an enemy foolish enough to stand still, you can strike with marvelous accuracy at incredible range.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If you and your target haven't moved since your last turn, long range doesn't give you Disadvantage this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. If you and your target haven't moved since your last turn, long range doesn't give you Disadvantage this turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Repositioning while under attack is an important skill for most, but for one who favors long range killing it becomes much more important.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Once a turn, after you make a ranged Strike at a target within 6 Spaces, spend ◆ to make one more ranged attack with Disadvantage. It doesn't count toward your two Strikes, and you can't use a maneuver with it.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Once a turn, after you make a ranged Strike at a target within 6 Spaces, spend ◆ to make one more ranged attack with Disadvantage. It doesn't count toward your Strikes, and you can't use a maneuver with it.</li></ul>",
     "is_stance": true,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>Whether you pin your target by driving a bolt through their body or their clothing to bind them to a wall, your accuracy is frightening.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Dexterity, if you deal damage.</li><li><strong>On a failure:</strong> The target is Restrained until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Dexterity, if you deal damage.</li><li><strong>On a failure:</strong> The target is Restrained until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>In some situations disrupting your target is a more reasonable expectation than killing them with one shot.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It has Disadvantage if you scored a Critical Hit.</li><li><strong>On a failure:</strong> The target is Blinded for up to 1 minute, or until someone spends ◆◆ to clean its eyes. If your Narrator agrees, a Critical Hit also costs it an eye.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It has Disadvantage if you scored a Critical Hit.</li><li><strong>On a failure:</strong> The target is Blinded for up to 1 minute, or until someone spends ◆◆ to clean its eyes. If your Narrator agrees, a Critical Hit also costs it an eye.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With intense focus and careful aim, you seek to inflict the maximum harm with minimal shots fired.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses both of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless.</li><li><strong>Limit:</strong> Other extra damage is added once. A Critical Hit doubles the dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses two of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless.</li><li><strong>Limit:</strong> Other extra damage is added once. A Critical Hit doubles the dice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>Striking the brain of a creature can be a lethal shot, but in some cases it disorients, disables, or redirects an enemy to lash out at anyone within range.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Intelligence, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> The target is Confused for up to 1 minute.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Intelligence, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> The target is Confused for up to 1 minute.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With practice, incredible shots can be made with apparent ease.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Roll 2d20 for the first one. You hit if either die hits, and it is a Critical Hit if both would.</li><li><strong>With Advantage:</strong> Roll 3d20. You hit if any die hits, and it is a Critical Hit if two would.</li><li><strong>With Disadvantage:</strong> Roll 3d20. You hit only if two dice hit, and it is a Critical Hit only if all three would.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Roll 2d20 for the first one. You hit if either die hits, and it is a Critical Hit if both would.</li><li><strong>With Advantage:</strong> Roll 3d20. You hit if any die hits, and it is a Critical Hit if two would.</li><li><strong>With Disadvantage:</strong> Roll 3d20. You hit only if two dice hit, and it is a Critical Hit only if all three would.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Your skill and precision allow you to quickly and efficiently eliminate targets that are not a significant threat to you.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses both of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit, the target is Bloodied after the damage, and its Challenge Rating is half your level or lower.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one ranged Strike. It uses two of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit, the target is Bloodied after the damage, and its Challenge Rating is half your level or lower.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

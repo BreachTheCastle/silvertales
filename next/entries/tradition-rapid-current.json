@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Flinging yourself forward, you barrel towards an enemy with your weapon held at the ready to unleash an attack before they can react!</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 6 Spaces in a straight line and make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 6 Spaces in a straight line and make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -22,7 +22,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You rapidly lash out in a rising strike targeting your opponent's brow, leaving a wound that obscures their vision.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit a creature that uses its eyes.</li><li><strong>On a failure:</strong> It is Blinded until the end of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit a creature that uses its eyes.</li><li><strong>On a failure:</strong> It is Blinded until the end of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -77,7 +77,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Flowing through battle like the wind itself, you deftly sprint forward through the reach of enemies to deliver an unexpected attack.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without triggering opportunity attacks and make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without triggering opportunity attacks and make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With an array of quick, carefully placed attacks against the same opponent you throw them off their guard.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If one hits, spend ◆ to attack that creature again.</li><li><strong>More Exertion:</strong> If that hits too, spend your Reaction and 2 Exertion to attack it once more.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. If one hits, spend ◆ to attack that creature again.</li><li><strong>More Exertion:</strong> If that hits too, spend your Reaction and 2 Exertion to attack it once more.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>Shouldering into a hard spin you lash out at opponents that have surrounded you, striking at each of them in rapid succession.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You spin around, gathering momentum as you strike your foes harder and harder.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Every creature you choose within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. Each hit after the first deals 1d6 more damage. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> Every creature you choose within 1 Space.</li><li><strong>Effect:</strong> Make a melee attack against each. Each hit after the first deals 1d6 more damage. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You sprint through your enemies, striking at every one you pass.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a finesse or Light weapon.</li><li><strong>Effect:</strong> Move up to twice your Speed, 12 Spaces at most. Each time you come next to a creature, you can attack it. This uses both of your Strikes.</li><li><strong>Limit:</strong> Attacks equal to your Proficiency Bonus, and not the same creature twice in a row.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a finesse or Light weapon.</li><li><strong>Effect:</strong> Move up to twice your Speed, 12 Spaces at most. Each time you come next to a creature, you can attack it. This uses two of your Strikes.</li><li><strong>Limit:</strong> Attacks equal to your Proficiency Bonus, and not the same creature twice in a row.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

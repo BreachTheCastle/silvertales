@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>With a snap of your fingers, your ranged weapon glows red with heat.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals fire damage instead of its own type, and 1d4 more. It lights anything flammable that nobody is holding.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. On a hit, it deals fire damage instead of its own type, and 1d4 more. It lights anything flammable that nobody is holding.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Venomous hissing rings out as your attack streaks toward your target and the fangs of the viper find their mark.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals 2d4 more poison damage.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. On a hit, it deals 2d4 more poison damage.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>As your missile flies it is infused with the strength of the charging ram.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes with a ranged weapon.</li><li><strong>Save:</strong> Strength, for each creature you hit.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes with a ranged weapon.</li><li><strong>Save:</strong> Strength, for each creature you hit.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -77,7 +77,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Your missile curves through the air to strike true.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes with a ranged weapon. Until the start of your next turn, darkness, fog and rain don't give your ranged attacks Disadvantage if you know which Space the target is in.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes with a ranged weapon. Until the start of your next turn, darkness, fog and rain don't give your ranged attacks Disadvantage if you know which Space the target is in.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>With an explosive pop on impact your attack releases noxious smoke.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, smoke fills 3 by 3 Spaces around the target until the end of your next turn.</li><li><strong>Save:</strong> Constitution, when a creature starts its turn in the smoke or moves through it. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It has Disadvantage on Perception and Investigation checks for 1 minute.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. On a hit, smoke fills 3 by 3 Spaces around the target until the end of your next turn.</li><li><strong>Save:</strong> Constitution, when a creature starts its turn in the smoke or moves through it. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It has Disadvantage on Perception and Investigation checks for 1 minute.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>As your ranged attack leaves your hand it fades to translucency, and returns when it strikes the target.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. It ignores all cover, even total cover, and goes through a wall up to 4 Spaces thick. You must know which Space the target is in.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. It ignores all cover, even total cover, and goes through a wall up to 4 Spaces thick. You must know which Space the target is in.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With a flash of force pressing it onward, your attack drives through your target, and several others.</em>",
-    "mechanics": "<ul><li><strong>Area:</strong> A line 10 Spaces long and 1 wide.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures in it.</li><li><strong>Effect:</strong> Make a ranged attack against each. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Area:</strong> A line 10 Spaces long and 1 wide.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures in it.</li><li><strong>Effect:</strong> Make a ranged attack against each. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Firing a single arrow results in a tempest of danger as it splits into dozens in flight.</em>",
-    "mechanics": "<ul><li><strong>Area:</strong> A cone 6 Spaces long, starting at a point within 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged attack against each creature there. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Area:</strong> A cone 6 Spaces long, starting at a point within 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged attack against each creature there. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>With a whisper of death singing behind it, your arrow spells doom for your foes.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged attack. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> The hit is a Critical Hit and deals 6d6 more damage, which isn't doubled. If it would have been a Critical Hit anyway, it deals triple damage instead of double.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged attack. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> The hit is a Critical Hit and deals 6d6 more damage, which isn't doubled. If it would have been a Critical Hit anyway, it deals triple damage instead of double.</li></ul>",
     "is_stance": false,
     "ap": 1
    }

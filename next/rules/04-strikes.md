@@ -7,7 +7,7 @@ replaces: Making an Attack; Basic Maneuvers
 
 1. Choose a target you can reach or that is within range.
 2. Check for cover, Advantage and Disadvantage.
-3. Roll a d20 + the weapon's ability modifier + your Proficiency Bonus if you're trained with it. For a spell, use your spellcasting modifier.
+3. Roll a d20 + the weapon's ability modifier + your Proficiency Bonus if you're trained with it. For a spell, use your spellcasting modifier. Your second Strike in a turn takes −5 and your third −10.
 4. If you meet or beat its AC, roll damage and add the same modifier.
 
 Roll damage once when an effect hits several creatures at the same time.
@@ -29,7 +29,7 @@ Everyone is trained with them. You deal 1 + your Strength or Dexterity modifier 
 
 ## Two weapons
 
-If you hold two weapons, neither is Heavy, and at least one is Light, your first Strike each turn also gives you one Strike with a Light weapon in your other hand. It costs nothing. Don't add your ability modifier to its damage. Use the same roll rules as your first Strike.
+If you hold two weapons, neither is Heavy, and at least one is Light, your first Strike each turn also gives you one Strike with a Light weapon in your other hand. It costs nothing, takes no penalty and doesn't count toward your Strikes. Don't add your ability modifier to its damage. If your first Strike has Advantage or Disadvantage, so does this one.
 
 ## Ranged attacks
 
@@ -56,7 +56,7 @@ Until their pages are converted, these classes have it: Berserker, Fighter, Hera
 
 ## Basic Maneuvers
 
-Anyone can do these. Each costs {1} and **counts as one of your two Strikes**. If it's your second Strike and that would have Disadvantage, the target has Advantage on its save instead.
+Anyone can do these. Each costs {1} and **counts as one of your Strikes**. If that Strike would take −5 or −10, take it off your maneuver DC instead.
 
 **Your maneuver DC** is 8 + your Proficiency Bonus + the ability modifier of the weapon you're using, or Strength or Dexterity if you're unarmed.
 

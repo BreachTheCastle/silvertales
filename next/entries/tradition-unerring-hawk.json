@@ -11,7 +11,7 @@
     "exertion_cost": 2,
     "action_type": "2 AP",
     "description": "<em>You see through all distractions and obstacles to strike true.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A ranged weapon.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your ranged attacks ignore half cover, and three-quarters cover counts as half.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A ranged weapon.</li><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, your ranged attacks ignore half cover, and three-quarters cover counts as half.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -33,7 +33,7 @@
     "exertion_cost": 1,
     "action_type": "1 AP",
     "description": "<em>You slow your quarry down and keep them from escaping by hobbling their legs or wings.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more damage, and one of the target's Speeds is 2 Spaces lower until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn. On a hit, it deals 1d6 more damage, and one of the target's Speeds is 2 Spaces lower until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -55,7 +55,7 @@
     "exertion_cost": 3,
     "action_type": "2 AP",
     "description": "<em>You've waited until just the right moment to spring your ambush and bring down your quarry.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Hidden from.</li><li><strong>Effect:</strong> Make both of your Strikes. Those against the target have Advantage, even after it sees you, and each hit deals one more weapon die.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Hidden from.</li><li><strong>Effect:</strong> Make two Strikes. Those against the target have Advantage, even after it sees you, and each hit deals one more weapon die.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": 2,
     "action_type": "2 AP",
     "description": "<em>With your quarry in sight, you make a final sprint to close the distance and strike like a predator pouncing on its prey.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed in a straight line, then make both of your Strikes in melee. The first one has Advantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed in a straight line, then make two Strikes in melee. The first one has Advantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": 2,
     "action_type": "1 AP",
     "description": "<em>No obstacle can impede you, and no noise can distract you—there is only you, your quarry, and your determination to bring it down.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, nothing can give your weapon attacks against it Disadvantage. This includes your second Strike.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, nothing can give your weapon attacks against it Disadvantage, and your second Strike doesn't take −5 against it.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -132,7 +132,7 @@
     "exertion_cost": 3,
     "action_type": "Reaction",
     "description": "<em>With one true strike, you are able to rapidly repeat the same movements and land the rest of your strikes on the same exact spot.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Trigger:</strong> You hit with a ranged weapon.</li><li><strong>Effect:</strong> Until the start of your next turn, your attacks against that target have an Expertise Die, and a hit is a Critical Hit. If it would have been one anyway, it deals more damage equal to twice your Proficiency Bonus, and the target falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar extra Strike.</li><li><strong>Trigger:</strong> You hit with a ranged weapon.</li><li><strong>Effect:</strong> Until the start of your next turn, your attacks against that target have an Expertise Die, and a hit is a Critical Hit. If it would have been one anyway, it deals more damage equal to twice your Proficiency Bonus, and the target falls Prone.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

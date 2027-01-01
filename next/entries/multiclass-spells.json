@@ -201,7 +201,7 @@
   "data": {
    "id": "f211d7a32b1706f6706c93e0",
    "name": "Spell and Steel",
-   "description": "<ul><li><strong>Effect:</strong> When you spend AP on a cantrip, your next Strike before the end of the turn has Advantage. If it's your second Strike, it has no Disadvantage either.</li></ul>",
+   "description": "<ul><li><strong>Effect:</strong> When you spend AP on a cantrip, your next Strike before the end of the turn has Advantage. If it's your second Strike, it doesn't take −5 either.</li></ul>",
    "flavor_text": "Your hands learn to do both things at once.",
    "summary": "Strike with Advantage after you cast a cantrip.",
    "range": "Self",

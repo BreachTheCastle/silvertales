@@ -144,12 +144,13 @@ export const KINDS = {
     facets: [{ k: "abil", l: "Primary ability", get: r => from(ABIL, plain(r.primary_ability)), ord: ABIL }, { k: "die", l: "Hit Die", grid: 1, get: r => die(r) ? ["d" + die(r)] : [], ord: ["d6", "d8", "d10", "d12"] }, { k: "save", l: "Saving throws", get: r => from(ABIL, plain(r.saving_throws)), ord: ABIL }, { k: "armor", l: "Armor", get: r => { const s = plain(r.armor_proficiencies).toLowerCase(); return s ? /all armor/.test(s) ? ["Light", "Medium", "Heavy"] : [["light", "Light"], ["medium", "Medium"], ["heavy", "Heavy"], ["shield", "Shields"]].filter(a => s.includes(a[0])).map(a => a[1]) : []; }, ord: ["Light", "Medium", "Heavy", "Shields"] }, source]
   },
   Subclass: {
-    title: "Subclasses", one: "subclass", many: "subclasses", sub: "Specialized paths and archetypes", edit: "SubclassEdit", page: "SubclassDetail", art: r => r.cover_image, line: r => r.class_name ? r.class_name + " subclass" : "", chips: r => [r.is_extra && "Alt: " + (r.extra_original || "Original")], also: r => r.class_name || "",
+    title: "Subclasses", one: "subclass", many: "subclasses", sub: "Specialized paths and archetypes", edit: "SubclassEdit", page: "SubclassDetail", art: r => r.cover_image, line: r => r.calling ? "Calling for any class" : r.class_name ? r.class_name + " subclass" : "", chips: r => [r.is_extra && "Alt: " + (r.extra_original || "Original")], also: r => [r.class_name, r.was].filter(Boolean).join(" "),
+    tabs: ["Callings", "One class", "Library"], tab: r => r.calling ? "Callings" : r.library ? "Library" : "One class", notes: { Callings: ["Callings", "A theme that any class can take in place of its archetype."], Library: ["The Library", "These are the longer pages from before. Everything here still works and can still be played. Each one is also gathered in a shorter, broader page."] },
     sorts: [byName, up("class", "Class", r => r.class_name || "~", r => r.class_name || "No class"), bySource, newest], facets: [{ k: "class", l: "Class", get: r => list(r.class_name) }, source]
   },
   Heritage: {
     title: "Heritages", one: "heritage", many: "heritages", sub: "Unique species and reimagined ancestries", edit: "HeritageEdit", page: "HeritageDetail", art: r => r.cover_image, line: r => "", chips: r => [from(SIZES, plain(r.size)).join(" or "), /(\d+) Spaces/.test(plain(r.speed)) && "Speed " + /(\d+) Spaces/.exec(plain(r.speed))[1], (/(\d+) (?:feet|ft)/.exec(plain(r.speed)) || [])[1] && "Speed " + /(\d+) (?:feet|ft)/.exec(plain(r.speed))[1] + " ft.", r.is_extra && "Alt: " + (r.extra_original || "Original")],
-    tab: r => "Standard",
+    tabs: ["Standard", "Library"], tab: r => r.library ? "Library" : "Standard", also: r => r.was || "", notes: { Library: ["The Library", "These are the longer pages from before. Everything here still works and can still be played. Each one is also gathered in a shorter, broader page."] },
     sorts: [byName, bySource, newest], read: true,
     facts: r => [["Prerequisites", r.prerequisites]],
     body: r => [["", r.description], ...[[has(r.creature_type_label) ? r.creature_type_label : "Creature Type", r.creature_type], ["Size", r.size], ["Speed", r.speed], ["Ability Score Increase", r.ability_score_increase], ["Languages", r.bonus_language], ["Age", r.age], ["Alignment", r.alignment], ["Society", r.race_culture], ["Suggested Cultures", r.suggested_cultures], ["Variant Cultures", r.variant_cultures], ...list(r.named_variant_cultures).map(v => [v.name, v.content]), ...list(r.custom_fields).map(v => [v.label, v.content])],
@@ -204,7 +205,7 @@ const Section = ({ b }) => { if (Array.isArray(b)) b = { t: b[0], html: b[1], cl
 const filled = b => Array.isArray(b) ? has(b[1]) : has(b.html) || list(b.items).length > 0 || list(b.rows).length > 0;
 
 /* the reader: the same order for every kind: picture, name, one line, facts, text */
-export function Entry({ d, r, owner, top, onDeleted }) {
+export function Entry({ d, r, owner, top, onDeleted }) { if (r.broad) owner = false;
   const [full, setFull] = React.useState(!d.light || top ? r : null), [near, setNear] = React.useState([]), pos = r.detail_image_position || r.image_position;
   React.useEffect(() => { let on = true; if (d.light && !top) db.entities[d.E].filter({ id: r.id }).then(a => on && setFull(a[0] || r)).catch(() => on && setFull(r)); if (list(r.connected_feats).length) db.entities.Feat.list().then(a => on && setNear(a.filter(f => r.connected_feats.includes(f.id)))).catch(() => {}); return () => { on = false; }; }, [r]);
   const drop = async () => { if (!await window.__confirm(`Delete "${r.name}"?`)) return; try { await db.entities[d.E].delete(r.id); onDeleted && onDeleted(r); } catch (e) { window.__alert("Delete failed: " + e.message); } };

@@ -17,6 +17,10 @@ const load = () => got || (got = fetch("d/next.json", { cache: "no-cache" }).the
 /* the rewritten entries of one kind, fetched the first time a page needs them */
 const kind = (d, E) => !d.has[E] ? Promise.resolve() : kinds.get(E) || (kinds.set(E, fetch(`d/next-${E}.json`, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The new rules didn't load."); return r.json(); }).then(x => { d.entries[E] = x; }).catch(e => { kinds.delete(E); throw e; })), kinds.get(E));
 
+/* the broad heritages and the Callings: entries that only the new rules have. The older ones they gather are marked as Library */
+let freshP = null; const fresh = (d, E) => !d.library[E] ? Promise.resolve() : freshP || (freshP = fetch("d/next-new.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("The new rules didn't load."); return r.json(); }).then(x => { d.fresh = x; }).catch(e => { freshP = null; throw e; }));
+const shelf = (d, E, r) => { const k = d.library[E] && d.library[E][r.id]; return k ? { ...r, library: k } : r; };
+
 /* friends-only entries have their rewritten text in the database too, for the same people */
 const own = async (d, E) => { d.fr[E] = window.__stFriendsNext ? await __stFriendsNext(E) : {}; };
 
@@ -103,11 +107,12 @@ function one(d, E, r) {
   if (!p) return r; p = { ...r, ...p }; if (E === "Monster" && Array.isArray(p.actions)) p.actions = p.actions.map(a => ({ ...a, name: a.ap === undefined || a.ap === null || /[◆↺○]/.test(a.name) ? a.name : `${a.name} ${SIGN[a.ap] || ""}`.trim() })); return p;
 }
 window.stNext = {
-  async rows(E, a) { if (!active()) return a; const d = await load(); if (!a.every(r => r._t)) await kind(d, E); if (a.some(r => r.friends_only)) await own(d, E); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : a; },
-  async one(E, id, r) { if (!active()) return r; const d = await load(); if (d.has[E] && d.has[E].has(id)) await kind(d, E); if (r && r.friends_only) await own(d, E); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
-  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
+  async rows(E, a) { if (!active()) return a; const d = await load(); await fresh(d, E); if (!a.every(r => r._t)) await kind(d, E); if (a.some(r => r.friends_only)) await own(d, E); a = a.map(r => one(d, E, r)); return E === "Rule" ? [...d.rules, ...a.filter(r => !d.gone.has(r.id))] : d.library[E] ? [...Object.values(d.fresh[E]), ...a.map(r => shelf(d, E, r))] : a; },
+  async one(E, id, r) { if (!active()) return r; const d = await load(); if (!r && d.library[E]) { await fresh(d, E); if (d.fresh[E][id]) return d.fresh[E][id]; } if (d.has[E] && d.has[E].has(id)) await kind(d, E); if (r && r.friends_only) await own(d, E); return E === "Rule" && d.byId.get(id) || one(d, E, r); },
+  extra: async E => { if (!on) return []; const d = await load(); if (d.library[E]) { await fresh(d, E); return Object.values(d.fresh[E]).map(r => ({ ...r, summary: r.summary + (r.was ? " Includes " + r.was + "." : "") })); } return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
   /* for the character pages, which show the new text beside the saved one: { Kind: { id: entry } }, plus class kinds and ready-made origins */
-  async entries(E) { const d = await load(); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles }; },
+  async entries(E) { const d = await load(); if (E.length) await fresh(d, "Heritage"); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles, library: d.library, fresh: d.fresh }; },
+  async broad() { const d = await load(); await fresh(d, "Heritage"); return d.fresh; },
   /* role and routine at the top of a monster */
   top(m) { const e = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); if (!m.nx || !m.role) return ""; return `<div class="nx-role"><p><b>${e(m.role)}</b>${m.guardian ? " <span>Has opportunity attacks ↺</span>" : ""}${m.initiative_score ? ` <span>Initiative score ${e(m.initiative_score)}</span>` : ""}</p>${Array.isArray(m.routine) && m.routine.length ? "<dl>" + m.routine.map(([k, v]) => `<div><dt>${e(k)}</dt><dd>${v}</dd></div>`).join("") + "</dl>" : ""}</div>`; }
 };
@@ -137,7 +142,7 @@ const OWN = /^(Home|Rules|MundaneEquipment|Equipment|MundaneEquipmentDetail|Char
 let bar = null, sig = "";
 async function note() {
   const p = page(), id = new URLSearchParams(__vwin.location.search).get("id"), E = ((p.match(/^(\w+)Detail$/) || [])[1] || "").replace(/^Power$/, "PsionicPower");
-  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" && d.byId.has(id) || E && d.has[E] && d.has[E].has(id)) return "nx"; if (E && window.__stFriendsNext) { await own(d, E); if (d.fr[E][id]) return "nx"; } return /Detail$/.test(p) ? "old" : "";
+  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" && d.byId.has(id) || E && d.has[E] && d.has[E].has(id)) return "nx"; if (d.library[E]) { await fresh(d, E); if (d.fresh[E][id]) return "nx"; } if (E && window.__stFriendsNext) { await own(d, E); if (d.fr[E][id]) return "nx"; } return /Detail$/.test(p) ? "old" : "";
 }
 async function draw() {
   H.toggleAttribute("data-nx", on);

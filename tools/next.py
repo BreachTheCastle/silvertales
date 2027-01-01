@@ -12,6 +12,8 @@ next/entries/*.json     rewritten entries, one or a list per file: {"e": "Class"
                         Several files for one entry are merged field by field. They go to d/next-<Kind>.json, one for each kind
 """
 import glob, hashlib, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import broad
 HERE = os.path.dirname(os.path.abspath(__file__)); N = os.path.join(HERE, "..", "next"); D = os.path.join(HERE, "..", "d")
 CAT = "New Core Rules"
 COST = {"f": ("Free", "free"), "1": ("1 AP", "ap1"), "2": ("2 AP", "ap2"), "r": ("Reaction", "react")}
@@ -84,13 +86,13 @@ def optional(O):
             f = [f"**{n}:** {say(o, k)}" for k, n in (("replaces", "Takes the place of"), ("not", "Can't be used with"), ("needs", "Needs")) if o.get(k)]
             out += ["- " + x for x in f] + [""] + o["body"]
     return out
-def bundles(out):
-    ids = {E: {r["name"]: r["id"] for p in glob.glob(os.path.join(out, E + ".[0-9]*.json")) for r in json.loads(read(p))} for E in ("Heritage", "Culture", "Background")}; B = []; warn = []
+def bundles(out, new):
+    ids = {E: {r["name"]: r["id"] for p in glob.glob(os.path.join(out, E + ".[0-9]*.json")) for r in json.loads(read(p))} for E in ("Heritage", "Culture", "Background")}; was = dict(ids["Heritage"]); ids["Heritage"].update({r["name"]: i for i, r in new["Heritage"].items()}); B = []; warn = []
     for l in read(os.path.join(N, "bundles.txt")).split("\n"):
         if not l.strip() or l.startswith("#"): continue
         n, h, c, b, good, who = (x.strip() for x in l.split("|")); miss = [x for x, E in ((h, "Heritage"), (c, "Culture"), (b, "Background")) if x not in ids[E]]
         if miss: warn.append(f"Origin {n} left out: no public {', '.join(miss)}"); continue
-        B.append({"name": n, "heritage": ids["Heritage"][h], "culture": ids["Culture"][c], "background": ids["Background"][b], "names": [h, c, b], "good": good.split(", "), "who": who})
+        B.append({"name": n, "heritage": ids["Heritage"][h], "was": next((was[x] for x in [h] + new["Heritage"].get(ids["Heritage"][h], {}).get("was", "").split(", ") if x in was), ""), "culture": ids["Culture"][c], "background": ids["Background"][b], "names": [h, c, b], "good": good.split(", "), "who": who})
     a = lambda E, i, n: f'<a href="#{E}Detail-{i}">{html.escape(n)}</a>'
     t = "<table><thead><tr><th>Origin</th><th>Heritage</th><th>Culture</th><th>Background</th><th>Good for</th></tr></thead><tbody>" + "".join(f"<tr><td><strong>{x['name']}</strong><br>{html.escape(x['who'])}</td><td>{a('Heritage', x['heritage'], x['names'][0])}</td><td>{a('Culture', x['culture'], x['names'][1])}</td><td>{a('Background', x['background'], x['names'][2])}</td><td>{', '.join(x['good'])}</td></tr>" for x in B) + "</tbody></table>"
     return B, [t], warn
@@ -122,7 +124,8 @@ def main(out=None):
     if half: print(f"  {len(half)} classes have only their knacks converted, so they still show today's text.")
     O = options(); tp = os.path.join(N, "spell-themes.json"); T = json.loads(read(tp)) if os.path.exists(tp) else None
     if not T: O = [o for o in O if o["id"] != "themes"]   # until the spells have their themes
-    B, table_, w = bundles(out); warn += w
+    new, lib, w = broad.build(os.path.join(N, "broad"), out, rid); warn += w
+    B, table_, w = bundles(out, new); warn += w
     ready = ["| What | Converted | Of all |", "| Core rules, weapons, armor, equipment | All | |"] + [f"| {n} | {len(entries[E]) if len(entries.get(E, ())) < len(pub[E]) else 'All'} | {len(pub[E])} |" for E, n in READY if E in entries]
     todo = [n.lower() for E, n in READY if E not in entries]
     if todo: ready += ["", "Not started yet: " + ", ".join(todo) + "."]
@@ -168,8 +171,8 @@ def main(out=None):
     for p in glob.glob(os.path.join(out, "next-[A-Z]*.json")): os.remove(p)
     for E in entries: dump(f"next-{E}.json", entries[E])
     sw = [{"id": o["id"], "n": o["n"], "on": o["on"], "short": o["short"], "house": o["house"], "pages": [ids[k] for k in o["pages"]], "rep": o.get("replaces", []), "not": o.get("not", []), "needs": o.get("needs", [])} for o in O]
-    dump("next.json", {"rules": rules, "hide": sorted(set(hide)), "power": power, "options": sw, "bundles": B, "ids": {E: sorted(entries[E]) for E in entries}}); dump("next-glossary.json", G)
-    print(f"New rules: {len(rules)} pages, {len(set(hide))} older pages hidden, {len(G)} tooltips, {sum(map(len, entries.values()))} rewritten entries.")
+    dump("next.json", {"rules": rules, "hide": sorted(set(hide)), "power": power, "options": sw, "bundles": B, "library": lib, "ids": {E: sorted(entries[E]) for E in entries}}); dump("next-glossary.json", G); dump("next-new.json", new)
+    print(f"New rules: {len(rules)} pages, {len(set(hide))} older pages hidden, {len(G)} tooltips, {sum(map(len, entries.values()))} rewritten entries, {len(new['Heritage'])} broad heritages, {len(new['Subclass'])} Callings.")
     for w in warn: print("  !", w)
 
 def check(*files):

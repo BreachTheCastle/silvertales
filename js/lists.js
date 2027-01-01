@@ -58,7 +58,7 @@ function List({ d, cid }) {
 
   const load = useCallback(async () => {
     try {
-      const [a, m, c] = await Promise.all([cid ? db.entities[d.E].filter({ class_id: cid }) : db.entities[d.E].list(), db.auth.me().catch(() => null), cid ? db.entities.Class.filter({ id: cid }) : null]);
+      const [a, m, c] = await Promise.all([cid ? Promise.all([db.entities[d.E].filter({ class_id: cid }), !!window.stRules && stRules() === "next" ? stNext.broad().then(x => Object.values(x.Subclass)) : []]).then(x => x.flat()) : db.entities[d.E].list(), db.auth.me().catch(() => null), cid ? db.entities.Class.filter({ id: cid }) : null]);
       setOwner(!!m && m.role === "admin"); setCls(c && c[0] || null); setRows(a.filter(r => r && r.name)); setErr("");
     } catch (e) { console.error(e); setErr(e.message || "Something went wrong."); }
   }, [d, cid]);

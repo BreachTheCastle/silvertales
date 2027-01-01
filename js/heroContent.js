@@ -99,7 +99,8 @@ export function toFeature(f, source, extra) { const u = usesOf(plain(f.descripti
 /* ---------- the builder's plan ----------
    build = { v, level, class, sub, more:[{class,sub,level}], scores:{how,base}, heritage, variant, culture, background, destiny, picks:{id:[…]}, gear:{how,pack}, done:{…} } */
 export const blank = () => ({ v: 1, level: 1, class: "", scores: { how: "array", base: {} }, heritage: "", culture: "", background: "", destiny: "", picks: {}, gear: { how: "pack" }, done: {} });
-const by = (a, id) => list(a).find(x => x.id === id);
+let moved = {};                                // merged entries: a saved pick of one finds the entry that was kept (d/moved.json)
+export const by = (a, id) => list(a).find(x => x.id === id) || (moved[id] && list(a).find(x => x.id === moved[id]));
 /* every class on the build: the first one, then the ones added later. "k" goes in front of that class's picks. */
 export const parts = b => [{ k: "", class: b.class, level: b.level, hp: b.hp }, ...list(b.more)].filter(x => x.class);
 export const classCap = c => /^commoner$/i.test(plain(c && c.name)) ? 8 : Math.max(0, ...list(c && c.class_table && c.class_table.columns).map(k => list(k.values).length).filter(n => n > 1)) || 20;
@@ -280,5 +281,5 @@ function gear(s, b, C, c, bg) {
 export const startGold = c => +(/(\d+)\s*(?:<\/strong>)?\s*gold/i.exec(plain(c && c.starting_equipment)) || [])[1] || 0;
 
 /* everything the builder needs. Big lists load only when a step needs them. */
-export async function content() { const [classes, subs, heritages, cultures, backgrounds, destinies] = await Promise.all(["Class", "Subclass", "Heritage", "Culture", "Background", "Destiny"].map(load)); return { classes: classes.filter(c => !c.is_locked).map(c => ({ ...c, features: list(c.features).map(f => { const t = plain(f.description).slice(0, 220), m = /^(?:also |starting |beginning )?(?:at|when you reach|once you reach) (\d+)(?:st|nd|rd|th)/i.exec(t); return m && list(f.levels).length === 1 && +f.levels[0] < +m[1] ? { ...f, levels: [...t.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/g)].map(x => +x[1]) } : f; }) })), subs, heritages, cultures, backgrounds, destinies }; }
+export async function content() { moved = Object.assign({}, ...Object.values(await window.__stMoved || {})); const [classes, subs, heritages, cultures, backgrounds, destinies] = await Promise.all(["Class", "Subclass", "Heritage", "Culture", "Background", "Destiny"].map(load)); return { classes: classes.filter(c => !c.is_locked).map(c => ({ ...c, features: list(c.features).map(f => { const t = plain(f.description).slice(0, 220), m = /^(?:also |starting |beginning )?(?:at|when you reach|once you reach) (\d+)(?:st|nd|rd|th)/i.exec(t); return m && list(f.levels).length === 1 && +f.levels[0] < +m[1] ? { ...f, levels: [...t.matchAll(/\b(\d+)(?:st|nd|rd|th)\b/g)].map(x => +x[1]) } : f; }) })), subs, heritages, cultures, backgrounds, destinies }; }
 export async function deep() { const [spells, traditions, feats, knacks, gear, a, powers] = await Promise.all([load("Spell"), load("Tradition"), load("Feat"), load("MartialKnack"), load("MundaneEquipment"), armory(), load("PsionicPower")]); return { spells, traditions, feats, knacks, gear, powers, armory: a, tools: [...new Set(gear.filter(g => /tool|instrument|gaming/i.test(plain(g.type))).map(g => plain(g.name)))] }; }

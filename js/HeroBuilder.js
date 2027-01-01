@@ -5,14 +5,13 @@ import { m as fresh } from "./sheetData.js";
 import { baseline, saveHero } from "./heroSave.js";
 import { RULES, sum, useSet, isNext, using } from "./rules.js";
 import { AB, ABN, num, sign, roll, view, powers } from "./heroCalc.js";
-import { plain, list, nth, content, deep, blank, choices, left, scoresOf, pointCost, apply, parseGear, startGold, row, parsePick, SKILLS, parts, totalOf, classCap, joining, newText, nextContent, origins } from "./heroContent.js";
+import { by, plain, list, nth, content, deep, blank, choices, left, scoresOf, pointCost, apply, parseGear, startGold, row, parsePick, SKILLS, parts, totalOf, classCap, joining, newText, nextContent, origins } from "./heroContent.js";
 /* the classes a new player sees first */
 const FIRST = { Fighter: "Master of weapons. Tough and easy to learn.", Rogue: "Quick hands, quiet feet and one well-aimed strike.", Wizard: "Studies magic and has a spell for everything.", Cleric: "Heals friends and calls on a god's power.", Ranger: "Hunter and guide, at home in the wild.", Bard: "Music, magic and a way with people.", Berserker: "Hits hard, shrugs off pain and never gives up.", Druid: "Speaks for nature and takes the shape of animals.", Sorcerer: "Born with magic, and bends it at will.", Herald: "Holy warrior who guards the group.", Warlock: "Trades with strange powers for magic.", Adept: "Fights with bare hands and a calm mind." }, FIRSTS = Object.keys(FIRST);
 import { h, Icon, IconBtn, Btn, Sym, Rich, Panel, Fold, Txt, Num, Pick, Tick, brief, useMedia } from "./heroUI.js";
 import { when } from "./heroCalc.js";
 const { useState, useEffect, useMemo, useRef, useDeferredValue } = React, DRAFT = "hb_draft", FIELD = { class: "classes", heritage: "heritages", culture: "cultures", background: "backgrounds", destiny: "destinies" }, PAGE = { class: "Class", heritage: "Heritage", culture: "Culture", background: "Background", destiny: "Destiny" };
 const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, keep = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch { /* private window */ } }, has = v => plain(v) !== "", low = s => plain(s).toLowerCase(), any = a => a[Math.floor(Math.random() * a.length)];
-const by = (a, id) => list(a).find(x => x.id === id);
 
 /* classes that are on the sheet but not in the build yet, like ones added by hand */
 function more(b, s, C) { for (const c of list(s.classes_list)) { const x = C.classes.find(y => low(y.name) === low(c.name)); if (!x || parts(b).some(p => p.class === x.id)) continue; const k = nextKey(b), sub = c.subclass && C.subs.find(y => y.class_id === x.id && low(y.name) === low(c.subclass)); b.more = [...list(b.more), { k, class: x.id, level: Math.max(1, parseInt(c.level) || 1), hp: c.hp_rolls || {} }]; if (sub) b.picks[k + "sub"] = [sub.id]; } return b; }

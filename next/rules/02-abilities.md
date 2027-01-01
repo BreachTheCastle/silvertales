@@ -1,7 +1,7 @@
 # Ability Scores and Skills
 summary: What each of the six scores gives you, what the skills cover, and what DC 10, 15, 20 and 25 look like for every skill.
 badge: Core
-replaces: Using Each Ability; Ability Checks
+replaces: Ability Checks
 
 ## The six scores
 

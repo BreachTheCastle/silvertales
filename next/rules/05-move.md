@@ -1,7 +1,7 @@
 # Moving, Distance and Cover
 summary: Spaces on a map and zones without one. Areas, jumping, climbing, flying, light, cover, flanking and riding.
 badge: Core
-replaces: Movement and Position; World Bonuses, Penalties, and Cover
+replaces: Movement and Position
 
 ## Spaces and zones
 

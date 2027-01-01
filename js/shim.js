@@ -189,6 +189,9 @@ async function byId(E, id) {
   const l = (await light(E)).find(r => r.id === id); if (!l) return null;
   return l._s === undefined ? l : (await file(`d/${E}.${l._s}.json`)).find(r => r.id === id) || null;
 }
+/* entries that were merged into another one: d/moved.json sends old links and saved picks to the entry that was kept */
+const moves = window.__stMoved = fetch("d/moved.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+const kept = async (E, id) => { const m = (await moves)[E]; return m && Object.hasOwn(m, id) ? m[id] : id; };
 const val = v => typeof v === "string" ? v.toLowerCase() : v;
 function order(a, sort) {
   const s = sort || "-created_date", d = s[0] === "-" ? -1 : 1, k = s.replace(/^[-+]/, "");
@@ -263,12 +266,13 @@ function entity(E) {
     async filter(q, sort, lim, skip) {
       q = q || {};
       if (E === "VersionHistory") return !q.entity_id || !await isOwner() ? [] : fin(await rpc("hidden_list", { p_e: E, p_k: q.entity_id }), sort, lim, skip);
+      if (typeof q.id === "string") q = { ...q, id: await kept(E, q.id) }; if (q.id && Array.isArray(q.id.$in)) q = { ...q, id: { ...q.id, $in: await Promise.all(q.id.$in.map(i => kept(E, i))) } };
       if (typeof q.id === "string" && Object.keys(q).length === 1) { const r = await nx.one(E, q.id, await byId(E, q.id)); return r ? [strip(r)] : []; }
       let a = (await nx.rows(E, await all(E, !LIGHT.has(E)))).filter(r => hit(r, q));
       if (LIGHT.has(E)) a = (await Promise.all(a.map(async r => r._t ? nx.one(E, r.id, await byId(E, r.id)) : r))).filter(Boolean);
       return fin(a, sort, lim, skip);
     },
-    async get(id) { const r = await nx.one(E, id, await byId(E, id)); if (!r) throw Object.assign(new Error("Not found"), { status: 404 }); return strip(r); },
+    async get(id) { id = await kept(E, id); const r = await nx.one(E, id, await byId(E, id)); if (!r) throw Object.assign(new Error("Not found"), { status: 404 }); return strip(r); },
     async create(d) {
       if (cutIn(d)) throw new Error("Open this entry first, then copy it.");
       const t = now(), r = { ...clone(d), id: hex(), created_date: t, updated_date: t }; delete r.created_by; delete r.created_by_id;

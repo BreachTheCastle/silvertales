@@ -109,7 +109,9 @@ def main(out=None):
     for p in sorted(glob.glob(os.path.join(N, "entries", "*.json"))):
         x = json.loads(read(p)); left = 0
         for x in x if isinstance(x, list) else [x]:
-            E, d = x["e"], x["data"]; live = pub.setdefault(E, {r["id"]: r for q in glob.glob(os.path.join(out, E + ".[0-9]*.json")) for r in json.loads(read(q))}).get(d["id"])
+            E, d = x["e"], x["data"]
+            if E not in pub: pub[E] = {r["id"]: r for q in glob.glob(os.path.join(out, E + ".[0-9]*.json")) for r in json.loads(read(q))}
+            live = pub[E].get(d["id"])
             if not live: left += 1; continue
             for k, v in d.items():
                 if live.get(k) and v and type(v) is not type(live[k]) and {type(v), type(live[k])} & {list, dict}: raise SystemExit(f"{os.path.basename(p)}: {k} of {live['name']} is a {type(v).__name__}, but the site has a {type(live[k]).__name__}")

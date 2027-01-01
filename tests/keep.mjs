@@ -1,0 +1,9 @@
+// every seeded character shows the same name, heritage, class, archetype, background and features with 3 Action Points as with classic actions, and nothing is written (prints counts only)
+import {owner,seed,URLB,watch,done,q} from './base.mjs';
+await seed();const c=await owner(),all=async()=>(await q("select id,data from app.records where e='Character' order by id")).rows,rows=await all(),before=JSON.stringify(rows);
+const p=await c.newPage(),er=watch(p),low=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&\w+;/g,' ').replace(/\s+/g,' ').trim().toLowerCase();let bad=0,seen=0;
+const read=async(id,r)=>{await p.evaluate(r=>localStorage.setItem('st_play',r),r);await p.goto(URLB+'#CharacterSheet-'+id);await p.reload();await p.waitForSelector('.hs-tabs',{timeout:9000});let t='';const n=await p.locator('.hs-tabs button').count();for(let i=0;i<n;i++){await p.locator('.hs-tabs button').nth(i).click();await p.waitForTimeout(60);t+=' '+await p.locator('main').innerText()}return low(t)};
+await p.goto(URLB+'#Home');
+for(const {id,data:d} of rows){const s=d.sheet_data||{},k=er.length,want=[d.name,s.heritage,s.culture,s.background,s.destiny_name,s.subclass,s.archetype,...(s.classes||[]).flatMap(x=>[x.name,x.subclass,x.archetype]),...Object.values(s).filter(Array.isArray).flat().map(x=>x&&x.name)].map(low).filter(x=>x.length>2);
+ try{const a=await read(id,'now'),b=await read(id,'next'),w=want.filter(x=>a.includes(x)),miss=w.filter(x=>!b.includes(x));seen+=w.length;if(miss.length||er.length>k){bad++;console.log(id,miss.length,'missing of',w.length,process.env.SHOW?miss:'',er.slice(k,k+2))}}catch(e){bad++;console.log('no sheet',id,String(e).slice(0,90))}}
+await p.waitForTimeout(1500);console.log('checked',rows.length,'characters,',seen,'names; bad',bad,'unchanged',before===JSON.stringify(await all()));await done();

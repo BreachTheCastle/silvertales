@@ -388,7 +388,7 @@ Butterfly Wings | You fly at your full Speed in light armor or none. Until 5th l
 Bargain ◆◆ | You make a deal with a willing creature. Whoever breaks it has Disadvantage on D20 Tests for a day. Both of you know this before you agree.
 Laughing Fit ◆ | Once per Short Rest, a creature within 8 Spaces makes a Wisdom save against your gift DC. If it fails, it laughs too hard to use 1 of its AP on each of its turns for 1 minute. It repeats the save at the end of each turn.
 Borrowed Shape ◆◆ | You become a Tiny animal for up to 1 hour. Use it twice per Short Rest. You keep your mind and Hit Points.
-Names Have Power | If you know a creature's true name, you gain an Expertise Die on every attack, check and save against it.
+Names Have Power | If you know a creature's true name, you gain an Expertise Die on every D20 Test against it.
 high: Lost in the Woods ◆◆ | Once per Long Rest, a Burst 12 becomes a maze of trees, mist or hallways for 1 hour. Foes need a DC 20 Survival check to leave it.
 high: Everything Talks | Animals, plants, rivers and stones can talk with you, and most of them gossip.
 high: Not Really Here ↺ | Twice per Short Rest, when an attack hits you, use Blink. The attack misses.

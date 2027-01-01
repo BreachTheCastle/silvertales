@@ -9,6 +9,7 @@ async function ctx(own){const c=await br.newContext({viewport:{width:1280,height
 const N=JSON.parse(fs.readFileSync(S+'/d/next.json'));N.entries=Object.fromEntries(Object.keys(N.ids).map(E=>[E,JSON.parse(fs.readFileSync(S+'/d/next-'+E+'.json'))]));const eq=JSON.parse(fs.readFileSync(S+'/d/MundaneEquipment.0.json')).find(r=>/^\d+ gp$/.test(r.cost)&&/action/.test(r.description)),F=Object.keys(N.entries.Class||{})[0];
 const open=async(c,h,w=1800)=>{const p=await c.newPage();p.er=[];p.on('pageerror',e=>p.er.push(String(e)));p.on('response',x=>x.status()>=400&&p.er.push(x.status()+x.url()));p.rq=[];p.on('request',r=>p.rq.push(r.url()));await p.goto(U+h);await p.waitForTimeout(w);return p};
 const see=(p,id)=>p.evaluate(async([id,F])=>{const E=__stClient.entities,[r]=await E.MundaneEquipment.filter({id}),R=await E.Rule.list(),[c]=await E.Class.filter({id:F});return {cost:r.cost,d:r.description,n:R.filter(x=>x.nx).length,all:R.length,power:c.power,f:JSON.stringify(c.features),old:R.filter(x=>x.name==='Weapons').length}},[id,F]);
+{const s=fs.readdirSync(S+'/d').filter(f=>/^next.*\.json$/.test(f)).flatMap(f=>fs.readFileSync(S+'/d/'+f,'utf8').match(/.{0,40}○.{0,20}/g)||[]);ok('no ○ anywhere',!s.length,s.slice(0,5))}
 // classic actions, chosen in Settings
 let c=await ctx(),p=await open(c,'?rules=now#Home');const a=await see(p,eq.id);
 ok('off: text is the saved text',a.cost===eq.cost&&a.d===eq.description&&!a.n&&a.power===undefined&&a.old===1);ok('off: the preview file is never loaded',!p.rq.some(x=>/d\/next/.test(x)));

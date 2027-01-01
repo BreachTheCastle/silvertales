@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import broad
 HERE = os.path.dirname(os.path.abspath(__file__)); N = os.path.join(HERE, "..", "next"); D = os.path.join(HERE, "..", "d")
 CAT = "Core Rules"
-COST = {"f": ("Free", "free"), "1": ("1 AP", "ap1"), "2": ("2 AP", "ap2"), "r": ("Reaction", "react")}
+COST = {"f": ("No AP", "free"), "1": ("1 AP", "ap1"), "2": ("2 AP", "ap2"), "r": ("Reaction", "react")}
 rid = lambda key: hashlib.md5(("silvertales-next-" + key).encode()).hexdigest()[:24]
 read = lambda p: open(p, encoding="utf-8").read()
 
@@ -195,7 +195,7 @@ def check(*files):
             if old: say("old words: " + ", ".join(sorted(set(old))[:8]))
             for f in ("features", "traits"):
                 if isinstance(live.get(f), list) and isinstance(d.get(f), list):
-                    gone = {a.get("name") for a in live[f]} - {re.sub(r"\s*[◆↺○]+$", "", a.get("name") or "") for a in d[f]}
+                    gone = {a.get("name") for a in live[f]} - {re.sub(r"\s*(?:[◆↺○]+|\(no AP\))$", "", a.get("name") or "") for a in d[f]}
                     if gone: say(f"{f} no longer there: " + ", ".join(map(str, sorted(gone, key=str))))
     for (E, i, f), ps in seen.items():
         if len(ps) > 1 and f not in ("id", "name"): print(f"{E} {i}: {f} is in {len(ps)} files: {', '.join(map(os.path.basename, ps))}")

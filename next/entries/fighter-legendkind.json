@@ -143,7 +143,7 @@
     "notes": null,
     "spell_ability_table_v2": null,
     "feature_connections": [],
-    "name": "Signature Deed ○",
+    "name": "Signature Deed (no AP)",
     "description": "<ul><li><strong>Use:</strong> Once per Long Rest</li><li><strong>Effect:</strong> Choose a deed below. While it lasts, you add your Charisma modifier to all saves, and your aura of mythic flame gives Bright light for 2 Spaces.</li><li><strong>Duration:</strong> 1 minute, or until you are Incapacitated</li></ul>",
     "choices": [
      {

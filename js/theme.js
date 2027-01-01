@@ -212,7 +212,7 @@ const NOWSYM = { act: SYM.act, bonus: SYM.bonus, free: SYM.free };
 function symbols() { Object.assign(SYM, NEXT() ? { act: ["2 Action Points", "Action", '<path d="M4.6 2.6 8.4 8 4.6 13.4.8 8zM11.4 2.6 15.2 8l-3.8 5.4L7.6 8z"/>'], bonus: ["1 Action Point", "Bonus action", NOWSYM.act[2]], free: ["No Action Points", "Free object interaction", NOWSYM.free[2]] } : NOWSYM); }
 symbols();
 const symOf = t => { t = String(t || "").trim().toLowerCase(); if (NEXT()) { if (/^1 ap\b/.test(t)) return "bonus"; if (/^2 ap\b/.test(t)) return "act"; if (/^free$/.test(t)) return "free"; } return /^(?:1 |an? )?bonus action/.test(t) ? "bonus" : /^(?:1 |an? )?reaction/.test(t) ? "react" : /^(?:1 |an? )?action\b/.test(t) ? "act" : /object interaction/.test(t) ? "free" : ""; };
-const symHTML = k => `<button type="button" class="st-sym" data-act="${k}" aria-label="${SYM[k][0]}"><svg viewBox="0 0 16 16" aria-hidden="true">${SYM[k][2]}</svg></button>`;
+const symHTML = k => `<button type="button" class="st-sym" data-act="${k}" aria-label="${SYM[k][0]}">${k === "free" && NEXT() ? "No AP" : `<svg viewBox="0 0 16 16" aria-hidden="true">${SYM[k][2]}</svg>`}</button>`;
 window.stSym = t => { const k = symOf(t); return k && symHTML(k); };
 const read = new WeakMap(), FACTPAGE = /^(Class|Subclass|Feat|MagicItem|Heritage|Culture|Background|Destiny|Power|MartialKnack)Detail$/;
 function put(h, ks) { const now = [...h.querySelectorAll(":scope>.st-syms .st-sym")].map(x => x.dataset.act).join(); if (now === ks.join()) return; const old = h.querySelector(":scope>.st-syms"); if (old) old.remove(); if (!ks.length) return; const s = document.createElement("span"); s.className = "st-syms"; s.innerHTML = ks.map(symHTML).join(""); h.append(s); }
@@ -223,7 +223,7 @@ function chips(p) {
   for (const e of $("main .prose")) {
     if (e.closest("[data-stopt]") || editing(e) || e.parentElement.closest(".prose")) continue;
     const pr = e.previousElementSibling, first = lead; lead = false; let h = pr && /^H[3-5]$/.test(pr.tagName) ? pr : first ? document.querySelector("main h1") : null;
-    if (h && /[◆↺○]/.test(words(h))) continue; if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
+    if (h && /[◆↺○]|\(no AP\)/.test(words(h))) continue; if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
     const t = e.innerHTML.replace(/<\/?(?:p|li|ul|div|br|h\d|tr|td)[^>]*>/g, ". ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
     const ks = facts(t).map(symOf).filter(Boolean); if (/free object interaction/i.test(t)) ks.push("free"); put(h, ["act", "bonus", "react", "free"].filter(k => ks.includes(k)));
   }

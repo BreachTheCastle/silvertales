@@ -381,7 +381,7 @@
      },
      {
       "count": 1,
-      "name": "Mage Knight ○",
+      "name": "Mage Knight (no AP)",
       "prerequisites": "",
       "description": "<ul><li><strong>Use:</strong> Once a turn, after you cast a spell or use a wand for ◆◆</li><li><strong>Effect:</strong> Strike once with a Light weapon in your other hand. Don't add your ability modifier to the damage.</li></ul>"
      },
@@ -562,7 +562,7 @@
     "notes": null,
     "spell_ability_table_v2": null,
     "feature_connections": [],
-    "name": "Surge ○",
+    "name": "Surge (no AP)",
     "description": "<ul><li><strong>Use:</strong> Once per Short Rest, on your turn</li><li><strong>Effect:</strong> You gain 1 AP this turn. The limit of two Strikes a turn still applies.</li></ul>",
     "spell_ability_tables": [],
     "choices": [],

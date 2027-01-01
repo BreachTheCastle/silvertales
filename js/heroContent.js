@@ -135,10 +135,10 @@ export const raises = (b, C) => parts(b).length > 1 ? shares(b, C).filter(x => b
 
 /* ---------- the new rules' text over today's ----------
    Matched by name, so a pick made under one set of rules is the same pick under the other. */
-export const SIGN = { "◆": 1, "◆◆": 2, "◆◆◆": 3, "↺": "reaction", "○": 0 };
-export const unsign = n => { const t = plain(n), m = /^(.*?)\s*([◆↺○]+)$/.exec(t); return m ? { name: m[1], ap: SIGN[m[2]] } : { name: t }; };
+export const SIGN = { "◆": 1, "◆◆": 2, "◆◆◆": 3, "↺": "reaction", "○": 0, "(no AP)": 0 };
+export const unsign = n => { const t = plain(n), m = /^(.*?)\s*([◆↺○]+|\(no AP\))$/.exec(t); return m ? { name: m[1], ap: SIGN[m[2]] } : { name: t }; };
 const same = (old, now) => list(now).map(f => { const u = unsign(f.name), i = list(old).findIndex(o => low(o.name) === low(u.name)); return { ...f, ...u, _i: i < 0 ? "n" + low(u.name).replace(/\W+/g, "-") : i, ...(list(f.choices).length ? { choices: f.choices.map(c => ({ ...c, ...unsign(c.name) })) } : {}), ...(list(f.traits).length ? { traits: f.traits.map(c => ({ ...c, ...unsign(c.name) })) } : {}) }; });
-export const overlay = (x, n) => { if (x.nxt) n = { ...n, ...x.nxt }; if (!n) return x; const o = { ...x, ...n, name: x.name, nx: 1 }; for (const k of ["features", "options", "traits"]) if (Array.isArray(n[k])) o[k] = same(x[k], n[k]); return o; };
+export const overlay = (x, n) => { if (x.nxt) n = { ...n, ...(globalThis.stNext?.noAP || (v => v))(x.nxt) }; if (!n) return x; const o = { ...x, ...n, name: x.name, nx: 1 }; for (const k of ["features", "options", "traits"]) if (Array.isArray(n[k])) o[k] = same(x[k], n[k]); return o; };
 const TYPES = { classes: "Class", subs: "Subclass", heritages: "Heritage", cultures: "Culture", backgrounds: "Background", destinies: "Destiny", spells: "Spell", traditions: "Tradition", feats: "Feat", knacks: "MartialKnack", powers: "PsionicPower" };
 export async function newText() { const d = await window.stNext.entries(Object.values(TYPES)); return { E: d.entries, power: d.power }; }
 /* ready-made origins: written with the new rules, but made of entries both have */

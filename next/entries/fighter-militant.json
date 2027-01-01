@@ -33,7 +33,7 @@
     "notes": null,
     "spell_ability_table_v2": null,
     "feature_connections": [],
-    "name": "Lightning Hands ○",
+    "name": "Lightning Hands (no AP)",
     "description": "<p>Once a turn, even between Strikes, swap everything in your hands for other weapons or a shield you carry.</p><ul><li><strong>After you swap:</strong> Your next Strike this turn with a weapon you just drew deals more damage equal to your Proficiency Bonus.</li></ul>",
     "choices": [],
     "levels": [

@@ -353,7 +353,7 @@ Spider Climb | You walk on walls and ceilings at your full Speed.
 Loose Parts ◆ | You take off a hand, an eye or your head, and it still works. It moves 4 Spaces a turn, and you see and hear through it.
 Cold Charm | You are proficient in Persuasion and Intimidation. Once per Short Rest, cast *charm person* for no Mana. It uses your gift DC.
 Grave Friends | You can talk with the dead. A corpse answers two questions, once.
-high: Mist ◆ | Once per Short Rest, for 1 minute, you are a cloud. You fly at 6 Spaces, fit through cracks, and resist all damage. You can't attack or cast spells. End it for ○.
+high: Mist ◆ | Once per Short Rest, for 1 minute, you are a cloud. You fly at 6 Spaces, fit through cracks, and resist all damage. You can't attack or cast spells. End it for no AP.
 high: Drain ◆◆ | Once per Short Rest, a creature next to you makes a Constitution save against your gift DC. It takes 8d6 Necrotic damage, or half on a success. You regain half of what you deal.
 high: Feared | Undead with no mind of their own ignore you, and you have Advantage on saves against the others.
 looks: vampire's child, skeleton, zombie, ghost in a body, patched-up corpse or your own.

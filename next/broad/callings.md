@@ -24,7 +24,7 @@ good: draining life, raising help and refusing to die.
 * Lay to Rest | Your Grave Touch deals Radiant damage if you like, and d8s against Undead. Creatures you kill can't be raised.
 * Rot ◆ | Twice per Short Rest, a Burst 2 within 12 Spaces rots for 1 minute. It is Difficult Terrain for your foes, and they can't regain Hit Points in it.
 6 Not Yet ↺ | Once per Short Rest, when you or an ally within 6 Spaces would drop to 0 Hit Points, they drop to 1 instead.
-10 Walk as a Ghost ◆ | Once per Short Rest, for 1 minute, you go through walls and creatures, and resist all damage except Radiant and Force. End it for ○.
+10 Walk as a Ghost ◆ | Once per Short Rest, for 1 minute, you go through walls and creatures, and resist all damage except Radiant and Force. End it for no AP.
 14 Open the Gate ◆◆◆ | Once per Long Rest, each foe within 12 Spaces makes a Wisdom save. It takes 12d6 Necrotic damage, or half on a success.
 
 # Shadow
@@ -62,7 +62,7 @@ good: fire, fear and getting more than your share.
 3 Pay in Blood ○ | Once a turn, when you hurt a creature with a Strike or spell, you can take damage equal to your Proficiency Bonus to deal 1d8 extra Fire or Necrotic damage to it. This is 2d6 from 9th level. Nothing can lower the damage you take.
 3 Hellfire Answer ↺ | Once per Short Rest, when a foe within 12 Spaces hurts you, it makes a Dexterity save. It takes 2d10 Fire damage, or half on a success. This is 3d10 from 7th level.
 6 The Deal | Choose what you got for it.
-* Imp | You have a Tiny imp. It flies, turns Invisible and runs errands. In a fight it can Aid you once a turn for ○.
+* Imp | You have a Tiny imp. It flies, turns Invisible and runs errands. In a fight it can Aid you once a turn for no AP.
 * Silver Words | You gain an Expertise Die on Deception, Intimidation and Persuasion checks.
 * Chains ◆ | Twice per Short Rest, a creature within 6 Spaces makes a Strength save. If it fails, it is Restrained until it spends ◆ to break free.
 10 Show Your Horns ◆ | Once per Short Rest, for 1 minute, you fly at your Speed, and each foe that starts its turn within 2 Spaces takes 7 Fire damage.
@@ -118,7 +118,7 @@ was: Berserker:Bear-Bonded,Queen Bee;Fighter:Houndmaster;Marshal:War Falconer;Ra
 hook: You never fight alone, and your best friend has teeth.
 good: being in two places, and having someone to come home to.
 3 Your Friend | You have a companion: a beast, a construct, an ooze, a spirit or something stranger. It has your AC, your saves and Hit Points equal to five times your level. It moves 8 Spaces. It is Small to Large, as you choose. If it drops, it is back after your next Short Rest.
-3 Sic 'Em ◆ | Your companion Moves, then attacks with your attack bonus for 1d8 + your Proficiency Bonus. Do this once a turn. Without this, it Moves and follows you for ○.
+3 Sic 'Em ◆ | Your companion Moves, then attacks with your attack bonus for 1d8 + your Proficiency Bonus. Do this once a turn. Without this, it Moves and follows you for no AP.
 3 What It Is | Choose one.
 * Fierce | Its attacks deal 1d6 more.
 * Guard | Foes next to it have Disadvantage on attacks against anyone else.
@@ -133,7 +133,7 @@ was: Bard:Hotshot;Berserker:Burrowrider;Fighter:Waverider;Herald:Horse Knight;Ma
 hook: You were never any good at walking.
 good: speed, charges and never falling off.
 3 Your Mount | You have a mount: a horse, wolf, lizard, giant beetle, broom or machine. It is one size larger than you, moves 10 Spaces, and has your AC and Hit Points equal to five times your level. It comes when you whistle. If it drops, it or another is back after a Long Rest.
-3 In the Saddle | Getting on or off is ○. You can't be knocked off while awake. A foe can't choose to hit your mount instead of you unless you allow it.
+3 In the Saddle | Getting on or off costs no AP. You can't be knocked off while awake. A foe can't choose to hit your mount instead of you unless you allow it.
 3 Ride-By ○ | Once a turn, when your mount Moves at least 3 Spaces and you then hit with a Strike or spell, deal 1d8 extra damage. This is 2d8 from 9th level. You don't trigger opportunity attacks on that Move.
 6 It Goes Anywhere | Choose one. You can choose another at 10th level.
 * Sky | It flies, but can't stay in one place in the air.
@@ -148,7 +148,7 @@ was: Adept:Mentalist;Artificer:Thoughtsmith;Bard:Wilder,Cerebralist;Berserker:Em
 hook: You can lift a cart, or a secret, without touching it.
 good: moving things, reading people and weapons nobody can take.
 3 Mind Voice | You speak into the mind of any creature within 24 Spaces, and it can answer. You resist Psychic damage.
-3 Mind Blade | You make a weapon of pure thought for ○. It is any weapon you are proficient with, it deals Psychic damage, and it uses Intelligence, Wisdom or Charisma. It can be thrown 6 Spaces and comes back.
+3 Mind Blade | You create a weapon out of pure thought. This costs no AP. It is any weapon you are proficient with, it deals Psychic damage, and it uses Intelligence, Wisdom or Charisma. It can be thrown 6 Spaces and comes back.
 3 Hand of Will ◆ | As often as your Proficiency Bonus, move one thing within 12 Spaces. All uses return on a Short Rest.
 * An object | Up to 10 Item Slots of weight goes up to 6 Spaces, or does something simple.
 * A foe | It makes a Strength save. If it fails, you move it up to 4 Spaces and it takes 2d6 Force damage. This is 3d6 from 7th level and 4d6 from 11th.
@@ -171,7 +171,7 @@ good: confusing everyone, strange limbs and breaking rules.
 was: Bard:Fate Dealer,Lore Weaver;Berserker:Defiant;Cleric:Oracle;Fighter:Bladeseer;Marshal:Gambling General;Warlock:Fatewoven,Grand Design
 hook: You know how this ends. You're trying to change it.
 good: changing dice, for your friends and against your foes.
-3 Foretell | After each Short Rest, roll two d20s and write them down. You roll three from 9th level. Before a creature within 12 Spaces makes a D20 Test, you can replace its roll with one of these for ○. Each works once.
+3 Foretell | After each Short Rest, roll two d20s and write them down. You roll three from 9th level. Before a creature within 12 Spaces makes a D20 Test, you can replace its roll with one of these for no AP. Each works once.
 3 Reading ◆◆ | You use cards, bones, stars or tea. Once per Long Rest, ask if a plan will go well or badly. The Narrator answers truthfully.
 3 How You See It | Choose one.
 * Cards ○ | When one of your written numbers is 10 or lower and you use it on a foe, you also deal 2d6 Force damage to it.
@@ -240,10 +240,10 @@ was: Adept:Brawler,Bruiser,Wrestler,Drunken Fist;Artificer:Arcano-Pugilist;Fight
 hook: You don't need a weapon. You are in a room full of them.
 good: fists, throws and making it personal.
 3 Hands Like Bricks | Your unarmed strikes, and anything you pick up, deal 1d8 damage with Strength or Dexterity. This is 1d10 from 7th level and 1d12 from 11th. They count as magical from 6th level.
-3 Grab and Smash | When you hit with an unarmed strike, you can try to Grapple, Shove or Knockdown the same foe for ○, once a turn.
+3 Grab and Smash | When you hit with an unarmed strike, you can try to Grapple, Shove or Knockdown the same foe for no AP, once a turn.
 3 Your Style | Choose one.
 * Wrestler | A foe you have Grappled takes 1d8 damage at the end of each of your turns, and can't attack anyone but you without Disadvantage.
-* Drunk | When a foe misses you in melee, you can Move 2 Spaces for ○ without opportunity attacks. Alcohol never harms you.
+* Drunk | When a foe misses you in melee, you can Move 2 Spaces for no AP without opportunity attacks. Alcohol never harms you.
 * Bouncer | You have +1 AC while you wear light armor or none and carry no shield.
 6 Roll With It ↺ | When a foe you can see hits you, lower the damage by 1d10 + your level. Use it twice per Short Rest.
 10 Throw Them ◆ | Throw a foe you have Grappled up to 6 Spaces, at another foe if you like. Both take 4d6 Bludgeoning damage and fall Prone. A Strength save halves it and keeps them standing. This counts as one of your Strikes.
@@ -253,14 +253,14 @@ good: fists, throws and making it personal.
 was: Adept:Blade Dancer,Blade Sage;Bard:Dancer;Fighter:Duelist;Gunslinger:Pistolero;Marshal:Lionheart;Rogue:Skirmisher
 hook: One opponent at a time, please. Form a queue.
 good: fighting one foe beautifully, and never being where they swing.
-3 Challenge ◆ | Choose a foe within 12 Spaces. For 1 minute, once a turn when you hit it, deal 1d8 extra damage. This is 2d6 from 9th level. It has Disadvantage on attacks against anyone but you while you are next to it. If it drops, you can choose another for ○.
+3 Challenge ◆ | Choose a foe within 12 Spaces. For 1 minute, once a turn when you hit it, deal 1d8 extra damage. This is 2d6 from 9th level. It has Disadvantage on attacks against anyone but you while you are next to it. If it drops, you can choose another for no AP.
 3 Light on Your Feet | While you wear light armor or none and use no shield, you have +1 AC and +1 Speed.
 6 Riposte ↺ | When a foe misses you with a melee attack, Strike it once.
 6 Flourish ○ | Twice per Short Rest, when you hit, add one.
 * Disarm | It makes a Strength or Dexterity save, or drops its weapon up to 2 Spaces away.
 * Turn | You trade places with it.
 * Humiliate | It makes a Charisma save. If it fails, it has Disadvantage on its next attack, and everyone sees why.
-10 Dance | Each time you hit a foe, you can Move 1 Space for ○ without opportunity attacks. You ignore flanking.
+10 Dance | Each time you hit a foe, you can Move 1 Space for no AP without opportunity attacks. You ignore flanking.
 14 Perfect Form | Against the foe you Challenged, your attacks are Critical Hits on 18 to 20.
 
 # Protector
@@ -338,7 +338,7 @@ good: making foes worse at everything.
 * Brittle | The first time each turn that anyone hurts it, it takes 1d8 more damage. This is 2d8 from 9th level.
 * Tongue-Tied | It can't speak, so it can't cast spells that need words.
 3 Evil Eye | You know when a creature or object within 6 Spaces is cursed, and how to end it. You gain an Expertise Die on Intimidation checks.
-6 It Spreads | When a cursed creature drops, you can move the curse to another creature within 6 Spaces of it for ○. It gets the save.
+6 It Spreads | When a cursed creature drops, you can move the curse to another creature within 6 Spaces of it for no AP. It gets the save.
 10 Two at a Time | Lay a Curse can target two creatures, or put two curses on one.
 14 To the Seventh Child ◆◆ | Once per Long Rest, a creature that fails its save keeps your curse until you forgive it.
 

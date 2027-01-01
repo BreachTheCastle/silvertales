@@ -1,5 +1,6 @@
 // Friends-only entries: only the owner and approved accounts ever get them, whatever they call.
 import {user,owner,seed,q,URLB,watch,done} from './base.mjs';
+import {execFileSync} from 'child_process';execFileSync('python3',[import.meta.dirname+'/../tools/lookup.py']);   // the site search reads a file that is otherwise only built at publish time
 await seed();await q('truncate app.friends');const O=await owner(),F=await user('fay'),P=await user('pat'),N=await user(null);
 let bad=0;const ok=(l,v,w=true)=>{const g=JSON.stringify(v)===JSON.stringify(w);if(!g)bad++;console.log(g?'pass':'FAIL',l,g?'':JSON.stringify(v)?.slice(0,300)+' wanted '+JSON.stringify(w))};
 const pg=async c=>{const p=await c.newPage();p.er=watch(p);p.heard='';p.on('response',async r=>{p.heard+=await r.text().catch(()=>'')});await p.goto(URLB);await p.waitForSelector('text=Explore Content');return p};

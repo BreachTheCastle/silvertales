@@ -1,6 +1,7 @@
 /* What each kind of entry shows: one description per kind, used by every list page and by the reader.
    Text always comes from the entry as it is; nothing here is saved. */
 import { r as React, E as Link, c as url, b as db } from "./main.js";
+import { Pic } from "./cover.js";
 import { F as Favorite } from "./FavoriteButton.js";
 import { R as Related } from "./RelatedEntities.js";
 export const h = React.createElement;
@@ -55,7 +56,7 @@ const crea = { art: r => null, line: r => [r.size, r.type].filter(Boolean).join(
 /* tab(r): which tab an entry sits in. line: the one fact line under the name. chips: short facts. facts and body: what the reader shows. */
 export const KINDS = {
   Spell: {
-    title: "Spells", one: "spell", many: "spells", sub: "Arcane knowledge and divine miracles", edit: "SpellEdit", page: "SpellDetail", read: true, hint: "Search by name, text or class",
+    title: "Spells", one: "spell", many: "spells", art: r => r.cover_image, sub: "Arcane knowledge and divine miracles", edit: "SpellEdit", page: "SpellDetail", read: true, hint: "Search by name, text or class",
     tabs: ["Standard", "Multiclass"], tab: r => list(r.schools).includes("Multiclass") ? "Multiclass" : "Standard",
     line: r => lvl(r) ? `${nth(lvl(r))}-level ${(r.school || "").toLowerCase()}` : `${r.school || ""} cantrip`.trim(),
     chips: r => [short(r.casting_time), plain(r.range), r.concentration && "Concentration", r.ritual && "Ritual"], also: r => list(r.classes).join(" "),
@@ -211,7 +212,7 @@ export function Entry({ d, r, owner, top, onDeleted }) { if (r.broad) owner = fa
   const drop = async () => { if (!await window.__confirm(`Delete "${r.name}"?`)) return; try { await db.entities[d.E].delete(r.id); onDeleted && onDeleted(r); } catch (e) { window.__alert("Delete failed: " + e.message); } };
   const path = url(d.page) + "?id=" + r.id, line = d.line(r), sum = plain(r.summary), first = full ? plain(full.description) : "";
   return h("article", { className: "stl-entry" + (top ? " full" : "") },
-    d.art && d.art(r) && h("img", { className: "stl-hero", src: d.art(r), alt: "", style: pos && pos.x != null ? { objectPosition: `${pos.x}% ${pos.y}%` } : undefined }),
+    d.art && d.art(r) && h(Pic, { className: "stl-hero " + (top ? "page" : "side"), src: d.art(r), pos, eager: true }),
     h(top || "h2", { className: "stl-name", tabIndex: -1 }, r.name),
     h("p", { className: "stl-line" }, line, r.content_type && r.content_type !== "Official" && h("span", { className: "stl-src" }, label(r.content_type)), r.is_extra && h("span", { className: "stl-src" }, "Alternative version of " + (r.extra_original || "the original"))),
     d.facts && h(Facts, { facts: d.facts(r) }),

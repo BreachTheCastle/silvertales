@@ -2,6 +2,7 @@
    What each kind shows is in entry.js. How it looks is in lists.css. */
 import { r as React, E as Link, c as url, b as db } from "./main.js";
 import { Q as QuickMultiEdit } from "./QuickMultiEdit.js";
+import { Pic } from "./cover.js";
 import { h, KINDS, Entry, plain, summary, frac } from "./entry.js";
 const { useState, useEffect, useMemo, useRef, useDeferredValue, useCallback } = React;
 const STEP = 60, WIDE = "(min-width:1400px)";
@@ -31,10 +32,10 @@ function Facet({ f, opts, on, toggle }) {
 }
 
 const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, owner, showArt, full }) {
-  const art = showArt && d.art(r), lock = r.is_locked && !owner, line = d.line(r), sum = view === "rows" && line && !d.read ? "" : summary(d, r), pos = r.image_position;
+  const art = showArt && d.art(r), lock = r.is_locked && !owner, line = d.line(r), sum = view === "rows" && line && !d.read ? "" : summary(d, r);
   const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c))), src = r.content_type && r.content_type !== "Official" ? r.content_type === "Voidrunner" ? "Skyfarer" : r.content_type : "";
   const body = [
-    art && h("span", { key: "a", className: "stl-art", style: d.tint && d.tint(r) ? { "--tint": d.tint(r) } : undefined }, h("img", { src: art, alt: "", loading: "lazy", decoding: "async", style: pos && pos.x != null ? { objectPosition: `${pos.x}% ${pos.y}%` } : undefined })),
+    art && h("span", { key: "a", className: "stl-art", style: d.tint && d.tint(r) ? { "--tint": d.tint(r) } : undefined }, h(Pic, { src: art, pos: r.image_position, className: "card" })),
     h("span", { key: "b", className: "stl-txt" }, h("span", { className: "stl-t" }, r.name), line && h("span", { className: "stl-l" }, line),
       (chips.length > 0 || src) && h("span", { className: "stl-c" }, chips.map((c, i) => h("span", { key: i }, c)), src && h("span", { className: "stl-src" }, src)),
       lock ? h("span", { className: "stl-s" }, r.locked_message || "Incomplete") : sum && h("span", { className: "stl-s" }, sum))];

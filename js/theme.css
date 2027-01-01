@@ -283,7 +283,7 @@ header.fixed :is(.text-xs,.text-sm){font-size:14px}
 :is([data-page=ClassDetail],[data-page=SubclassDetail]) main .themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl,[data-page=MonsterDetail] main .bg-card.shadow{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important}
 :is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child:is(.h-64,.h-40){height:auto!important;background:none!important}
 :is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0{display:none}
-:is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0[style*="url("]{display:block;position:relative;height:clamp(190px,30vw,370px);border-radius:14px}
+:is(.themed-card,[data-page=RuleDetail] main .bg-card.shadow-xl)>.relative:first-child>.absolute.inset-0.st-pic{display:block;position:relative;border-radius:14px}
 .themed-card>.relative:first-child>.absolute.bottom-0,[data-page=MonsterDetail] main .relative.h-48>.absolute{position:static;padding:20px 0 0!important}
 .themed-card>.relative:first-child .flex.items-end{align-items:center;gap:18px}
 .themed-card>.relative:first-child .flex.items-end>.flex-shrink-0{width:76px;height:76px;border-width:0!important;border-radius:16px;box-shadow:none!important}
@@ -297,7 +297,7 @@ header.fixed :is(.text-xs,.text-sm){font-size:14px}
 [data-page=RuleDetail] main .bg-card.shadow-xl>.p-4{padding:18px 0 6px!important}[data-page=RuleDetail] main .rounded-2xl.border:has(>.rule-content){padding:0!important;border:0!important;box-shadow:none!important;background:none!important;min-height:0}
 [data-page=RuleDetail] main .rule-content{max-width:none!important}[data-page=RuleDetail] main .rule-content hr{height:1px!important;margin:1.8em 0!important;border:0;background:var(--st-line)!important}
 [data-page=MonsterDetail] main .max-w-5xl{max-width:1400px}
-[data-page=MonsterDetail] main .relative.h-48{height:auto!important;box-shadow:none!important;border-radius:0!important}[data-page=MonsterDetail] main .relative.h-48>img{height:clamp(190px,30vw,350px)!important;border-radius:14px;object-fit:cover}
+[data-page=MonsterDetail] main .relative.h-48{height:auto!important;box-shadow:none!important;border-radius:0!important}[data-page=MonsterDetail] main .relative.h-48>.st-pic{border-radius:14px}
 :is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-gray-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50,.bg-stone-50){background:var(--st-wash)!important;border-color:var(--st-line)!important}
 :is([data-page=MonsterDetail],[data-page=SummonDetail]) main :is(.bg-red-50,.bg-green-50,.bg-blue-50,.bg-amber-50,.bg-purple-50,.bg-violet-50,.bg-emerald-50,.bg-orange-50) :is(p,h2,h3,h4,.uppercase,.text-2xl){color:var(--st-ink)!important}
 [data-page=MonsterDetail] main .bg-card.shadow>.p-6{padding:8px 0!important}

@@ -76,6 +76,9 @@
 .stl-bar{flex:none;display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--st-line);background:var(--st-wash)}.stl-bar h2{margin-left:8px;font-size:20px;font-weight:800;color:var(--st-ink)}
 .stl-bar button{display:inline-flex;align-items:center;gap:4px;min-height:42px;padding:4px 12px;border-radius:8px;font-weight:650;color:var(--st-ink)}.stl-bar button:hover:not(:disabled){background:#e9e4f5}.stl-bar .x{margin-left:auto}
 .stl-pane{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:24px 28px 32px;scrollbar-width:thin}
+.stl-toc{flex:none;border-bottom:1px solid var(--st-line)}.stl-toc summary{padding:10px 22px;font-weight:650;color:var(--st-brand);cursor:pointer}.stl-toc summary:hover{background:var(--st-wash)}
+.stl-toc nav{max-height:min(46vh,380px);overflow-y:auto;overscroll-behavior:contain;padding:0 12px 12px;scrollbar-width:thin}.stl-toc ol{list-style:none;margin:0;padding:0}.stl-toc ol ol{padding-left:26px}
+.stl-toc button{display:flex;align-items:center;gap:9px;width:100%;min-height:40px;padding:6px 10px;border-radius:8px;text-align:left;font-weight:600;color:var(--st-body)}.stl-toc ol ol button{font-weight:500;color:var(--st-soft)}.stl-toc button:hover{background:var(--st-wash);color:var(--st-ink)}
 .stl-entry{color:var(--st-body)}.stl-hero{margin-bottom:18px;border-radius:12px}
 .stl-name{font-size:30px;line-height:1.15;font-weight:850;letter-spacing:-.01em;color:var(--st-ink);margin:0 0 6px;overflow-wrap:anywhere;outline:none!important}
 .stl-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 16px;font-size:17px;color:var(--st-soft)}
@@ -113,7 +116,7 @@ html:has(.stl-over[open]){overflow:hidden}
 }
 @media (max-height:520px){.stl-tools{position:static}}
 @media (prefers-reduced-motion:reduce){.stl *{transition:none!important}}
-@media print{.stl-tools,.stl-side,.stl-tabs,.stl-acts,.stl-bar{display:none}}
+@media print{.stl-tools,.stl-side,.stl-tabs,.stl-acts,.stl-bar,.stl-toc{display:none}}
 .stl-btn[aria-pressed=true]:hover:not(:disabled){background:#2f2a45;border-color:#2f2a45}
 .stl-entry h4.uppercase.tracking-widest{text-transform:none;letter-spacing:0;font-size:20px!important;font-weight:800;color:var(--st-ink)!important}
 .stl-bar .page{display:inline-flex;align-items:center;gap:6px;min-height:42px;margin-left:auto;padding:4px 12px;border-radius:8px;font-weight:650;color:var(--st-brand)}.stl-bar .page:hover{background:#e9e4f5}.stl-bar .page+.x{margin-left:0}

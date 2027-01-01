@@ -125,6 +125,13 @@ def main(out=None):
     O = options(); tp = os.path.join(N, "spell-themes.json"); T = json.loads(read(tp)) if os.path.exists(tp) else None
     if not T: O = [o for o in O if o["id"] != "themes"]   # until the spells have their themes
     new, lib, w = broad.build(os.path.join(N, "broad"), out, rid); warn += w
+    front = {}; classes_ = {c["name"].strip(): c["id"] for p in sorted(glob.glob(os.path.join(out, "Class.json")) + glob.glob(os.path.join(out, "Class.[0-9]*.json"))) for c in json.loads(read(p))}
+    for l in open(os.path.join(N, "broad", "classes.txt"), encoding="utf-8"):
+        if l.startswith("#") or not l.strip(): continue
+        n, *t = [x.strip() for x in l.split(" | ")]
+        if n in classes_ and len(t) == 3: front[classes_[n]] = t
+        else: warn.append(f"classes.txt: no class called {n}")
+    warn += [f"{n} has no short introduction" for n, i in classes_.items() if i not in front]
     B, table_, w = bundles(out, new); warn += w
     ready = ["| What | Converted | Of all |", "| Core rules, weapons, armor, equipment | All | |"] + [f"| {n} | {len(entries[E]) if len(entries.get(E, ())) < len(pub[E]) else 'All'} | {len(pub[E])} |" for E, n in READY if E in entries]
     todo = [n.lower() for E, n in READY if E not in entries]
@@ -171,7 +178,7 @@ def main(out=None):
     for p in glob.glob(os.path.join(out, "next-[A-Z]*.json")): os.remove(p)
     for E in entries: dump(f"next-{E}.json", entries[E])
     sw = [{"id": o["id"], "n": o["n"], "on": o["on"], "short": o["short"], "house": o["house"], "pages": [ids[k] for k in o["pages"]], "rep": o.get("replaces", []), "not": o.get("not", []), "needs": o.get("needs", [])} for o in O]
-    dump("next.json", {"rules": rules, "hide": sorted(set(hide)), "power": power, "options": sw, "bundles": B, "library": lib, "ids": {E: sorted(entries[E]) for E in entries}}); dump("next-glossary.json", G); dump("next-new.json", new)
+    dump("next.json", {"rules": rules, "hide": sorted(set(hide)), "power": power, "options": sw, "bundles": B, "library": lib, "front": front, "ids": {E: sorted(entries[E]) for E in entries}}); dump("next-glossary.json", G); dump("next-new.json", new)
     print(f"New rules: {len(rules)} pages, {len(set(hide))} older pages hidden, {len(G)} tooltips, {sum(map(len, entries.values()))} rewritten entries, {len(new['Heritage'])} broad heritages, {len(new['Subclass'])} Callings.")
     for w in warn: print("  !", w)
 

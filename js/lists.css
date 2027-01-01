@@ -118,3 +118,7 @@ html:has(.stl-over[open]){overflow:hidden}
 .stl-entry h4.uppercase.tracking-widest{text-transform:none;letter-spacing:0;font-size:20px!important;font-weight:800;color:var(--st-ink)!important}
 .stl-bar .page{display:inline-flex;align-items:center;gap:6px;min-height:42px;margin-left:auto;padding:4px 12px;border-radius:8px;font-weight:650;color:var(--st-brand)}.stl-bar .page:hover{background:#e9e4f5}.stl-bar .page+.x{margin-left:0}
 @container (max-width:460px){.stl-bar button:not(.x) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+
+/* the top of a class page: what it is in three lines, and long parts folded away */
+.nx-front p{margin:.2rem 0;color:var(--st-body,#374151)}.nx-front .hook{font-size:1.2rem;font-weight:650;color:var(--st-ink,#1f2937);margin-bottom:.4rem}
+.nx-more>summary{cursor:pointer;display:inline-block;padding:.6rem 1rem;border-radius:.75rem;border:1px solid #c4b5fd;color:#5b21b6;font-weight:700;background:#fff}.nx-more>summary:hover{background:#f5f3ff}.nx-more[open]>summary{margin-bottom:1rem}

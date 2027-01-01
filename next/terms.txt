@@ -100,4 +100,4 @@ Parrying | parrying(?! immunity) | 17 | Once each round, add an Expertise Die to
 Loading | loading | 17 | After a shot, spend 1 AP to reload.
 Vicious | vicious | 17 | It gets a Critical Hit on a 19 or 20.
 Legendary Resistance | legendary resistances? | 15 | Older text: use the Boss rule. It can end an effect on itself by losing 10% of its Hit Points.
-Multiattack | multiattack | 15 | Older text: the whole routine costs the monster 2 AP.
+Multiattack | multiattack | 15 | The whole routine costs the monster 2 AP. ~ One attack alone costs 1 AP, once a turn, and not on a turn it uses Multiattack.

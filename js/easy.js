@@ -1,17 +1,18 @@
-/* Breaks long text into short paragraphs and bullet points while it is shown. Every word stays, in the same
+/* Breaks long text into short paragraphs while it is shown. Only real lists (choices, or the results of one roll) get
+   bullet points, always under the sentence that leads into them, and written lists show which points belong together. Every word stays, in the same
    order; nothing here is saved. js/theme.js calls easyRead(box) on each piece of entry text, never on editors. */
 (() => {
 const LONG = 45, BLOCKY = "p,ul,ol,table,h1,h2,h3,h4,h5,h6,div,blockquote,br,img,hr";
 const ABBR = /(?:\b(?:vs|etc|ft|lb|lbs|oz|Mr|Mrs|Ms|Dr|St|No|pg|e\.g|i\.e|approx)|\b[A-Z])\.$/;
 const n = s => (s.match(/\S+/g) || []).length;
 /* what happens on a success or a failure, the limit on use, what grows with level */
-const OUT = /^(?:On (?:a|an) (?:successful|failed|success|failure|critical|hit|miss|natural|\d)|On each|If (?:it|they|he|she|you|the [\w' -]{2,30}|a [\w' -]{2,30}) (?:fails?|succeeds?)\b|If the [\w'’ ]{0,30}?(?:save|saving throw|check|attack)[\w ]{0,8}(?:fails|succeeds|hits|misses|successful)|(?:A|An|Any|Each) [\w' -]{2,30}?(?:that|who|which) (?:fails|succeeds)|With a (?:success|fail)|Success:|Failure:)/i;
+const OUT = /^(?:On (?:a|an) (?:successful|failed|success|failure|critical|hit|miss|natural|\d)|If (?:it|they|he|she|you|the [\w' -]{2,30}|a [\w' -]{2,30}) (?:fails?|succeeds?)\b|If the [\w'’ ]{0,30}?(?:save|saving throw|check|attack)[\w ]{0,8}(?:fails|succeeds|hits|misses|successful)|(?:A|An|Any|Each) [\w' -]{2,30}?(?:that|who|which) (?:fails|succeeds)|With a (?:success|fail)|Success:|Failure:)/i;
 const END = /^(?:Once (?:you(?:['’]ve| have)?|this|it)(?: \w+)? (?:use|used|do|done)|You (?:can|may) (?:only )?use (?:this|it) |You can['’]?t use (?:this|it) again|You (?:regain (?!(?:a number of )?hit points)|must finish)|This (?:effect|spell|feature) (?:ends|lasts)|The (?:effect|spell) ends|After (?:you use|using) this|When you use this (?:feature|ability|trait) again)/i;
 const GROW = /^(?:At Higher Levels|(?:At|Starting at|Beginning at|When you reach|Upon reaching|Once you reach) (?:\d+(?:st|nd|rd|th)|level)|(?:This|The|Your) [\w' ]{2,30} (?:increases?|improves?) (?:to|by|when|at)|When you cast this spell (?:using|with|at) )/i;
-/* game rules get bullet points, story text gets short paragraphs */
-const RULE = /\b(?:DC|saving throw|damage|hit points|action|reaction|feet|advantage|proficien\w+|spell slot|you can|you may|you gain|can['’]?t|must|until|rounds?|check|bonus|AC)\b/i;
 /* a sentence that leans on the one before it stays with it */
 const LEAN = /^(?:This|These|That|Those|It|Its|They|Their|He|She|However|For (?:example|instance)|But|And|Or|So|Such|Likewise|Similarly|Then|Doing so|In this case|In addition to this)\b/;
+/* a new roll starts a new set of results */
+const AGAIN = /\bmakes? (?:a|an|another) [^.]{0,60}?(?:check|saving throw|save|attack)\b/i;
 const kind = s => OUT.test(s) ? "out" : END.test(s) ? "end" : GROW.test(s) ? "grow" : "";
 
 function sentences(t) {
@@ -37,18 +38,22 @@ function plan(t) {
   S.forEach(s => { s.k = s.k || kind(s.x); s.w = n(s.x); s.o = options(t, s); });
   const outs = S.filter(s => s.k === "out").length; if (n(t) < LONG && outs < 2 && !S.some(s => s.o)) return null;
   const shut = () => { if (g) out.push(g); g = null; };
-  const rules = S.filter(s => RULE.test(s.x)).length, list = n(t) >= LONG && S.length > 3 && rules > 2 && rules / S.length > .6; let hit = false;
-  S.forEach((s, i) => {
-    if (s.o) { shut(); out.push({ t: "p", a: s.o.intro[0], b: s.o.intro[1] }, { t: "ul", items: s.o.items }); return; }
-    if (s.k === "end" || s.k === "grow") hit = false; else if (s.k === "out") hit = true;
-    if (hit && (g && g.t === "ul" || outs > 1 || S[i + 1] && !S[i + 1].k) || list && i && !s.k) {
-      if (!g || g.t !== "ul") { if (!g || !LEAN.test(s.x) || s.k) { shut(); g = { t: "ul", items: [], w: 0 }; } }
-      if (g.t === "ul") { const last = g.items[g.items.length - 1]; if (last && !s.k && LEAN.test(s.x) && g.w + s.w < LONG) { last[1] = s.b; g.w += s.w; } else { g.items.push([s.a, s.b]); g.w = s.w; } return; }
+  for (let i = 0; i < S.length; i++) {
+    const s = S[i];
+    if (s.o) { shut(); out.push({ t: "p", a: s.o.intro[0], b: s.o.intro[1] }, { t: "ul", items: s.o.items }); continue; }
+    if (s.k === "out") {   /* each result of one roll is a point; what follows from a result stays inside its point */
+      const items = [[s.a, s.b]]; let j = i + 1;
+      for (; j < S.length; j++) {
+        const q = S[j], last = items[items.length - 1]; if (q.o) break; if (q.k === "out") { items.push([q.a, q.b]); continue; }
+        if (q.k || AGAIN.test(q.x)) break; let n = j; while (n < S.length && n < j + 3 && !S[n].k && !S[n].o && !AGAIN.test(S[n].x)) n++;
+        if (LEAN.test(q.x) || n < S.length && S[n].k === "out") last[1] = q.b; else break;
+      }
+      if (items.length > 1) { shut(); out.push({ t: "ul", items }); i = j - 1; continue; }
     }
-    if (g && g.t === "ul") shut();
-    if (g && (s.k && s.k !== g.k || g.w + s.w > LONG && g.w > 9)) shut();
+    /* everything else stays as sentences, and one that leans on the last never starts a paragraph */
+    if (g && (s.k && s.k !== g.k && s.k !== "out" || g.w + s.w > (LEAN.test(s.x) ? 2 * LONG : LONG) && g.w > 9)) shut();
     if (g) { g.b = s.b; g.w += s.w; } else g = { t: "p", a: s.a, b: s.b, w: s.w, k: s.k };
-  }); shut();
+  } shut();
   /* a list needs two points */
   for (let i = 0; i < out.length; i++) if (out[i].t === "ul" && out[i].items.length < 2) { const [a, b] = out[i].items[0], x = t.slice(a, b).trim(); out[i] = { t: "p", a, b, w: n(x), k: kind(x) }; }
   /* no tiny leftovers */
@@ -78,12 +83,30 @@ function leaf(e) {
   if (squash(f.textContent) !== squash(t)) return;
   if (li) e.replaceChildren(f); else e.replaceWith(f);
 }
+/* lists as written: a point that only continues the one before it goes inside it */
+const label = l => { const x = [...l.childNodes].find(y => y.nodeType !== 3 || y.data.trim()); if (x && x.nodeName === "P") return label(x); return x && /^(?:B|STRONG)$/.test(x.nodeName) && (/[:.]\s*$/.test(x.textContent) || /^\s*[:.]/.test(x.nextSibling ? x.nextSibling.textContent : "")) ? x.textContent.replace(/[^\w ]/g, "").trim() : ""; };
+const TAIL = /^(?:Limit|Uses?|Growth|Edge case|Duration|Lasts|Later|Ends?|Recharge|Concentration|Recovery|Higher levels?|At higher levels?|In play)$/i;
+function nest(u, under) {
+  const L = [...u.children]; if (L.length < 2 || u.hasAttribute("data-ez") || u.className || L.some(l => l.tagName !== "LI" || l.className || own(l))) return;
+  const before = u.previousElementSibling, led = under !== undefined ? under : !!before && /:\s*$/.test(before.textContent), tx = l => l.textContent.trim();
+  for (let i = 0; i < L.length; i++) {
+    const l = L[i], mine = label(l), ask = /:$/.test(tx(l)) && tx(l).length > 15, kids = [];
+    if (l.querySelector("ul,ol")) continue;
+    if (ask) { const named = L[i + 1] && !!label(L[i + 1]); for (let j = i + 1; j < L.length && !!label(L[j]) === named && !TAIL.test(label(L[j])); j++) kids.push(L[j]); }
+    else if (mine) for (let j = i + 1; j < L.length && !label(L[j]) && !(/^(?:On an? |Hit|Miss|Fail|Succe)/i.test(mine) && OUT.test(tx(L[j]))); j++) kids.push(L[j]);
+    else if (!led && /[.!?]$/.test(tx(l))) for (let j = i + 1; j < L.length && !label(L[j]) && LEAN.test(tx(L[j])) && !L[j].querySelector(BLOCKY); j++) { l.append(" ", ...L[j].childNodes); L[j].remove(); i = j; }
+    if (!kids.length) continue; i += kids.length;
+    if (kids.length === 1 && !ask) { const p = document.createElement("p"); p.setAttribute("data-ez", ""); p.append(...kids[0].childNodes); kids[0].remove(); l.append(p); continue; }
+    const v = document.createElement("ul"); v.append(...kids); nest(v, ask); v.setAttribute("data-ez", ""); l.append(v);
+  }
+}
 const squash = s => s.replace(/\s+/g, "");
 const fixed = new WeakMap();
 const own = e => { for (const k in e) if (k.startsWith("__reactProps$")) return e[k]; return null; };
 window.easyRead = box => {
   const l = box.innerHTML.length; if (fixed.get(box) === l) return; const mine = own(box);
   if (!mine || mine.dangerouslySetInnerHTML) {   /* text the page builder still manages is left alone */
+    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) nest(u);
     for (const e of box.querySelectorAll("p,li")) if (!e.closest("table,[data-ez],h1,h2,h3,h4") && !own(e)) leaf(e);
     if (!box.querySelector(BLOCKY)) leaf(box);
   }

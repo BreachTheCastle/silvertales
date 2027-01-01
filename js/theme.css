@@ -211,7 +211,7 @@ main .school-chip-tome{font-size:11.5px!important;letter-spacing:.02em;padding:2
 #st-tip .h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
 #st-tip .h b{font-size:16.5px;color:var(--st-ink)}#st-tip .h span{font-size:13px;color:var(--st-soft)}
 #st-tip ul{list-style:disc;margin:0;padding-left:1.15em}#st-tip li{margin:.28em 0}#st-tip li::marker{color:#a99fc4}
-#st-tip ul:has(>li:only-child){list-style:none;padding:0}
+#st-tip p{margin:0 0 .45em}#st-tip section+section{margin-top:13px;padding-top:12px;border-top:1px solid var(--st-line)}@media (min-width:760px){#st-tip.two:not([hidden]){width:min(660px,calc(100vw - 20px));display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 30px}#st-tip.two section+section{margin-top:0;padding-top:0;border-top:0}}
 #st-tip a{display:inline-block;margin-top:8px;font-weight:650;color:var(--st-brand)}#st-tip a:hover{text-decoration:underline}
 .st-syms{display:inline-flex;gap:5px;margin-left:10px;vertical-align:-.12em}dd .st-syms{margin:0 7px 0 0}
 .st-sym{display:inline-grid;place-items:center;width:28px;height:28px;padding:0;border:1.5px solid var(--st-line);border-radius:8px;background:var(--st-paper);color:var(--st-ink);cursor:help}.st-sym svg{width:15px;height:15px;fill:currentColor}
@@ -319,7 +319,7 @@ main .grid>*,main [class*="space-y-"]>*{min-width:0}
 @media (min-width:1100px){[data-page=ClassDetail] main .overflow-x-auto>table :is(th,td){padding-left:10px;padding-right:10px}[data-page=ClassDetail] main .overflow-x-auto>table :is(th,td):not(:nth-child(3)){min-width:0!important}}
 /* text broken into short pieces by js/easy.js */
 ul[data-ez]{list-style:disc!important;margin:6px 0 12px!important;padding-left:22px!important}ul[data-ez]>li{margin:4px 0!important;padding-left:2px}ul[data-ez]>li::marker{color:var(--st-accent,#6d28d9)}
-p[data-ez]{margin:0 0 10px!important}li>p[data-ez]:last-child{margin-bottom:0!important}.ez-k{font-weight:700;color:var(--st-ink)}
+p[data-ez]{margin:0 0 10px!important}li>p[data-ez]:last-child{margin-bottom:0!important}.ez-k{font-weight:700;color:var(--st-ink)}li>p[data-ez]{margin-top:4px!important}ul[data-ez] ul[data-ez],li>ul[data-ez]{margin:5px 0 8px!important;list-style:circle!important}
 
 /* Medium lines: about 80 letters */
 html[data-r-line=med]:is([data-page=ClassDetail],[data-page=SubclassDetail],[data-page=SummonDetail]) main>div{max-width:820px}html[data-r-line=med][data-page=RuleDetail] main>div{max-width:900px}html[data-r-line=med][data-page=MonsterDetail] main .max-w-5xl{max-width:900px}

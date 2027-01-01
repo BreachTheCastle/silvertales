@@ -10,16 +10,16 @@ The Tinkerer | Gnome | Tinker Gnome | Inventor | Artificer, Wizard, Warcaster | 
 The Woodland Trickster | Gnome | Forest Gnome | Entertainer | Bard, Sorcerer, Rogue | You make lights dance for travelers, and you listen to what they say.
 The Chosen Warrior | Orc | Stoic Orc | Soldier | Berserker, Fighter, Herald | You fought in a war you no longer believe in. You still know how.
 The Wild One | Orc | Wildling | Beast Friend | Druid, Ranger, Berserker | Wolves come when you call. People mostly don't.
-The Dragon's Heir | Dragonkin | Dragonbound | Noble | Sorcerer, Herald, Fighter | A dragon rules your clan, and you carry its name. You don't agree with it.
-The Secret Believer | Dragonkin | Dragoncult | Cultist | Warlock, Sorcerer, Cleric | You were raised to serve a sleeping dragon. You got out. It remembers.
-The Street Survivor | Goblinkin | Packmate | Urchin | Rogue, Ranger, Adept | You and your pack shared everything. Now you need a new pack.
-The Wandering Cat | Catfolk | Nomad | Explorer | Rogue, Adept, Ranger | You've never slept in the same place for a month. There's always another hill.
-The Swamp Guide | Scalefolk | Villager | Farmer | Druid, Ranger, Fighter | You know what is safe to eat and what is waiting to eat you.
+The Dragon's Heir | Dragonborn | Dragonbound | Noble | Sorcerer, Herald, Fighter | A dragon rules your clan, and you carry its name. You don't agree with it.
+The Secret Believer | Dragonborn | Dragoncult | Cultist | Warlock, Sorcerer, Cleric | You were raised to serve a sleeping dragon. You got out. It remembers.
+The Street Survivor | Goblin | Packmate | Urchin | Rogue, Ranger, Adept | You and your pack shared everything. Now you need a new pack.
+The Wandering Cat | Tabaxi | Nomad | Explorer | Rogue, Adept, Ranger | You've never slept in the same place for a month. There's always another hill.
+The Swamp Guide | Lizardfolk | Villager | Farmer | Druid, Ranger, Fighter | You know what is safe to eat and what is waiting to eat you.
 The Touched by Heaven | Planetouched | Circusfolk | Famous Face | Bard, Sorcerer, Warlock | There's something not quite mortal in your blood. The crowd loves it.
 The High Flyer | Birdfolk | Nomad | Aeronaut | Ranger, Adept, Rogue | The ground is where things go wrong.
-The Gentle Giant | Giantkin | Goliath | Laborer | Berserker, Fighter, Druid | You carry what others can't, and you try not to break anything.
-The Walking Tree | Plantfolk | Grovekept | Hermit | Druid, Cleric, Witch | You were planted, not born. Your grove sent you to find out why others are dying.
-The Sea's Child | Waterfolk | Islander | Sailor | Bard, Druid, Rogue | The sea is your home, and every ship is a story.
-The Made One | Madefolk | Construct-Kin | Amnesiac | Fighter, Warcaster, Artificer | Somebody built you for a purpose. You can't remember it, and you're not sure you want to.
-The Child of Night | Undying | Noble Court | Haunted | Warlock, Rogue, Witch | One of your parents still writes to you. You haven't opened the letters.
-The Labyrinth's Student | Hornfolk | Collegiate | Archaeologist | Wizard, Fighter, Scholar | You love a good ruin. You never get lost in one.
+The Gentle Giant | Half-Giant | Goliath | Laborer | Berserker, Fighter, Druid | You carry what others can't, and you try not to break anything.
+The Walking Tree | Dryadborn | Grovekept | Hermit | Druid, Cleric, Witch | You were planted, not born. Your grove sent you to find out why others are dying.
+The Sea's Child | Merfolk | Islander | Sailor | Bard, Druid, Rogue | The sea is your home, and every ship is a story.
+The Made One | Constructed | Construct-Kin | Amnesiac | Fighter, Warcaster, Artificer | Somebody built you for a purpose. You can't remember it, and you're not sure you want to.
+The Child of Night | Dhampir | Noble Court | Haunted | Warlock, Rogue, Witch | One of your parents still writes to you. You haven't opened the letters.
+The Labyrinth's Student | Minotaur | Collegiate | Archaeologist | Wizard, Fighter, Scholar | You love a good ruin. You never get lost in one.

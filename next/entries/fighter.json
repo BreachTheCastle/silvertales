@@ -664,7 +664,7 @@
     "spell_ability_table_v2": null,
     "feature_connections": [],
     "name": "Ability Score Improvement",
-    "description": "<p>Increase one ability score by 2, or two ability scores by 1. You can't go above 20 this way.</p>",
+    "description": "<p>Increase one ability score by 2, or two ability scores by 1. You can't go above 20 this way. Or take a feat instead.</p><p>You get this again at 8th, 12th, 16th and 19th level.</p>",
     "spell_ability_tables": [],
     "choices": [],
     "optional_rules": [],

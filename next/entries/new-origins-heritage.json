@@ -1,0 +1,772 @@
+[
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "2ffca2f67da474857ed314fc",
+   "name": "Faun",
+   "speed": "Your Speed is 6 Spaces.",
+   "traits": [
+    {
+     "name": "Fey Blood",
+     "description": "<p>You are fey, not humanoid. You gain an Expertise Die on saves against being Charmed, and magic can't put you to sleep.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Goat Legs",
+     "description": "<p>You jump your full distance without a run-up. You also gain an Expertise Die on checks to climb or keep your balance on steep or rocky ground.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Reveler",
+     "description": "<p>You gain proficiency in either Performance or Persuasion.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Faun Gifts",
+     "prerequisites": "",
+     "description": "<p>Every faun loves a feast, but each brings something different to it. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Great Horns",
+       "description": "<p><em>Your horns are heavy, curled and ready.</em></p><p><strong>Horns.</strong> Your unarmed Strikes can use your horns. They deal 1d6 + your Strength modifier Bludgeoning damage, and you don't need a free hand.</p><p><strong>Charge.</strong> Once each turn, when you Move at least 3 Spaces straight toward a creature and then hit it with your horns, you deal 1d6 extra damage. This becomes 2d6 at 11th level.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Wild Pipes",
+       "description": "<p><em>You play, and the woods play along.</em></p><p>You know the <em>minor illusion</em> cantrip. From 3rd level, you can also cast <em>hideous laughter</em>, and from 5th level <em>sleep</em>. You can cast each of these two once per Long Rest for no Mana and without material components. Your spellcasting ability for these is Intelligence, Wisdom or Charisma, chosen when you gain this gift.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Fey Hide",
+       "description": "<p><em>Only cold iron really bites you.</em></p><p>When a weapon that isn't made of cold iron damages you, you take 2 less damage. At 11th level, you take 4 less instead.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Faun Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Woodland Runner",
+       "description": "<p>You have +2 Speed. Plants, mud, rocks and other natural Difficult Terrain don't cost you extra movement.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Borrowed Face",
+       "description": "<p>You can cast <em>alter self</em> on yourself as often as you like, for no Mana and without components, but only to look like a human or an elf. You always take the same human or elf shape, which you choose when you gain this gift.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Spell-Shy",
+       "description": "<p>Magic slides off you. You gain an Expertise Die on saves against spells.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "5bd60941bfd5ce6b09565283",
+   "name": "Sprite",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Fey Blood",
+     "description": "<p>You are fey, not humanoid. You gain an Expertise Die on saves against being Charmed, and magic can't put you to sleep.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Underfoot",
+     "description": "<p>You can move through the Space of any creature larger than you, and end your Move there. While you share a larger creature's Space, it gives you Half Cover against everyone else.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Magic to the Fingertips",
+     "description": "<p>Your weapon attacks and unarmed Strikes count as magical.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Moonlit Eyes",
+     "description": "<p>Dark counts as Dim for you within 6 Spaces.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Sprite Gifts",
+     "prerequisites": "",
+     "description": "<p>Your family decides what you look like and what you can do. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Pixie",
+       "description": "<p><em>You have bright wings, and the nerve to use them.</em></p><p><strong>Flight.</strong> You have a flying Speed of 6 Spaces while you aren't wearing medium or heavy armor. Before 5th level, land by the end of each Move or you fall.</p><p><strong>Stronger with practice.</strong> From 5th level, you can stay in the air for 3 rounds in a row. After that you gain 1 Fatigue at the end of each round until you land. This Fatigue goes away at the end of a Short Rest.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Grig",
+       "description": "<p><em>You have the back legs of a cricket, and you never travel without a tune.</em></p><p><strong>Cricket Legs.</strong> You jump twice as far and twice as high as normal, without a run-up.</p><p><strong>Chirp.</strong> You know the <em>minor illusion</em> cantrip, but you can only make sounds with it. Your spellcasting ability for it is Charisma.</p><p><strong>Fiddler.</strong> You gain proficiency with one musical instrument of your choice.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Glowing Sprite",
+       "description": "<p><em>You shine like a lantern.</em></p><p><strong>Inner Light.</strong> You give off Bright Light for 4 Spaces and Dim Light for 4 more. On your turn, you can turn it on or off or change its color for no AP.</p><p><strong>Flash ◆◆.</strong> Once per Short Rest, you can flare. Each creature you choose within 2 Spaces that can see you makes a Constitution save (DC 8 + your Proficiency Bonus + your Charisma modifier). If it fails, it is Blinded until the end of its next turn.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Night Flitter",
+       "description": "<p><em>You have the ears of a bat, and a bat's opinion of daylight.</em></p><p><strong>Keen Ears.</strong> You gain proficiency in Perception, and an Expertise Die on Perception checks that use hearing.</p><p><strong>Listen Close.</strong> You always know where a creature within 3 Spaces is, even if you can't see it, as long as you can hear and it isn't completely silent.</p><p><strong>Bat Talk.</strong> You can speak with bats.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Corgi Rider",
+       "description": "<p><em>Everyone else rides horses. They are missing out.</em></p><p><strong>Faithful Corgi.</strong> You have a corgi that is strong enough to carry you. It uses the numbers of a Mastiff, and it obeys you in and out of fights. If it dies, another corgi finds you when you next take a Long Rest.</p><p><strong>Born Rider (no AP).</strong> Once each turn, you can get on or off your corgi without using movement. While you ride it, attacks that would hit it hit you instead, if you want them to.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Sprite Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Hero's Wings",
+       "description": "<p>You have a flying Speed of 6 Spaces, even in medium or heavy armor. If you already had a flying Speed from this heritage, it becomes 8 Spaces. You can stay in the air as long as you like, and flying no longer gives you Fatigue.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Gone in a Blink",
+       "description": "<p>You can cast <em>invisibility</em> on yourself for no Mana and without components, a number of times equal to half your Proficiency Bonus. All uses return on a Long Rest.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "A Thousand Years of Gossip",
+       "description": "<p>You have been around for a long time, and you listened. You gain proficiency in History and Culture. Once per Long Rest, when you fail a check to recall or find out something, you can succeed instead.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "fb616afe2d9355242d0bc9cd",
+   "name": "Turtlefolk",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Shell",
+     "description": "<p>Your shell protects you. While you aren't wearing armor, your AC is 14 + your Dexterity modifier (at most +2). You can use a shield with this. You can't wear heavy armor.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Retract ◆◆",
+     "description": "<p>You pull yourself into your shell. While you are inside, you have +4 AC and Advantage on Strength and Constitution saves. Your Speed is 0, you have Disadvantage on Dexterity saves, and you can't attack, cast spells or use your Reaction. Coming out costs ◆.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Hold Breath",
+     "description": "<p>You can hold your breath for 1 hour.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Turtlefolk Gifts",
+     "prerequisites": "",
+     "description": "<p>Where your family lived has shaped your body. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Snapper",
+       "description": "<p><em>You bite first and apologize later.</em></p><p><strong>Beak.</strong> Your unarmed Strikes can use your beak. They deal 1d8 + your Strength modifier Piercing damage, and you don't need a free hand.</p><p><strong>Hold On (no AP).</strong> Once each turn, when you hit a creature no larger than you with your beak, you can clamp down. It makes a Strength save against your Maneuver DC. If it fails, it is Grappled. You can't bite anyone else while you hold it.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Swimmer",
+       "description": "<p><em>On land you plod. In the water you fly.</em></p><p>You have a swimming Speed of 8 Spaces, and you gain proficiency in Athletics. Being underwater never gives you Disadvantage on attacks.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Burrower",
+       "description": "<p><em>Your people dig their homes, and your claws are made for it.</em></p><p><strong>Dig.</strong> You have a burrowing Speed of 2 Spaces through sand, earth and mud, but not through rock.</p><p><strong>Claws.</strong> Your unarmed Strikes can use your claws. They deal 1d6 + your Strength modifier Slashing damage.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Desert Walker",
+       "description": "<p><em>The sun has never beaten a tortoise.</em></p><p><strong>Sun-Baked.</strong> You gain an Expertise Die on saves against Fatigue, and hot weather doesn't harm you.</p><p><strong>Cool Inside.</strong> While you are inside your shell, you resist Fire damage.</p><p><strong>Carry Your Water.</strong> You can go for 7 days without water.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Turtlefolk Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Shell Expert ↺",
+       "description": "<p>When a creature you can see hits you with a melee attack, you turn your shell into it. Add your Proficiency Bonus to your AC against that attack, which can make it miss. If it misses, you can move 1 Space without triggering opportunity attacks.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Ancient Shell",
+       "description": "<p>Your shell has grown as hard as stone. While you aren't wearing armor, your AC is 16 + your Dexterity modifier (at most +2).</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Room for Two",
+       "description": "<p>When you use Retract, you can shelter one ally next to you. Until you come out, that ally has Three-quarters Cover while they stay next to you.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "95f2c1f55d9618507c706ebe",
+   "name": "Foxfolk",
+   "speed": "Your Speed is 6 Spaces.",
+   "traits": [
+    {
+     "name": "Two Shapes ◆◆",
+     "description": "<p>You change from your fox shape to your human shape or back. Your human shape always looks the same. Your numbers and your equipment stay as they are. You stay in a shape for as long as you like, and you return to your true shape if you die. You gain an Expertise Die on Deception checks to pass as human.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Light Feet",
+     "description": "<p>You gain proficiency in Acrobatics.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Fox's Bite",
+     "description": "<p>In your fox shape, your unarmed Strikes can use your teeth. They deal 1d4 + your Strength or Dexterity modifier Piercing damage, and you don't need a free hand.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Moonlit Eyes",
+     "description": "<p>Dark counts as Dim for you within 6 Spaces.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Foxfolk Gifts",
+     "prerequisites": "",
+     "description": "<p>Foxfolk are all clever, but not in the same way. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Fox Magic",
+       "description": "<p><em>Little lights dance around your paws.</em></p><p>You know the <em>dancing lights</em> cantrip. From 3rd level, you can cast <em>charm person</em> once per Long Rest for no Mana and without material components. Your spellcasting ability for these is Intelligence, Wisdom or Charisma, chosen when you gain this gift.</p><p><strong>Silver Tongue.</strong> Creatures have −1 on saves against your enchantment spells.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Quick Change",
+       "description": "<p><em>Blink, and you're someone else.</em></p><p><strong>Fast.</strong> Two Shapes costs you ◆ instead of ◆◆.</p><p><strong>Startling.</strong> Once per Short Rest, when you change shape next to a creature that can see you, you have Advantage on your next attack roll or Deception check against it this turn.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Good Company",
+       "description": "<p><em>People tell you things, and they're glad they did.</em></p><p><strong>Charmer.</strong> You gain proficiency in Persuasion.</p><p><strong>Easy Friend.</strong> When you succeed on a Persuasion check to win a creature over, it has Disadvantage on Insight checks against you for 24 hours. During that time, you gain an Expertise Die on your Charisma checks with it.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Foxfolk Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Perfect Likeness",
+       "description": "<p>When you use Two Shapes, you can take the shape of any human you have met instead of your usual one. You gain an Expertise Die on Deception checks to pass as that person, even in front of people who know them.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Many Tails",
+       "description": "<p>A second tail grows beside your first, and then a third. You can cast <em>disguise self</em>, <em>invisibility</em> and <em>suggestion</em> once each per Long Rest, for no Mana and without material components. Your spellcasting ability for these is Intelligence, Wisdom or Charisma, chosen when you gain this gift.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Ghosts of the Clan",
+       "description": "<p>The spirits of your elders look out for you. Once per Long Rest, when you fail an Intelligence, Wisdom or Charisma save, you can succeed instead.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "ff4be484fd945cba0867d3ea",
+   "name": "Monkeyfolk",
+   "speed": "Your Speed is 6 Spaces.",
+   "traits": [
+    {
+     "name": "Born Climber",
+     "description": "<p>You climb at your full Speed.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Gripping Tail",
+     "description": "<p>Your tail can carry up to 10 pounds, open a door, or take a small item from your pack or belt. Once each turn, you can do one of these things for no AP. Your tail can't hold a weapon or a shield.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Nimble",
+     "description": "<p>You gain proficiency in either Acrobatics or Stealth.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Monkeyfolk Gifts",
+     "prerequisites": "",
+     "description": "<p>Your family's forest taught you its own lessons. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Tree Hanger",
+       "description": "<p><em>You do your best work upside down.</em></p><p><strong>Hang (no AP).</strong> When there is a sturdy branch, beam or rope within your reach, you can hang from it by your tail. While you hang, your hands are free, you ignore Difficult Terrain on the ground, and you can't be knocked Prone. You gain an Expertise Die on saves against being moved.</p><p><strong>Drop In.</strong> When you drop at least 2 Spaces onto or next to a creature, you take no damage from the first 4 Spaces of the fall, and you gain an Expertise Die on your first attack against it that turn.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Whitecape",
+       "description": "<p><em>You have a great pale mane, and you don't step back.</em></p><p><strong>Stand Firm.</strong> You have Advantage on saves against being pushed or knocked Prone.</p><p><strong>Loud and Proud.</strong> You gain proficiency in Intimidation.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Tree Stranger",
+       "description": "<p><em>You grew up among books and streets, and climbing is something you read about.</em></p><p><strong>Book Learning.</strong> You gain proficiency in two of the following skills: Arcana, Culture, History, Nature or Religion. You gain an Expertise Die on checks with one of them.</p><p><strong>Out of Practice.</strong> Born Climber gives you a climbing Speed of 3 Spaces instead.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Monkeyfolk Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "King of the Canopy",
+       "description": "<p>Your climbing Speed is 2 Spaces faster, and you can climb difficult surfaces, even ceilings, without a check. Opportunity attacks against you have Disadvantage while you climb, jump or hang.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Fifth Hand",
+       "description": "<p>Your tail is as good as a hand. It can carry up to 30 pounds, and it can hold a shield or a Light weapon. It doesn't give you extra Strikes.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Great Whitecape ◆",
+       "description": "<p>Once per Short Rest, you beat your chest and roar. Each creature you choose within 3 Spaces makes a Wisdom save (DC 8 + your Proficiency Bonus + your Strength or Charisma modifier). If it fails, it is Frightened of you until the end of your next turn.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "a068d2ecb9c6f600f17fd6a3",
+   "name": "Batfolk",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Echolocation",
+     "description": "<p>You have Blindsight for 2 Spaces: you notice everything there without needing your eyes. It doesn't work while you are Deafened or in magical silence. You also gain an Expertise Die on Perception checks that use hearing.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Darkvision",
+     "description": "<p>Dark counts as Dim for you within 12 Spaces.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Day Sleeper",
+     "description": "<p>You gain proficiency in Stealth. In direct sunlight, you have Disadvantage on Perception checks that use sight.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Batfolk Gifts",
+     "prerequisites": "",
+     "description": "<p>Batfolk families are as different as the caves they sleep in. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Leather Wings",
+       "description": "<p><em>Your arms are wings, and the night is yours.</em></p><p><strong>Flight.</strong> You have a flying Speed of 6 Spaces while you aren't wearing medium or heavy armor. Before 5th level, land by the end of each Move or you fall.</p><p><strong>Stronger with practice.</strong> From 5th level, you can stay in the air for 3 rounds in a row. After that you gain 1 Fatigue at the end of each round until you land. This Fatigue goes away at the end of a Short Rest.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Deep Bat",
+       "description": "<p><em>Your family gave up the sky long ago and went down instead.</em></p><p><strong>Cave Claws.</strong> You climb at your full Speed. Your unarmed Strikes can use your claws, which deal 1d6 + your Strength or Dexterity modifier Slashing damage.</p><p><strong>Drift.</strong> You take no damage from falling while you are conscious.</p><p><strong>Deep Eyes.</strong> Dark counts as Dim for you within 24 Spaces.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Blood Drinker",
+       "description": "<p><em>It's not as bad as it sounds. It's fairly bad.</em></p><p><strong>Fangs.</strong> Your unarmed Strikes can use your fangs. They deal 1d6 + your Strength or Dexterity modifier Piercing damage, and you don't need a free hand.</p><p><strong>Sip.</strong> Once each turn, when you damage a living creature with your fangs, you gain Temporary Hit Points equal to your Proficiency Bonus.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Screecher",
+       "description": "<p><em>You have a voice that loosens teeth.</em></p><p><strong>Screech ◆◆.</strong> Once per Short Rest, you shriek at one creature within 6 Spaces that can hear you. It makes a Wisdom save (DC 8 + your Proficiency Bonus + your Charisma modifier). If it fails, it is Confused until the end of your next turn.</p><p><strong>Bat Talk.</strong> You can speak with bats.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Batfolk Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Who Needs Eyes",
+       "description": "<p>Your Blindsight reaches 12 Spaces. You have Advantage on saves against effects that work only if you see them, such as a gaze or a visual illusion.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Lord of the Night Sky",
+       "description": "<p>You have a flying Speed of 6 Spaces, even in medium or heavy armor. If you already had a flying Speed from this heritage, it becomes 8 Spaces. You can stay in the air as long as you like, and flying no longer gives you Fatigue.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Foul Bite",
+       "description": "<p>Your bite carries sickness. Your unarmed Strikes can use your fangs, which deal 1d6 + your Strength or Dexterity modifier Piercing damage. Once per Short Rest, when you hit a creature with them, it makes a Constitution save (DC 8 + your Proficiency Bonus + your Constitution modifier). If it fails, it is Poisoned for 1 minute. It repeats the save at the end of each of its turns, and a success ends it.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "0b20a0f8d9d5667a9fd17832",
+   "name": "Hedgefolk",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Iron Stomach",
+     "description": "<p>You have Advantage on saves against being Poisoned, and you resist Poison damage.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Quills",
+     "description": "<p>At the start of each of your turns, each creature that you Grapple or that Grapples you takes 1d4 Piercing damage.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Digger",
+     "description": "<p>You have a burrowing Speed of 4 Spaces through earth and sand, but not through mud, ice or rock. You leave no tunnel behind you unless you take your time.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Sharp Nose",
+     "description": "<p>You gain proficiency in Perception.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Hedgefolk Gifts",
+     "prerequisites": "",
+     "description": "<p>Every burrow needs all kinds. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Bristler",
+       "description": "<p><em>You are difficult to hug.</em></p><p>When a creature next to you hits you with a melee attack, it takes 1d4 Piercing damage. This becomes 2d4 at 5th level and 3d4 at 11th level. Your Quills trait deals the same amount.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Curl Up",
+       "description": "<p><em>When in doubt, be a ball.</em></p><p><strong>Roll Into a Ball ↺.</strong> When you would take damage from an attack or an area, you curl up and resist that damage. You can do this a number of times equal to your Proficiency Bonus. All uses return on a Long Rest, half on a Short Rest.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Burrow Wisdom",
+       "description": "<p><em>The elders taught you the old charms.</em></p><p>You know the <em>druidcraft</em> cantrip. From 3rd level, you can cast <em>speak with animals</em> once per Long Rest for no Mana. Your spellcasting ability for these is Wisdom or Charisma (your choice). You also gain proficiency in either Nature or Medicine.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Hedgefolk Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Ambush from Below",
+       "description": "<p>When you come up out of the ground next to a creature that didn't know where you were, you have Advantage on attacks against it until the end of your turn.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Born to Dig",
+       "description": "<p>Your burrowing Speed is 6 Spaces, and you can dig through mud, ice and loose rock. While you touch the ground, you notice anything that moves on or under it within 6 Spaces.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Shake Off the Venom",
+       "description": "<p>You are immune to Poison damage and can't be Poisoned. Once per Long Rest, you can spend 10 minutes brewing a bitter drink that cures one creature of all poisons and diseases.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "883e8cebf738053d5290ed9b",
+   "name": "Poppet",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Made, Not Born",
+     "description": "<p>You are both a humanoid and a construct. You gain an Expertise Die on saves against poison, disease and being Paralyzed.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Mendable",
+     "description": "<p>Healing magic works on you. When someone casts <em>mending</em> on you, or spends 1 minute working on you with artisan's tools they're proficient with, you can spend one Hit Die. This works once per Short Rest.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Flammable",
+     "description": "<p>When you take Fire damage, you take extra Fire damage equal to your Proficiency Bonus.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Button Eyes",
+     "description": "<p>Dark counts as Dim for you within 12 Spaces.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Poppet Gifts",
+     "prerequisites": "",
+     "description": "<p>What you're made of matters a great deal. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Stuffed",
+       "description": "<p><em>There's nothing in you to break.</em></p><p><strong>Soft Landing.</strong> You take no damage from falling.</p><p><strong>Nothing but Fluff.</strong> When you take Bludgeoning damage, you take less, by an amount equal to your Proficiency Bonus.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Windup",
+       "description": "<p><em>Someone has to turn the key. You can reach it yourself, just about.</em></p><p><strong>No Meals.</strong> You don't need food or water, as long as you are wound up for a minute each day.</p><p><strong>Overwind (no AP).</strong> Once per Short Rest, you wind yourself too tight. Until the end of your turn, your Speed is doubled, and you gain an Expertise Die on attacks and ability checks.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Plaything",
+       "description": "<p><em>Nobody suspects the doll.</em></p><p><strong>Just a Toy.</strong> While you stay still, you look like an ordinary doll. Anyone who has no reason to suspect you takes you for one. Someone who looks closely can make an Investigation check against your passive Deception.</p><p><strong>In the Toy Box.</strong> You can move through the Space of any creature larger than you, and you gain proficiency in Deception.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Ghost in the Doll",
+       "description": "<p><em>Something that had already died moved in.</em></p><p><strong>Cold Inside.</strong> You resist Necrotic damage.</p><p><strong>Old Memories.</strong> You gain proficiency in one skill of your choice, left over from your first life.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Wished to Life",
+       "description": "<p><em>A child loved you so much that you woke up.</em></p><p>You have Advantage on saves against being Charmed or Frightened, and against magic that changes your emotions.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Poppet Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "The Spark Comes Back",
+       "description": "<p>Once per Long Rest, when you drop to 0 Hit Points and aren't killed outright, you have 1 Hit Point instead. Then you can spend any number of Hit Dice at once.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Fireproofed",
+       "description": "<p>Someone finally treated you with the right varnish. You lose the Flammable trait, and you resist Fire damage.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Come Apart ↺",
+       "description": "<p>When you are Grappled or Restrained, or when a melee attack hits you, you fall to pieces and put yourself back together up to 2 Spaces away. You are no longer Grappled or Restrained. If you were hit, you take half damage. You can do this once per Short Rest.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "bab3cd32ab1469b3a08ba171",
+   "name": "Gargoyle",
+   "speed": "Your Speed is 5 Spaces.",
+   "traits": [
+    {
+     "name": "Stone Body",
+     "description": "<p>While you aren't wearing armor, your AC is 13 + your Constitution modifier (at most +3). You can use a shield with this. You need to eat, but magic can't make you age.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Hammers and Falling Rocks",
+     "description": "<p>When you take Bludgeoning damage, you take 2 extra damage.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Gliding Wings",
+     "description": "<p>You take no damage from falling while you are conscious. When you fall, you can glide up to 12 Spaces sideways each round for no AP. You can't rise this way.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Statue",
+     "description": "<p>While you stay still, nobody can tell you apart from an ordinary statue. You still hear and see everything around you, even when you sleep this way.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Gargoyle Gifts",
+     "prerequisites": "",
+     "description": "<p>What you were carved for shows in your shape. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Claws of Stone",
+       "description": "<p><em>You were carved to hold on.</em></p><p><strong>Claws.</strong> Your unarmed Strikes can use your claws. They deal 1d6 + your Strength modifier Slashing damage.</p><p><strong>Wall Climber.</strong> You climb at your full Speed.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Ward Against Magic",
+       "description": "<p><em>You were carved to keep witches out.</em></p><p>You gain an Expertise Die on saves against spells. You can cast <em>detect magic</em> once per Short Rest, for no Mana and without components. Your spellcasting ability for it is Wisdom.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Grasping Tail",
+       "description": "<p><em>You were carved with a long tail, which has turned out to be useful.</em></p><p><strong>Tail (no AP).</strong> Your tail can carry up to 10 pounds, open a door, or pick up a small item. You can do one of these things once each turn. It can't hold a weapon or a shield.</p><p><strong>Steady.</strong> You gain an Expertise Die on saves against being knocked Prone or moved.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Gargoyle Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "True Wings",
+       "description": "<p>You have learned what your wings are for. You have a flying Speed of 6 Spaces, even in medium armor.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Hard as the Mountain ◆",
+       "description": "<p>You turn your skin to solid granite for 1 minute. You resist Bludgeoning, Piercing and Slashing damage, and Hammers and Falling Rocks doesn't apply. Your Speed is halved. You can do this once per Long Rest.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "A Century of Watching",
+       "description": "<p>Choose two of the following skills: Culture, History, Insight, Perception or Religion. You gain proficiency in them, and an Expertise Die on checks with one of them. You can't be Surprised while you are conscious.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "e66d6e21bd6f69fea3492e99",
+   "name": "Wolfkin",
+   "speed": "Your Speed is 6 Spaces.",
+   "traits": [
+    {
+     "name": "Wolf's Nature",
+     "description": "<p>You are both a humanoid and a beast.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Blood on the Wind",
+     "description": "<p>You gain an Expertise Die on checks to notice or track Bloodied creatures.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Wolf Claws",
+     "description": "<p>Your unarmed Strikes can use your claws. They deal 1d4 + your Strength or Dexterity modifier Slashing damage, and count as a Light weapon in each hand.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Night Hunter's Eyes",
+     "description": "<p>Dark counts as Dim for you within 6 Spaces.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Wily Hunter",
+     "description": "<p>You gain proficiency in one of the following skills: Deception, Intimidation, Perception or Survival.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Wolfkin Gifts",
+     "prerequisites": "",
+     "description": "<p>Some wolfkin keep the wolf close at all times. Others let it out. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Run on Four Legs",
+       "description": "<p><em>You can still take the old shape.</em></p><p><strong>Wolf Shape ◆.</strong> You turn into a wolf. You use the numbers of a Wolf, but you keep your own Hit Points, your Intelligence, Wisdom and Charisma, and your Proficiency Bonus. Your AC is 10 + your Dexterity modifier, unless one of your features gives you a better AC without armor. Your equipment becomes part of your new shape and does nothing until you change back.</p><p><strong>How Long.</strong> You stay a wolf for 1 hour. You change back early if you spend ◆ or fall Unconscious. You can do this a number of times equal to your Proficiency Bonus (twice that number from 10th level). All uses return on a Long Rest, half on a Short Rest.</p><p><strong>Not Wild Shape.</strong> Features that improve Wild Shape don't work on this.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "The Wolf Within",
+       "description": "<p><em>The wolf never leaves you, and you like it that way.</em></p><p><strong>Better Night Eyes.</strong> Dark counts as Dim for you within 12 Spaces.</p><p><strong>Thick Hide.</strong> While you aren't wearing armor, your AC is 12 + your Constitution modifier. You can use a shield with this.</p><p><strong>Wolf's Strength ◆.</strong> Once per Long Rest, you gain 1d8 + your level in Temporary Hit Points.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Wolfkin Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Blow the House Down",
+       "description": "<p>Choose <em>cone of cold</em>, <em>conjure elemental</em> (air only) or <em>wind wall</em>. Once per Long Rest, you can cast it for no Mana and without material components, as if you had paid 6 Mana. Your spellcasting ability for it is your highest of Constitution, Intelligence, Wisdom or Charisma.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "All the Better to Bite",
+       "description": "<p>If you have The Wolf Within, your claws have +2 to attack and damage, and the Parrying property. If you have Run on Four Legs, your bite in wolf shape deals 2d6 damage and has +2 to attack and damage. Either way, these attacks count as magical.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "All the Better to See",
+       "description": "<p>Once per Long Rest, you can cast <em>true seeing</em> on yourself for no Mana and without material components. Your spellcasting ability for it is Intelligence, Wisdom or Charisma (your choice).</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

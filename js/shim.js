@@ -67,7 +67,7 @@ try { const w = navigator.clipboard.writeText.bind(navigator.clipboard); navigat
 function remount() { window.dispatchEvent(new Event("__st_remount")); }
 window.__vwin = {
   get location() { return loc; }, set location(u) { go(u); }, document,
-  history: { get state() { return st; }, get length() { return rh.length; }, pushState: (s, t, u) => write("pushState", s, u), replaceState: (s, t, u) => write("replaceState", s, u), go: n => rh.go(n), back: () => rh.back(), forward: () => rh.forward() },
+  history: { get state() { return st; }, get length() { return rh.length; }, pushState: (s, t, u) => { const was = cur.split("#")[0]; write("pushState", s, u); if (cur.split("#")[0] !== was) window.scrollTo({ top: 0, behavior: "instant" }); }, replaceState: (s, t, u) => write("replaceState", s, u), go: n => rh.go(n), back: () => rh.back(), forward: () => rh.forward() },
   addEventListener: (t, f, o) => t === "popstate" ? pops.add(f) : window.addEventListener(t, f, o),
   removeEventListener: (t, f, o) => t === "popstate" ? pops.delete(f) : window.removeEventListener(t, f, o)
 };

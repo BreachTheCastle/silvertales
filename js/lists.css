@@ -115,3 +115,5 @@ html:has(.stl-over[open]){overflow:hidden}
 @media print{.stl-tools,.stl-side,.stl-tabs,.stl-acts,.stl-bar{display:none}}
 .stl-btn[aria-pressed=true]:hover:not(:disabled){background:#2f2a45;border-color:#2f2a45}
 .stl-entry h4.uppercase.tracking-widest{text-transform:none;letter-spacing:0;font-size:20px!important;font-weight:800;color:var(--st-ink)!important}
+.stl-bar .page{display:inline-flex;align-items:center;gap:6px;min-height:42px;margin-left:auto;padding:4px 12px;border-radius:8px;font-weight:650;color:var(--st-brand)}.stl-bar .page:hover{background:#e9e4f5}.stl-bar .page+.x{margin-left:0}
+@container (max-width:460px){.stl-bar button:not(.x) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}

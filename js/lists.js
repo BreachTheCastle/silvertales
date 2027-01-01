@@ -9,8 +9,10 @@ const store = (s, k, v) => { try { if (v === undefined) return JSON.parse(s.getI
 const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’‘`]/g, "'").toLowerCase();
 const cut = s => s.length > 60 ? s.slice(0, 58).replace(/\s\S*$/, "") + "…" : s;
 const useMedia = q => { const [m, set] = useState(() => matchMedia(q).matches); useEffect(() => { const l = matchMedia(q), f = () => set(l.matches); l.addEventListener("change", f); return () => l.removeEventListener("change", f); }, [q]); return m; };
+/* the reader's own choice: open beside the list, or go to the full page. Shared with the "Aa" settings. */
+const useFull = () => { const g = () => !!window.stReading && stReading.get("open") === "page", [v, set] = useState(g); useEffect(() => { const f = () => set(g()); addEventListener("st-reading", f); return () => removeEventListener("st-reading", f); }, []); return v; };
 const Icon = ({ d }) => h("svg", { viewBox: "0 0 24 24", width: 20, height: 20, fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true }, h("path", { d }));
-const ICON = { find: "M21 21l-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z", filter: "M4 6h16M7 12h10M10 18h4", x: "M6 6l12 12M18 6L6 18", cards: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z", rows: "M4 6h16M4 12h16M4 18h16", out: "M7 17L17 7M9 7h8v8", back: "M15 18l-6-6 6-6", next: "M9 18l6-6-6-6" };
+const ICON = { find: "M21 21l-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z", filter: "M4 6h16M7 12h10M10 18h4", x: "M6 6l12 12M18 6L6 18", cards: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z", rows: "M4 6h16M4 12h16M4 18h16", out: "M7 17L17 7M9 7h8v8", full: "M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5", back: "M15 18l-6-6 6-6", next: "M9 18l6-6-6-6" };
 
 /* a panel over the page: the browser's own dialog keeps the keyboard inside it and closes on Escape */
 function Over({ label, className, onClose, children }) {
@@ -28,7 +30,7 @@ function Facet({ f, opts, on, toggle }) {
     big && h("button", { type: "button", className: "stl-more", "aria-expanded": all, onClick: () => setAll(!all) }, all ? "Show fewer" : `Show all ${opts.length}`));
 }
 
-const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, owner, showArt }) {
+const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, owner, showArt, full }) {
   const art = showArt && d.art(r), lock = r.is_locked && !owner, line = d.line(r), sum = view === "rows" && line && !d.read ? "" : summary(d, r), pos = r.image_position;
   const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c))), src = r.content_type && r.content_type !== "Official" ? r.content_type === "Voidrunner" ? "Skyfarer" : r.content_type : "";
   const body = [
@@ -41,7 +43,7 @@ const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, 
   if (lock) return h("li", null, h("div", { className: cls, style: st }, body));
   if (d.href) return h("li", null, h("a", { className: cls, href: d.href(r), target: "_blank", rel: "noopener noreferrer" }, body, h("span", { className: "stl-out" }, h(Icon, { d: ICON.out }), h("span", { className: "sr-only" }, "opens in a new tab"))));
   return h("li", null, h(Link, { to: url(d.page) + "?id=" + r.id, id: "stl-" + r.id, className: cls, style: st, "aria-current": open ? "true" : undefined,
-    onClick: e => { if (d.read && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) { e.preventDefault(); onOpen(r.id); } else onOpen(null); } }, body));
+    onClick: e => { if (d.read && !full && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) { e.preventDefault(); onOpen(r.id); } else onOpen(null); } }, body));
 });
 
 export function listPage(E) { return () => { const cid = E === "Subclass" ? new URLSearchParams(__vwin.location.search).get("class_id") || "" : ""; return h(List, { key: E + cid, d: KINDS[E], cid }); }; }
@@ -52,7 +54,7 @@ function List({ d, cid }) {
   const [q, setQ] = useState(was.q || ""), [on, setOn] = useState(was.on || {}), [sort, setSort] = useState(was.sort || d.sorts[0].k), [tab, setTab] = useState(was.tab || "");
   const [n, setN] = useState(was.n || STEP), [view, setView] = useState(() => store(localStorage, "st_view") || "cards"), [sheet, setSheet] = useState(false);
   const [open, setOpen] = useState(was.open || null), [picks, setPicks] = useState(null), wide = useMedia(WIDE), side = useMedia("(min-width:1024px)");
-  const dq = useDeferredValue(q), list = useRef(null), find = useRef(null);
+  const dq = useDeferredValue(q), full = useFull(), list = useRef(null), find = useRef(null);
 
   const load = useCallback(async () => {
     try {
@@ -95,7 +97,7 @@ function List({ d, cid }) {
   const reset = () => setN(STEP);
   const toggle = (k, v) => { setOn(o => { const a = o[k] || []; return { ...o, [k]: a.includes(v) ? a.filter(x => x !== v) : [...a, v] }; }); reset(); };
   const clear = () => { setOn({}); setQ(""); reset(); };
-  const cur = open && rows ? rows.find(r => r.id === open) : null, at = cur ? out.indexOf(cur) : -1;
+  const cur = open && rows && !full ? rows.find(r => r.id === open) : null, at = cur ? out.indexOf(cur) : -1;
   const onOpen = useCallback(id => { if (id) setOpen(id); else store(sessionStorage, KEY, { ...store(sessionStorage, KEY), y: window.scrollY }); }, [KEY]);
   const close = () => { const id = open; setOpen(null); requestAnimationFrame(() => { const e = document.getElementById("stl-" + id); e && e.focus({ preventScroll: wide }); }); };
   const step = k => { const r = out[at + k]; if (r) { if (at + k >= n) setN(at + k + 20); setOpen(r.id); } };
@@ -122,6 +124,7 @@ function List({ d, cid }) {
   const reader = cur && h(React.Fragment, null,
     h("div", { className: "stl-bar" },
       h("button", { type: "button", disabled: at < 1, onClick: () => step(-1) }, h(Icon, { d: ICON.back }), h("span", null, "Previous")), h("button", { type: "button", disabled: at < 0 || at >= out.length - 1, onClick: () => step(1) }, h("span", null, "Next"), h(Icon, { d: ICON.next })),
+      h(Link, { to: url(d.page) + "?id=" + cur.id, className: "page", onClick: () => onOpen(null) }, h(Icon, { d: ICON.full }), h("span", null, "Full page")),
       h("button", { type: "button", className: "x", onClick: close }, h(Icon, { d: ICON.x }), h("span", null, "Close"))),
     h("div", { className: "stl-pane", ref: pane }, h(Entry, { key: cur.id, d, r: cur, owner, onDeleted: () => { setOpen(null); load(); } })));
 
@@ -139,6 +142,7 @@ function List({ d, cid }) {
         q && h("button", { type: "button", "aria-label": "Clear search", onClick: () => { setQ(""); find.current.focus(); } }, h(Icon, { d: ICON.x }))),
       some && !side && h("button", { type: "button", className: "stl-btn", "aria-haspopup": "dialog", onClick: () => setSheet(true) }, h(Icon, { d: ICON.filter }), "Filters", chosen.length > 0 && h("b", null, chosen.length)),
       d.sorts.length > 1 && h("label", { className: "stl-sort" }, h("span", null, "Sort by"), h("select", { value: S.k, onChange: e => { setSort(e.target.value); reset(); } }, d.sorts.map(s => h("option", { key: s.k, value: s.k }, s.l)))),
+      d.read && side && !!window.stReading && h("div", { className: "stl-view", role: "group", "aria-label": "How entries open" }, [["", "Side panel", "Open entries in a panel beside the list"], ["page", "Full page", "Open entries as a full page"]].map(([v, l, t]) => h("button", { key: v, type: "button", "aria-pressed": full === (v === "page"), title: t, onClick: () => stReading.set("open", v) }, h("span", null, l)))),
       h("div", { className: "stl-view", role: "group", "aria-label": "How to show the results" }, [["cards", "Cards"], ["rows", "List"]].map(([v, l]) => h("button", { key: v, type: "button", "aria-pressed": view === v, title: l, onClick: () => { setView(v); store(localStorage, "st_view", v); } }, h(Icon, { d: ICON[v] }), h("span", null, l))))),
     h("div", { className: "stl-main" + (some && side ? " side" : "") },
       some && side && h("aside", { className: "stl-side", "aria-label": "Filters" }, h("div", { className: "stl-sh" }, h("h2", null, "Filters"), chosen.length > 0 && h("button", { type: "button", onClick: () => { setOn({}); reset(); } }, "Clear")), filters),
@@ -149,7 +153,7 @@ function List({ d, cid }) {
         err && h("div", { className: "stl-empty", role: "alert" }, h("strong", null, "This list didn't load."), h("p", null, err), h("button", { type: "button", className: "stl-btn main", onClick: load }, "Try again")),
         !rows && !err && h("ul", { className: "stl-list " + view, "aria-hidden": true }, Array.from({ length: 9 }, (_, i) => h("li", { key: i }, h("div", { className: "stl-card wait" })))),
         rows && !out.length && !err && h(Empty, { d, dirty, clear, live, now, tabs, setTab }),
-        rows && groups.map(([t, g], i) => h(React.Fragment, { key: t + i }, t && h("h2", { className: "stl-g" }, t, h("small", null, sizes[t])), h("ul", { className: "stl-list " + view }, g.map(r => h(Card, { key: r.id, d, r, view, owner, showArt, open: open === r.id, onOpen, pick: picks ? pick : null, picked: !!picks && picks.has(r.id) }))))),
+        rows && groups.map(([t, g], i) => h(React.Fragment, { key: t + i }, t && h("h2", { className: "stl-g" }, t, h("small", null, sizes[t])), h("ul", { className: "stl-list " + view }, g.map(r => h(Card, { key: r.id, d, r, view, owner, showArt, full, open: !full && open === r.id, onOpen, pick: picks ? pick : null, picked: !!picks && picks.has(r.id) }))))),
         out.length > n && h("div", { className: "stl-next" }, h("p", null, `Showing ${n} of ${out.length.toLocaleString("en")}`), h("button", { type: "button", className: "stl-btn main", onClick: () => setN(n + STEP) }, `Show ${Math.min(STEP, out.length - n)} more`))),
       cur && wide && h("aside", { className: "stl-read", "aria-label": cur.name, onKeyDown: e => { if (e.key === "Escape") close(); } }, reader)),
     cur && !wide && h(Over, { label: cur.name, className: "read", onClose: close }, reader),

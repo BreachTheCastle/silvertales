@@ -42,6 +42,7 @@ Your **reach** in a class is your level in it + **half of all your other levels*
 
 - **Extra Attack:** you gain it at 5th character level if you have at least 3 levels in one class that gives it. Having it twice does nothing more.
 - **A third Strike:** if a class of yours gives a third Strike at 11th level, you also gain it when your levels in classes with Extra Attack add up to 11, and at least 6 of them are in that class.
+- **With Sneak Attack:** on a turn when you use Extra Attack, your Sneak Attack rolls half its dice, rounded up. You can skip the extra Strike to roll them all.
 
 ## Spells
 

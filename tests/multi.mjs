@@ -20,6 +20,7 @@ const R=(await import('./js/rules.js')).RULES,xa=s=>s.features_tabs.flatMap(t=>t
 test('Fighter',5,'Wizard',5,s=>all(is('slots, one third from the archetype',sl(s),'433100000'),is('best spell',Math.max(...s.spell_list.map(x=>+x.level)),4)));
 test('Fighter',3,'Wizard',3,s=>/^extra attack/i.test(xa(s))||'no Extra Attack: '+xa(s));test('Fighter',2,'Wizard',4,s=>!xa(s)||'Extra Attack too early');
 test('Fighter',6,'Berserker',5,s=>/third attack/i.test(xa(s))||'no third attack: '+xa(s));test('Rogue',6,'Fighter',5,s=>!/third attack/i.test(xa(s))||'third attack too early');
+{const sn=s=>s.features_tabs.flatMap(t=>t.items).some(x=>/^sneak attack with/i.test(x.title||x.name));test('Fighter',4,'Rogue',4,s=>sn(s)||'no Sneak Attack line');test('Rogue',5,'Wizard',3,s=>!sn(s)||'Sneak Attack line without Extra Attack')}
 {const[b]=make('Fighter',3,'Wizard',5),n=H.choices(b,C).filter(x=>/asi\d+$/.test(x.id)).map(x=>x.id);if(n.length!==2)bad.push('ability increases '+n)}
 {const[b]=make('Fighter',10,'Wizard',10);if(!H.choices(b,C).some(x=>x.id==='last'))bad.push('no Many Callings at 20th')}
 // every casting class finds multiclass spells beside every other class

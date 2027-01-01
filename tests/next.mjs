@@ -14,7 +14,7 @@ let c=await ctx(),p=await open(c,'#Home');const a=await see(p,eq.id);
 ok('off: text is the saved text',a.cost===eq.cost&&a.d===eq.description&&!a.n&&a.power===undefined&&a.old===1);ok('off: a player sees no button or bar',await p.evaluate(()=>!document.querySelector('#nx-b,#nx-bar')));ok('off: the preview file is never loaded',!p.rq.some(x=>/d\/next/.test(x)));
 // on by link, and off again without reloading
 c=await ctx();p=await open(c,'?rules=next#Rules');const b=await see(p,eq.id);
-ok('on: silver, AP, class kinds, new pages in, old ones out',/sp$/.test(b.cost)&&/AP/.test(b.d)&&b.n===N.rules.length&&!!b.power&&b.f!==a.f&&!b.old,{...b,d:0,f:0});ok('on: the address is clean',!(await p.url()).includes('rules='));
+ok('on: silver, AP, class kinds, new pages in, old ones out',/sp$/.test(b.cost)&&/AP/.test(b.d)&&b.n===N.rules.length+(N.ids.Rule||[]).length&&!!b.power&&b.f!==a.f&&!b.old,{...b,d:0,f:0});ok('on: the address is clean',!(await p.url()).includes('rules='));
 ok('on: pages in reading order',await p.evaluate(()=>/New Core Rules[\s\S]*Start Here[\s\S]*The Roll[\s\S]*Ability Scores/.test(document.querySelector('main').innerText)));
 await p.keyboard.press('/');await p.keyboard.type('strike');await p.waitForTimeout(1500);ok('on: quick lookup knows the new words',await p.evaluate(()=>/At most 2 a turn/.test(document.querySelector('dialog.st-look').innerText)));await p.keyboard.press('Escape');
 await p.click('#nx-bar button:last-child');await p.waitForTimeout(1200);const d=await see(p,eq.id);ok('turned off: everything is back',d.cost===eq.cost&&d.f===a.f&&!d.n&&await p.evaluate(()=>!document.querySelector('#nx-bar')));ok('no errors',!p.er.length,p.er);

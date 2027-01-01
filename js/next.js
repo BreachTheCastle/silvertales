@@ -137,7 +137,7 @@ const OWN = /^(Home|Rules|MundaneEquipment|Equipment|MundaneEquipmentDetail|Char
 let bar = null, sig = "";
 async function note() {
   const p = page(), id = new URLSearchParams(__vwin.location.search).get("id"), E = ((p.match(/^(\w+)Detail$/) || [])[1] || "").replace(/^Power$/, "PsionicPower");
-  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" ? d.byId.has(id) : E && d.has[E] && d.has[E].has(id)) return "nx"; if (E && window.__stFriendsNext) { await own(d, E); if (d.fr[E][id]) return "nx"; } return /Detail$/.test(p) ? "old" : "";
+  if (OWN.test(p)) return ""; const d = await load(); if (E === "Rule" && d.byId.has(id) || E && d.has[E] && d.has[E].has(id)) return "nx"; if (E && window.__stFriendsNext) { await own(d, E); if (d.fr[E][id]) return "nx"; } return /Detail$/.test(p) ? "old" : "";
 }
 async function draw() {
   H.toggleAttribute("data-nx", on);

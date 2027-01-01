@@ -68,7 +68,7 @@ Different spells add up. The same spell doesn't: use the stronger one.
 
 ## What stays the same
 
-Knowing and preparing spells, spell schools, scrolls, rare spells and components are on the Spellcasting page. Where it says "spell slot", read "Mana".
+Knowing and preparing spells, spell schools, scrolls, rare spells and components are on the Spellcasting page.
 
 ## Spells that change
 

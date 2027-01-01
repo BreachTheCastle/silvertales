@@ -77,7 +77,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You wrench muscle and bone to stop an enemy from being able to attack.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Effect:</strong> It takes basic melee damage. Choose one of its attacks, such as its bite or its sword. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It can't use that attack until it gets free or you choose a different one.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Effect:</strong> It takes basic melee damage. Choose one of its attacks, such as its bite or its sword. This is one of your Strikes this turn.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It can't use that attack until it gets free or you choose a different one.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>Planting your feet, you swing your enemy into his friend, slamming them both painfully.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> You are Grappling a creature up to your size.</li><li><strong>Target:</strong> Another creature within 1 Space.</li><li><strong>Effect:</strong> Swing one into the other, using both of your Strikes. You are proficient. Each hit deals 1d10 + your Strength modifier bludgeoning damage to both.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Grappling a creature up to your size.</li><li><strong>Target:</strong> Another creature within 1 Space.</li><li><strong>Effect:</strong> Swing one into the other, using two of your Strikes. You are proficient. Each hit deals 1d10 + your Strength modifier bludgeoning damage to both.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You leap off an elevated position to deal increased damage to your target.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Leap down at least 2 Spaces onto a creature and make an unarmed Strike. It is one of your two Strikes this turn. It deals 1d6 more bludgeoning damage for each Space you drop, up to 6d6. You take half of this extra damage instead of falling damage.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Leap down at least 2 Spaces onto a creature and make an unarmed Strike. It is one of your Strikes this turn. It deals 1d6 more bludgeoning damage for each Space you drop, up to 6d6. You take half of this extra damage instead of falling damage.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With a sharp twist and a fast impact with the nearest object, you discombobulate your target.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Slam a creature's head into something. This is one of your two Strikes this turn.</li><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Strength or Dexterity, whichever you choose.</li><li><strong>On a failure:</strong> It takes basic melee damage, and is Blinded or Deafened, whichever you choose, for rounds equal to your Proficiency Bonus. It makes a Constitution save at the end of each of its turns to end it.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Slam a creature's head into something. This is one of your Strikes this turn.</li><li><strong>Target:</strong> A creature within your reach.</li><li><strong>Save:</strong> Strength or Dexterity, whichever you choose.</li><li><strong>On a failure:</strong> It takes basic melee damage, and is Blinded or Deafened, whichever you choose, for rounds equal to your Proficiency Bonus. It makes a Constitution save at the end of each of its turns to end it.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Twisting your grip on your opponent, you leap into a sitting position to slam their head into the ground, using both your weight and theirs against them.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers. It then makes a Constitution save at the end of each of its turns.</li><li><strong>On a failure:</strong> It takes damage from your unarmed strike and is Paralyzed. It has 1 AP, and can only use it to repeat the save.</li><li><strong>Duration:</strong> Rounds equal to your Constitution modifier, at least 1.</li><li><strong>Limit:</strong> This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Strength or Dexterity, whichever it prefers. It then makes a Constitution save at the end of each of its turns.</li><li><strong>On a failure:</strong> It takes damage from your unarmed strike and is Paralyzed. It has 1 AP, and can only use it to repeat the save.</li><li><strong>Duration:</strong> Rounds equal to your Constitution modifier, at least 1.</li><li><strong>Limit:</strong> This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -176,7 +176,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>Hauling a grappled enemy up into the air, you drop them, dramatically, onto your bent knee, seeking to end the fight in a brutally effective manner.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It takes 10d6 bludgeoning damage.</li><li><strong>On a success:</strong> Half damage, and it gets free.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature you are Grappling.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It takes 10d6 bludgeoning damage.</li><li><strong>On a success:</strong> Half damage, and it gets free.</li><li><strong>Limit:</strong> This is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    }

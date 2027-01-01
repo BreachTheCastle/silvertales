@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>Your strikes make foes hesitate, leaving openings for your allies to move free of danger.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Each time you attack a creature in melee, choose an ally within your reach. They don't trigger opportunity attacks from it until the start of your next turn, and their next melee attack against it before the end of their next turn has an Expertise Die.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Each time you attack a creature in melee, choose an ally within your reach. They don't trigger opportunity attacks from it until the start of your next turn, and their next melee attack against it before the end of their next turn has an Expertise Die.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<p><em>You and your allies combine forces and attack a single foe with devastating results.</em></p>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make a melee attack against a creature. This uses both of your Strikes. Each willing ally within your reach can use their Reaction to attack it in melee too.</li><li><strong>Two hits:</strong> it takes more damage equal to your Proficiency Bonus.</li><li><strong>Three hits:</strong> double that damage, and it falls Prone.</li><li><strong>Four or more:</strong> the same, and it is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make a melee attack against a creature. This uses two of your Strikes. Each willing ally within your reach can use their Reaction to attack it in melee too.</li><li><strong>Two hits:</strong> it takes more damage equal to your Proficiency Bonus.</li><li><strong>Three hits:</strong> double that damage, and it falls Prone.</li><li><strong>Four or more:</strong> the same, and it is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

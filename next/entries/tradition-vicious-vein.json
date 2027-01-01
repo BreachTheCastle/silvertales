@@ -33,7 +33,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself. It needs blood.</li><li><strong>Duration:</strong> 1 minute, or until someone spends ◆ to stop the bleeding.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself. It needs blood.</li><li><strong>Duration:</strong> 1 minute, or until someone spends ◆ to stop the bleeding.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>You rip the blood out of the target, adding it to your own.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> You are Bloodied, and have a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood that you are Grappling, or that is helpless or willing.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your two Strikes. On a hit, it deals 3d8 more necrotic damage, and you regain half of that in Hit Points.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are Bloodied, and have a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood that you are Grappling, or that is helpless or willing.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your Strikes. On a hit, it deals 3d8 more necrotic damage, and you regain half of that in Hit Points.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature with blood that is Bloodied or taking repeating damage.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes 1d12 poison damage, and is Poisoned and Rattled until the end of its next turn.</li><li><strong>On a success:</strong> Half the poison damage, and it is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature with blood that is Bloodied or taking repeating damage.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes 1d12 poison damage, and is Poisoned and Rattled until the end of its next turn.</li><li><strong>On a success:</strong> Half the poison damage, and it is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You slash at a creature's arteries, hoping to exsanguinate it.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> 2 Hit Dice, which you spend, and a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood.</li><li><strong>Effect:</strong> Make one melee Strike. It uses both of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes necrotic damage equal to half of the Hit Points it has left, up to 10 times your Proficiency Bonus.</li><li><strong>On a success:</strong> It is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> 2 Hit Dice, which you spend, and a piercing or slashing weapon.</li><li><strong>Target:</strong> A creature with blood.</li><li><strong>Effect:</strong> Make one melee Strike. It uses two of your Strikes.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It takes necrotic damage equal to half of the Hit Points it has left, up to 10 times your Proficiency Bonus.</li><li><strong>On a success:</strong> It is Rattled until the end of its next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

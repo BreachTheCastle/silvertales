@@ -44,7 +44,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>Not just committing to an assault, you shoulder into it with all the strength you can bear and deliver hits that resonate in the very bones of your foes.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, each creature you hit with a melee weapon makes a Strength save against your Maneuver DC or falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, each creature you hit with a melee weapon makes a Strength save against your Maneuver DC or falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With a bone crushing strike you briefly deprive an opponent of their very ability to move.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make one Strike with a Heavy melee weapon. It uses both of your Strikes.</li><li><strong>Save:</strong> Strength, if you deal damage.</li><li><strong>On a failure:</strong> It is Paralyzed until it takes damage or until the end of your next turn. It has 1 AP, and can only use it to repeat the save.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make one Strike with a Heavy melee weapon. It uses two of your Strikes.</li><li><strong>Save:</strong> Strength, if you deal damage.</li><li><strong>On a failure:</strong> It is Paralyzed until it takes damage or until the end of your next turn. It has 1 AP, and can only use it to repeat the save.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You smash the ground, knocking down your enemies with a shockwave.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A Heavy weapon.</li><li><strong>Area:</strong> Everything within 3 Spaces of you. It uses both of your Strikes.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> A creature takes damage as if your weapon had hit it, and falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A Heavy weapon.</li><li><strong>Area:</strong> Everything within 3 Spaces of you. It uses two of your Strikes.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> A creature takes damage as if your weapon had hit it, and falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Your unpredictable maneuvering puts your opponent off-balance—when you connect with your weapon they stumble and fall.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, a creature you deal 8 or more melee damage to in one hit makes a save.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, a creature you deal 8 or more melee damage to in one hit makes a save.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>A probing blow allows you to take the measure of your foe.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, when you damage a creature, you learn its Hit Points, resistances, immunities and vulnerabilities.</li><li><strong>On a Critical Hit:</strong> Choose one of its resistances or immunities. It loses it until the end of your next turn. You also have Advantage on melee attacks against it until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, when you damage a creature, you learn its Hit Points, resistances, immunities and vulnerabilities.</li><li><strong>On a Critical Hit:</strong> Choose one of its resistances or immunities. It loses it until the end of your next turn. You also have Advantage on melee attacks against it until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>With a vicious strike, you blind your enemy.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, a creature you damage in melee is Blinded, and Blindsight and Tremorsense don't help it.</li><li><strong>Save:</strong> Constitution, at the start of each of its turns.</li><li><strong>On a success:</strong> It can see again.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, a creature you damage in melee is Blinded, and Blindsight and Tremorsense don't help it.</li><li><strong>Save:</strong> Constitution, at the start of each of its turns.</li><li><strong>On a success:</strong> It can see again.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

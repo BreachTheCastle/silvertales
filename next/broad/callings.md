@@ -215,8 +215,8 @@ hook: Other casters stand at the back. You brought a sword.
 good: armor, weapons and magic in the same turn.
 3 Trained for War | You are proficient with medium armor, shields and martial weapons. Your weapon can be your spell focus. If you already have all of these, choose a feat instead.
 3 Spell Weapon | Your weapon attacks can use your spellcasting ability, or your highest of Intelligence, Wisdom and Charisma if you have none. They count as magical.
-3 Flow (no AP) | When you spend ◆◆ on a spell or cantrip, you can make one Strike for no AP. It doesn't count toward your two Strikes. Do this once a turn, as often as your Proficiency Bonus. All uses return on a Short Rest.
-6 Extra Attack | Your second Strike each turn no longer has Disadvantage. If you already have this, each hit with your weapon deals extra damage equal to your Proficiency Bonus, once a turn.
+3 Flow (no AP) | When you spend ◆◆ on a spell or cantrip, you can make one Strike for no AP. It doesn't count toward your Strikes. Do this once a turn, as often as your Proficiency Bonus. All uses return on a Short Rest.
+6 Extra Attack | Your second Strike each turn no longer takes −5. If you already have this, each hit with your weapon deals extra damage equal to your Proficiency Bonus, once a turn.
 6 Hold the Line | You gain an Expertise Die on saves to keep Concentration. You have opportunity attacks.
 10 Spell in the Steel ◆ | Cast a spell of 3rd level or lower into your weapon, and pay its Mana. Within the next minute, the next creature you hit is its target, with Disadvantage on its save.
 14 Battle Trance | You can use Flow as often as you like.

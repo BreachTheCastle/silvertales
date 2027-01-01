@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You leap and bound toward your enemy with animal fury.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Jump up to 3 Spaces in a straight line and make an Acrobatics or Athletics check. If a creature is within your reach when you land, make a melee Strike with that check as your attack roll. It is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Jump up to 3 Spaces in a straight line and make an Acrobatics or Athletics check. If a creature is within your reach when you land, make a melee Strike with that check as your attack roll. It is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -22,7 +22,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You lash out with one strike that sets up another, faster and wilder attack.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, attack the same target once more with Disadvantage.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, attack the same target once more with Disadvantage.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Like a stalking predator you run down your prey and pounce with a lethal attack that throws your opponent to the ground or knocks them back.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Leap up to 8 Spaces in a straight line, then make both of your Strikes.</li><li><strong>Save:</strong> Strength, if your first one hits.</li><li><strong>On a failure:</strong> The target falls Prone or is pushed 2 Spaces, your choice.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Leap up to 8 Spaces in a straight line, then make two Strikes.</li><li><strong>Save:</strong> Strength, if your first one hits.</li><li><strong>On a failure:</strong> The target falls Prone or is pushed 2 Spaces, your choice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>With two deft attacks you rend at your opponent, striking at them first to diminish their defenses then delivering a ferocious second blow.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, when you hit a creature in melee more than once in a turn, each hit after the first deals 1d8 more damage.</li><li><strong>Limit:</strong> 2d8 a turn at most.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, when you hit a creature in melee more than once in a turn, each hit after the first deals 1d8 more damage.</li><li><strong>Limit:</strong> 2d8 a turn at most.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>A victorious battle cry strikes fear in the heart of your foes.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. If it hits, you roar. This uses both of your Strikes.</li><li><strong>Area:</strong> Burst 3 around you.</li><li><strong>Target:</strong> Each foe there.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It takes psychic damage equal to three times your Proficiency Bonus, and is Frightened of you until the end of its next turn.</li><li><strong>On a success:</strong> Half damage only.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. If it hits, you roar. This uses two of your Strikes.</li><li><strong>Area:</strong> Burst 3 around you.</li><li><strong>Target:</strong> Each foe there.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It takes psychic damage equal to three times your Proficiency Bonus, and is Frightened of you until the end of its next turn.</li><li><strong>On a success:</strong> Half damage only.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You unleash blow after blow, striking your opponent again and again, oblivious to your surroundings.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Attack one creature in melee, again and again, until you have missed twice or made attacks equal to your Proficiency Bonus. This uses both of your Strikes.</li><li><strong>The price:</strong> Attacks against you have Advantage until the start of your next turn.</li><li><strong>Limit:</strong> 5 attacks at most.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Attack one creature in melee, again and again, until you have missed twice or made attacks equal to your Proficiency Bonus. This uses two of your Strikes.</li><li><strong>The price:</strong> Attacks against you have Advantage until the start of your next turn.</li><li><strong>Limit:</strong> 5 attacks at most.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

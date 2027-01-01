@@ -33,7 +33,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>With supreme confidence you march forward with your attack, stepping heavily into every strike and driving each blow home.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes, and move up to 3 Spaces before, between or after them. You can go through other creatures' Spaces if they are up to one size bigger than you, and they don't slow you.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes, and move up to 3 Spaces before, between or after them. You can go through other creatures' Spaces if they are up to one size bigger than you, and they don't slow you.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -77,7 +77,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You strike your opponent with enough force to stun them.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, each creature you hit in melee makes a save.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn. A creature can be Stunned by this once a round.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, each creature you hit in melee makes a save.</li><li><strong>Save:</strong> Constitution.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn. A creature can be Stunned by this once a round.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>You attack with such fury that your enemy's magical defenses wither and fail.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20. When you score one, every spell of 3rd level or lower on the target ends.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20. When you score one, every spell of 3rd level or lower on the target ends.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

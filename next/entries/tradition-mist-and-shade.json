@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>A rain of short, sharp strikes disorients your enemy.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If all of your attacks this turn are melee attacks on the same creature, it has Disadvantage on attacks against you until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. If all of your attacks this turn are melee attacks on the same creature, it has Disadvantage on attacks against you until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You make a skillful, deceptive strike which your foe doesn't see coming.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Use a Sleight of Hand check as the attack roll.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. Use a Sleight of Hand check as the attack roll.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

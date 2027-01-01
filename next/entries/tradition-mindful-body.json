@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Bringing a heightened focus to the gunner's seat, you can make a difficult shot seem easy.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A vehicle's direct or indirect fire weapon.</li><li><strong>Effect:</strong> Attack with it with Advantage. It is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vehicle's direct or indirect fire weapon.</li><li><strong>Effect:</strong> Attack with it with Advantage. It is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>With a little quick thinking on your feet, you can adjust your attack strategy to find additional ways to hit an opponent.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Then make two unarmed strikes against the last creature you attacked. They don't count toward your two Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Then make two unarmed strikes against the last creature you attacked. They don't count toward your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You instinctively identify and leverage the perfect angles and impact points for throwing your weapon.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes with a ranged or thrown weapon. Until the start of your next turn, your thrown weapons have double range and an Expertise Die on attack and damage rolls. A hit that isn't piercing damage brings the weapon back to your hand.</li><li><strong>Follow up:</strong> When it comes back, you can use your Reaction and 1 Exertion to attack a creature within your reach with it.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes with a ranged or thrown weapon. Until the start of your next turn, your thrown weapons have double range and an Expertise Die on attack and damage rolls. A hit that isn't piercing damage brings the weapon back to your hand.</li><li><strong>Follow up:</strong> When it comes back, you can use your Reaction and 1 Exertion to attack a creature within your reach with it.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>By first aligning with then clashing violently against the exact rhythm of your opponent's movements, breath, and even heartbeat, your physical touch interrupts their life force.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A living creature you touch. One that can't be Stunned always succeeds.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 6d8 + your Wisdom modifier psychic damage, and is Stunned until the end of your next turn.</li><li><strong>On a success:</strong> Half damage, and it is Slowed for the same time.</li><li><strong>The price:</strong> You are Rattled until the end of your next turn.</li><li><strong>Limit:</strong> This uses both of your Strikes.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Target:</strong> A living creature you touch. One that can't be Stunned always succeeds.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 6d8 + your Wisdom modifier psychic damage, and is Stunned until the end of your next turn.</li><li><strong>On a success:</strong> Half damage, and it is Slowed for the same time.</li><li><strong>The price:</strong> You are Rattled until the end of your next turn.</li><li><strong>Limit:</strong> This uses two of your Strikes.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

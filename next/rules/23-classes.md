@@ -10,7 +10,7 @@ Each time you gain a level, take it in a class you have or in a new one. You don
 | What | How you work it out |
 | Proficiency Bonus and cantrip damage | Character level, which is all your levels together |
 | Ability points and feats | Character level: 4th, 8th and 12th, then 16th and 19th in the variant |
-| Your second Strike without Disadvantage | 5th character level, with 3 levels in a class that has Extra Attack |
+| Your second Strike without −5 | 5th character level, with 3 levels in a class that has Extra Attack |
 | Your best spells, powers and maneuvers, and how many you know | Your **reach** in that class |
 | Mana, Exertion and psionic points | Added up, as on their own pages |
 | Class features, their dice and their uses | Your level in that class |
@@ -41,7 +41,7 @@ Your **reach** in a class is your level in it + **half of all your other levels*
 ## Strikes
 
 - **Extra Attack:** you gain it at 5th character level if you have at least 3 levels in one class that gives it. Having it twice does nothing more.
-- **A third Strike:** if a class of yours gives a third Strike at 11th level, you also gain it when your levels in classes with Extra Attack add up to 11, and at least 6 of them are in that class.
+- **The extra Strike at 11th level:** if a class of yours gives one more Strike for no AP, you also gain it when your levels in classes with Extra Attack add up to 11, and at least 6 of them are in that class.
 - **With Sneak Attack:** on a turn when you use Extra Attack, your Sneak Attack rolls half its dice, rounded up. You can skip the extra Strike to roll them all.
 
 ## Spells

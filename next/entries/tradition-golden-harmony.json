@@ -11,7 +11,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "Your flow of combat and angle of attack is so perfect, even your enemies can't help but admire your technique.",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. If at least one melee attack hits, each creature you choose within 3 Spaces of you or your target makes a save.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It is Fixated on you until the end of your next turn.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. If at least one melee attack hits, each creature you choose within 3 Spaces of you or your target makes a save.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It is Fixated on you until the end of your next turn.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "Catching and amplifying the light just right, you blind and burn your enemy with radiant energy.",
-    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. If you hit it in melee, it takes more radiant damage equal to your Proficiency Bonus and is Blinded until the start of its next turn.</li><li><strong>If you miss with all of them:</strong> It takes only the radiant damage, and is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make two Strikes. If you hit it in melee, it takes more radiant damage equal to your Proficiency Bonus and is Blinded until the start of its next turn.</li><li><strong>If you miss with all of them:</strong> It takes only the radiant damage, and is Rattled for the same time.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "You dedicate two turns of combat to spirit warriors who erect a nigh-invulnerable barrier on your behalf.",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with Disadvantage. It is one of your two Strikes this turn. On a hit, you call up ancient warriors that only you can see. If you keep Concentration until the end of your next turn, they form a barrier where you choose, as the wall of force spell.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with Disadvantage. It is one of your Strikes this turn. On a hit, you call up ancient warriors that only you can see. If you keep Concentration until the end of your next turn, they form a barrier where you choose, as the wall of force spell.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "5",
     "action_type": "2 AP",
     "description": "You dance ritual circles around your enemy, attacking from all sides and trapping them in an invisible box of spiritual energy.",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes against one creature as you circle it. You can use a Performance check in place of each attack roll.</li><li><strong>Save:</strong> Dexterity, if two hit.</li><li><strong>On a failure:</strong> It is trapped in a cage of spirits, as the forcecage spell.</li><li><strong>Duration:</strong> 1 minute, with Concentration.</li><li><strong>Limit:</strong> Once you trap a creature, not again until you take a Long Rest.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes against one creature as you circle it. You can use a Performance check in place of each attack roll.</li><li><strong>Save:</strong> Dexterity, if two hit.</li><li><strong>On a failure:</strong> It is trapped in a cage of spirits, as the forcecage spell.</li><li><strong>Duration:</strong> 1 minute, with Concentration.</li><li><strong>Limit:</strong> Once you trap a creature, not again until you take a Long Rest.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

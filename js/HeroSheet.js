@@ -197,8 +197,8 @@ function Now() {
 /* ---------- pips: the way to the next level ---------- */
 function Levelling() {
   const { s, char, can, change, open } = use(), { at, n } = pips(s, char); if (!RULES.pips || at >= RULES.maxLevel) return null; const all = need(at), w = row(), put = v => change({ pips: { at, n: v } }, "x"), full = n >= all;
-  return h(Card, { t: `Pips to ${nth(at + 1)} level`, sub: full ? `Full: level up at your next long rest${n > all ? `, and keep ${n - all}` : ""}` : `${n} of ${all}`, className: "hs-pipr" }, Array.from({ length: all / w }, (_, r) => h("div", { key: r, className: "hs-pips", role: "group", "aria-label": `Row ${r + 1}` }, Array.from({ length: w }, (_, j) => { const i = r * w + j; return h("button", { key: i, type: "button", disabled: !can, className: i < n ? "on" : "", "aria-label": `Pip ${i + 1}`, "aria-pressed": i < n, onClick: () => put(i + 1 === n ? i : i + 1) }); }))),
-    can && h("div", { className: "hs-acts" }, h(Btn, { small: true, i: "plus", onClick: () => put(n + 1) }, "1 pip"), full && h(Btn, { small: true, main: true, i: "up", onClick: () => open({ p: "more" }) }, "Level up")));
+  return h(Card, { t: `Pips to ${nth(at + 1)} level`, sub: full ? `Full: level up at your next long rest${n > all ? `, and keep ${n - all}` : ""}` : "", className: "hs-pipr" }, h("p", { className: "hs-pipn", "aria-live": "polite" }, h("b", null, n), ` / ${all} pips`), Array.from({ length: all / w }, (_, r) => h("div", { key: r, className: "hs-pips", role: "group", "aria-label": `Row ${r + 1}` }, Array.from({ length: w }, (_, j) => { const i = r * w + j; return h("button", { key: i, type: "button", disabled: !can, className: i < n ? "on" : "", "aria-label": `Pip ${i + 1}`, "aria-pressed": i < n, onClick: () => put(i + 1 === n ? i : i + 1) }); }))),
+    can && h("div", { className: "hs-acts" }, h(IconBtn, { i: "minus", label: "One pip less", disabled: n <= 0, onClick: () => put(n - 1) }), h(Btn, { small: true, i: "plus", onClick: () => put(n + 1) }, "1 pip"), full && h(Btn, { small: true, main: true, i: "up", onClick: () => open({ p: "more" }) }, "Level up")));
 }
 
 /* ---------- Play ---------- */

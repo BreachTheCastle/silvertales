@@ -385,5 +385,9 @@ html:not([data-edit]) main [data-stlv]::before{content:attr(data-stlv);display:i
 html:not([data-edit]) main [data-stnew]{position:relative;margin-top:66px!important;overflow:visible}html:not([data-edit]) main [data-stnew]::before{content:attr(data-stnew);position:absolute;left:-4px;right:0;top:-44px;padding-bottom:5px;border-bottom:3px solid var(--st-accent);color:var(--st-ink);font-size:20px;font-weight:800;line-height:1.3}
 html:not([data-edit]) main [data-st="options"]>[data-stopt]{border-left:4px solid #9d174d!important;background:#fffafc}
 @media (max-width:640px){html:not([data-edit]) main :is(h2,h3)[data-sk]{font-size:19px!important;padding:9px 12px!important;gap:10px}html:not([data-edit]) main [data-skin]>.stl-item{padding:12px 13px}html:not([data-edit]) main [data-st="options"][data-stfold]>[data-stopt]{padding:0 0 0 12px!important}}
+/* the same in a panel (js/lists.js), a little smaller because it is narrow */
+html:not([data-edit]) main .stl-pane :is(h2,h3)[data-sk]{margin:26px 0 12px!important;padding:9px 13px!important;gap:10px;font-size:19px!important}html:not([data-edit]) main .stl-pane [data-skin]>.stl-item{padding:12px 14px}
+html:not([data-edit]) main .stl-toc [data-sk]::before{width:17px;height:17px}
+#st-tip{margin:0;right:auto;bottom:auto}html[data-r-size] main #st-tip{zoom:1}
 @media (forced-colors:active){[data-sk]::before{forced-color-adjust:none}}
 html:not([data-edit]) main .game-term-hover{color:inherit!important;font-weight:inherit!important;border:0!important;background:#efe7ff!important;text-decoration:underline dotted 2px var(--st-brand)!important;text-underline-offset:3px}

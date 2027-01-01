@@ -4,6 +4,9 @@
 const H = document.documentElement, $ = (s, r) => [...(r || document).querySelectorAll(s)];
 const page = () => { const p = ((window.__vwin && window.__vwin.location.pathname) || location.pathname).split("/").filter(Boolean).pop() || "Home"; return /^[A-Z]\w*$/.test(p) ? p : "Home"; };
 const set = (e, k, v) => { if (e && e.getAttribute(k) !== v) e.setAttribute(k, v); };
+/* An entry open in a panel (js/lists.js) gets the same look as its own page: what runs on "main" there runs on the panel here. */
+let panel = null;
+const within = s => { const r = panel || document.querySelector("main"); return r ? $(s, r) : []; };
 const editing = e => e.closest('[contenteditable="true"],.ql-editor');
 
 /* ---------- readable colours ---------- */
@@ -64,7 +67,7 @@ document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === 
 const KIND = [["table", /^table\b|progression|\btable$/i], ["rule", /optional|variant|multiclass/i], ["best", /paragon|capstone/i], ["gift", /gifts?\b|options|choose/i], ["path", /subclass(?:es)?$|archetypes$|cultures/i], ["feat", /features?\b|traits$/i], ["gear", /equipment|gear|starting/i], ["fact", /^(?:core|size|speed|age|proficienc|hit points|languages?|skills?|ability score)/i]];
 function sections(p) {
   if (!SECT.has(p)) return; let was = "";
-  for (const h of $("main :is(h2,h3)")) { if (editing(h) || h.closest("[data-stopt],nav") || h.hasAttribute("data-stlead") || h.closest(".prose") && h.tagName === "H3") continue; const t = words(h); if (!t) continue; const k = /^core traits/i.test(t) ? "fact" : (KIND.find(x => x[1].test(t)) || ["tale"])[0]; set(h, "data-sk", k); const s = h.parentElement; if (s.tagName === "SECTION") set(s, "data-skin", k); }
+  for (const h of within("h2,h3")) { if (editing(h) || h.closest("[data-stopt],nav,.stl-name") || h.hasAttribute("data-stlead") || h.closest(".prose") && h.tagName === "H3") continue; const t = words(h); if (!t) continue; const k = /^core traits/i.test(t) ? "fact" : (KIND.find(x => x[1].test(t)) || ["tale"])[0]; set(h, "data-sk", k); const s = h.parentElement; if (s.tagName === "SECTION") set(s, "data-skin", k); }
   for (const h of $("main [data-stlv]")) { const n = h.getAttribute("data-stlv").replace(/[^\w ]/g, "").trim(), c = h.closest(".border-l-4"); if (!c) continue; if (n !== was) set(c, "data-stnew", n); else c.removeAttribute("data-stnew"); was = n; }
 }
 const SECT = new Set(["ClassDetail", "SubclassDetail", "HeritageDetail", "CultureDetail", "TraditionDetail", "DestinyDetail", "BackgroundDetail"]);
@@ -75,8 +78,8 @@ let bar, btn, marks = [], sig = "";
 const words = e => e.textContent.replace(/\s+/g, " ").trim();
 function gather() {
   const out = []; let level = "";
-  for (const e of $("main :is(h2,h3,h4,[data-stlevel],.leading-none.tracking-tight.font-semibold)")) {
-    if (e.closest("nav,#st-toc,[role=dialog],[data-stopt]") || editing(e) || !e.offsetParent && !e.hasAttribute("data-stlevel")) continue; const t = words(e); if (!t || t.length > 90 || e.hasAttribute("data-stlead")) continue;
+  for (const e of within("h2,h3,h4,[data-stlevel],.leading-none.tracking-tight.font-semibold")) {
+    if (e.closest("nav,#st-toc,.stl-name,[role=dialog],[data-stopt]") || editing(e) || !e.offsetParent && !e.hasAttribute("data-stlevel")) continue; const t = words(e); if (!t || t.length > 90 || e.hasAttribute("data-stlead")) continue;
     if (e.hasAttribute("data-stlevel")) { level = t.replace("Level ", ""); continue; }
     const top = e.tagName === "H4" ? 0 : e.closest(".prose") && e.tagName === "H3" && out.length && out[out.length - 1].prose !== false && e.closest(".prose").querySelector("h2") ? 0 : 1;
     if (top && e.closest("[data-sttop]")) out.unshift({ e, t, kids: [], prose: false }); else if (top || !out.length) out.push({ e, t, kids: [], prose: !!e.closest(".prose") }); else out[out.length - 1].kids.push({ e, t, lv: /feature/i.test(out[out.length - 1].t) ? level : "" });
@@ -101,6 +104,18 @@ function spy() {
   if (!bar) return; let on = null; for (const m of marks) if (m.e.getBoundingClientRect().top < 130) on = m;
   for (const m of marks) { m.b.classList.toggle("on", m === on); if (m.li.parentElement.parentElement === bar) m.li.classList.toggle("open", m.li.classList.contains("keep") || (!!on && m.li.contains(on.b))); }
   if (on && innerWidth >= 1280) { const r = on.b.getBoundingClientRect(), b = bar.getBoundingClientRect(); if (r.top < b.top + 40 || r.bottom > b.bottom - 40) bar.scrollTop += r.top - b.top - b.height / 3; }
+}
+/* the same list in a panel: folded under its buttons, so the text keeps the whole width */
+let fold = null, foldSig = "";
+function panelToc(p) {
+  const list = panel && TOC.has(p) ? gather() : [], show = list.reduce((a, s) => a + 1 + s.kids.length, 0) >= 4, pane = show && panel.parentElement;
+  const now = show ? p + "|" + words(panel.querySelector(".stl-name")) + "|" + list.map(s => s.t + ">" + s.kids.map(k => k.t)).join("|") : "";
+  if (now === foldSig && (!show || fold.isConnected && fold.nextElementSibling === pane && fold.items.every(e => e.isConnected))) return; foldSig = now;
+  if (fold) fold.remove(); fold = null; if (!show) return;
+  fold = document.createElement("details"); fold.className = "stl-toc"; fold.items = []; const top = document.createElement("summary"), nav = document.createElement("nav"); top.textContent = "Contents"; nav.setAttribute("aria-label", "In this entry"); fold.append(top, nav);
+  const item = (o, ul) => { const li = document.createElement("li"), b = document.createElement("button"); b.type = "button"; if (o.e.dataset.sk) b.setAttribute("data-sk", o.e.dataset.sk); b.append(o.t); fold.items.push(o.e);
+    b.onclick = () => { top.parentElement.open = false; pane.scrollTo({ top: pane.scrollTop + (o.e.getBoundingClientRect().top - pane.getBoundingClientRect().top) / (pane.getBoundingClientRect().height / pane.offsetHeight || 1) - 12, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); top.focus({ preventScroll: true }); }; li.append(b); ul.append(li); return li; };
+  const ol = document.createElement("ol"); for (const s of list) { const li = item(s, ol); if (s.kids.length) { const o2 = document.createElement("ol"); s.kids.forEach(k => item(k, o2)); li.append(o2); } } nav.append(ol); pane.before(fold);
 }
 let st = 0; addEventListener("scroll", () => { if (!st) st = requestAnimationFrame(() => { st = 0; spy(); }); }, { passive: true });
 document.addEventListener("click", e => { if (H.hasAttribute("data-tocopen") && !e.target.closest("#st-toc,#st-tocb")) H.removeAttribute("data-tocopen"); });
@@ -140,10 +155,10 @@ function find(n) {
 }
 const NOTERM = "a,button,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
 const shown = (h, here) => (h.gs || [h.g]).map(i => terms[i]).filter(t => !here.includes(t.r));
-function glossary() {
-  if (!words2 || !paint) return; const p = page(); paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
+function glossary(p) {
+  if (!words2 || !paint) return; paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
   const here = location.hash + location.search;
-  for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : "main :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
+  for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : (panel ? ".stl-pane" : "main") + " :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
     if (box.parentElement.closest(".prose,.rule-content") || editing(box) || box.closest("[contenteditable=true]")) continue;
     const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : n.matches(NOTERM) ? 2 : 3 });
     for (let n; (n = w.nextNode());) for (const h of find(n)) {
@@ -173,7 +188,11 @@ function showTip(t) {
     if (list) d.append(u);
     const a = document.createElement("a"); a.href = g.href || "#RuleDetail-" + g.r; a.textContent = g.go || "Read the full rule"; if (!g.go) a.setAttribute("aria-label", "Read the full rule: " + g.n); a.onclick = () => { window.__stJump = g.href ? null : { h: g.n, id: g.r, at: Date.now() }; setTimeout(hideTip, 0); }; d.append(a); tip.append(d);
   } tip.hidden = false; tip.scrollTop = 0;
-  const w = tip.offsetWidth, ht = tip.offsetHeight; tip.style.left = Math.max(10, Math.min(t.b.left - 14, innerWidth - w - 10)) + "px"; tip.style.top = (t.b.bottom + ht + 14 > innerHeight && t.b.top - ht - 6 > 0 ? t.b.top - ht - 6 : Math.max(10, Math.min(t.b.bottom + 6, innerHeight - ht - 10))) + "px";
+  /* a panel that covers the page (a dialog) hides what lies outside it, so the explanation moves into it and above it */
+  const over = [...document.querySelectorAll("dialog[open]")].pop() || document.body; if (tip.parentElement !== over) over.append(tip);
+  if (tip.showPopover) { if (over === document.body) tip.removeAttribute("popover"); else { tip.popover = "manual"; if (!tip.matches(":popover-open")) tip.showPopover(); } }
+  const z = tip.getBoundingClientRect().width / tip.offsetWidth || 1, w = tip.offsetWidth * z, ht = tip.offsetHeight * z;   // larger text (Settings) scales the explanation and its position
+  tip.style.left = Math.max(10, Math.min(t.b.left - 14, innerWidth - w - 10)) / z + "px"; tip.style.top = (t.b.bottom + ht + 14 > innerHeight && t.b.top - ht - 6 > 0 ? t.b.top - ht - 6 : Math.max(10, Math.min(t.b.bottom + 6, innerHeight - ht - 10))) / z + "px";
 }
 /* symbols and linked names explain themselves too */
 function tipFor(el) {
@@ -195,7 +214,7 @@ let mv = 0; document.addEventListener("pointermove", e => {
   });
 }, { passive: true });
 document.addEventListener("click", e => { if (tip && tip.contains(e.target)) return; const y = e.target.closest && e.target.closest(".st-sym"); if (y) { tipOf = null; showTip(tipFor(y)); return; } const t = termAt(e.clientX, e.clientY, e.target); if (t && !String(getSelection())) { tipOf = null; showTip(t); } else hideTip(); });
-document.addEventListener("keydown", e => e.key === "Escape" && hideTip()); addEventListener("scroll", () => tipOf && hideTip(), { passive: true });
+document.addEventListener("keydown", e => e.key === "Escape" && hideTip()); addEventListener("scroll", e => tipOf && !(tip && tip.contains(e.target)) && hideTip(), { passive: true, capture: true });
 
 /* ---------- which kinds of action a feature uses ---------- */
 function facts(text) {   // which kinds of action the text lets you take
@@ -204,7 +223,7 @@ function facts(text) {   // which kinds of action the text lets you take
   return [...out];
 }
 /* long text in short pieces, see js/easy.js */
-function easy(p) { if (window.easyRead && (DETAIL.test(p) || p === "CharacterSheet")) for (const e of $(p === "CharacterSheet" ? ".sheet-container .prose" : "main :is(.prose,.rule-content)")) if (!editing(e)) easyRead(e); }
+function easy(p) { if (window.easyRead && (DETAIL.test(p) || p === "CharacterSheet")) for (const e of $(p === "CharacterSheet" ? ".sheet-container .prose" : (panel ? ".stl-pane" : "main") + " :is(.prose,.rule-content)")) if (!editing(e)) easyRead(e); }
 /* The action symbols. To change the action system, change this list: name shown, rules word it explains, picture. */
 const SYM = { act: ["Action", "Action", '<path d="M8 1.2 14.8 8 8 14.8 1.2 8z"/>'], bonus: ["Bonus action", "Bonus action", '<path d="M8 2 15 14H1z"/>'], react: ["Reaction", "Reaction", '<path d="M6.6 1.6v3.1h2.6a5 5 0 0 1 0 10H4.4v-2.6h4.8a2.4 2.4 0 0 0 0-4.8H6.6v3.1L1.6 6z"/>'], free: ["Free object interaction", "Free object interaction", '<path fill-rule="evenodd" d="M8 1.2 14.8 8 8 14.8 1.2 8zM8 4.4 4.4 8 8 11.6 11.6 8z"/>'] };
 /* with the new rules on (js/next.js), an action is two points and a bonus action is one */
@@ -220,9 +239,9 @@ function chips(p) {
   if (p === "MonsterDetail" || p === "SummonDetail") for (const h of H.hasAttribute("data-nxp") ? [] : $("main .tracking-tight,main h3")) { const m = /^(Actions|Bonus Actions|Reactions)$/.exec(words(h)); if (m) put(h, [symOf(m[1].replace(/s$/, ""))]); }
   if (!FACTPAGE.test(p)) return;
   let lead = /^(Feat|MagicItem|Power|MartialKnack)/.test(p);
-  for (const e of $("main .prose")) {
+  for (const e of within(".prose")) {
     if (e.closest("[data-stopt]") || editing(e) || e.parentElement.closest(".prose")) continue;
-    const pr = e.previousElementSibling, first = lead; lead = false; let h = pr && /^H[3-5]$/.test(pr.tagName) ? pr : first ? document.querySelector("main h1") : null;
+    const pr = e.previousElementSibling, first = lead; lead = false; let h = pr && /^H[3-5]$/.test(pr.tagName) ? pr : first ? panel ? panel.querySelector(".stl-name") : document.querySelector("main h1") : null;
     if (h && /[◆↺○]|\(no AP\)/.test(words(h))) continue; if (!h || read.get(e) === e.textContent.length && h.querySelector(".st-syms")) continue; read.set(e, e.textContent.length); if (e.textContent.length > 3000) continue;
     const t = e.innerHTML.replace(/<\/?(?:p|li|ul|div|br|h\d|tr|td)[^>]*>/g, ". ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
     const ks = facts(t).map(symOf).filter(Boolean); if (/free object interaction/i.test(t)) ks.push("free"); put(h, ["act", "bonus", "react", "free"].filter(k => ks.includes(k)));
@@ -248,10 +267,10 @@ function run() {
   document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
   if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
-  if (!H.hasAttribute("data-edit")) { easy(p); chips(p); colours(); sections(p); toc(); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
+  if (!H.hasAttribute("data-edit")) { panel = DETAIL.test(p) ? null : document.querySelector("main .stl-pane>.stl-entry[data-entry]"); const q = panel ? panel.dataset.entry : p; easy(q); chips(q); colours(); sections(q); toc(); panelToc(q); window.stLinks && stLinks(); glossary(q); jump(p); } else if (bar) toc();
 }
 let t = 0, last = 0;
 const soon = () => { if (t) return; t = setTimeout(() => { t = 0; last = Date.now(); try { run(); } catch (e) { console.error("look", e); } }, Date.now() - last > 400 ? 30 : 250); };
-new MutationObserver(ms => { if (ms.some(m => !(m.target.closest && m.target.closest("#st-toc,#st-tip")) && m.target !== document.body)) soon(); }).observe(document, { subtree: true, childList: true });
+new MutationObserver(ms => { if (ms.some(m => !(m.target.closest && m.target.closest("#st-toc,#st-tip,.stl-toc")) && m.target !== document.body)) soon(); }).observe(document, { subtree: true, childList: true });
 addEventListener("popstate", soon); soon();
 })();

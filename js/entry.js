@@ -206,7 +206,7 @@ export function Entry({ d, r, owner, top, onDeleted }) { if (r.broad) owner = fa
   React.useEffect(() => { let on = true; if (d.light && !top) db.entities[d.E].filter({ id: r.id }).then(a => on && setFull(a[0] || r)).catch(() => on && setFull(r)); if (list(r.connected_feats).length) db.entities.Feat.list().then(a => on && setNear(a.filter(f => r.connected_feats.includes(f.id)))).catch(() => {}); return () => { on = false; }; }, [r]);
   const drop = async () => { if (!await window.__confirm(`Delete "${r.name}"?`)) return; try { await db.entities[d.E].delete(r.id); onDeleted && onDeleted(r); } catch (e) { window.__alert("Delete failed: " + e.message); } };
   const path = url(d.page) + "?id=" + r.id, line = d.line(r), sum = plain(r.summary), first = full ? plain(full.description) : "";
-  return h("article", { className: "stl-entry" + (top ? " full" : "") },
+  return h("article", { className: "stl-entry" + (top ? " full" : ""), "data-entry": d.page },
     d.art && d.art(r) && h(Pic, { className: "stl-hero " + (top ? "page" : "side"), src: d.art(r), pos, eager: true }),
     h(top || "h2", { className: "stl-name", tabIndex: -1 }, r.name),
     h("p", { className: "stl-line" }, line, r.is_extra && h("span", { className: "stl-src" }, "Alternative version of " + (r.extra_original || "the original"))),
@@ -214,7 +214,7 @@ export function Entry({ d, r, owner, top, onDeleted }) { if (r.broad) owner = fa
     sum && first && !first.startsWith(sum.slice(0, 40)) && sum !== line && h("p", { className: "stl-sum" }, sum),
     full ? (d.body ? d.body(full) : [["", full.description]]).filter(filled).map((b, i) => h(Section, { key: i, b })) : h("p", { role: "status" }, "Loading…"),
     near.length > 0 && h("section", null, h("h3", null, "Connected Feats"), h("ul", { className: "stl-near" }, near.map(f => h("li", { key: f.id }, h(Link, { to: url("FeatDetail") + "?id=" + f.id }, f.name))))),
-    top && ["Feat", "Spell"].includes(d.E) && has(r.description) && h(Related, { description: r.description, excludeId: r.id, excludeType: d.E }),
+    ["Feat", "Spell"].includes(d.E) && has(r.description) && h(Related, { description: r.description, excludeId: r.id, excludeType: d.E }),
     h("div", { className: "stl-acts" },
       !top && h(Link, { to: path, className: "stl-btn" }, "Open full page"),
       h(Favorite, { entityId: r.id, entityType: d.E, entityName: r.name, url: path }),

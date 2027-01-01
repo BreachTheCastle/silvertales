@@ -60,6 +60,15 @@ const foldHit = e => phone.matches && e.target.closest && e.target.closest("[dat
 document.addEventListener("click", e => { const t = foldHit(e); if (t) flip(t); });
 document.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && foldHit(e) === e.target && e.target.matches("p")) { e.preventDefault(); flip(e.target); } if (e.key === "Escape") H.removeAttribute("data-tocopen"); });
 
+/* ---------- kinds of section: each has its own colour, icon and divider, the same on every page ---------- */
+const KIND = [["table", /^table\b|progression|\btable$/i], ["rule", /optional|variant|multiclass/i], ["best", /paragon|capstone/i], ["gift", /gifts?\b|options|choose/i], ["path", /subclass(?:es)?$|archetypes$|cultures/i], ["feat", /features?\b|traits$/i], ["gear", /equipment|gear|starting/i], ["fact", /^(?:core|size|speed|age|proficienc|hit points|languages?|skills?|ability score)/i]];
+function sections(p) {
+  if (!SECT.has(p)) return; let was = "";
+  for (const h of $("main :is(h2,h3)")) { if (editing(h) || h.closest("[data-stopt],nav") || h.hasAttribute("data-stlead") || h.closest(".prose") && h.tagName === "H3") continue; const t = words(h); if (!t) continue; const k = /^core traits/i.test(t) ? "fact" : (KIND.find(x => x[1].test(t)) || ["tale"])[0]; set(h, "data-sk", k); const s = h.parentElement; if (s.tagName === "SECTION") set(s, "data-skin", k); }
+  for (const h of $("main [data-stlv]")) { const n = h.getAttribute("data-stlv").replace(/[^\w ]/g, "").trim(), c = h.closest(".border-l-4"); if (!c) continue; if (n !== was) set(c, "data-stnew", n); else c.removeAttribute("data-stnew"); was = n; }
+}
+const SECT = new Set(["ClassDetail", "SubclassDetail", "HeritageDetail", "CultureDetail", "TraditionDetail", "DestinyDetail", "BackgroundDetail"]);
+
 /* ---------- contents list ---------- */
 const TOC = new Set(["ClassDetail", "SubclassDetail", "RuleDetail", "HeritageDetail", "CultureDetail", "TraditionDetail", "MonsterDetail", "DestinyDetail", "BackgroundDetail"]);
 let bar, btn, marks = [], sig = "";
@@ -83,7 +92,7 @@ function toc() {
   const x = document.createElement("button"); x.className = "x"; x.type = "button"; x.textContent = "Close"; x.onclick = () => H.removeAttribute("data-tocopen");
   const h = document.createElement("div"); h.className = "t"; const h1 = document.querySelector("main h1"); h.textContent = h1 ? words(h1) : "On this page";
   const ol = document.createElement("ol"); bar.append(x, h, ol);
-  const item = (o, li) => { const b = document.createElement("button"); b.type = "button"; b.className = "i"; if (o.lv) { const l = document.createElement("span"); l.className = "lv"; l.textContent = o.lv; l.title = "Level " + o.lv; b.append(l); } const s = document.createElement("span"); s.textContent = o.t; b.append(s); b.onclick = () => { H.removeAttribute("data-tocopen"); scrollTo({ top: o.e.getBoundingClientRect().top + scrollY - 88, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }; li.append(b); marks.push({ e: o.e, b, li }); };
+  const item = (o, li) => { const b = document.createElement("button"); b.type = "button"; b.className = "i"; if (o.e.dataset.sk) b.setAttribute("data-sk", o.e.dataset.sk); if (o.lv) { const l = document.createElement("span"); l.className = "lv"; l.textContent = o.lv; l.title = "Level " + o.lv; b.append(l); } const s = document.createElement("span"); s.textContent = o.t; b.append(s); b.onclick = () => { H.removeAttribute("data-tocopen"); scrollTo({ top: o.e.getBoundingClientRect().top + scrollY - 88, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); }; li.append(b); marks.push({ e: o.e, b, li }); };
   for (const s of list) { const li = document.createElement("li"); item(s, li); if (s.kids.length) { if (/^class features|^features|^subclass features/i.test(s.t)) li.className = "open keep"; const o2 = document.createElement("ol"); for (const k of s.kids) { const l2 = document.createElement("li"); item(k, l2); o2.append(l2); } li.append(o2); } ol.append(li); }
   btn = document.createElement("button"); btn.id = "st-tocb"; btn.type = "button"; btn.textContent = "Contents"; btn.onclick = () => { H.setAttribute("data-tocopen", ""); x.focus(); };
   document.body.append(bar, btn); spy();
@@ -136,9 +145,9 @@ function glossary() {
   const here = location.hash + location.search;
   for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : "main :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
     if (box.parentElement.closest(".prose,.rule-content") || editing(box) || box.closest("[contenteditable=true]")) continue;
-    let seen = new Set(); const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : /^H[1-4]$/.test(n.tagName) ? (seen = new Set(), 2) : n.matches(NOTERM) ? 2 : 3 });
+    const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : n.matches(NOTERM) ? 2 : 3 });
     for (let n; (n = w.nextNode());) for (const h of find(n)) {
-      if (seen.has(h.g) || shown(h, here).length < 1) continue; seen.add(h.g); const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r);
+      if (shown(h, here).length < 1) continue; const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r);
     }
   }
 }
@@ -239,7 +248,7 @@ function run() {
   document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
   if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
-  if (!H.hasAttribute("data-edit")) { easy(p); chips(p); colours(); toc(); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
+  if (!H.hasAttribute("data-edit")) { easy(p); chips(p); colours(); sections(p); toc(); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
 }
 let t = 0, last = 0;
 const soon = () => { if (t) return; t = setTimeout(() => { t = 0; last = Date.now(); try { run(); } catch (e) { console.error("look", e); } }, Date.now() - last > 400 ? 30 : 250); };

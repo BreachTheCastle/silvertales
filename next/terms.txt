@@ -82,6 +82,10 @@ Ritual | rituals? | 10 | It takes 10 minutes more, and costs no Mana.
 Depth* | Depth | 11 | How much you care about another hero, from 0 to 3. ~ Spend 1 to take a hit for them, or to let them reroll a failed D20 Test.
 Bond* | Bonds? | 11 | What two heroes are to each other. You can choose one when you both have 3 Depth.
 Trust* | Trust | 11 | A pool your group shares, 1 for each hero at the start of a session. Spend 1 to Aid someone for no AP.
+Pip* | (?<!-)\b[Pp]ips? | 12 | A small circle you fill in when your group earns it. ~ 14 pips are a new level up to 3rd level, and 21 after that.
+Favor* | (?:[Aa]|[Ss]econd|[Yy]our|[Tt]he|[Tt]hat) Favors? | 25 | Someone who will help you once, with no roll. ~ Then you owe them, until you pay them back.
+Flaw* | (?:[Aa]|[Yy]our) Flaws?(?! property) | 25 | Something you do even when it hurts you. ~ When giving in costs you something real, every hero marks 1 pip.
+Conviction* | Convictions? | 25 | A line that starts with "I always" or "I never". ~ When keeping it costs you something real, every hero marks 1 pip.
 Item Slots | item slots? | 13 | You have as many as your Strength score, and at least 10. Most things take 1.
 Supply | supply | 13 | Food, water, torches, rope and arrows. Spend 1 when you need something ordinary.
 Carrying capacity | carrying capacity | 13 | You carry things in Item Slots. If you have too much, you're Encumbered.

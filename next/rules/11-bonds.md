@@ -59,4 +59,4 @@ When the group does the thing it said it would never do, Trust drops to 0 until 
 
 ?> People remember what happened between the characters longer than the damage they dealt. A small reward gives shy players a reason to start that scene.
 
-**If your group doesn't want this,** leave it out. Nothing else needs it, except one of the session questions.
+**If your group doesn't want this,** leave it out. Nothing else needs it, except one of the questions that earn pips.

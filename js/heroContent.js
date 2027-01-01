@@ -190,12 +190,18 @@ export function choices(b, C) {
     langs("blang", bg.languages, bg.name); tools("btool", bg.tool_proficiencies, bg.name); const num1 = (id, t, a, field) => { const o = list(a).map(x => ({ v: plain(x.text || x) })).filter(x => x.v); if (o.length) add({ id, kind: "list", group: "Story", t, n: 1, free: true, soft: true, opts: o, dice: o.length }); };
     num1("conn", "Connection", bg.connections); num1("mem", "Memento", bg.mementos);
   }
+  if (C.next && RULES.drives) for (const [id, t, note, a] of DRIVES) add({ id, kind: "list", group: "Story", t, note, n: 1, free: true, soft: true, opts: a.map(v => ({ v })), dice: a.length });
   function langs(id, text, from) { const t = plain(text), p = parsePick(t.replace(/\bothers?\b/, ""), RULES.languages); if (/choice|others?\b|any|either|chosen/i.test(t)) add({ id, kind: "text", group: "Skills", t: `${from} languages`, note: t, n: Math.max(1, ...p.groups.map(g => g.n)), sugg: RULES.languages.filter(l => !p.fixed.includes(l)) }); }
   if (C.next && bg) add({ id: "nextra", kind: "text", group: "Skills", t: "One more language or tool", note: "Everyone gets one more, in place of Bonus Knowledge.", n: 1, sugg: [...RULES.languages, ...list(C.tools)] });
   if (d && list(d.motivations).length) add({ id: "mot", kind: "list", group: "Story", t: "Motivation", n: 1, free: true, soft: true, opts: list(d.motivations).map(x => ({ v: plain(x.text || x) })).filter(x => x.v), dice: list(d.motivations).length });
   add({ id: "spec", kind: "spec", group: "Skills", t: "Skill specialties", note: "Something narrow you're really good at. You roll an extra d4 when it fits.", n: RULES.specialties, soft: true });
   return out;
 }
+/* ideas for the two lines every character writes with the new rules (next/rules/25-drives.md) */
+const DRIVES = [
+  ["nflaw", "Flaw", "Something you do even when it hurts you. When giving in costs you something, the whole group marks a pip.", ["I can't walk away from a bet.", "I lie when the truth would be easier.", "I have to have the last word.", "I open what I'm told to leave shut.", "I never admit that I'm hurt.", "I spend it as soon as I have it.", "I trust anyone who is kind to me.", "I can't let an insult pass.", "I run first and feel sorry later.", "I take the blame, or the credit, for everything."]],
+  ["nconv", "Conviction", "A line you hold. When keeping it costs you something, the whole group marks a pip.", ["I never leave anyone behind.", "I always pay what I owe.", "I never strike someone who has given up.", "I always tell the dying the truth.", "I never bow to a crown.", "I always give a second chance, and never a third.", "I never let a book burn.", "I always finish what I started.", "I never take from people who have less than me.", "I always bury the dead, even my enemies."]],
+];
 /* psionic powers: "Powers Known", or one for each step of the power rating */
 /* Multiclass spells: each one names the kind of class it works with, and that class has to be another one of yours. */
 const isMixed = s => list(s.schools).includes("Multiclass");
@@ -257,6 +263,7 @@ export function apply(sheet, b, C) {
   if (cu) { set("culture_text", cu.name); s.culture_abilities_list = merge(s.culture_abilities_list, abil(cu.traits, "ct").map(x => ({ ...x, _b: cu.id + x._b }))); }
   if (cu || bg) { const f = x => parsePick(plain(x).replace(/\bothers?\b/, ""), RULES.languages); text("prof_languages", [...new Set([...(cu ? f(cu.languages).fixed : []), ...P("clang"), ...(bg && plain(bg.languages) ? f(bg.languages).fixed : []), ...P("blang")].filter(Boolean))].join(", ")); }
   if (bg) { set("background_text", bg.name); set("bg_feature_name", plain(bg.feature_name)); set("bg_features", bg.feature_description || ""); set("bg_connection", P("conn")[0] ? `<p>${esc(P("conn")[0])}</p>` : ""); set("bg_memento", P("mem")[0] ? `<p>${esc(P("mem")[0])}</p>` : ""); if (bg.adventures_and_advancement) set("bg_adventures_and_advancement", bg.adventures_and_advancement); }
+  for (const [k, id] of [["flaw", "nflaw"], ["conviction", "nconv"]]) if (P(id)[0] || was.set && k in was.set) set(k, P(id)[0] || "");
   if (d) { set("destiny_name", d.name); set("motivation", P("mot")[0] || ""); set("dest_source_inspiration", d.source_of_inspiration || ""); set("dest_inspiration_feature", d.inspiration_feature || ""); set("dest_fulfilling", d.fulfilling_your_destiny || ""); set("dest_fulfillment_feature", d.fulfillment_feature || ""); if (plain(d.special_feature)) { set("dest_special_feature", d.special_feature); set("dest_special_feature_enabled", true); } }
   if (!b.fresh) s.features_tabs = list(s.features_tabs).map(t => /^classm/.test(t._b || "") && !PT.some(x => "class" + x.k === t._b) ? { ...t, items: list(t.items).filter(x => !x._b) } : t).filter(t => !/^classm/.test(t._b || "") || list(t.items).length || plain(t.content) || PT.some(x => "class" + x.k === t._b));
   if (c) {

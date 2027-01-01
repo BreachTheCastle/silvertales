@@ -60,7 +60,7 @@ house: You only make things with the full crafting rules in Between Adventures.
 id: bonds | Story | on
 short: Caring about each other gives you Depth, and Depth becomes a special move.
 pages: 11, 12
-house: You don't track Depth or Bonds. Skip the session question about Depth.
+house: You don't track Depth or Bonds. Skip the question about Depth.
 
 ## Trust
 id: trust | Story | on
@@ -68,17 +68,23 @@ short: The group shares a small pool for helping each other.
 pages: 11
 house: The group has no Trust pool.
 
-## Session questions for XP
+## Pips for levels
 id: xp | Core | on
-short: You get XP by answering questions at the end of a session.
+short: You fill in pips for what you did in a session, and full rows are a new level.
 pages: 12
-house: You don't count XP.
+house: You don't count pips.
 
 ## Destiny
 id: destiny | Story | on
 short: Your character has a purpose that gives a feature and a reward.
 pages: 12
-house: Nobody has a destiny. For the last session question, use your flaws.
+house: Nobody has a destiny. Question 6 is only about Convictions.
+
+## Flaws, Convictions and Favors
+id: drives | Story | on
+short: Your Flaw, Conviction and Connection earn pips, and people you know can help you out.
+pages: 25, 12
+house: Nobody tracks Flaws, Convictions or Favors. Skip questions 5 to 7. A level costs 8 pips up to 3rd level and 12 after that, in rows of 4.
 
 ## Armor as damage reduction
 id: dr | Tactical | off

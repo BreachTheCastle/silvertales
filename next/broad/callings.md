@@ -298,7 +298,7 @@ good: lies, disguises and winning before the fight begins.
 3 Misdirect ◆ | A creature within 6 Spaces makes a Wisdom save. If it fails, your attacks against it have Advantage until the end of your turn, and it can't use its Reaction on you. Use this as often as your Proficiency Bonus. All uses return on a Short Rest.
 3 Low Blow ○ | Once a turn, when you hit a creature that is Charmed, Surprised, or doesn't think you're a threat, or that failed a save against Misdirect, deal 2d6 extra damage. This is 3d6 from 9th level.
 6 It Was Him ↺ | Twice per Short Rest, when a foe attacks you, choose another creature next to you. If the foe fails a Wisdom save, it attacks that creature instead.
-10 I Know Everyone | In any town, you have a contact, a hiding place and a second identity with papers. You learn one secret about anyone you talk with for 10 minutes.
+10 I Know Everyone | In any town, you have a hiding place and a second identity with papers. Once per session, call in a Favor there without owing anyone. You learn one secret about anyone you talk with for 10 minutes.
 14 You Were Never Here | Once per Long Rest, after a scene, everyone who saw you remembers someone else.
 
 # Hunter

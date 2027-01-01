@@ -1,0 +1,72 @@
+[
+ {
+  "e": "Spell",
+  "data": {
+   "id": "b1076767daa78aa2d593dd57",
+   "name": "Deadly Beckoning",
+   "casting_time": "2 AP",
+   "ap": 2,
+   "mana": 4,
+   "theme": "Mind",
+   "range": "6 Spaces, or your zone",
+   "saving_throw": "Wisdom",
+   "duration": "Up to 1 minute",
+   "at_higher_levels": "+1d10 Psychic damage for each extra Mana.",
+   "flavor_text": "One step. Then another. It thinks this was its own idea.",
+   "description": "<ul><li><strong>Effect:</strong> On a failure, the target is Charmed by you until the spell ends. It can't hurt you, and you have Advantage on checks to talk to it.</li><li><strong>The pull:</strong> On each of its turns, its first AP goes to a Move toward you by the shortest safe path. It stops when it is within your reach.</li><li><strong>The touch ◆◆:</strong> Touch the Charmed target. It takes 6d10 Psychic damage, and the spell ends.</li><li><strong>Ending it:</strong> The spell also ends if you or an ally harms the target in any other way.</li><li><strong>Immune:</strong> A creature that can't be Charmed isn't affected.</li></ul>"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "5b142cefcb618bab9060b292",
+   "name": "Resplendent Refraction",
+   "casting_time": "1 AP",
+   "ap": 1,
+   "mana": 4,
+   "theme": "Light",
+   "saving_throw": "Constitution",
+   "duration": "Up to 1 minute",
+   "material_component": "a cut gemstone worth at least 50 silver",
+   "at_higher_levels": "+1d10 to the beam's damage for each extra Mana.",
+   "flavor_text": "For a moment you can see straight through them, and then the sun comes out the other side.",
+   "description": "<ul><li><strong>Effect:</strong> The target's skin turns to clear crystal and gathers the light around it.</li><li><strong>Beam ◆◆:</strong> The target releases a Line 6. In zones, it hits up to 2 creatures in a row. Each creature in it makes the save, and takes half damage on a success.</li><li><strong>In Bright light:</strong> The beam deals 4d10 Radiant damage. On a failure, a creature is also Blinded until the end of its next turn. It can't see, it has Disadvantage on attacks, and attacks against it have Advantage.</li><li><strong>In Dim light:</strong> The beam deals 2d10 Radiant damage.</li><li><strong>In Darkness:</strong> There is no light to release.</li><li><strong>Reflection ↺:</strong> When the target takes Radiant damage from anything but this spell, it halves that damage and releases a beam toward the source, as if in Bright light.</li></ul>"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "2715010730b3407de70f5e08",
+   "name": "Dancing Feet",
+   "casting_time": "2 AP",
+   "ap": 2,
+   "mana": 5,
+   "theme": "Mind",
+   "range": "12 Spaces, or the next zone",
+   "target": "Everything in a Burst 2. In zones, up to 2 creatures close together",
+   "area": "",
+   "saving_throw": "Wisdom",
+   "duration": "Up to 1 minute",
+   "at_higher_levels": "+1 Space to the Burst for each extra Mana.",
+   "flavor_text": "The guards were told to hold the gate. Nobody told their feet.",
+   "description": "<ul><li><strong>Effect:</strong> On a failure, a creature dances until the spell ends. Its Speed is halved, and it has Disadvantage on attack rolls and saves.</li><li><strong>Breaking free ◆:</strong> On its turn, a dancer can repeat the save, without that Disadvantage. On a success, the spell ends for it.</li><li><strong>Ending it:</strong> The spell ends for a creature when you or an ally deals damage to it.</li><li><strong>The whole song:</strong> A creature that dances for the full minute gains 1d4 levels of Fatigue.</li><li><strong>Immune:</strong> Fey and creatures that can't be Charmed aren't affected.</li></ul>"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "a62f0f1a0efe437e110d272d",
+   "name": "Prismatic Mess",
+   "casting_time": "2 AP",
+   "ap": 2,
+   "mana": 5,
+   "theme": "Light",
+   "target": "Everything in an Emanation 3 around you. In zones, up to 3 creatures close to you",
+   "area": "",
+   "saving_throw": "Dexterity",
+   "at_higher_levels": "+1d6 to each color that deals damage for each extra Mana.",
+   "flavor_text": "It will never wash out of the curtains.",
+   "description": "<ul><li><strong>Effect:</strong> Each target makes the save, and you roll a d8 for it to see which color hits it. You are not affected.</li><li><strong>Red (1):</strong> 8d6 Fire damage, or half on a success.</li><li><strong>Orange (2):</strong> 8d6 Acid damage, or half on a success.</li><li><strong>Yellow (3):</strong> 8d6 Lightning damage, or half on a success.</li><li><strong>Green (4):</strong> 8d6 Poison damage, or half on a success.</li><li><strong>Blue (5):</strong> 8d6 Cold damage, or half on a success.</li><li><strong>Indigo (6):</strong> On a failure, the target is Restrained for 1 minute. Its Speed is 0, it has Disadvantage on attacks and Dexterity saves, and attacks against it have Advantage. It makes a Strength save at the end of each of its turns, and a success ends this effect.</li><li><strong>Violet (7):</strong> On a failure, the target is Blinded for 1 minute. It can't see, it has Disadvantage on attacks, and attacks against it have Advantage. It makes a Constitution save at the end of each of its turns, and a success ends this effect.</li><li><strong>Two colors (8):</strong> Roll a d8 twice to see which, and reroll any 8. Both use the same save.</li></ul>"
+  }
+ }
+]

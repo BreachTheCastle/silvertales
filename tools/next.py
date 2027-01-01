@@ -30,7 +30,10 @@ def table(rows, f):
     for c in cells:
         if len(c) != w: raise SystemExit(f"Table row has {len(c)} cells, not {w}: {c}")
     one = lambda t, c: "<tr>" + (f'<td colspan="{w}">{f(c[0])}</td>' if not any(c[1:]) and c[0].startswith("**") else "".join(f"<{t}>{f(x)}</{t}>" for x in c)) + "</tr>"
-    return "<table><thead>" + one("th", cells[0]) + "</thead><tbody>" + "".join(one("td", c) for c in cells[1:]) + "</tbody></table>"
+    # a wide table of words turns into one block per row on a phone (theme.css), so each cell carries its column's name
+    wide = w > 3 and sum(len(x) for c in cells[1:] for x in c) > 34 * (len(cells) - 1)
+    cell = lambda c: one("td", c) if not wide or not any(c[1:]) else "<tr>" + "".join(f'<td data-l="{html.escape(h)}">{f(x)}</td>' for h, x in zip(cells[0], c)) + "</tr>"
+    return ("<table class='nx-wide'>" if wide else "<table>") + "<thead>" + one("th", cells[0]) + "</thead><tbody>" + "".join(map(cell, cells[1:])) + "</tbody></table>"
 def tree(title, rows, f):
     o = [f'<div class="nx-tree"><p class="nx-tt">{f(title)}</p><ol>']
     for r in rows:

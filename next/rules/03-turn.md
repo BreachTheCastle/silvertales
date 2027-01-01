@@ -13,16 +13,16 @@ You have **3 Action Points (AP)** and **1 Reaction**. Both come back at the star
 | {f} | Speak a few words, open a door, draw or stow a weapon as part of a Strike, drop something |
 | {1} | **Strike:** attack once with a weapon, or use a Basic Maneuver. At most 3 a turn, each harder to land than the last |
 | {1} | **Move** up to your Speed |
-| {1} | **Guard** |
-| {1} | **Aid** |
-| {1} | **Study** |
-| {1} | **Influence** |
-| {1} | **Search** |
-| {1} | **Hide** |
+| {1} | **Guard:** +2 to AC and Dexterity saves until your next turn |
+| {1} | **Aid:** an ally's next D20 Test gains an Expertise Die |
+| {1} | **Study:** learn one useful fact about a creature or thing you can see |
+| {1} | **Influence:** ask a creature to do something |
+| {1} | **Search:** find something, or read someone |
+| {1} | **Hide:** try to become Hidden |
 | {1} | **Use an object,** such as a lever, a rope or a potion |
 | {2} | **Magic:** cast a spell, or use a magic item, that doesn't list another cost |
 | {2} | **Drink a potion slowly** for its full effect |
-| {2} | **Full Defense** |
+| {2} | **Full Defense:** attacks against you have Disadvantage until your next turn |
 | {r} | Whatever a feature gives you, or what you held ready |
 
 ?> One kind of point replaces the action, the bonus action and the movement of the older rules. You never have to ask which box something belongs in, and standing still is no longer the best plan.

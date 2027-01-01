@@ -1,6 +1,6 @@
-/* Breaks long text into short paragraphs while it is shown. Only real lists (choices, or the results of one roll) get
-   bullet points, always under the sentence that leads into them, and written lists show which points belong together. Every word stays, in the same
-   order; nothing here is saved. js/theme.js calls easyRead(box) on each piece of entry text, never on editors. */
+/* Breaks long text into short paragraphs while it is shown. One bullet is one thing: a point is never cut into paragraphs, every point
+   keeps its own bullet, and a list of one is shown as a paragraph. Only the results of one roll and choices go in a list under the point
+   they belong to. Every word stays, in the same order; nothing here is saved. js/theme.js calls easyRead(box) on each piece of entry text, never on editors. */
 (() => {
 const LONG = 45, BLOCKY = "p,ul,ol,table,h1,h2,h3,h4,h5,h6,div,blockquote,br,img,hr";
 const ABBR = /(?:\b(?:vs|etc|ft|lb|lbs|oz|Mr|Mrs|Ms|Dr|St|No|pg|e\.g|i\.e|approx)|\b[A-Z])\.$/;
@@ -73,8 +73,14 @@ function bold(e) {
   const x = e.firstChild; if (!x || x.nodeType !== 3) return; const m = LEAD.exec(x.data.trimStart()); if (!m) return; const s = x.data.length - x.data.trimStart().length;
   const b = document.createElement("b"); b.className = "ez-k"; const rest = x.splitText(s + m[0].length); b.textContent = x.data; x.replaceWith(b); e.insertBefore(rest, b.nextSibling);
 }
+/* inside a point only its lists are set apart: the sentences before and after one stay together */
+function points(p) {
+  if (!p.some(g => g.t === "ul")) return null; const o = [];
+  for (const g of p) { const l = o[o.length - 1]; if (g.t === "p" && l && l.t === "p") l.b = g.b; else o.push(g.t === "p" ? { ...g, k: "" } : g); }
+  return o;
+}
 function leaf(e) {
-  const t = e.textContent; if (t.length < 90 || e.querySelector(BLOCKY)) return; const p = plan(t); if (!p) return;
+  const t = e.textContent; if (t.length < 90 || e.querySelector(BLOCKY)) return; let p = plan(t); if (!p) return; if (e.tagName === "LI" && !(p = points(p))) return;
   const cut = cutter(e), f = document.createDocumentFragment(), li = e.tagName !== "P";
   for (const g of p) {
     if (g.t === "p") { const q = li ? document.createElement("p") : e.cloneNode(false); q.append(cut(g.a, g.b)); q.setAttribute("data-ez", ""); if (g.k && g !== p[0]) bold(q); f.append(q); continue; }
@@ -84,7 +90,7 @@ function leaf(e) {
   if (li) e.replaceChildren(f); else e.replaceWith(f);
 }
 /* lists as written: a point that only continues the one before it goes inside it */
-const label = l => { const x = [...l.childNodes].find(y => y.nodeType !== 3 || y.data.trim()); if (x && x.nodeName === "P") return label(x); return x && /^(?:B|STRONG)$/.test(x.nodeName) && (/[:.]\s*$/.test(x.textContent) || /^\s*[:.]/.test(x.nextSibling ? x.nextSibling.textContent : "")) ? x.textContent.replace(/[^\w ]/g, "").trim() : ""; };
+const label = l => { const x = [...l.childNodes].find(y => y.nodeType !== 3 || y.data.trim()); if (x && x.nodeName === "P") return label(x); return x && /^(?:B|STRONG)$/.test(x.nodeName) && (/[:.?!,]\s*$/.test(x.textContent) || /^\s*[:.]/.test(x.nextSibling ? x.nextSibling.textContent : "")) ? x.textContent.replace(/[^\w ]/g, "").trim() : ""; };
 const TAIL = /^(?:Limit|Uses?|Growth|Edge case|Duration|Lasts|Later|Ends?|Recharge|Concentration|Recovery|Higher levels?|At higher levels?|In play)$/i;
 function nest(u, under) {
   const L = [...u.children]; if (L.length < 2 || u.hasAttribute("data-ez") || u.className || L.some(l => l.tagName !== "LI" || l.className || own(l))) return;
@@ -93,12 +99,15 @@ function nest(u, under) {
     const l = L[i], mine = label(l), ask = /:$/.test(tx(l)) && tx(l).length > 15, kids = [];
     if (l.querySelector("ul,ol")) continue;
     if (ask) { const named = L[i + 1] && !!label(L[i + 1]); for (let j = i + 1; j < L.length && !!label(L[j]) === named && !TAIL.test(label(L[j])); j++) kids.push(L[j]); }
-    else if (mine) for (let j = i + 1; j < L.length && !label(L[j]) && !(/^(?:On an? |Hit|Miss|Fail|Succe)/i.test(mine) && OUT.test(tx(L[j]))); j++) kids.push(L[j]);
     else if (!led && /[.!?]$/.test(tx(l))) for (let j = i + 1; j < L.length && !label(L[j]) && LEAN.test(tx(L[j])) && !L[j].querySelector(BLOCKY); j++) { l.append(" ", ...L[j].childNodes); L[j].remove(); i = j; }
     if (!kids.length) continue; i += kids.length;
-    if (kids.length === 1 && !ask) { const p = document.createElement("p"); p.setAttribute("data-ez", ""); p.append(...kids[0].childNodes); kids[0].remove(); l.append(p); continue; }
     const v = document.createElement("ul"); v.append(...kids); nest(v, ask); v.setAttribute("data-ez", ""); l.append(v);
   }
+}
+/* a single point between paragraphs looked like a list that had lost the rest */
+function alone(u) {
+  const l = u.children[0]; if (u.children.length !== 1 || l.tagName !== "LI" || u.className || l.className || own(l) || u.closest("li") || l.querySelector(BLOCKY)) return;
+  const p = document.createElement("p"); p.append(...l.childNodes); u.replaceWith(p);
 }
 const squash = s => s.replace(/\s+/g, "");
 const fixed = new WeakMap();
@@ -106,7 +115,7 @@ const own = e => { for (const k in e) if (k.startsWith("__reactProps$")) return 
 window.easyRead = box => {
   const l = box.innerHTML.length; if (fixed.get(box) === l) return; const mine = own(box);
   if (!mine || mine.dangerouslySetInnerHTML) {   /* text the page builder still manages is left alone */
-    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) nest(u);
+    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) { nest(u); alone(u); }
     for (const e of box.querySelectorAll("p,li")) if (!e.closest("table,[data-ez],h1,h2,h3,h4") && !own(e)) leaf(e);
     if (!box.querySelector(BLOCKY)) leaf(box);
   }

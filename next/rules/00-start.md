@@ -8,7 +8,7 @@ badge: Core
 2. You have 3 Action Points a turn: a Strike costs 1, a Move costs 1, and most spells cost 2.
 3. Heroes and enemies take turns as sides.
 4. Every fight earns a 10-minute Short Rest, and a Long Rest needs a Safe Haven.
-5. You go up a level by answering questions at the end of the session.
+5. You go up a level by filling in pips for what you did each session.
 
 ## The symbols
 
@@ -50,6 +50,7 @@ It takes about five minutes.
 5. Write your coins one kind lower. 40 gold becomes 40 silver.
 6. Count your Item Slots.
 7. Write down the other heroes' names, with 0 Depth.
+8. Choose a Flaw, a Conviction and a Connection, and turn your XP into pips.
 
 If your character is above 12th level, your group is using the 13 to 20 variant.
 

@@ -16,11 +16,11 @@ When the danger is over, time passes. You can do **one thing each week**. Pay th
 | **Make something** | See below | Half its price | The item |
 | **Work** | 1 week | Nothing | Silver equal to your check. Use the skill you work with |
 | **Ask around** | 1 week | 20 silver | DC 15 check. You learn one true thing about a person, place or item |
-| **Make a friend** | 1 week | 20 silver | DC 15 check. Someone in this town owes you one favor |
+| **Make a friend** | 1 week | 20 silver | DC 15 check. You gain a Favor from someone in this town. See What Drives You |
 | **Build a stronghold** | See Building a Stronghold | See its page | A Safe Haven of your own |
 | **Earn a boon** | 4 weeks | 200 silver × your level | One boon from the list below |
 
-You can work on something longer than a week in pieces. If you fail a check, you still get a clue or a friend, but with trouble attached.
+You can work on something longer than a week in pieces. If you fail a check, you still get the clue or the Favor, but with trouble attached.
 
 ## A night out
 
@@ -31,7 +31,7 @@ Everyone who comes rolls a d6.
 | 2 | You made an enemy, and you don't know why |
 | 3 | You wake somewhere strange, with something that isn't yours |
 | 4 | You heard a rumor, and it's true |
-| 5 | You made a friend who will help you once |
+| 5 | You made a friend. Gain a Favor from them |
 | 6 | You feel wonderful. Gain Temporary Hit Points equal to your level until your next Long Rest |
 
 ## Boons

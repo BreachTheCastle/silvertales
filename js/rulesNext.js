@@ -1,6 +1,8 @@
 /* The new core rules, as a list of what differs from today's (js/rules.js). Same names, so the sheet and the builder follow either one. */
 export const NEXT = {
   maxLevel: 12,
+  /* pips for a level: up to 3rd, then after it, in rows of 7 */
+  pips: { low: 14, high: 21, row: 7 }, drives: true,
   last: [["Second Wind for Everything", "<p>When you roll Initiative, you regain 4 Exertion, 4 psionic points or 4 Mana.</p>"], ["Blade and Word", "<p>Once per Short Rest, after you Strike, cast a spell that costs 2 AP or less for no AP.</p>"], ["Ready for Anything", "<p>Two more saves of your choice gain an Expertise Die.</p>"]],
   sums: { exertion: "3 + half(warrior)", carry: "max(10, str_score)" },
   saves: { all: true, trained: "1d4" },
@@ -34,6 +36,8 @@ export const OPTIONAL = {
   usage: { on: r => { r.usage = ["d12", "d10", "d8", "d6", "d4"]; } },
   supply: { off: r => { r.noSupply = true; rests(r, x => { x.camp = { ...x.camp, time: "A night", supply: 0 }; }); } },
   slots: { off: r => { r.noLoad = true; } },
+  xp: { off: r => { r.pips = null; } },
+  drives: { off: r => { r.drives = false; if (r.pips) r.pips = { low: 8, high: 12, row: 4 }; } },
   destiny: { off: r => { r.noDestiny = true; } },
   haven: { off: r => rests(r, x => { x.long = { ...x.long, time: "8 hours", haven: true }; delete x.camp; }) },
   weekrest: { on: r => rests(r, x => { x.short = { ...x.short, time: "A night" }; x.long = { ...x.long, time: "A week, safe haven" }; delete x.camp; }) },

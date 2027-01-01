@@ -1,0 +1,167 @@
+[
+ {
+  "e": "Background",
+  "data": {
+   "id": "b6bc81621156915c52928a86",
+   "name": "Courier",
+   "feature_description": "<p>When you hold a sealed letter or package for 1 minute, you learn roughly what is inside and how the person who sealed it was feeling, without breaking the seal. In a city you know, you and anyone you lead get everywhere on foot in half the usual time.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, good boots, a satchel with a lock, a city map, ink and 10 sheets of paper",
+     "cost": "8 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "04c42407a87bbb9895eac6ec",
+   "name": "Fortune Teller",
+   "feature_description": "<p>When you spend 10 minutes telling a willing creature's fortune, you learn one thing that it hopes for or is afraid of. Once per Long Rest, you can also give it a warning. It gains an Expertise Die on the next save it makes within 24 hours.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, a deck of cards or a set of bones, a bright shawl, a small folding table, 5 candles",
+     "cost": "10 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "46e04f5254121e63deaf4e88",
+   "name": "Gladiator",
+   "feature_description": "<p>In any town with an arena, a fighting pit or a rough enough tavern, you can fight for show and earn a comfortable lifestyle while you do it. When at least five people who aren't in the fight are watching you, you gain an Expertise Die on Intimidation and Performance checks.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, a showy costume, a net or a trident, a jar of body oil, a painted bill with your name on it",
+     "cost": "12 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "1a0f13f1be36f9231146b35d",
+   "name": "Battlefield Medic",
+   "feature_description": "<p>You can work in the middle of anything. Once each turn, you can stabilize a creature next to you for no AP. Once per Long Rest, when you do this, it also regains Hit Points equal to your Proficiency Bonus.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, a healer's satchel, a bone saw, a strong belt to bite on, a tin cup",
+     "cost": "15 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "5032bac5fcabf797fdd5bc66",
+   "name": "Toymaker",
+   "feature_description": "<p>When you Camp or take a Long Rest, you can make a Tiny toy out of scraps. When it is wound up, it can do one simple thing for up to 1 minute, such as walk, hop, play a tune or make a noise. You can have as many working toys as your Proficiency Bonus. When you give one to someone who isn't hostile, you gain an Expertise Die on your next Persuasion check with them.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, tinker's tools or woodcarver's tools, a bag of small toys, a pot of bright paint",
+     "cost": "14 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "2b1b0a80d8439537d051f8e8",
+   "name": "News Writer",
+   "feature_description": "<p>When you spend 1 hour asking around in a settlement, you learn the three things that people there are talking about most, and which of them someone would rather keep quiet. If you write a story and have it printed, everyone in that town has heard it within 3 days.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, calligrapher's supplies, a stack of cheap paper, 3 copies of your last news sheet",
+     "cost": "13 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "6ddb5e611cb47104afa1f389",
+   "name": "Pearl Diver",
+   "feature_description": "<p>You can hold your breath for twice as long as normal, and being underwater never gives you Disadvantage on attacks with a dagger, spear or net. When you spend 1 hour diving in the sea or a large lake, you find 1 Supply. Roll a d20: on a 20, you also find a pearl worth 50 silver.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, a knife, a net bag, 50 ft. hemp rope, a small flawed pearl",
+     "cost": "11 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "d8fc725ff34e0b4abea964dc",
+   "name": "Firefighter",
+   "feature_description": "<p>For the first 10 minutes you're in it, smoke doesn't hurt you or get in your eyes. When you enter a burning or falling building, you know the safest way in and out, and how many minutes it will stand. Carrying or dragging someone out of danger doesn't slow you down.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Common clothes, a heavy leather coat, an axe, a bucket, 50 ft. hemp rope",
+     "cost": "12 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "e347b2eb9eb3440bddef502b",
+   "name": "Gamekeeper",
+   "feature_description": "<p>You have a hunting dog, a hawk or another beast of Challenge Rating 1/8 or lower. It follows six one-word commands, and it is loyal to you. While it travels with you through the wild, it hunts, and your group needs 1 Supply less in total when you Camp. If you lose it, you can train another in 30 days. You can have one such animal at a time.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Traveler's clothes, leatherworker's tools, a hunting horn, a leather glove, a set of snares",
+     "cost": "13 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "359838f9384f707889997c8d",
+   "name": "Raised by Monsters",
+   "feature_description": "<p>Choose the kind of monster that raised you. Creatures of that kind, and others much like them, will usually listen to you before they attack. In the sort of land where they live, you find enough for your whole group each day, so you don't spend Supply to Camp there.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Traveler's clothes, a club, handaxe, or spear, something that was with you when you were found, a bag of shiny things",
+     "cost": "6 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "caf5dd74ccc297a20f0ff9f5",
+   "name": "Refugee",
+   "feature_description": "<p>People who have lost their homes trust you. In any settlement, you can find others who came from somewhere else. They give you and your companions a Safe Haven for a few nights, share what they've heard, and tell you who can be trusted. They won't risk their lives for you, unless you've done the same for them.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Traveler's clothes, a blanket, a cooking pot, a key to a door that's gone, 2 Supply",
+     "cost": "7 silver"
+    }
+   ]
+  }
+ }
+]

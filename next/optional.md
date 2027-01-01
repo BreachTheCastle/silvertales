@@ -96,18 +96,6 @@ house: Your AC is 10 + Dexterity + shield, and armor takes damage off each weapo
 - **Monsters** keep their AC.
 **Watch out for:** below 5th level a goblin can hardly hurt a knight, and a dragon never notices the armor. Give weak monsters one extra ally at those levels.
 
-## Attack penalties
-id: map | Tactical | off
-short: Strike up to three times a turn, each less likely to hit than the last.
-pages: 03, 04
-house: You can Strike three times a turn. The second is at -4 and the third at -8. With Extra Attack they are at -2 and -6.
-- **You can Strike up to three times a turn.** Your second Strike takes -4 to hit and your third -8. This is in place of the limit of two and of Disadvantage on the second.
-- **With Extra Attack,** the penalties are -2 and -6.
-- **Basic Maneuvers** count. Take the penalty off your maneuver DC instead.
-- **Strikes a feature gives you** have no penalty and don't count, such as a third Strike from Relentless.
-- **Monsters** use their page as it is.
-**Watch out for:** warriors deal about a fifth to a third more damage if they do nothing but Strike. Give monsters a quarter more Hit Points.
-
 ## Saves that grow with your level
 id: lvsave | Core | off
 short: Add your whole level to your good saves and half of it to the others.

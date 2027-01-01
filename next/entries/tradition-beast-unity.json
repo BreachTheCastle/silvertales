@@ -12,7 +12,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Your companion moves up to its Speed in a straight line towards a creature and attacks it if it can reach. This is one of your two Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Your companion moves up to its Speed in a straight line towards a creature and attacks it if it can reach. This is one of your Strikes this turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -166,7 +166,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Target:</strong> A flying creature your companion can reach.</li><li><strong>Effect:</strong> Your companion moves up to 4 Spaces, then leaps up to half its Speed at it. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Dexterity. It has Advantage if it is more than one size bigger than your companion.</li><li><strong>On a failure:</strong> Its Fly Speed is halved until it is healed, and it falls up to 12 Spaces and takes falling damage.</li><li><strong>On a success:</strong> It takes damage equal to twice your Proficiency Bonus.</li><li><strong>Landing:</strong> Your companion lands next to the Space below the target and takes falling damage as normal. If it or the target lands on somebody, both take double falling damage, and the one who fell moves to the nearest empty Space.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A flying creature your companion can reach.</li><li><strong>Effect:</strong> Your companion moves up to 4 Spaces, then leaps up to half its Speed at it. This is one of your Strikes this turn.</li><li><strong>Save:</strong> Dexterity. It has Advantage if it is more than one size bigger than your companion.</li><li><strong>On a failure:</strong> Its Fly Speed is halved until it is healed, and it falls up to 12 Spaces and takes falling damage.</li><li><strong>On a success:</strong> It takes damage equal to twice your Proficiency Bonus.</li><li><strong>Landing:</strong> Your companion lands next to the Space below the target and takes falling damage as normal. If it or the target lands on somebody, both take double falling damage, and the one who fell moves to the nearest empty Space.</li></ul>",
     "is_stance": false,
     "ap": 1
    }

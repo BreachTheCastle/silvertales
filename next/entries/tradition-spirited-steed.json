@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You knock your opponent prone with a direct hit from your weapon.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount and a reach weapon, and you have moved at least 4 Spaces this turn.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more damage.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount and a reach weapon, and you have moved at least 4 Spaces this turn.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, it deals 1d6 more damage.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -33,7 +33,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>You charge your foe using your mount's strength and swiftness to add power to your attack.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to your mount's Speed in a straight line, then make both of your Strikes. The first one has Advantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to your mount's Speed in a straight line, then make two Strikes. The first one has Advantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -55,7 +55,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You rear your mount, intimidating nearby opponents.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make both of your Strikes, and choose up to your Proficiency Bonus creatures within 4 Spaces.</li><li><strong>Save:</strong> Wisdom. A creature your mount's size or bigger has Advantage.</li><li><strong>On a failure:</strong> It is Frightened of you until the end of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make two Strikes, and choose up to your Proficiency Bonus creatures within 4 Spaces.</li><li><strong>Save:</strong> Wisdom. A creature your mount's size or bigger has Advantage.</li><li><strong>On a failure:</strong> It is Frightened of you until the end of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You leap from your mount to attack a nearby opponent.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Leap up to 2 Spaces from its back and make a melee Strike before you land. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Leap up to 2 Spaces from its back and make a melee Strike before you land. It is one of your Strikes this turn. A hit is a Critical Hit.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>From atop your mount, you strike down at your foes with powerful blows.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the end of your next turn, each creature smaller than your mount that you hit in melee makes a save.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> Choose one: it falls Prone, it is Slowed until the end of your next turn, or it is Confused until the start of your next turn.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Make two Strikes. Until the end of your next turn, each creature smaller than your mount that you hit in melee makes a save.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> Choose one: it falls Prone, it is Slowed until the end of your next turn, or it is Confused until the start of your next turn.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>You repeatedly charge your mount at your opponent, attacking again and again.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack and a mount.</li><li><strong>Effect:</strong> Your mount moves up to its Speed, and attacks against it have Disadvantage until the start of your next turn. After it has moved 2 Spaces in a straight line, attack a creature within your reach. After 2 more, you can turn and attack it again.</li><li><strong>Limit:</strong> This uses both of your Strikes, and each attack deals one more weapon die. You must end at least 2 Spaces from the creature.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack and a mount.</li><li><strong>Effect:</strong> Your mount moves up to its Speed, and attacks against it have Disadvantage until the start of your next turn. After it has moved 2 Spaces in a straight line, attack a creature within your reach. After 2 more, you can turn and attack it again.</li><li><strong>Limit:</strong> This uses two of your Strikes, and each attack deals one more weapon die. You must end at least 2 Spaces from the creature.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

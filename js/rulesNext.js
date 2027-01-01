@@ -8,7 +8,7 @@ export const NEXT = {
   carry: { slots: true, n: "Item Slots" },
   ap: { max: 3, n: "Action Points", one: "They come back at the start of your turn." },
   turn: [
-    { k: "action", n: "2 AP", ap: 2, one: "Most spells, magic items and big moves." }, { k: "bonus", n: "1 AP", ap: 1, one: "Strike up to twice a turn. The second has Disadvantage." },
+    { k: "action", n: "2 AP", ap: 2, one: "Most spells, magic items and big moves." }, { k: "bonus", n: "1 AP", ap: 1, one: "Strike up to three times a turn. The second takes −5, or nothing with Extra Attack. The third takes −10." },
     { k: "reaction", n: "Reaction", one: "One each round, when its trigger happens." }, { k: "free", n: "Free", ap: 0, one: "Costs nothing." },
   ],
   weaponTurn: "bonus", everyone: { action: [], bonus: [], reaction: [], free: [] },
@@ -27,7 +27,6 @@ export const OPTIONAL = {
   high: { on: r => { r.maxLevel = 20; } },
   cap: { on: r => { r.cap = r.maxLevel / 2; } },
   dr: { on: r => { r.soak = { light: 1, medium: 2, heavy: 4 }; r.common = { ...r.common, bonus: r.common.bonus.map(x => x[0] === "Guard" ? ["Guard", "+2 to AC and Dexterity saves until your next turn."] : x) }; } },
-  map: { on: r => turn(r, "bonus", "Strike up to three times a turn. The second is at −4 and the third at −8, or −2 and −6 with Extra Attack.") },
   lvsave: { on: r => { r.saves = { all: true, level: true }; } },
   mana27: { on: r => { r.mana = { ...r.mana, extra: [7, 5], costs: [0, 2, 3, 5, 6, 7, 9, 10, 11, 13] }; } },
   wounds: { on: r => { r.tracks = [...r.tracks, { k: "wounds", n: "Wounds", max: 10, rest: 2, haven: true, one: "Each Wound fills 1 Item Slot." }]; } },

@@ -12,7 +12,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A silver object at least as big as a coin, which you use up, a metal weapon, at least 2 unspent Mana, and a transmutation spell you can cast.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Your weapon counts as silvered until the start of your next turn. Until then, a creature that silver is made to hurt takes 1d6 more radiant damage from each hit.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A silver object at least as big as a coin, which you use up, a metal weapon, at least 2 unspent Mana, and a transmutation spell you can cast.</li><li><strong>Effect:</strong> Make two Strikes. Your weapon counts as silvered until the start of your next turn. Until then, a creature that silver is made to hurt takes 1d6 more radiant damage from each hit.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -34,7 +34,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> You dealt radiant damage this turn.</li><li><strong>Effect:</strong> Make a melee attack. On a hit, it deals 1d4 more radiant damage. This doesn't count toward your two Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You dealt radiant damage this turn.</li><li><strong>Effect:</strong> Make a melee attack. On a hit, it deals 1d4 more radiant damage. This doesn't count toward your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -56,7 +56,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> Turn Undead or a feature like it, with a use left. This doesn't spend it.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> As for that feature, if you hit. Use your spell save DC or Maneuver DC, whichever is higher.</li><li><strong>On a failure:</strong> The target is turned as normal. This affects nobody else.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Turn Undead or a feature like it, with a use left. This doesn't spend it.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> As for that feature, if you hit. Use your spell save DC or Maneuver DC, whichever is higher.</li><li><strong>On a failure:</strong> The target is turned as normal. This affects nobody else.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -111,7 +111,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A vial of holy water, which you use up, and a radiant spell you can cast.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. Your first melee hit on it this turn deals 1d4 more radiant damage. Each hit after that uses the next bigger die, up to 1d12.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A vial of holy water, which you use up, and a radiant spell you can cast.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make two Strikes. Your first melee hit on it this turn deals 1d4 more radiant damage. Each hit after that uses the next bigger die, up to 1d12.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -133,7 +133,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a silvered or magic weapon.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn.</li><li><strong>Save:</strong> Wisdom, for each hit.</li><li><strong>On a failure:</strong> It turns back into its true form. This ends spells such as polymorph and features such as Wild Shape.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and a silvered or magic weapon.</li><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make two Strikes.</li><li><strong>Save:</strong> Wisdom, for each hit.</li><li><strong>On a failure:</strong> It turns back into its true form. This ends spells such as polymorph and features such as Wild Shape.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -144,7 +144,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and Concentration on a radiant spell.</li><li><strong>Effect:</strong> Make one Strike. It uses both of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless. Other extra damage is added once.</li><li><strong>The price:</strong> You then lose Concentration on the spell. On a Critical Hit, you keep it, but the damage isn't doubled.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack, and Concentration on a radiant spell.</li><li><strong>Effect:</strong> Make one Strike. It uses two of your Strikes. On a hit, it deals your weapon's dice and ability modifier three times, or four times if you have Relentless. Other extra damage is added once.</li><li><strong>The price:</strong> You then lose Concentration on the spell. On a Critical Hit, you keep it, but the damage isn't doubled.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

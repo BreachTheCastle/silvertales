@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A bag of ball bearings, which you use up, and a loaded ranged weapon.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your two Strikes this turn.</li><li><strong>Target:</strong> Each other creature within 1 Space of the target, hit or miss.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes piercing damage equal to half of what the shot dealt. If you missed, roll the damage as if you had hit.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A bag of ball bearings, which you use up, and a loaded ranged weapon.</li><li><strong>Effect:</strong> Make a ranged Strike. It is one of your Strikes this turn.</li><li><strong>Target:</strong> Each other creature within 1 Space of the target, hit or miss.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes piercing damage equal to half of what the shot dealt. If you missed, roll the damage as if you had hit.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -55,7 +55,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A rope with a grappling hook, and no shield or two-handed weapon.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Target:</strong> A Large or smaller creature.</li><li><strong>Effect:</strong> Make a ranged attack with the hook. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> It is pulled next to you, and you can attack it with Advantage at once.</li><li><strong>On a success:</strong> It counts as flanked, and its Speed is 1 Space lower, until the end of its next turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A rope with a grappling hook, and no shield or two-handed weapon.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Target:</strong> A Large or smaller creature.</li><li><strong>Effect:</strong> Make a ranged attack with the hook. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> It is pulled next to you, and you can attack it with Advantage at once.</li><li><strong>On a success:</strong> It counts as flanked, and its Speed is 1 Space lower, until the end of its next turn.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -77,7 +77,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, and a paint pot or oil flask, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with it. It is one of your two Strikes this turn. On a hit, it deals 1d6 + your Dexterity modifier bludgeoning damage and splashes the target as normal.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It is Blinded until the end of its next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, and a paint pot or oil flask, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with it. It is one of your Strikes this turn. On a hit, it deals 1d6 + your Dexterity modifier bludgeoning damage and splashes the target as normal.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> It is Blinded until the end of its next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -89,7 +89,7 @@
     "action_type": "1 AP",
     "description": "",
     "is_stance": false,
-    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, a flash bomb, which you use up, and a bludgeoning attack.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals 1d6 more fire damage, and you take 1d4 fire damage.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> Until the end of its next turn, the target is Blinded, Confused, Poisoned and Rattled.</li><li><strong>On a success:</strong> It is Poisoned and Rattled for the same time, with Disadvantage on Perception checks.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand, a flash bomb, which you use up, and a bludgeoning attack.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, it deals 1d6 more fire damage, and you take 1d4 fire damage.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> Until the end of its next turn, the target is Blinded, Confused, Poisoned and Rattled.</li><li><strong>On a success:</strong> It is Poisoned and Rattled for the same time, with Disadvantage on Perception checks.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "ap": 1
    },
    {
@@ -99,7 +99,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a crowbar.</li><li><strong>Target:</strong> A creature within 1 Space that wears armor. Natural armor doesn't count.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your two Strikes. On a hit, it deals 1d4 bludgeoning damage, and the target has -2 AC until it spends 1 minute fixing its armor. This doesn't add to itself.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a crowbar.</li><li><strong>Target:</strong> A creature within 1 Space that wears armor. Natural armor doesn't count.</li><li><strong>Effect:</strong> Make a melee attack. This doesn't count toward your Strikes. On a hit, it deals 1d4 bludgeoning damage, and the target has -2 AC until it spends 1 minute fixing its armor. This doesn't add to itself.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a tanglefoot bag, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with the bag. It is one of your two Strikes this turn. On a hit, the target is Blinded and can't breathe while the sap covers its head.</li><li><strong>Getting it off ◆:</strong> The target makes a Strength save, or an ally next to it makes a Medicine check, against your Maneuver DC. Damage can break the sap too, like any tanglefoot bag.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A free hand and a tanglefoot bag, which you use up.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make a ranged Strike with the bag. It is one of your Strikes this turn. On a hit, the target is Blinded and can't breathe while the sap covers its head.</li><li><strong>Getting it off ◆:</strong> The target makes a Strength save, or an ally next to it makes a Medicine check, against your Maneuver DC. Damage can break the sap too, like any tanglefoot bag.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

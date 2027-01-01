@@ -20,12 +20,12 @@ If a class or archetype from another book gives you Exertion but isn't a warrior
 - They aren't magical.
 
 | Cost | What it means |
-| {2} | It uses both of your Strikes, if it says so |
-| {1} | If you attack as part of it, its page says if that is one of your two Strikes |
+| {2} | It uses two of your Strikes, if it says so |
+| {1} | If you attack as part of it, its page says if that is one of your Strikes |
 | {r} | It needs a Trigger |
 | {f} | You add it to something you already did, once a turn |
 
-- **Your Strikes:** a maneuver that is one of your two Strikes follows the same rules as any other Strike. If it's your second, it has Disadvantage until you gain Extra Attack.
+- **Your Strikes:** a maneuver that is one of your Strikes follows the same rules as any other Strike: −5 if it's your second, until you gain Extra Attack, and −10 if it's your third.
 - **More Reactions:** if several maneuvers give you an extra Reaction, you only get one.
 - Every maneuver in the combat traditions is already converted.
 

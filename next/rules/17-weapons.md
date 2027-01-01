@@ -223,4 +223,4 @@ These are very hard to find, and you can only train with them through their feat
 | Lotus-blade staff | On a Critical Hit, the target takes 1d8 damage each turn for a minute. Someone can spend {2} on a Medicine check against your maneuver DC to stop it |
 | Flattener | While you Rage, it deals 2d8. If you knock someone Prone with it, they make a Constitution save against your maneuver DC or gain 1 Fatigue. It can't take them above 2 |
 | Shatterblade | While you Rage, it deals 1d10, or 1d12 with two hands. On a Critical Hit, the target takes 1d6 damage each turn for a minute, until someone spends {2} to stop it |
-| Slaughter axe | While you Rage, it deals 2d8. Once a turn, after your second Strike, make a third for no AP. It deals half damage |
+| Slaughter axe | While you Rage, it deals 2d8. Once a turn, after your second Strike, make one more for no AP. It takes no penalty, doesn't count toward your Strikes, and deals half damage |

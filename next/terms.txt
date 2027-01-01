@@ -5,9 +5,9 @@ Bonus action | bonus actions? | 03 | Older text: this costs 1 AP. ~ You have 3 A
 Reaction | reactions? | 03 | You have one Reaction each round. ~ It needs a Trigger, and happens right after it.
 Free object interaction | (?:free )?object interactions? | 03 | The first simple thing you do with an object each turn is free. After that it costs 1 AP.
 Action Points* | Action Points?|AP | 03 | You have 3 AP each turn, and they come back when your turn starts. ~ A Strike or a Move costs 1. Most spells cost 2.
-Strike* | Strikes? | 03 | 1 AP: attack once with a weapon, or use a Basic Maneuver. ~ At most 2 a turn. The second has Disadvantage until you gain Extra Attack.
+Strike* | Strikes? | 03 | 1 AP: attack once with a weapon, or use a Basic Maneuver. ~ At most 3 a turn. The second takes −5, until you gain Extra Attack, and the third −10.
 Attack action | attack action | 03 | Older text: one Strike costs 1 AP. Two Strikes with Extra Attack cost 2 AP.
-Extra Attack | extra attack | 03 | Your second Strike each turn no longer has Disadvantage.
+Extra Attack | extra attack | 03 | Your second Strike each turn no longer takes −5. ~ A third still takes −10.
 Move* | Moves? | 05 | 1 AP: go up to your Speed. You can Move more than once a turn. ~ At half Speed, you don't trigger opportunity attacks.
 Guard* | Guards? | 03 | 1 AP: +2 to AC and Dexterity saves until your next turn. ~ In heavy armor, each hit also deals less damage: take away your Proficiency Bonus.
 Full Defense | full defense | 03 | 2 AP: attacks against you have Disadvantage until your next turn.

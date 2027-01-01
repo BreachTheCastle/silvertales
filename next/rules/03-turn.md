@@ -11,7 +11,7 @@ You have **3 Action Points (AP)** and **1 Reaction**. Both come back at the star
 
 | Cost | What you can do |
 | {f} | Speak a few words, open a door, draw or stow a weapon as part of a Strike, drop something |
-| {1} | **Strike:** attack once with a weapon, or use a Basic Maneuver. At most 2 a turn |
+| {1} | **Strike:** attack once with a weapon, or use a Basic Maneuver. At most 3 a turn, each harder to land than the last |
 | {1} | **Move** up to your Speed |
 | {1} | **Guard** |
 | {1} | **Aid** |
@@ -31,8 +31,17 @@ You have **3 Action Points (AP)** and **1 Reaction**. Both come back at the star
 
 **Strike** {1}
 
-- Your second Strike each turn has Disadvantage, until you gain Extra Attack.
-- Strikes that a feature gives you don't count toward the limit of two.
+- You can Strike up to three times a turn, and each one is harder to land than the last:
+
+| Strike this turn | To hit | To hit with Extra Attack |
+| First | No penalty | No penalty |
+| Second | −5 | No penalty |
+| Third | −10 | −10 |
+
+- **A Strike with no attack roll,** such as a Basic Maneuver, takes the penalty off its save DC instead.
+- **If something counts as two Strikes** but isn't two separate attacks, all of it takes the penalty of the first. Your next Strike moves two steps along.
+- **Strikes that don't count toward your Strikes** take no penalty, and don't make the next one harder. That goes for Strikes a feature gives you, unless it says they count, and for Strikes outside your turn.
+- **Monsters** attack as their page says, with no penalty.
 - You can draw or stow one weapon with each Strike.
 
 **Move** {1}

@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>By aiming for your target's weapon, you hope to burn their hands and end the battle quickly.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Instead of one of your two Strikes, shoot at what the target is holding.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 1 damage and drops one item it holds.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Instead of one of your Strikes, shoot at what the target is holding.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes 1 damage and drops one item it holds.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -22,7 +22,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>While within close proximity, you angle your weapon to allow the powder to sear your target.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature within 2 Spaces.</li><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. On a hit, it deals 2 more fire damage.</li><li><strong>Save:</strong> Dexterity, if you hit.</li><li><strong>On a failure:</strong> It burns for 1d4 fire damage at the end of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Dexterity modifier, or until it spends ◆ to put the fire out or goes into water.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within 2 Spaces.</li><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your Strikes this turn. On a hit, it deals 2 more fire damage.</li><li><strong>Save:</strong> Dexterity, if you hit.</li><li><strong>On a failure:</strong> It burns for 1d4 fire damage at the end of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Dexterity modifier, or until it spends ◆ to put the fire out or goes into water.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>As awful as it is, you have learned that sometimes firing through obstacles gives you the best chance of success.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. It ignores cover from creatures, but the creature in the way takes damage equal to your Dexterity modifier.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your Strikes this turn. It ignores cover from creatures, but the creature in the way takes damage equal to your Dexterity modifier.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>With careful aim, or a bit too much powder, it's possible to punch through multiple targets.</em>",
-    "mechanics": "<ul><li><strong>Area:</strong> A line as long as your firearm's normal range, up to 20 Spaces.</li><li><strong>Target:</strong> The first three creatures in it.</li><li><strong>Effect:</strong> Make one attack roll with a firearm and compare it to each AC. It deals normal damage to each one it hits. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Area:</strong> A line as long as your firearm's normal range, up to 20 Spaces.</li><li><strong>Target:</strong> The first three creatures in it.</li><li><strong>Effect:</strong> Make one attack roll with a firearm and compare it to each AC. It deals normal damage to each one it hits. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>By striking your target with a heavy slug, you are able to put them off balance.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your two Strikes this turn. On a hit, it deals damage equal to your Proficiency Bonus instead of its own, and the target's Speed is 1 Space until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike with a firearm. It is one of your Strikes this turn. On a hit, it deals damage equal to your Proficiency Bonus instead of its own, and the target's Speed is 1 Space until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>By overloading your weapon, you initiate a blast meant to knock doors off hinges and punch holes through walls.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A two-handed firearm.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make an attack roll against the DC to break a door, or a wall up to 6 inches thick. On a success, you make a hole that a Medium creature can crawl through. This uses both of your Strikes.</li><li><strong>Target:</strong> Each creature within 1 Space of the hole, on either side.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes damage as if the firearm had hit it twice.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A two-handed firearm.</li><li><strong>Range:</strong> 3 Spaces.</li><li><strong>Effect:</strong> Make an attack roll against the DC to break a door, or a wall up to 6 inches thick. On a success, you make a hole that a Medium creature can crawl through. This uses two of your Strikes.</li><li><strong>Target:</strong> Each creature within 1 Space of the hole, on either side.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It takes damage as if the firearm had hit it twice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>By overloading your weapon in a particularly foolish manner, you may expend all of the ammunition in a devastating blast.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A firearm, and three more rounds of ammunition.</li><li><strong>Area:</strong> A cone 4 Spaces long. This uses both of your Strikes.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes damage as if the firearm had hit it three times, and is pushed 2 Spaces.</li><li><strong>On a success:</strong> Half damage, and it is pushed 1 Space. You take this much too, but you aren't pushed.</li><li><strong>After:</strong> The firearm is broken until you spend a Short Rest on it.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A firearm, and three more rounds of ammunition.</li><li><strong>Area:</strong> A cone 4 Spaces long. This uses two of your Strikes.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> A creature takes damage as if the firearm had hit it three times, and is pushed 2 Spaces.</li><li><strong>On a success:</strong> Half damage, and it is pushed 1 Space. You take this much too, but you aren't pushed.</li><li><strong>After:</strong> The firearm is broken until you spend a Short Rest on it.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

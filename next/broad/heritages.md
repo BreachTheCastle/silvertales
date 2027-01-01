@@ -167,7 +167,7 @@ good: sharp senses, natural weapons and looking after the pack.
 size: Small or Medium
 speed: 6
 body: Keen Nose | You gain an Expertise Die on Perception and Survival checks. Your teeth or claws are natural weapons with Finesse that deal 1d6 damage.
-Pounce ◆ | Once a turn, jump up to 4 Spaces and make a Strike with your natural weapon. It doesn't count toward your two Strikes, and you don't add your ability modifier to its damage.
+Pounce ◆ | Once a turn, jump up to 4 Spaces and make a Strike with your natural weapon. It doesn't count toward your Strikes, and you don't add your ability modifier to its damage.
 Great Strength | You gain an Expertise Die on Strength checks, and have twice as many Item Slots.
 Thick Fur | You resist Cold damage. While you wear no armor, your AC is 12 + your Constitution modifier. You can use a shield with it.
 Kick and Run | When you use ◆ to Move, you can jump twice as far. Foes you leave don't get opportunity attacks.
@@ -228,7 +228,7 @@ Still as Stone | If you don't Move on your turn, you can Hide with nothing to hi
 Heat Sight | You see warm creatures within 12 Spaces in the Dark, through smoke and through thin walls.
 Swamp Born | You swim at your full Speed. Mud, water and roots are never Difficult Terrain for you. You resist Poison damage.
 high: Cold Blood | You resist Cold and Fire damage. You can't be Charmed or Frightened.
-high: Strike First | In the first round of a fight, you can Strike once for no AP. It doesn't count toward your two Strikes.
+high: Strike First | In the first round of a fight, you can Strike once for no AP. It doesn't count toward your Strikes.
 high: Shed Your Skin ◆ | Once per Short Rest, you end every Condition on yourself and regain 5 Hit Points for each.
 looks: lizard, snake, crocodile, turtle, chameleon or your own.
 

@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. Use at least one to free a creature that is Grappled or Restrained. Whoever holds it has Disadvantage on the save, and you have Advantage on attacks against chains and other bonds. Until the end of your turn, carrying the creature you freed doesn't slow you.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Use at least one to free a creature that is Grappled or Restrained. Whoever holds it has Disadvantage on the save, and you have Advantage on attacks against chains and other bonds. Until the end of your turn, carrying the creature you freed doesn't slow you.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

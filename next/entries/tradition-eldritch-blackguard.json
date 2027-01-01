@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Foul magic makes your strikes unnerving.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom, if you hit.</li><li><strong>On a failure:</strong> The target is Rattled for rounds equal to your Charisma modifier. It can't use Reactions or Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Wisdom, if you hit.</li><li><strong>On a failure:</strong> The target is Rattled for rounds equal to your Charisma modifier. It can't use Reactions or Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With a baleful word and a vicious strike you draw the very lifeforce from your target.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you deal damage.</li><li><strong>On a failure:</strong> You regain Hit Points equal to one of the target's Hit Dice + your Constitution modifier, or two dice on a Critical Hit. If it can spend Hit Dice, it loses the ones you rolled.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you deal damage.</li><li><strong>On a failure:</strong> You regain Hit Points equal to one of the target's Hit Dice + your Constitution modifier, or two dice on a Critical Hit. If it can spend Hit Dice, it loses the ones you rolled.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>A phantasmal force manifests around your weapon, waiting to wrap itself around a foe.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target takes more necrotic damage equal to your basic melee damage, and is Restrained until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Strength, if you hit.</li><li><strong>On a failure:</strong> The target takes more necrotic damage equal to your basic melee damage, and is Restrained until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>Channeling your dark power into a single brutal attack, you attempt to decapitate your target.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway.</li><li><strong>On a failure:</strong> It takes 10d10 more damage, or half on a success.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar extra Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway.</li><li><strong>On a failure:</strong> It takes 10d10 more damage, or half on a success.</li></ul>",
     "is_stance": false,
     "ap": 1
    }

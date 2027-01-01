@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>While aboard a great skyship, you can recognize patterns and strategies, then intuit and perform actions that could dynamically tilt the battle in your favor.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> You are crewing a deck.</li><li><strong>Effect:</strong> Use a system action from that deck. Its attacks have Advantage, and saves against it have Disadvantage. You and each ally you talk to gain an Expertise Die for one attack, check or save before the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are crewing a deck.</li><li><strong>Effect:</strong> Use a system action from that deck. Its attacks have Advantage, and saves against it have Disadvantage. You and each ally you talk to gain an Expertise Die for one D20 Test before the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

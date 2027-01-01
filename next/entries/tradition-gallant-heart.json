@@ -66,7 +66,7 @@
     "exertion_cost": "2",
     "action_type": "Reaction",
     "description": "",
-    "mechanics": "<ul><li><strong>Trigger:</strong> You are about to Strike, Tumble or use a basic maneuver.</li><li><strong>Effect:</strong> Boast about it first. You can't use Expertise Dice on it. If your first roll succeeds, each ally within 6 Spaces who saw it has Advantage on their next attack, check or save.</li><li><strong>Duration:</strong> Rounds equal to your Charisma modifier, at least 1. It is 1 minute if you rolled a natural 20.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You are about to Strike, Tumble or use a basic maneuver.</li><li><strong>Effect:</strong> Boast about it first. You can't use Expertise Dice on it. If your first roll succeeds, each ally within 6 Spaces who saw it has Advantage on their next D20 Test.</li><li><strong>Duration:</strong> Rounds equal to your Charisma modifier, at least 1. It is 1 minute if you rolled a natural 20.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "3",
     "action_type": "Reaction",
     "description": "<em>Not to be kept down, you return to the battle, defiant and ready for more.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> You regain Hit Points at 0.</li><li><strong>Effect:</strong> Stand up for free and keep all your AP on your next turn. Then up to three creatures who can see you gain an Expertise Die on their next attack, check or save within 1 minute. You can do this while Incapacitated.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You regain Hit Points at 0.</li><li><strong>Effect:</strong> Stand up for free and keep all your AP on your next turn. Then up to three creatures who can see you gain an Expertise Die on their next D20 Test within 1 minute. You can do this while Incapacitated.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

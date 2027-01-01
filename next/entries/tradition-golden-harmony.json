@@ -44,7 +44,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "You vocalize a song, tune, poetic verse, or prose that inspires an ally.",
-    "mechanics": "<ul><li><strong>Target:</strong> An ally who can hear you.</li><li><strong>Effect:</strong> They gain an Expertise Die to use once in the next 10 minutes on an attack, check or save. They can roll it after the d20, but before they know if they succeed.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally who can hear you.</li><li><strong>Effect:</strong> They gain an Expertise Die to use once in the next 10 minutes on a D20 Test. They can roll it after the d20, but before they know if they succeed.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

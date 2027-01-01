@@ -33,7 +33,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With a whispered prayer, your weapon glows red hot.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, it deals basic melee damage instead of its own. The target also takes fire damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher, or until someone adjacent spends ◆◆ to put it out. It doesn't add to itself.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, it deals basic melee damage instead of its own. The target also takes fire damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher, or until someone adjacent spends ◆◆ to put it out. It doesn't add to itself.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. The first creature you hit is Rattled until the start of your next turn, unless it can't be Frightened. It can't use Reactions or Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. The first creature you hit is Rattled until the start of your next turn, unless it can't be Frightened. It can't use Reactions or Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With a whispered prayer, your weapon glows silver-gold.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. It deals radiant damage. On a hit, the target also takes radiant damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher. Nothing can end it early, and it doesn't add to itself.</li><li><strong>Possessed targets:</strong> Only the possessor takes the damage.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. It deals radiant damage. On a hit, the target also takes radiant damage equal to your Proficiency Bonus at the start of each of its turns.</li><li><strong>Duration:</strong> Rounds equal to your Wisdom or Charisma modifier, whichever is higher. Nothing can end it early, and it doesn't add to itself.</li><li><strong>Possessed targets:</strong> Only the possessor takes the damage.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>You bring forth a devastating strike against your foes.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Attack a fey, fiend or undead. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 6d10 more radiant damage, or half on a success.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Attack a fey, fiend or undead. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 6d10 more radiant damage, or half on a success.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -176,7 +176,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>With a final, decisive, strike, justice is fulfilled.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A Bloodied creature. Each one can suffer this once in 24 hours.</li><li><strong>Effect:</strong> Make a melee attack that deals radiant damage. It is one of your two Strikes this turn. You have Advantage if the target has one of your brands or judgments on it.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 10d6 more radiant damage, or half on a success.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A Bloodied creature. Each one can suffer this once in 24 hours.</li><li><strong>Effect:</strong> Make a melee attack that deals radiant damage. It is one of your Strikes this turn. You have Advantage if the target has one of your brands or judgments on it.</li><li><strong>Save:</strong> Charisma, if you hit.</li><li><strong>On a failure:</strong> It takes 10d6 more radiant damage, or half on a success.</li></ul>",
     "is_stance": false,
     "ap": 1
    }

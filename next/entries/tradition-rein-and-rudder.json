@@ -88,7 +88,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<p><em>Lining up the shots, you carefully pick out your target along a ship's massive frame.</em></p>",
-    "mechanics": "<ul><li><strong>Target:</strong> A deck or weapon system of a great ship in your combat zone.</li><li><strong>Effect:</strong> Make both of your Strikes with the weapons of your mount or vehicle. They have Disadvantage against the bridge or helm.</li><li><strong>Save:</strong> Constitution, for the ship, on each hit. It has -2 for every 10 damage the hit dealt.</li><li><strong>On a failure:</strong> A weapon system is damaged. A deck is damaged, or disabled if it was already damaged.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A deck or weapon system of a great ship in your combat zone.</li><li><strong>Effect:</strong> Make two Strikes with the weapons of your mount or vehicle. They have Disadvantage against the bridge or helm.</li><li><strong>Save:</strong> Constitution, for the ship, on each hit. It has -2 for every 10 damage the hit dealt.</li><li><strong>On a failure:</strong> A weapon system is damaged. A deck is damaged, or disabled if it was already damaged.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>Throwing personal safety by the wayside, you dive directly at your target to ensure the hit regardless of what little time there is to pull away afterward.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Effect:</strong> Make a Strike with Advantage. It is one of your two Strikes this turn. Then make a DC 15 Strength or Dexterity save, your choice. On a failure, you ram the target, unless it saves to avoid you.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A target in your combat zone.</li><li><strong>Effect:</strong> Make a Strike with Advantage. It is one of your Strikes this turn. Then make a DC 15 Strength or Dexterity save, your choice. On a failure, you ram the target, unless it saves to avoid you.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>The execution and follow through of your strike is exquisite with not an iota of force wasted.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes for this turn. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. Until the start of your next turn, your weapon attacks score a Critical Hit on 19 or 20.</li><li><strong>Already better:</strong> If your range is already wider, it grows by 1, to 17 at best.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You move inexorably forward with an attack which cannot be stopped by blade or shield, forcing your opponent back.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Hit or miss, the target is pushed 2 Spaces.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. Hit or miss, the target is pushed 2 Spaces.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You feed off the adrenaline from a solid strike and turn that energy into frenetic movement.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed and make a melee Strike. It is one of your two Strikes this turn. On a hit, your Speed is 2 Spaces higher for 1 minute.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed and make a melee Strike. It is one of your Strikes this turn. On a hit, your Speed is 2 Spaces higher for 1 minute.</li><li><strong>Limit:</strong> Once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>All your training culminates in this lethal attack. You deliver the perfect killing blow with a single secret technique.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar third Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your two Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway and the target is now Bloodied.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Relentless or a similar extra Strike.</li><li><strong>Effect:</strong> Make a melee attack. It is one of your Strikes this turn. A hit is a Critical Hit.</li><li><strong>Save:</strong> Constitution, if you would have scored a Critical Hit anyway and the target is now Bloodied.</li><li><strong>On a failure:</strong> It drops to 0 Hit Points.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

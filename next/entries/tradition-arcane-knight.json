@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>With a shivering whisper of clouding breath, you strike at your target and shift the chill onto them.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. On a hit, the target's Speed is 3 Spaces lower until the end of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. On a hit, the target's Speed is 3 Spaces lower until the end of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -22,7 +22,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. It reaches 3 Spaces and deals lightning damage.</li><li><strong>Save:</strong> Strength, even if you miss.</li><li><strong>On a failure:</strong> The target is pulled up to 2 Spaces closer to you.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. It reaches 3 Spaces and deals lightning damage.</li><li><strong>Save:</strong> Strength, even if you miss.</li><li><strong>On a failure:</strong> The target is pulled up to 2 Spaces closer to you.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Teleport up to your Speed, then make a Strike with an Expertise Die. It is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Teleport up to your Speed, then make a Strike with an Expertise Die. It is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the start of each of its turns.</li><li><strong>On a failure:</strong> For 1 minute it is Blinded and Deafened, and Blindsight and Tremorsense don't help it.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the start of each of its turns.</li><li><strong>On a failure:</strong> For 1 minute it is Blinded and Deafened, and Blindsight and Tremorsense don't help it.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

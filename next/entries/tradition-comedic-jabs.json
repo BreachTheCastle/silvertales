@@ -33,7 +33,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>The extremely rapid delivery of food can be not only hilariously satisfying, but also give a warrior an edge in combat.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Something made of food or drink. You are proficient with it.</li><li><strong>Effect:</strong> Make both of your Strikes. Make one of them with the food. If it hits, the target is Blinded until the start of its next turn, or until it uses its Reaction to wipe its eyes.</li><li><strong>Still sticky:</strong> You have an Expertise Die on Intimidation checks against it until it spends ◆ to clean its face.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Something made of food or drink. You are proficient with it.</li><li><strong>Effect:</strong> Make two Strikes. Make one of them with the food. If it hits, the target is Blinded until the start of its next turn, or until it uses its Reaction to wipe its eyes.</li><li><strong>Still sticky:</strong> You have an Expertise Die on Intimidation checks against it until it spends ◆ to clean its face.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>There's truth to the old adage that practice makes perfect—and you have endlessly practiced splashing people.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Acid, alchemist's fire or something like it, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It is a Critical Hit.</li><li><strong>On a success:</strong> It hits as normal.</li><li><strong>Limit:</strong> This is one of your two Strikes this turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Acid, alchemist's fire or something like it, which you use up.</li><li><strong>Target:</strong> A creature within 1 Space.</li><li><strong>Save:</strong> Dexterity.</li><li><strong>On a failure:</strong> It is a Critical Hit.</li><li><strong>On a success:</strong> It hits as normal.</li><li><strong>Limit:</strong> This is one of your Strikes this turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

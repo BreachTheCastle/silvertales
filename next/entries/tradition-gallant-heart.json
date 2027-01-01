@@ -11,7 +11,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make both of your Strikes for this turn. The first time you hit, make a Persuasion check against its passive Insight. On a success, it has Disadvantage on attacks against anyone but you until the end of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> One creature.</li><li><strong>Effect:</strong> Make two Strikes. The first time you hit, make a Persuasion check against its passive Insight. On a success, it has Disadvantage on attacks against anyone but you until the end of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>You open your guard in a brazen display of confidence, daring your foes to strike you.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> Each foe you choose that has you within its reach.</li><li><strong>Save:</strong> Charisma.</li><li><strong>On a failure:</strong> It must use its Reaction to attack you.</li><li><strong>After that:</strong> You gain 10 temporary Hit Points for each one that missed, counting up to your Charisma modifier, at least 1. Then make a melee attack against one of them. This uses both of your Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> Each foe you choose that has you within its reach.</li><li><strong>Save:</strong> Charisma.</li><li><strong>On a failure:</strong> It must use its Reaction to attack you.</li><li><strong>After that:</strong> You gain 10 temporary Hit Points for each one that missed, counting up to your Charisma modifier, at least 1. Then make a melee attack against one of them. This uses two of your Strikes.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

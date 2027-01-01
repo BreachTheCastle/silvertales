@@ -33,11 +33,11 @@ function Facet({ f, opts, on, toggle }) {
 
 const Card = React.memo(function Card({ d, r, view, open, picked, pick, onOpen, owner, showArt, full }) {
   const art = showArt && d.art(r), lock = r.is_locked && !owner, line = d.line(r), sum = view === "rows" && line && !d.read ? "" : summary(d, r);
-  const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c))), src = r.content_type && r.content_type !== "Official" ? r.content_type === "Voidrunner" ? "Skyfarer" : r.content_type : "";
+  const chips = (d.chips(r) || []).filter(Boolean).map(c => cut(String(c)));
   const body = [
     art && h("span", { key: "a", className: "stl-art", style: d.tint && d.tint(r) ? { "--tint": d.tint(r) } : undefined }, h(Pic, { src: art, pos: r.image_position, className: "card" })),
     h("span", { key: "b", className: "stl-txt" }, h("span", { className: "stl-t" }, r.name), line && h("span", { className: "stl-l" }, line),
-      (chips.length > 0 || src) && h("span", { className: "stl-c" }, chips.map((c, i) => h("span", { key: i }, c)), src && h("span", { className: "stl-src" }, src)),
+      chips.length > 0 && h("span", { className: "stl-c" }, chips.map((c, i) => h("span", { key: i }, c))),
       lock ? h("span", { className: "stl-s" }, r.locked_message || "Incomplete") : sum && h("span", { className: "stl-s" }, sum))];
   const cls = "stl-card" + (art ? " art" : "") + (open ? " open" : "") + (lock ? " lock" : ""), st = d.tint && d.tint(r) ? { "--tint": d.tint(r) } : undefined;
   if (pick) return h("li", null, h("label", { className: cls + " pick" + (picked ? " open" : ""), style: st }, h("input", { type: "checkbox", checked: picked, onChange: () => pick(r.id), "aria-label": r.name }), body));
@@ -59,7 +59,7 @@ function List({ d, cid }) {
 
   const load = useCallback(async () => {
     try {
-      const [a, m, c] = await Promise.all([cid ? Promise.all([db.entities[d.E].filter({ class_id: cid }), !!window.stRules && stRules() === "next" ? stNext.broad().then(x => Object.values(x.Subclass)) : []]).then(x => x.flat()) : db.entities[d.E].list(), db.auth.me().catch(() => null), cid ? db.entities.Class.filter({ id: cid }) : null]);
+      const [a, m, c] = await Promise.all([cid ? db.entities[d.E].filter({ class_id: cid }) : db.entities[d.E].list(), db.auth.me().catch(() => null), cid ? db.entities.Class.filter({ id: cid }) : null]);
       setOwner(!!m && m.role === "admin"); setCls(c && c[0] || null); setRows(a.filter(r => r && r.name)); setErr("");
     } catch (e) { console.error(e); setErr(e.message || "Something went wrong."); }
   }, [d, cid]);

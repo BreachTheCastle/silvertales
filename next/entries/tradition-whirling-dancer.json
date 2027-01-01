@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You select your dance partner with a graceful strike they can't ignore.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn. Use a Performance check as the attack roll. On a hit, the target is Fixated on you for 1 minute, or until one of you is Incapacitated or ends a turn out of sight.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn. Use a Performance check as the attack roll. On a hit, the target is Fixated on you for 1 minute, or until one of you is Incapacitated or ends a turn out of sight.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Your partner may be far, but not far enough to escape your rhythm.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Move up to 6 Spaces towards it without triggering opportunity attacks, then make both of your Strikes against it.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Move up to 6 Spaces towards it without triggering opportunity attacks, then make two Strikes against it.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With a whirl and flourish you catch your partner's weapon and toss it into the crowd.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature next to you.</li><li><strong>Effect:</strong> Make a Performance check, then use the Disarm basic maneuver with that as the DC, up to your Maneuver DC + 2. It is one of your two Strikes this turn. A creature Fixated on you has Disadvantage on the save. If it works, throw the item up to 4 Spaces. If it is a thrown weapon, you can attack with it instead.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature next to you.</li><li><strong>Effect:</strong> Make a Performance check, then use the Disarm basic maneuver with that as the DC, up to your Maneuver DC + 2. It is one of your Strikes this turn. A creature Fixated on you has Disadvantage on the save. If it works, throw the item up to 4 Spaces. If it is a thrown weapon, you can attack with it instead.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

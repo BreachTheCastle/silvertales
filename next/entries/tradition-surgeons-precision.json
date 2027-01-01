@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>A precise cut can mean the difference between having almost no scar or bleeding to death.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a Strike. It is one of your two Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself.</li><li><strong>Duration:</strong> Rounds equal to your Proficiency Bonus, or until it is healed or someone spends ◆ with a healer's kit.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A piercing or slashing weapon.</li><li><strong>Effect:</strong> Make a Strike. It is one of your Strikes this turn. On a hit, the target takes 1d4 damage at the start of each of its turns. It doesn't add to itself.</li><li><strong>Duration:</strong> Rounds equal to your Proficiency Bonus, or until it is healed or someone spends ◆ with a healer's kit.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -33,7 +33,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>Most people are delightfully unaware of just how many nerves they possess within their internal organs, but you're adept at teaching them.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> The target's Speed is 0, and it has Disadvantage on saves against being Confused or Stunned.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make a Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit.</li><li><strong>On a failure:</strong> The target's Speed is 0, and it has Disadvantage on saves against being Confused or Stunned.</li><li><strong>Duration:</strong> Until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -66,7 +66,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>While anyone in the world can aim for the head to try and disorient their opponent, those with a knowledge of where nerves lie and the position of the middle ear are more adept at it.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A bludgeoning weapon or an unarmed strike.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your two Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Confused for rounds equal to your Intelligence modifier, at least 1.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A bludgeoning weapon or an unarmed strike.</li><li><strong>Effect:</strong> Make a melee Strike. It is one of your Strikes this turn.</li><li><strong>Save:</strong> Constitution, if you hit. It repeats the save at the end of each of its turns.</li><li><strong>On a failure:</strong> It is Confused for rounds equal to your Intelligence modifier, at least 1.</li><li><strong>Confused:</strong> No Reactions, and its first AP each turn moves it 2 Spaces in a random direction.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make both of your Strikes. In place of one or both, use a healing potion or medicine on an ally within your reach, with its full effect.</li><li><strong>Cover them:</strong> If you attack a creature next to that ally first, attacks against the ally have Disadvantage until the end of their next turn, or they can move without triggering opportunity attacks for that long. You choose.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. In place of one or both, use a healing potion or medicine on an ally within your reach, with its full effect.</li><li><strong>Cover them:</strong> If you attack a creature next to that ally first, attacks against the ally have Disadvantage until the end of their next turn, or they can move without triggering opportunity attacks for that long. You choose.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

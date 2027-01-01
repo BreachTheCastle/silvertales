@@ -9,6 +9,7 @@ async function ctx(own){const c=await br.newContext({viewport:{width:1280,height
 const N=JSON.parse(fs.readFileSync(S+'/d/next.json'));N.entries=Object.fromEntries(Object.keys(N.ids).map(E=>[E,JSON.parse(fs.readFileSync(S+'/d/next-'+E+'.json'))]));const eq=JSON.parse(fs.readFileSync(S+'/d/MundaneEquipment.0.json')).find(r=>/^\d+ gp$/.test(r.cost)&&/action/.test(r.description)),F=Object.keys(N.entries.Class||{})[0];
 const open=async(c,h,w=1800)=>{const p=await c.newPage();p.er=[];p.on('pageerror',e=>p.er.push(String(e)));p.on('response',x=>x.status()>=400&&p.er.push(x.status()+x.url()));p.rq=[];p.on('request',r=>p.rq.push(r.url()));await p.goto(U+h);await p.waitForTimeout(w);return p};
 const see=(p,id)=>p.evaluate(async([id,F])=>{const E=__stClient.entities,[r]=await E.MundaneEquipment.filter({id}),R=await E.Rule.list(),[c]=await E.Class.filter({id:F});return {cost:r.cost,d:r.description,n:R.filter(x=>x.nx).length,all:R.length,power:c.power,f:JSON.stringify(c.features),old:R.filter(x=>x.name==='Weapons').length}},[id,F]);
+{const s=fs.readdirSync(S+'/d').filter(f=>/^next.*\.json$/.test(f)).flatMap(f=>fs.readFileSync(S+'/d/'+f,'utf8').match(/.{0,40}○.{0,20}/g)||[]);ok('no ○ anywhere',!s.length,s.slice(0,5))}
 // classic actions, chosen in Settings
 let c=await ctx(),p=await open(c,'?rules=now#Home');const a=await see(p,eq.id);
 ok('off: text is the saved text',a.cost===eq.cost&&a.d===eq.description&&!a.n&&a.power===undefined&&a.old===1);ok('off: the preview file is never loaded',!p.rq.some(x=>/d\/next/.test(x)));
@@ -16,7 +17,7 @@ ok('off: text is the saved text',a.cost===eq.cost&&a.d===eq.description&&!a.n&&a
 c=await ctx();await c.addInitScript(()=>localStorage.setItem('st_rules','now'));p=await open(c,'#Rules');const b=await see(p,eq.id);
 ok('on: silver, AP, class kinds, new pages in, old ones out',/sp$/.test(b.cost)&&/AP/.test(b.d)&&b.n===N.rules.length+(N.ids.Rule||[]).length&&!!b.power&&b.f!==a.f&&!b.old,{...b,d:0,f:0});ok('on: no button, bar or preview wording',await p.evaluate(()=>!document.querySelector('#nx-b,#nx-bar')&&!/new rules|preview/i.test(document.body.innerText)));
 ok('on: pages in reading order',await p.evaluate(()=>/Core Rules[\s\S]*Start Here[\s\S]*The Roll[\s\S]*Ability Scores/.test(document.querySelector('main').innerText)));
-await p.keyboard.press('/');await p.keyboard.type('strike');await p.waitForTimeout(1500);ok('on: quick lookup knows the new words',await p.evaluate(()=>/At most 2 a turn/.test(document.querySelector('dialog.st-look').innerText)));await p.keyboard.press('Escape');
+await p.keyboard.press('/');await p.keyboard.type('strike');await p.waitForTimeout(1500);ok('on: quick lookup knows the new words',await p.evaluate(()=>/At most 3 a turn/.test(document.querySelector('dialog.st-look').innerText)));await p.keyboard.press('Escape');
 await p.click('#st-aa');await p.click('dialog.st-read input[name=play][value=now]');await p.keyboard.press('Escape');await p.waitForTimeout(1200);const d=await see(p,eq.id);ok('turned off: everything is back',d.cost===eq.cost&&d.f===a.f&&!d.n);ok('no errors',!p.er.length,p.er);
 // which rules a group uses
 c=await ctx();p=await open(c,'?rules=next&use=dr.-trust#RuleDetail-'+N.options.find(o=>o.id==='dr').pages[0]);const house=q=>q.evaluate(()=>document.querySelector('.nx-house')?.innerText||'');

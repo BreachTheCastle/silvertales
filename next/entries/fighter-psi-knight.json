@@ -35,7 +35,7 @@
     ]
    },
    {
-    "name": "Body Fuel ○",
+    "name": "Body Fuel (no AP)",
     "description": "<p>Once a turn, spend 2 Exertion to gain 1 Psionic Point.</p>",
     "notes": null,
     "spell_ability_table_v2": null,

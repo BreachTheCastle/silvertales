@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Feign injury to draw the enemy in and land a raking slash.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Natural weapons.</li><li><strong>Target:</strong> A creature within 1 Space of your reach.</li><li><strong>Effect:</strong> Pretend to fall. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It comes within your reach and your natural weapon hits it. It then takes 1 damage at the start of each of its turns for 3 rounds, and the next attack against it before the end of your next turn has Advantage.</li><li><strong>Treat the wound ◆:</strong> The target, or someone next to it, ends the damage.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Natural weapons.</li><li><strong>Target:</strong> A creature within 1 Space of your reach.</li><li><strong>Effect:</strong> Pretend to fall. This is one of your Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> It comes within your reach and your natural weapon hits it. It then takes 1 damage at the start of each of its turns for 3 rounds, and the next attack against it before the end of your next turn has Advantage.</li><li><strong>Treat the wound ◆:</strong> The target, or someone next to it, ends the damage.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Hide a crushing heel strike behind fancy blade work.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Wave a weapon, then kick. This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Your unarmed strike hits and deals more damage equal to your Proficiency Bonus.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Wave a weapon, then kick. This is one of your Strikes this turn.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Your unarmed strike hits and deals more damage equal to your Proficiency Bonus.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -88,7 +88,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Leap into the fray knees first and deal a staggering blow to the jaw.</em>",
-    "mechanics": "<ul><li><strong>Use:</strong> After you move at least 2 Spaces in a straight line.</li><li><strong>Effect:</strong> Make a long jump, then make both of your Strikes against a creature you land next to. Use the Knockdown basic maneuver as the first one. If it falls, it takes basic melee damage + 2d8 bludgeoning damage.</li><li><strong>Save:</strong> Constitution, if it falls.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
+    "mechanics": "<ul><li><strong>Use:</strong> After you move at least 2 Spaces in a straight line.</li><li><strong>Effect:</strong> Make a long jump, then make two Strikes against a creature you land next to. Use the Knockdown basic maneuver as the first one. If it falls, it takes basic melee damage + 2d8 bludgeoning damage.</li><li><strong>Save:</strong> Constitution, if it falls.</li><li><strong>On a failure:</strong> It is Stunned until the end of its next turn.</li><li><strong>Stunned:</strong> 1 AP, no Reaction, and attacks against it have Advantage.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>Lean in close to surprise your opponent with an off-hand blow aimed at a strategic pressure point.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make an unarmed strike. This doesn't count toward your two Strikes. On a hit, add your ability modifier to the damage a second time. The target is Rattled until the end of your next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make an unarmed strike. This doesn't count toward your Strikes. On a hit, add your ability modifier to the damage a second time. The target is Rattled until the end of your next turn.</li><li><strong>Rattled:</strong> No Reactions and no Expertise Dice.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Set your feet and throw an opponent into another opponent.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make both of your Strikes. Use the Grapple basic maneuver as one of them. If it works, throw the creature into another one up to 2 Spaces away. Both take basic melee damage.</li><li><strong>Save:</strong> Dexterity, for each.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack.</li><li><strong>Effect:</strong> Make two Strikes. Use the Grapple basic maneuver as one of them. If it works, throw the creature into another one up to 2 Spaces away. Both take basic melee damage.</li><li><strong>Save:</strong> Dexterity, for each.</li><li><strong>On a failure:</strong> It falls Prone.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "2 + the cost of the second maneuver",
     "action_type": "Reaction",
     "description": "<em>String two maneuvers together as one.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> One of your Hard-Knockdown-Life maneuvers works on your turn.</li><li><strong>Effect:</strong> Use another one that costs 1 or 2 Exertion. It costs no AP. Any attack in it doesn't count toward your two Strikes.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> One of your Hard-Knockdown-Life maneuvers works on your turn.</li><li><strong>Effect:</strong> Use another one that costs 1 or 2 Exertion. It costs no AP. Any attack in it doesn't count toward your Strikes.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },
@@ -154,7 +154,7 @@
     "exertion_cost": "3",
     "action_type": "1 AP",
     "description": "<em>Throw an enemy to slow them down.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach, up to one size bigger than you.</li><li><strong>Effect:</strong> This is one of your two Strikes this turn.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> You throw it 2 Spaces. It takes 4d6 bludgeoning damage, falls Prone, and is Slowed until the end of your next turn. It must spend ◆◆ to stand up.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature within your reach, up to one size bigger than you.</li><li><strong>Effect:</strong> This is one of your Strikes this turn.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> You throw it 2 Spaces. It takes 4d6 bludgeoning damage, falls Prone, and is Slowed until the end of your next turn. It must spend ◆◆ to stand up.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "2 AP",
     "description": "<em>Grab, gut, and slam your opponent to the ground with one swift move.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack and natural weapons.</li><li><strong>Effect:</strong> Make both of your Strikes. Use the Grapple basic maneuver as one of them. If it works, the target takes damage from your natural weapon, falls Prone, and is Slowed with no Reactions while you hold it.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> Extra Attack and natural weapons.</li><li><strong>Effect:</strong> Make two Strikes. Use the Grapple basic maneuver as one of them. If it works, the target takes damage from your natural weapon, falls Prone, and is Slowed with no Reactions while you hold it.</li><li><strong>Slowed:</strong> 1 AP fewer on its turn.</li></ul>",
     "is_stance": false,
     "ap": 2
    }

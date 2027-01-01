@@ -7,7 +7,7 @@ Everything in Core Rules is on when you start. Go through this page once with yo
 ## Three ways to start
 
 | You want | Turn off | Turn on |
-| **Easy and quick** | Item Slots, Combat position, Supply | Milestones, Spell themes |
+| **Easy and quick** | Item Slots, Combat position, Supply | Milestones |
 | **The full game** | Nothing | Nothing |
 | **Grim and dangerous** | Trust | Lasting injuries, Week-long rests, Usage dice |
 

@@ -11,7 +11,7 @@ Your Exertion is **3 + half your levels in warrior classes**, rounded down. You 
 
 ?> A warrior who keeps fighting should get going, not run dry. Momentum fills the pool you already track, so there is nothing new to write down.
 
-If a class or archetype from an older page gives you Exertion but isn't a warrior class, count half your levels in it. The old way of trading Hit Dice for Exertion is gone, because every fight now earns a Short Rest.
+If a class or archetype from another book gives you Exertion but isn't a warrior class, count half your levels in it. The old way of trading Hit Dice for Exertion is gone, because every fight now earns a Short Rest.
 
 ## Combat Maneuvers
 

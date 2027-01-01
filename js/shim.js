@@ -258,7 +258,7 @@ setInterval(async () => {
 }, 6000);
 const mine = new Set();
 
-const nx = window.stNext || { rows: async (E, a) => a, one: async (E, id, r) => r };   // js/next.js: shows the new rules over the text. Never used when saving.
+const nx = window.stNext || { rows: async (E, a) => a, one: async (E, id, r) => r, split: async (E, id, r, d) => d, fresh: () => ({}) };   // js/next.js: shows the current rules over the classic text, and keeps edits of the two apart
 function entity(E) {
   if (!PUB.has(E) && E !== "VersionHistory") return people(E);
   const api = {
@@ -275,18 +275,18 @@ function entity(E) {
     async get(id) { id = await kept(E, id); const r = await nx.one(E, id, await byId(E, id)); if (!r) throw Object.assign(new Error("Not found"), { status: 404 }); return strip(r); },
     async create(d) {
       if (cutIn(d)) throw new Error("Open this entry first, then copy it.");
-      const t = now(), r = { ...clone(d), id: hex(), created_date: t, updated_date: t }; delete r.created_by; delete r.created_by_id;
+      const t = now(), r = { ...nx.fresh(), ...clone(d), id: hex(), created_date: t, updated_date: t }; delete r.created_by; delete r.created_by_id;
       if (E === "VersionHistory") { if (await isOwner()) await rpc("version_save", { p_id: r.id, p_k: r.entity_id, p_data: r }); return r; }
       await savePub(E, r.id, r); emit(E, "create", r); return strip(r);
     },
     async update(id, d) {
       return serial(E + id, async () => {
         const r = await byId(E, id); if (!r) throw Object.assign(new Error("Not found"), { status: 404 });
-        const p = clone(d); delete p.id;
+        let p = clone(d); delete p.id;
         if (cutIn(p)) { const l = (await light(E)).find(x => x.id === id) || {}; for (const k in p) if (cutIn(p[k])) { if (JSON.stringify(p[k]) === JSON.stringify(l[k])) delete p[k]; else throw new Error("Open this entry to edit it."); } }
-        const n = { ...strip(r), ...p, updated_date: now() };
+        p = await nx.split(E, id, r, p); const n = { ...strip(r), ...p, updated_date: now() };
         if (!await edits()) throw new Error("The newest edits haven't loaded yet, so nothing was saved. Try again in a few seconds.");
-        await savePub(E, id, n); emit(E, "update", n); return strip(n);
+        await savePub(E, id, n); const o = await nx.one(E, id, n); emit(E, "update", o); return strip(o);
       });
     },
     async delete(id) { await savePub(E, id, null); emit(E, "delete", { id }); return { success: true }; },

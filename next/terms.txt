@@ -1,4 +1,4 @@
-# Short answers for the tooltips and the quick lookup while the new rules are on.
+# Short answers for the tooltips and the quick lookup with 3 Action Points.
 # Name | pattern | page | sentence ~ sentence      (a * after the name: capital letters count)
 Action | actions?(?! points?| surge| die) | 03 | Older text: this costs 2 AP. ~ You have 3 AP each turn.
 Bonus action | bonus actions? | 03 | Older text: this costs 1 AP. ~ You have 3 AP each turn.

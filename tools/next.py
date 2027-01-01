@@ -15,7 +15,7 @@ import glob, hashlib, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import broad
 HERE = os.path.dirname(os.path.abspath(__file__)); N = os.path.join(HERE, "..", "next"); D = os.path.join(HERE, "..", "d")
-CAT = "New Core Rules"
+CAT = "Core Rules"
 COST = {"f": ("Free", "free"), "1": ("1 AP", "ap1"), "2": ("2 AP", "ap2"), "r": ("Reaction", "react")}
 rid = lambda key: hashlib.md5(("silvertales-next-" + key).encode()).hexdigest()[:24]
 read = lambda p: open(p, encoding="utf-8").read()
@@ -102,7 +102,6 @@ def themes(out, T, done):
         rows = "".join(f'<tr><td>{"Cantrip" if int(l) == 0 else "Level " + str(l)}</td><td><a href="#SpellDetail-{i}">{html.escape(sp[i]["name"])}</a></td><td>{html.escape(re.sub("<[^>]+>", "", sp[i].get("summary") or ""))}</td></tr>' for l, i in sorted(((l, i) for l, i in ((l, x["id"]) for l, x in t["signature"].items()) if i in sp), key=lambda x: int(x[0])))
         o += ["## " + n, t["about"], f"<table><thead><tr><th>Level</th><th>Signature spell</th><th>What it does</th></tr></thead><tbody>{rows}</tbody></table>"]
     return o
-READY = (("Class", "Classes"), ("Subclass", "Archetypes"), ("Tradition", "Combat traditions"), ("Spell", "Spells"), ("PsionicPower", "Psionic powers"), ("Feat", "Feats"), ("MartialKnack", "Martial knacks"), ("Heritage", "Heritages"), ("Culture", "Cultures"), ("Background", "Backgrounds"), ("Destiny", "Destinies"), ("Monster", "Monsters"), ("MagicItem", "Magic items"), ("ExplorationChallenge", "Exploration challenges"))
 
 def main(out=None):
     out = out or D; old = [r for p in sorted(glob.glob(os.path.join(out, "Rule.[0-9]*.json"))) for r in json.loads(read(p))]
@@ -133,10 +132,7 @@ def main(out=None):
         else: warn.append(f"classes.txt: no class called {n}")
     warn += [f"{n} has no short introduction" for n, i in classes_.items() if i not in front]
     B, table_, w = bundles(out, new); warn += w
-    ready = ["| What | Converted | Of all |", "| Core rules, weapons, armor, equipment | All | |"] + [f"| {n} | {len(entries[E]) if len(entries.get(E, ())) < len(pub[E]) else 'All'} | {len(pub[E])} |" for E, n in READY if E in entries]
-    todo = [n.lower() for E, n in READY if E not in entries]
-    if todo: ready += ["", "Not started yet: " + ", ".join(todo) + "."]
-    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_, "themes": themes(out, T, entries.get("Spell", {})) if T else [], "ready": ready}
+    fill = {"switches": switches(O), "optional": optional(O), "bundles": table_, "themes": themes(out, T, entries.get("Spell", {})) if T else []}
     for p in sorted(glob.glob(os.path.join(N, "rules", "*.md"))):
         if not T and "themes" in p: continue
         L = [y for x in read(p).rstrip().split("\n") for y in (fill[x[2:-2]] if re.fullmatch(r"\{\{\w+\}\}", x) else [x if T else x.replace(", Spell themes", "")])]; key = os.path.basename(p)[:2]; h = {"name": L[0][2:].strip()}; i = 1

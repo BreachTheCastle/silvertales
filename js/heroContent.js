@@ -138,7 +138,7 @@ export const raises = (b, C) => parts(b).length > 1 ? shares(b, C).filter(x => b
 export const SIGN = { "◆": 1, "◆◆": 2, "◆◆◆": 3, "↺": "reaction", "○": 0 };
 export const unsign = n => { const t = plain(n), m = /^(.*?)\s*([◆↺○]+)$/.exec(t); return m ? { name: m[1], ap: SIGN[m[2]] } : { name: t }; };
 const same = (old, now) => list(now).map(f => { const u = unsign(f.name), i = list(old).findIndex(o => low(o.name) === low(u.name)); return { ...f, ...u, _i: i < 0 ? "n" + low(u.name).replace(/\W+/g, "-") : i, ...(list(f.choices).length ? { choices: f.choices.map(c => ({ ...c, ...unsign(c.name) })) } : {}), ...(list(f.traits).length ? { traits: f.traits.map(c => ({ ...c, ...unsign(c.name) })) } : {}) }; });
-export const overlay = (x, n) => { if (!n) return x; const o = { ...x, ...n, nx: 1 }; for (const k of ["features", "options", "traits"]) if (Array.isArray(n[k])) o[k] = same(x[k], n[k]); return o; };
+export const overlay = (x, n) => { if (x.nxt) n = { ...n, ...x.nxt }; if (!n) return x; const o = { ...x, ...n, name: x.name, nx: 1 }; for (const k of ["features", "options", "traits"]) if (Array.isArray(n[k])) o[k] = same(x[k], n[k]); return o; };
 const TYPES = { classes: "Class", subs: "Subclass", heritages: "Heritage", cultures: "Culture", backgrounds: "Background", destinies: "Destiny", spells: "Spell", traditions: "Tradition", feats: "Feat", knacks: "MartialKnack", powers: "PsionicPower" };
 export async function newText() { const d = await window.stNext.entries(Object.values(TYPES)); return { E: d.entries, power: d.power, library: d.library }; }
 /* ready-made origins: written with the new rules, but made of entries both have */
@@ -191,7 +191,7 @@ export function choices(b, C) {
     num1("conn", "Connection", bg.connections); num1("mem", "Memento", bg.mementos);
   }
   function langs(id, text, from) { const t = plain(text), p = parsePick(t.replace(/\bothers?\b/, ""), RULES.languages); if (/choice|others?\b|any|either|chosen/i.test(t)) add({ id, kind: "text", group: "Skills", t: `${from} languages`, note: t, n: Math.max(1, ...p.groups.map(g => g.n)), sugg: RULES.languages.filter(l => !p.fixed.includes(l)) }); }
-  if (C.next && bg) add({ id: "nextra", kind: "text", group: "Skills", t: "One more language or tool", note: "The new rules give everyone one more, in place of Bonus Knowledge.", n: 1, sugg: [...RULES.languages, ...list(C.tools)] });
+  if (C.next && bg) add({ id: "nextra", kind: "text", group: "Skills", t: "One more language or tool", note: "Everyone gets one more, in place of Bonus Knowledge.", n: 1, sugg: [...RULES.languages, ...list(C.tools)] });
   if (d && list(d.motivations).length) add({ id: "mot", kind: "list", group: "Story", t: "Motivation", n: 1, free: true, soft: true, opts: list(d.motivations).map(x => ({ v: plain(x.text || x) })).filter(x => x.v), dice: list(d.motivations).length });
   add({ id: "spec", kind: "spec", group: "Skills", t: "Skill specialties", note: "Something narrow you're really good at. You roll an extra d4 when it fits.", n: RULES.specialties, soft: true });
   return out;

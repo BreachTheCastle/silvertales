@@ -58,6 +58,6 @@ If you find a trap before it goes off, you can take it apart with a check. If yo
 | 5 to 8 | 15 | 4d10 |
 | 9 to 12 | 17 | 10d10 |
 
-Damage that catches the whole group should be half as much. Traps on older pages keep their own numbers. Just add a sign.
+Damage that catches the whole group should be half as much. Traps from other books keep their own numbers. Just add a sign.
 
 ?> A trap you couldn't see coming is only a tax on your Hit Points. A trap with a sign is a scene.

@@ -4,7 +4,7 @@ badge: Story
 
 When the danger is over, time passes. You can do **one thing each week**. Pay the price, make the check if there is one, and it happens.
 
-*The prices here are in the new silver. They use the same numbers as the older pages.*
+*The prices here are in the new silver.*
 
 ## What to do with a week
 

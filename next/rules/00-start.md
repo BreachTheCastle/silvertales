@@ -1,8 +1,6 @@
-# Start Here: the New Rules
-summary: The whole game in two minutes, how to read any older page with the new rules, and what is ready to play.
+# Start Here
+summary: The whole game in two minutes, and how to bring over a character or an adventure written for classic actions.
 badge: Core
-
-The new rules are a **preview**. You turned them on for this device, and you can turn them off again from the top of the page. Nothing you saved has changed.
 
 ## The game in five sentences
 
@@ -20,11 +18,11 @@ The new rules are a **preview**. You turned them on for this device, and you can
 | {2} | 2 Action Points |
 | {r} | Your Reaction |
 
-## Reading an older page
+## Using adventures written for classic actions
 
-A page that isn't converted yet says so at the top. It still works. Change these as you read:
+An adventure from another book still works. Change these as you read:
 
-| The page says | At the table |
+| The book says | At the table |
 | Action | {2} |
 | Bonus action | {1} |
 | Reaction | {r} |
@@ -40,12 +38,6 @@ A page that isn't converted yet says so at the top. It still works. Change these
 | Advantage on opportunity attacks, or "doesn't provoke" | Only matters against creatures that have them |
 | Exertion equal to twice your Proficiency Bonus | 3 + half your warrior level |
 | Regain on a Short or Long Rest | The same, but rests work differently |
-
-If an older page and New Core Rules disagree, New Core Rules are right.
-
-## What is ready
-
-{{ready}}
 
 ## Changing a character over
 

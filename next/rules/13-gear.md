@@ -32,7 +32,7 @@ You have Item Slots equal to your **Strength score, and at least 10**.
 - **Too much:** if you go over, you're Encumbered.
 - **Size:** if you're Tiny you have half as many slots. If you're Large, or count as one size larger for carrying, you have twice as many.
 - **Lifting:** you can push, drag or lift something heavy for a moment if you could carry it in twice your slots. Beyond that, it's an Athletics check.
-- **Older pages** give weights in pounds. Under 1 pound is 0 slots, up to 10 is 1, up to 30 is 2, and more is 1 for every 10 pounds.
+- **Other books** give weights in pounds. Under 1 pound is 0 slots, up to 10 is 1, up to 30 is 2, and more is 1 for every 10 pounds.
 
 ## Supply
 

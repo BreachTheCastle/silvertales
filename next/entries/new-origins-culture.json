@@ -1,0 +1,128 @@
+[
+ {
+  "e": "Culture",
+  "data": {
+   "id": "577802e06c29597bfc91a437",
+   "name": "Wildsoil Halfling",
+   "traits": [
+    {
+     "name": "Bare Feet, Good Earth",
+     "description": "<p>You know the <em>druidcraft</em> cantrip. Difficult Terrain made of earth, mud, sand or rock doesn't cost you extra movement.</p>"
+    },
+    {
+     "name": "Ask the Soil",
+     "description": "<p>Once per Long Rest, you can bury your hands or feet in soil or mud and ask the earth what it thinks of your plan. This works like the <em>augury</em> spell, for no Mana.</p>"
+    },
+    {
+     "name": "Nobody's Garden",
+     "description": "<p>You gain proficiency in two of the following skills: Acrobatics, Animal Handling, Nature, Religion or Survival. Spells and effects that look for Chaotic creatures count you as one.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "09d2a4317b6838ca26a26956",
+   "name": "Solar Chrysalian",
+   "traits": [
+    {
+     "name": "Show and Color",
+     "description": "<p>You gain proficiency with one type of artisan's tools and one musical instrument of your choice.</p>"
+    },
+    {
+     "name": "Everybody's Friend",
+     "description": "<p>You gain proficiency in two of the following skills: Culture, Deception, Intimidation, Performance or Persuasion.</p>"
+    },
+    {
+     "name": "I Meant to Do That",
+     "description": "<p>Once per Long Rest, when you fail a D20 Test, you can reroll the d20. You must use the new roll.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "e9de51e9bca453dd1447382e",
+   "name": "Spire City",
+   "traits": [
+    {
+     "name": "City Charms",
+     "description": "<p>You know one cantrip of your choice from any spell list. At 3rd level, choose a 1st-level spell of the same school. You can cast it once per Long Rest for no Mana. Your spellcasting ability for these is Intelligence, Wisdom or Charisma, chosen when you take this culture.</p>"
+    },
+    {
+     "name": "Raised on Wonders",
+     "description": "<p>You gain proficiency in Arcana.</p>"
+    },
+    {
+     "name": "Everything Has a Label",
+     "description": "<p>When you spend 1 minute studying a magic item or a spell's lasting effect, you learn its school of magic, if it has one, and if it is likely to harm you when you touch it.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "339e658ad970ab22b6d6403a",
+   "name": "Beast Hunter",
+   "traits": [
+    {
+     "name": "Stare Down",
+     "description": "<p>You gain proficiency in Intimidation. Once per Short Rest, when a beast is about to attack you, you can stare at it. Make a Charisma (Intimidation) check against a Wisdom check by the beast. If you win, it leaves you alone until you or your allies harm it. This doesn't work on beasts with a Challenge Rating higher than your Proficiency Bonus.</p>"
+    },
+    {
+     "name": "Follow the Trail",
+     "description": "<p>You gain proficiency in Survival, and an Expertise Die on checks to track, spot or find a creature.</p>"
+    },
+    {
+     "name": "Nothing Goes to Waste",
+     "description": "<p>You gain proficiency with leatherworker's tools. When you spend 10 minutes working on the body of a Large or larger beast or monstrosity, you get 1d4 Supply from it, if it is safe to eat.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "6ff2a5ecf1e8ea0435a9d091",
+   "name": "Speaking Wilds",
+   "traits": [
+    {
+     "name": "Hello, Neighbor",
+     "description": "<p>You can swap simple ideas with beasts by using sounds and gestures. You have Advantage on ability checks to deal with beasts that aren't hostile to you.</p>"
+    },
+    {
+     "name": "Gentle Hands",
+     "description": "<p>You gain proficiency in Animal Handling. Once per Short Rest, when a beast is about to attack you, you can calm it. Make a Wisdom (Animal Handling) check against a Wisdom check by the beast. If you win, it leaves you alone until you or your allies harm it. This doesn't work on beasts with a Challenge Rating higher than your Proficiency Bonus.</p>"
+    },
+    {
+     "name": "Ring of Stones",
+     "description": "<p>You gain proficiency in either Insight or Persuasion. You gain an Expertise Die on checks to settle a quarrel between two others.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "7f465c6f0e9b524c93d36d4f",
+   "name": "Treetop Village",
+   "traits": [
+    {
+     "name": "Head for Heights",
+     "description": "<p>You gain proficiency in either Acrobatics or Athletics, and an Expertise Die on checks and saves to keep from falling.</p>"
+    },
+    {
+     "name": "Know How to Land",
+     "description": "<p>When you fall, you take half damage. You don't land Prone if there are branches, ropes or a wall you can reach on the way down.</p>"
+    },
+    {
+     "name": "Green Pantry",
+     "description": "<p>You gain proficiency in either Nature or Survival. When you are in a forest or jungle, you find enough for yourself and one other person each day without a check, so neither of you spends Supply to Camp there.</p>"
+    }
+   ]
+  }
+ }
+]

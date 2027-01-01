@@ -27,7 +27,6 @@ If a class or archetype from another book gives you Exertion but isn't a warrior
 
 - **Your Strikes:** a maneuver that is one of your Strikes follows the same rules as any other Strike: −5 if it's your second, until you gain Extra Attack, and −10 if it's your third.
 - **More Reactions:** if several maneuvers give you an extra Reaction, you only get one.
-- Every maneuver in the combat traditions is already converted.
 
 ## Stances {1}
 

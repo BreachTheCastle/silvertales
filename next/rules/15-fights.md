@@ -91,9 +91,9 @@ If one monster fights the whole group, make it a Boss, or it dies too fast. A mo
 
 ?> "The boss saves anyway" makes a turn feel wasted. Now your stun always does something: it costs the boss an action, or it costs it blood.
 
-## Using a monster from its page
+## Using a monster from another book
 
-Until a monster's page is converted, change these as you read:
+Every monster on this site is ready to use. For one from somewhere else, change these as you read:
 
 | The page says | At the table |
 | Speed 30 ft. | Speed 6. Divide feet by 5 |

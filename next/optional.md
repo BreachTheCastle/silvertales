@@ -270,6 +270,20 @@ pages: 12, 10
 house: Your group plays past 12th level.
 Every class page keeps its features up to 20th level, and every spell up to 9th level is still here. Agree on it before you reach 12th level. See Experience and Levels.
 
+## Two callings
+id: cap | Core | off
+short: Nobody takes more than half the game's levels in one class, so everyone mixes.
+pages: 23, 12
+house: At most 6 levels in one class, or 10 if you play to 20th level.
+| You play to | Most levels in one class |
+| 12th level | 6 |
+| 20th level | 10 |
+- **To go further,** take levels in another class. There are no requirements. See More Than One Class.
+- **A Commoner** keeps all 8 levels, because the last one is free.
+- **Motif classes** stop at 6 too in the 12-level game.
+- **Heroes who are already past it** keep what they have and take their next levels elsewhere.
+**Watch out for:** nobody reaches the strongest features of a class. Agree on it before you start.
+
 ## Social combat
 id: social | Story | off
 short: Turn an argument that matters into a fight with words.

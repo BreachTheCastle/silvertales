@@ -15,6 +15,7 @@ Spell slots are gone. You have one number.
 - **Cantrips are free.**
 - **More power:** where a spell says it gets better with a higher spell slot, pay that level in Mana instead.
 - **Your highest spell** is still set by your class table. A 5th-level wizard can cast up to 3rd level, and can't pay more than 3 Mana for one spell.
+- **With more than one class,** use your reach in place of your class level. See More Than One Class.
 - **6th-level spells:** you can cast one once per Long Rest. Each higher level works the same way in the 13 to 20 variant.
 - **One spell a turn:** you can only spend Mana on one spell each turn. Cantrips and magic items don't count. A Reaction on someone else's turn is a different turn.
 

@@ -829,7 +829,7 @@
     ]
    }
   ],
-  "multiclass_rules": "<p>To multiclass into the Warcaster class, you need Intelligence or Charisma of 13 or higher.</p><p>You gain proficiency in light armor and the Arcana skill.</p>",
+  "multiclass_rules": "<p>You gain proficiency in light armor and the Arcana skill.</p>",
   "starting_equipment": "You start with 100 silver to spend on weapons, armor and gear. You can choose one of the packages below instead. Your background may suggest gear too."
  }
 }

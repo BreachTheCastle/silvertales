@@ -15,5 +15,16 @@ test('Commoner',8,'Wizard',13,s=>all(is('proficiency',s.proficiency_bonus,'+6'),
 test('Herald',2,'Cleric',5,s=>is('slots',sl(s),'433000000'));
 test('Fighter',3,'Herald',10,s=>is('degree',s.man_degree,4));
 test('Psion',4,'Psyknight',4);test('Warlock',3,'Wizard',3,s=>is('sources',s.spellcasting_sources.length,1));test('Bard',3,'Warlock',2);test('Fighter',5,'Wizard',3);
+// what one class teaches another
+const R=(await import('./js/rules.js')).RULES,xa=s=>s.features_tabs.flatMap(t=>t.items).map(x=>x.title||x.name).filter(x=>/^(extra|third) attack/i.test(x)).join();
+test('Fighter',5,'Wizard',5,s=>all(is('slots, one third from the archetype',sl(s),'433100000'),is('best spell',Math.max(...s.spell_list.map(x=>+x.level)),4)));
+test('Fighter',3,'Wizard',3,s=>/^extra attack/i.test(xa(s))||'no Extra Attack: '+xa(s));test('Fighter',2,'Wizard',4,s=>!xa(s)||'Extra Attack too early');
+test('Fighter',6,'Berserker',5,s=>/third attack/i.test(xa(s))||'no third attack: '+xa(s));test('Rogue',6,'Fighter',5,s=>!/third attack/i.test(xa(s))||'third attack too early');
+{const[b]=make('Fighter',3,'Wizard',5),n=H.choices(b,C).filter(x=>/asi\d+$/.test(x.id)).map(x=>x.id);if(n.length!==2)bad.push('ability increases '+n)}
+{const[b]=make('Fighter',10,'Wizard',10);if(!H.choices(b,C).some(x=>x.id==='last'))bad.push('no Many Callings at 20th')}
+// every casting class finds multiclass spells beside every other class
+for(const k of C.classes.filter(c=>C.spells.some(s=>(s.schools||[]).includes('Multiclass')&&H.spellsFor([s],c).length)&&!c.is_prestige))for(const z of C.classes)if(z!==k&&!z.is_prestige&&k.name!=='Commoner'){const[b]=[{...H.blank(),class:k.id,level:3,more:[{k:'m1:',class:z.id,level:3}]}],x=H.choices(b,C).find(x=>x.id==='mcs');if(!x||x.opts.length<4)bad.push(k.name+'+'+z.name+' has '+(x?x.opts.length:0)+' multiclass spells')}
+// the group's cap
+R.cap=10;{const c=n=>H.classCap(C.classes.find(k=>k.name===n),C);if(c('Fighter')!==10||c('Commoner')!==8)bad.push('cap '+c('Fighter')+' '+c('Commoner'))}delete R.cap;
 return{out,bad,join:C.classes.filter(k=>!k.is_prestige).map(k=>{const j=H.joining(k);return k.name+': '+[j.need.join('/'),j.armor,j.weapons,j.tools,j.skills.fixed,j.skills.groups.map(g=>g.n+'of'+g.from.length)].join(' ; ')})}});
 if(process.env.V)console.log(r.join.join('\n')+'\n'+r.out.join('\n'));console.log(r.bad.length?r.bad.length+' FAILED\n'+r.bad.slice(0,15).join('\n'):r.out.length+' characters, all passed');console.log(er);await done();

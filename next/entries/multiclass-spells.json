@@ -1,0 +1,323 @@
+[
+ {
+  "e": "Spell",
+  "data": {
+   "id": "6d88e350600c6f17616cd0de",
+   "name": "Armored in Effort",
+   "description": "<ul><li><strong>Trigger:</strong> An attack hits you.</li><li><strong>Effect:</strong> Spend up to 3 Exertion. You take 1d6 less damage, and 1d6 less for each Exertion you spent.</li></ul>",
+   "flavor_text": "Your muscles tighten, and the magic tightens with them.",
+   "summary": "Spend Exertion to take less damage from a hit.",
+   "range": "Self",
+   "duration": "Instantaneous",
+   "casting_time": "Reaction",
+   "at_higher_levels": "1d6 less damage for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Protection",
+   "ap": "reaction"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "6dec55428bbc1fd082becb26",
+   "name": "Bladechain",
+   "description": "<ul><li><strong>Effect:</strong> The next time you hit a creature with a weapon attack, a chain of force holds it. The spell then ends.</li><li><strong>Save:</strong> Strength.</li><li><strong>On a failure:</strong> It is Restrained until the end of your next turn: Speed 0, Disadvantage on attacks, and attacks against it have Advantage.</li><li><strong>On a success:</strong> Its Speed is halved until then.</li></ul>",
+   "flavor_text": "A thread of light runs from your weapon to everything it has cut.",
+   "summary": "Your next weapon hit can restrain the target.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "The chain holds for 1 more round for each extra Mana. The target repeats the save at the end of each of its turns.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Force",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "00c04517553e534ada81f21f",
+   "name": "Borrowed Page",
+   "description": "<ul><li><strong>Effect:</strong> Choose a 1st-level spell from the list of one of your classes. You don't need to know it. You can cast it once before this spell ends, for its usual Mana.</li><li><strong>Limit:</strong> Casting this again ends the earlier one. As a ritual, it can only borrow a 1st-level spell.</li></ul>",
+   "flavor_text": "You read one tradition's words with the other tradition's eyes.",
+   "summary": "Cast one spell you don't know from your classes' lists.",
+   "range": "Self",
+   "duration": "8 hours",
+   "casting_time": "10 minutes",
+   "at_higher_levels": "The spell can be 1 level higher for each extra Mana, up to the highest level you can learn.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Knowledge"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "597b6726eda056a2cda0d053",
+   "name": "Borrowed Strength",
+   "description": "<ul><li><strong>Effect:</strong> You regain 2 Exertion or 2 psionic points.</li><li><strong>Limit:</strong> Once per Short Rest.</li></ul>",
+   "flavor_text": "One kind of power is poured into the cup of another.",
+   "summary": "Turn a spell into Exertion or psionic points.",
+   "range": "Self",
+   "duration": "Instantaneous",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1 more for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Change",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "1afa3c7c59cfd98af3264dc7",
+   "name": "Crossed Currents",
+   "description": "<ul><li><strong>Effect:</strong> Once on each of your turns, when you deal damage with a spell or a psionic power, one target takes 1d6 more Psychic damage. After the first time, you have to change between spells and powers.</li></ul>",
+   "flavor_text": "Thought and spell run through you side by side, and each pulls at the other.",
+   "summary": "Change between spells and powers to deal more damage.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1d6 more for every 2 extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Mind",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "4dcb268f7772e0fea237e3cc",
+   "name": "Hushed Word",
+   "description": "<ul><li><strong>Effect:</strong> The next spell you cast before this one ends needs no V or S. Nobody can tell that it came from you by watching.</li><li><strong>If you're Hidden:</strong> You stay Hidden, unless the spell makes an attack roll.</li></ul>",
+   "flavor_text": "You shape the next spell behind your teeth.",
+   "summary": "Your next spell is silent and unseen.",
+   "range": "Self",
+   "duration": "1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "One more spell for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Illusion",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "56b72c029e5bd9c05f57057b",
+   "name": "Lend a Skill",
+   "description": "<ul><li><strong>Trigger:</strong> A willing creature you can see makes an ability check with a skill or tool you're trained in.</li><li><strong>Effect:</strong> It uses your bonus in place of its own. You can cast this after the roll, but before the result is known.</li></ul>",
+   "flavor_text": "For one breath, your friend knows what your hands know.",
+   "summary": "An ally uses your skill bonus for one check.",
+   "range": "12 Spaces",
+   "duration": "Instantaneous",
+   "casting_time": "Reaction",
+   "at_higher_levels": "With 1 extra Mana, it also gains an Expertise Die on the check.",
+   "target": "One willing creature within range",
+   "mana": 1,
+   "theme": "Knowledge",
+   "ap": "reaction"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "708b69557928e9e5d69f3a42",
+   "name": "Long Arm of War",
+   "description": "<ul><li><strong>Effect:</strong> Your reach with melee weapons is 2 Spaces longer.</li><li><strong>On a hit:</strong> Once on each of your turns, pull the target 1 Space toward you if it is at most one size larger than you.</li></ul>",
+   "flavor_text": "Your weapon arrives a moment before you do.",
+   "summary": "Hit from farther away and pull your target in.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1 more Space of reach for every 2 extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Change",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "e0a86173a252d36b71ce2558",
+   "name": "Mending Blows",
+   "description": "<ul><li><strong>Effect:</strong> Once on each of your turns, when you hit a hostile creature with a weapon attack, you or an ally within 6 Spaces regains 1d4 Hit Points.</li></ul>",
+   "flavor_text": "What your weapon takes from a foe, your friends receive.",
+   "summary": "Your weapon hits heal your allies.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1d4 more for every 2 extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Healing",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "920dc80a2fe4a8a9d9e20a11",
+   "name": "Mind Behind the Blade",
+   "description": "<ul><li><strong>Effect:</strong> Use your spellcasting modifier in place of the weapon's ability for attacks, damage and your maneuver DC with it. The weapon is magical.</li><li><strong>It ends:</strong> If you let go of the weapon for longer than 1 minute.</li></ul>",
+   "flavor_text": "You stop swinging the weapon and start telling it where to go.",
+   "summary": "Attack with your spellcasting ability.",
+   "range": "Touch",
+   "duration": "10 minutes",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1 hour with 1 extra Mana, and 8 hours with 2.",
+   "target": "One weapon you hold",
+   "mana": 1,
+   "theme": "Force",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "6579b2291cc4276c321de8d6",
+   "name": "Slip the Line",
+   "description": "<ul><li><strong>Effect:</strong> Teleport up to 3 Spaces to an empty Space you can see. Your next attack this turn gains an Expertise Die.</li></ul>",
+   "flavor_text": "You step out of one place and finish the step in another.",
+   "summary": "Teleport a short way and strike with better aim.",
+   "range": "Self",
+   "duration": "Instantaneous",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1 more Space for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Travel",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "f211d7a32b1706f6706c93e0",
+   "name": "Spell and Steel",
+   "description": "<ul><li><strong>Effect:</strong> When you spend AP on a cantrip, your next Strike before the end of the turn has Advantage. If it's your second Strike, it has no Disadvantage either.</li></ul>",
+   "flavor_text": "Your hands learn to do both things at once.",
+   "summary": "Strike with Advantage after you cast a cantrip.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "With 2 extra Mana, it also works after any other spell you spend AP on.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Force",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "9a9dcc4e2279c85764e51e7f",
+   "name": "Stance of the Warded",
+   "description": "<ul><li><strong>Effect:</strong> While you're in a stance, you gain Temporary Hit Points equal to your spellcasting modifier at the start of each of your turns. Nobody can push you or knock you Prone.</li><li><strong>When it ends:</strong> You lose those Temporary Hit Points.</li></ul>",
+   "flavor_text": "The signs for the spell and the steps of the stance turn out to be the same.",
+   "summary": "Your combat stance shields you every turn.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "2 more Temporary Hit Points each time for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Protection",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "605d1ccb67c50d255af5d7bf",
+   "name": "Stored Spark",
+   "description": "<ul><li><strong>Effect:</strong> Choose a cantrip you know that deals damage. The next time you hit with the weapon you touch, the target also takes the cantrip's damage. Its other effects don't happen. The spell then ends.</li></ul>",
+   "flavor_text": "You press a small spell into the weapon and ask it to wait.",
+   "summary": "Your next weapon hit also deals a cantrip's damage.",
+   "range": "Touch",
+   "duration": "1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "1d8 more damage of the same type for each extra Mana.",
+   "target": "One weapon",
+   "mana": 1,
+   "theme": "Force",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "a7003bb879460acce76e5fe4",
+   "name": "Student of Everything",
+   "description": "<ul><li><strong>Effect:</strong> Choose one skill or tool. Use your spellcasting modifier for checks with it. If you aren't trained in it, add half your Proficiency Bonus.</li></ul>",
+   "flavor_text": "Everything you ever practiced is suddenly the same subject.",
+   "summary": "Use your spellcasting ability for a skill.",
+   "range": "Self",
+   "duration": "1 hour",
+   "casting_time": "1 minute",
+   "at_higher_levels": "One more skill or tool for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Knowledge"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "26d5e0810d3057492a90163c",
+   "name": "Trade of Lessons",
+   "description": "<ul><li><strong>Effect:</strong> Choose a maneuver or psionic power you know. Until the spell ends, you know another one you could learn in its place, of the same degree or power rating or lower.</li><li><strong>Limit:</strong> Casting this again ends the earlier one.</li></ul>",
+   "flavor_text": "You put one lesson down so that you can carry another.",
+   "summary": "Swap a maneuver or psionic power for the day.",
+   "range": "Self",
+   "duration": "8 hours",
+   "casting_time": "10 minutes",
+   "at_higher_levels": "Trade one more for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Change"
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "c7f2916f1097630c78eee878",
+   "name": "Twofold Casting",
+   "description": "<ul><li><strong>Effect:</strong> After you cast a spell from one of your classes, your next spell from a different class before the end of your next turn is harder to resist. The first creature that saves against it subtracts 1d4, or its first attack roll gains an Expertise Die.</li></ul>",
+   "flavor_text": "Two teachers taught you to hold a spell. You use both grips.",
+   "summary": "Alternate between two classes' spells to strengthen them.",
+   "range": "Self",
+   "duration": "Up to 1 minute",
+   "casting_time": "1 AP",
+   "at_higher_levels": "One more creature or attack roll for each extra Mana.",
+   "target": "You",
+   "mana": 1,
+   "theme": "Mind",
+   "ap": 1
+  }
+ },
+ {
+  "e": "Spell",
+  "data": {
+   "id": "0b184ecf232e31569895de84",
+   "name": "Wake the Relic",
+   "description": "<ul><li><strong>Target:</strong> A magic item you touch that is Rare or lower and has lost charges.</li><li><strong>Effect:</strong> It regains 1 charge.</li><li><strong>Limit:</strong> Once a day for each item, whoever casts this.</li></ul>",
+   "flavor_text": "You remind an old thing of what it was made for.",
+   "summary": "Give a magic item one of its charges back.",
+   "range": "Touch",
+   "duration": "Instantaneous",
+   "casting_time": "2 AP",
+   "at_higher_levels": "2 charges with 2 extra Mana, and 3 charges with 4.",
+   "target": "One magic item",
+   "mana": 1,
+   "theme": "Change",
+   "ap": 2
+  }
+ }
+]

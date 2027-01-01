@@ -1,6 +1,7 @@
 /* The new core rules, as a list of what differs from today's (js/rules.js). Same names, so the sheet and the builder follow either one. */
 export const NEXT = {
   maxLevel: 12,
+  last: [["Second Wind for Everything", "<p>When you roll Initiative, you regain 4 Exertion, 4 psionic points or 4 Mana.</p>"], ["Blade and Word", "<p>Once per Short Rest, after you Strike, cast a spell that costs 2 AP or less for no AP.</p>"], ["Ready for Anything", "<p>Two more saves of your choice gain an Expertise Die.</p>"]],
   sums: { exertion: "3 + half(warrior)", carry: "max(10, str_score)" },
   saves: { all: true, trained: "1d4" },
   mana: { n: "Mana", full: "caster", half: "half(half_caster)", little: "floor(little / 3)", kinds: 2 },
@@ -24,6 +25,7 @@ export const NEXT = {
 const say = (r, k, t) => { r.common = { ...r.common, [k]: [...r.common[k], t] }; }, turn = (r, k, one) => { r.turn = r.turn.map(t => t.k === k ? { ...t, one } : t); }, sums = (r, o) => { r.sums = { ...r.sums, ...o }; }, rests = (r, f) => { r.rests = { ...r.rests }; f(r.rests); };
 export const OPTIONAL = {
   high: { on: r => { r.maxLevel = 20; } },
+  cap: { on: r => { r.cap = r.maxLevel / 2; } },
   dr: { on: r => { r.soak = { light: 1, medium: 2, heavy: 4 }; r.common = { ...r.common, bonus: r.common.bonus.map(x => x[0] === "Guard" ? ["Guard", "+2 to AC and Dexterity saves until your next turn."] : x) }; } },
   map: { on: r => turn(r, "bonus", "Strike up to three times a turn. The second is at −4 and the third at −8, or −2 and −6 with Extra Attack.") },
   lvsave: { on: r => { r.saves = { all: true, level: true }; } },

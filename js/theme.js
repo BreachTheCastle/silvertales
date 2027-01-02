@@ -160,16 +160,17 @@ function find(n) {
 const NOTERM = "a,button,nav,summary,script,style,[role=heading],[data-stname],.stl-bar,.stl-toc,#st-toc,#st-tip,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
 const shown = (h, here) => (h.gs || [h.g]).map(i => terms[i]).filter(t => !t.r || !here.includes(t.r));
 /* an entry explains its words all over its page or panel; elsewhere only the parts that ask for it do */
-const AREA = p => panel ? "main .stl-pane" : DETAIL.test(p) ? "main" : p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : "main [data-terms]";
+const AREA = p => panel ? "main .stl-pane" : DETAIL.test(p) ? "main" : /^Character(?:Sheet|Builder)$/.test(p) ? ".sheet-container .prose,[data-terms]" : "main [data-terms]";
+const typing = () => H.hasAttribute("data-edit") && page() !== "CharacterBuilder";   // the builder is for reading and choosing
 function glossary() {
-  if (!words2 || !paint) return; paint.clear(); const here = location.hash + location.search, seen = new Set();
+  if (!words2 || !paint) return; paint.clear(); if (typing()) return; const here = location.hash + location.search, seen = new Set();
   for (const box of $(AREA(page()))) {
     if (editing(box)) continue; const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : n.matches(NOTERM) ? 2 : 3 });
     for (let n; (n = w.nextNode());) { if (seen.has(n)) continue; seen.add(n); for (const h of find(n)) if (shown(h, here).length) { const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r); } }
   }
 }
 function termAt(x, y, el) {
-  if (!words2 || !el || !el.closest || H.hasAttribute("data-edit") || !el.closest(AREA(page())) || el.closest(NOTERM)) return null;
+  if (!words2 || !el || !el.closest || typing() || !el.closest(AREA(page())) || el.closest(NOTERM)) return null;
   let n, o; if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (c) { n = c.offsetNode; o = c.offset; } } else if (document.caretRangeFromPoint) { const c = document.caretRangeFromPoint(x, y); if (c) { n = c.startContainer; o = c.startOffset; } }
   if (!n || n.nodeType !== 3) return null; const h = find(n).find(h => o >= h.a && o <= h.b); if (!h) return null;
   const gs = shown(h, location.hash + location.search); if (!gs.length) return null;
@@ -271,7 +272,7 @@ function run() {
   document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
   if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
-  if (!H.hasAttribute("data-edit")) { panel = DETAIL.test(p) ? null : document.querySelector("main .stl-pane>.stl-entry[data-entry]"); const q = panel ? panel.dataset.entry : p; easy(q); chips(q); colours(); sections(q); toc(); panelToc(q); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
+  if (!H.hasAttribute("data-edit")) { panel = DETAIL.test(p) ? null : document.querySelector("main .stl-pane>.stl-entry[data-entry]"); const q = panel ? panel.dataset.entry : p; easy(q); chips(q); colours(); sections(q); toc(); panelToc(q); window.stLinks && stLinks(); glossary(); jump(p); } else { if (bar) toc(); glossary(); }
 }
 let t = 0, last = 0;
 const soon = () => { if (t) return; t = setTimeout(() => { t = 0; last = Date.now(); try { run(); } catch (e) { console.error("look", e); } }, Date.now() - last > 400 ? 30 : 250); };

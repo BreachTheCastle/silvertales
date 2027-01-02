@@ -1,0 +1,374 @@
+[
+ {
+  "e": "Summon",
+  "data": {
+   "id": "5452e9d7613dcac78ad9c513",
+   "name": "Loyal Beast",
+   "speed": "8 Spaces",
+   "senses": "darkvision 12 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "Keen Nose",
+     "description": "<p>The beast has Advantage on Perception checks that rely on smell.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Piercing damage. If you are 11th level or higher, the beast makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "On Guard",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 1 Space of the beast attacks you.</li><li><strong>Effect:</strong> The beast growls, and the attack has Disadvantage.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The beast acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one loyal beast at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "9bbc8dda9984da18acb02388",
+   "name": "Fey Trickster",
+   "speed": "6 Spaces, fly 6 Spaces",
+   "senses": "darkvision 12 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "Here and There",
+     "description": "<p>When you command the trickster, it can first teleport up to 3 Spaces to an empty space it can see.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Thorn Dart",
+     "description": "<ul><li><strong>Attack:</strong> Ranged, +3 plus PB to hit, range 6 Spaces, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Piercing damage. If the target is a creature, it has no Reaction until the start of its next turn. If you are 11th level or higher, the trickster makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Made You Look",
+     "description": "<ul><li><strong>Trigger:</strong> An enemy within 6 Spaces of the trickster makes an attack roll.</li><li><strong>Effect:</strong> The trickster distracts it. The enemy subtracts 1d4 from the roll.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The trickster acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one fey trickster at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "dd641289c60bfcd850f814d6",
+   "name": "Shining Guardian",
+   "speed": "6 Spaces, fly 6 Spaces",
+   "senses": "darkvision 12 Spaces, passive Perception 13",
+   "traits": [
+    {
+     "name": "Lantern",
+     "description": "<p>The guardian sheds Bright light for 4 Spaces. It can put this light out or light it again whenever it likes.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Spear of Light",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Radiant damage. If you are 11th level or higher, the guardian makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Healing Touch (1/Day)",
+     "description": "<ul><li><strong>Target:</strong> One creature within 1 Space.</li><li><strong>Effect:</strong> It regains Hit Points equal to your level + your Proficiency Bonus.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    }
+   ],
+   "summoning_notes": "<p>The guardian acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one shining guardian at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "6f500b829ea25f70b3d2be53",
+   "name": "Clockwork Helper",
+   "speed": "6 Spaces",
+   "senses": "darkvision 12 Spaces, passive Perception 10",
+   "traits": [
+    {
+     "name": "Machine Nature",
+     "description": "<p>The helper doesn't require air, sustenance, or sleep.</p>"
+    },
+    {
+     "name": "Handy",
+     "description": "<p>The helper can use any tool you are proficient with, and adds your Proficiency Bonus when it does.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hammer Fist",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Bludgeoning damage. If you are 11th level or higher, the helper makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Brace",
+     "description": "<ul><li><strong>Trigger:</strong> The helper or a creature next to it takes damage.</li><li><strong>Effect:</strong> The damage is reduced by 1d6 + your Proficiency Bonus.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The helper acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one clockwork helper at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "10e52e525f02e6ace24b4c9d",
+   "name": "Grove Warden",
+   "speed": "4 Spaces",
+   "senses": "blindsight 6 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "Just a Tree",
+     "description": "<p>While the warden stands still, it looks like an ordinary plant.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Root Lash",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 2 Spaces, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Bludgeoning damage. You can choose to pull the target up to 1 Space toward the warden. If you are 11th level or higher, the warden makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Tangle (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> Roots come out of the ground at a point within 6 Spaces.</li><li><strong>Target:</strong> Each creature within 2 Spaces of that point.</li><li><strong>Save:</strong> DC 11 plus PB Strength.</li><li><strong>On a failure:</strong> It is Restrained until the end of its next turn. <em>Restrained: Speed 0, Disadvantage on attacks and Dexterity saves, and attacks against it have Advantage.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    }
+   ],
+   "summoning_notes": "<p>The warden acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one grove warden at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "6f81963591c6cb02a14dcf4c",
+   "name": "Bound Fiend",
+   "speed": "6 Spaces, fly 6 Spaces",
+   "senses": "darkvision 24 Spaces, passive Perception 10",
+   "traits": [
+    {
+     "name": "Evil",
+     "description": "<p>The fiend radiates an Evil aura.</p>"
+    },
+    {
+     "name": "To the Letter",
+     "description": "<p>The fiend obeys your exact words. If your command can be misunderstood, it may choose to.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Burning Claw",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Fire damage. If you are 11th level or higher, the fiend makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "I Enjoyed That",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 6 Spaces of the fiend fails a save.</li><li><strong>Effect:</strong> The fiend laughs. The creature takes Psychic damage equal to your Proficiency Bonus.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The fiend acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one bound fiend at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "036a840a8ecf3e709ca40e4b",
+   "name": "Young Drake",
+   "speed": "6 Spaces, fly 8 Spaces",
+   "senses": "blindsight 2 Spaces, darkvision 12 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "Element",
+     "description": "<p>The drake has resistance to the damage type of its element.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Bite",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Piercing damage. If you are 11th level or higher, the drake makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Small Breath (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> The drake breathes out its element in a Cone 3.</li><li><strong>Target:</strong> Each creature in the cone.</li><li><strong>Save:</strong> DC 11 plus PB Dexterity.</li><li><strong>On a failure:</strong> It takes 2d6 damage of the drake's element. This becomes 4d6 at 5th level, 6d6 at 11th level and 8d6 at 17th level.</li><li><strong>On a success:</strong> Half damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    }
+   ],
+   "summoning_notes": "<p>The drake acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one young drake at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "042c512fb1b368c186984bb7",
+   "name": "Thing from Beyond",
+   "speed": "6 Spaces, climb 6 Spaces",
+   "senses": "darkvision 24 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "No Front or Back",
+     "description": "<p>The thing can't be surprised or flanked.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Feeler",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 2 Spaces, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Psychic damage. If you are 11th level or higher, the thing makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Look Closer",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 2 Spaces of the thing hits it with an attack.</li><li><strong>Effect:</strong> The creature sees something it can't explain. It takes Psychic damage equal to your Proficiency Bonus.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The thing acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one thing from beyond at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "2a95404eb1b4deb45f19c2da",
+   "name": "Obliging Ooze",
+   "speed": "4 Spaces, climb 4 Spaces",
+   "senses": "blindsight 12 Spaces (blind beyond this radius), passive Perception 9",
+   "traits": [
+    {
+     "name": "Amorphous",
+     "description": "<p>The ooze can move through a space as narrow as 1 inch wide without squeezing.</p>"
+    },
+    {
+     "name": "Safe in Here",
+     "description": "<p>The ooze can carry objects inside itself without harming them, as much as would fit in a barrel.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Slap",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Acid damage. If you are 11th level or higher, the ooze makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Sticky",
+     "description": "<ul><li><strong>Trigger:</strong> A creature hits the ooze with a melee attack.</li><li><strong>Effect:</strong> The creature's Speed is 0 until the end of its turn.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The ooze acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one obliging ooze at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "cfed5252eef74443c56f1e38",
+   "name": "Spirit Steed",
+   "speed": "12 Spaces",
+   "senses": "darkvision 12 Spaces, passive Perception 11",
+   "traits": [
+    {
+     "name": "Sure Rider",
+     "description": "<p>You can't be knocked off the steed against your will. While you ride it, the steed doesn't provoke opportunity attacks.</p>"
+    },
+    {
+     "name": "Higher Ground",
+     "description": "<p>If you are 11th level or higher, the steed also has a flying Speed of 12 Spaces.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Hooves",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Bludgeoning damage. If the steed moved at least 4 Spaces straight toward the target first, the target takes an extra 1d8 damage. If you are 11th level or higher, the steed makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Jump Aside",
+     "description": "<ul><li><strong>Trigger:</strong> You are hit by an attack while you ride the steed.</li><li><strong>Effect:</strong> The steed jumps. Your Armor Class is 2 higher against that attack.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The steed acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one spirit steed at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ },
+ {
+  "e": "Summon",
+  "data": {
+   "id": "f69edde15e8bc5145024f850",
+   "name": "Helpful Ancestor",
+   "speed": "0 Spaces, fly 8 Spaces (hover)",
+   "senses": "darkvision 12 Spaces, passive Perception 13",
+   "traits": [
+    {
+     "name": "Undead Nature",
+     "description": "<p>The ancestor doesn't require air, sustenance, or sleep.</p>"
+    },
+    {
+     "name": "Through the Wall",
+     "description": "<p>The ancestor can move through creatures and objects. It takes 5 (1d10) Force damage if it ends its turn inside an object.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Cold Hand",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +3 plus PB to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 7 (1d8 + 3) Necrotic damage. If you are 11th level or higher, the ancestor makes this attack twice when you command it to attack.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "In My Day",
+     "description": "<ul><li><strong>Trigger:</strong> You or an ally within 6 Spaces of the ancestor fails an ability check.</li><li><strong>Effect:</strong> The ancestor gives advice. The creature adds 1d6 to the roll, which can turn the failure into a success. The ancestor can do this a number of times per day equal to your Proficiency Bonus.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction",
+     "is_attack": false
+    }
+   ],
+   "summoning_notes": "<p>The ancestor acts on your turn. For 1 AP, you tell it what to do, and it can use both its AP for that. If you don't, it can only Move and Dodge.</p><p>You can have one helpful ancestor at a time. It fades away at 0 Hit Points, or when the effect that called it ends.</p>"
+  }
+ }
+]

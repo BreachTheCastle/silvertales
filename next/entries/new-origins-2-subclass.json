@@ -1,0 +1,130 @@
+[
+ {
+  "e": "Subclass",
+  "data": {
+   "id": "7fa7b4ce10ad915adf901d75",
+   "name": "Chief Enforcer",
+   "features": [
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Place of Business",
+     "description": "<p>You know how to make a place your own. Choose a village, town or district of a city where you have spent at least a day. It becomes your Place of Business, and everyone there soon knows your name.</p><p><strong>Backed up.</strong> While you are in your Place of Business, you gain an Expertise Die on Deception, Insight and Intimidation checks. The die grows by one size for each ally in your Commanding Presence after the first, up to 1d10.</p><p><strong>Moving house.</strong> You can choose a new Place of Business after you have spent a week there.</p>",
+     "choices": [],
+     "levels": [
+      3
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Get 'Em! ◆◆",
+     "description": "<p><em>You point. They go.</em></p><p><strong>The order.</strong> Spend 2 Exertion and name one enemy you can see. Choose a number of allies in your Commanding Presence up to your Charisma modifier, at least 1. Each of them can move up to their Speed toward that enemy. Each one that ends next to it can use a Basic Maneuver against it. None of them uses a Reaction for this.</p><p><strong>Limit.</strong> Once per Short Rest.</p>",
+     "choices": [],
+     "levels": [
+      7
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "An Offer They Can't Refuse ◆◆",
+     "description": "<p><em>You make a reasonable suggestion. You are always reasonable.</em></p><p><strong>Effect.</strong> You cast <em>suggestion</em> for no Mana, and you need nothing but your voice. Your spellcasting ability for it is Charisma.</p><p><strong>Limit.</strong> Once per Short Rest.</p>",
+     "choices": [],
+     "levels": [
+      11
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Do You Know Who I Am?",
+     "description": "<p><em>They do. Everybody does.</em></p><p><strong>Known everywhere.</strong> Every settlement you enter counts as your Place of Business.</p><p><strong>Talk to the whole room.</strong> Once per Long Rest, when you use An Offer They Can't Refuse, you can cast <em>mass suggestion</em> instead, also for no Mana.</p>",
+     "choices": [],
+     "levels": [
+      15
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "I Smell a Rat",
+     "description": "<p><em>Nobody lies to you twice.</em></p><p><strong>No lies.</strong> When you win an Insight check against a creature, and its Charisma score isn't higher than your maneuver DC, you can read it like a book. For 1 hour you know whenever it lies to you or leaves something out.</p><p><strong>No tricks ↺.</strong> When you succeed on a save against being Charmed or Confused, you can use your Reaction to warn your people. Choose a number of allies in your Commanding Presence up to your Charisma modifier, and spend 1 Exertion for each. Each of them can add your Charisma modifier either to their own save against that effect, or to their next attack roll against the creature that caused it.</p><p><strong>Limit.</strong> You can spend up to twice your Charisma modifier in Exertion on this per Long Rest.</p>",
+     "choices": [],
+     "levels": [
+      18
+     ]
+    }
+   ],
+   "ap": 1
+  }
+ },
+ {
+  "e": "Subclass",
+  "data": {
+   "id": "990d2745b1a3663b8c6a9f7c",
+   "name": "Pied Piper",
+   "features": [
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Piper's Training",
+     "description": "<p><strong>Skill.</strong> You gain proficiency in Animal Handling, or an Expertise Die on it if you were already proficient. You also gain proficiency with one wind instrument of your choice.</p><p><strong>Specialties.</strong> You gain a number of extra skill specialties equal to your Proficiency Bonus, in Animal Handling, Nature or Performance. You gain one more each time your Proficiency Bonus increases.</p><p><strong>It has to be a tune.</strong> You can only use your archetype features with music: an instrument, singing, humming or whistling.</p>",
+     "choices": [],
+     "levels": [
+      3
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Swarm Whisperer ◆◆",
+     "description": "<p><em>You play the first notes, and the walls begin to move.</em></p><p><strong>Call the swarm.</strong> Spend a use of Bardic Inspiration to call a swarm of Tiny beasts, such as bats, rats or ravens. It appears in an empty Space you can see within 6 Spaces of you. Its Challenge Rating can be up to 1/4, up to 1/2 from 6th level, and up to 1 from 14th level.</p><p><strong>Command it ◆.</strong> The swarm acts on your turn, and only when you command it. It moves up to twice its Speed, or moves up to its Speed and carries or damages one Tiny object that isn't magical. It has no Reaction.</p><p><strong>Crawling everywhere.</strong> The swarm's Space is Difficult Terrain. A creature that enters it, or starts its turn there, takes the damage of one of the swarm's attacks. You can spare any creatures you choose.</p><p><strong>From 8th level.</strong> You can command the swarm to Grapple one Medium or smaller creature in its Space, using your Spell Save DC. You have to repeat the command each turn to keep hold, and the swarm doesn't damage the creature it is Grappling.</p><p><strong>How long it stays.</strong> The swarm stays for a number of rounds equal to half your Proficiency Bonus, rounded up, and needs Concentration. At the start of your turn you can spend another use of Bardic Inspiration to start the count again. It leaves early if you stop playing, cast a spell with a verbal component, or are more than 12 Spaces away, or if it can't hear you.</p>",
+     "choices": [],
+     "levels": [
+      3
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Swarm Savant",
+     "description": "<p><em>One swarm is a nuisance. Two are a plan.</em></p><p><strong>Stronger swarm.</strong> When you call a swarm, it adds half your Proficiency Bonus to its Armor Class and your bard level to its maximum Hit Points. Its attacks count as magical. If you call two swarms, choose one of them to gain this.</p><p><strong>Two at once.</strong> You can spend 2 uses of Bardic Inspiration to call two swarms together. Their Challenge Ratings together can't be higher than the limit for one swarm. You command each of them for ◆, but on the turn you call them the second one acts for no AP.</p>",
+     "choices": [],
+     "levels": [
+      6
+     ]
+    },
+    {
+     "ability_statblock_id": null,
+     "notes": null,
+     "spell_ability_table_v2": null,
+     "feature_connections": [],
+     "name": "Pay the Piper",
+     "description": "<p><em>This is the tune the story was about.</em></p><p><strong>Bigger and better.</strong> When you call a swarm, you can spend 1 more use of Bardic Inspiration. Either one of your swarms becomes Large, or both of them gain the benefits of Swarm Savant. A Large swarm can damage or Grapple one Large, two Medium or four Small creatures at a time.</p><p><strong>The whole town follows.</strong> Once per Long Rest, you can spend 4 uses of Bardic Inspiration to call up to two commoner mobs in place of swarms. You need at least 10 commoners nearby for each mob. The mobs follow the same rules as your swarms. They lose their Area Vulnerability trait, and they resist Bludgeoning, Piercing and Slashing damage from nonmagical attacks.</p><p><strong>They will remember.</strong> When the tune ends, the people know that magic moved them. Each can make an Insight check against your Spell Save DC to realize that it was you. How they feel about it depends on what you made them do.</p>",
+     "choices": [],
+     "levels": [
+      14
+     ]
+    }
+   ],
+   "ap": 1
+  }
+ }
+]

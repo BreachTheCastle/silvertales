@@ -41,6 +41,7 @@ function toHash(url) {
 function fromHash(h) {
   const m = /^#([A-Z][A-Za-z]+)(?:-(?:([cem])-)?([A-Za-z0-9]+))?$/.exec(h || ""); if (!m) return null;
   const k = { c: "class_id", e: "entity_id", m: "campaign_id" }[m[2]] || "id";
+  if (/^PatchNote/.test(m[1])) return "/";   // a page that was taken down
   return "/" + (m[1] === "Home" ? "" : m[1]) + (m[3] ? "?" + k + "=" + m[3] : "");
 }
 const rh = window.history, ORIGIN = "https://silvertales.local"; let cur = "/", st = null; const pops = new Set();
@@ -71,8 +72,26 @@ window.__vwin = {
   addEventListener: (t, f, o) => t === "popstate" ? pops.add(f) : window.addEventListener(t, f, o),
   removeEventListener: (t, f, o) => t === "popstate" ? pops.delete(f) : window.removeEventListener(t, f, o)
 };
+/* Opening a link in a new tab (middle click, Ctrl click, right click, long press, drag) is done by the browser itself, which needs the real
+   address. The link gets it for that moment only, because the app and the styles know links by /Page. */
+function lend(e, ms = 0) {
+  const a = e.target.closest && e.target.closest("a[href]"); if (!a || a.isContentEditable || a.dataset.lent) return;
+  const h = a.getAttribute("href"); if (!h || h[0] === "#") return;
+  let x; try { x = new URL(h, ORIGIN + cur); } catch { return; }
+  if (!internal(x)) return;
+  const to = location.origin + location.pathname + toHash(x.pathname + x.search); a.dataset.lent = "1"; a.setAttribute("href", to);
+  setTimeout(() => { delete a.dataset.lent; if (a.getAttribute("href") === to) a.setAttribute("href", h); }, ms);
+}
+const aside = e => e.ctrlKey || e.metaKey || e.shiftKey;
+window.addEventListener("auxclick", e => { if (e.button === 1) lend(e); }, true);
+window.addEventListener("click", e => { if (aside(e)) lend(e); }, true);
+window.addEventListener("contextmenu", e => lend(e), true);
+window.addEventListener("dragstart", e => lend(e), true);
+let press = 0;   // iPhones announce no long press, so the address is lent once a finger has rested on the link
+window.addEventListener("touchstart", e => { clearTimeout(press); press = setTimeout(() => lend(e, 1500), 250); }, { capture: true, passive: true });
+for (const t of ["touchend", "touchmove", "touchcancel"]) window.addEventListener(t, () => clearTimeout(press), { capture: true, passive: true });
 document.addEventListener("click", e => {
-  if (e.defaultPrevented || e.button > 0) return;
+  if (e.defaultPrevented || e.button > 0 || aside(e)) return;
   const a = e.target.closest && e.target.closest("a[href]"); if (!a || a.isContentEditable) return;
   const h = a.getAttribute("href"); if (!h || /^(blob:|data:|mailto:|tel:|javascript:)/i.test(h)) return;
   if (h[0] === "#") { e.preventDefault(); let t = null; try { t = document.getElementById(decodeURIComponent(h.slice(1))); } catch {} if (t) t.scrollIntoView({ behavior: "smooth" }); else { const u = fromHash(h); if (u) nav(u); } return; }

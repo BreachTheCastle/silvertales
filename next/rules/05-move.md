@@ -23,6 +23,7 @@ You can swap between the two in the middle of a session. Every number stays the 
 
 - **Diagonals** count as 1 Space. Hexes don't have any.
 - **Difficult Terrain:** each Space costs 2. It doesn't add up with more Difficult Terrain. In zones, leaving such a zone costs one extra Move.
+- **Slipping away:** when a feature, spell or item of a hero lets someone move without triggering opportunity attacks, Difficult Terrain doesn't slow that movement either. Going at half Speed doesn't count, and neither does a feature about one creature's attacks.
 - **Friends:** you can pass through their Spaces, but not stop there. You can't pass through a foe's Space without getting past them.
 - **Climbing and swimming:** each Space costs 2, unless you have a Speed for it.
 - **Crawling:** each Space costs 2.

@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "Reaction",
     "description": "<em>You take the force delivered by an opponent's failed attack and make it your own, propelling yourself away.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach misses you in melee.</li><li><strong>Effect:</strong> Move up to 3 Spaces without triggering opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within your reach misses you in melee.</li><li><strong>Effect:</strong> Move up to 3 Spaces without triggering opportunity attacks or being slowed by Difficult Terrain.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

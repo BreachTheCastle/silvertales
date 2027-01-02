@@ -14,7 +14,7 @@ Full Defense | full defense | 03 | 2 AP: attacks against you have Disadvantage u
 Aid* | Aid(?: action)? | 03 | 1 AP: an ally's next D20 Test before your next turn gains an Expertise Die.
 Hide* | Hide(?: action)? | 03 | 1 AP: roll Dexterity (Stealth) against the highest passive Perception among those who could see you. ~ If you succeed, you're Hidden.
 Dash* | Dash(?: action)? | 03 | Older text: Move again for 1 AP. ~ If a feature lets you do it as a bonus action, Move once each turn for no AP instead.
-Disengage* | Disengage(?: action)? | 03 | Older text: Move at half Speed, and you don't trigger opportunity attacks. ~ If a feature lets you do it as a bonus action, your Moves this turn don't trigger them.
+Disengage* | Disengage(?: action)? | 03 | Older text: Move at half Speed, and you don't trigger opportunity attacks. ~ If a feature lets you do it as a bonus action, your Moves this turn ignore Difficult Terrain and don't trigger them.
 Dodge* | Dodge(?: action)? | 03 | Older text: Guard for 1 AP, or use Full Defense for 2 AP.
 Help* | Help action | 03 | Older text: Aid for 1 AP.
 Sprint* | Sprint(?: action)? | 03 | Older text: Move again. Each Move costs 1 AP.
@@ -44,7 +44,7 @@ Fall Back | fall back | 09 | This no longer exists.
 Two weapons | two-weapon fighting | 04 | Your first Strike each turn also gives you one free Strike with a Light weapon in your other hand. ~ Don't add your ability modifier to its damage.
 Space* | Spaces? | 05 | One square or hex, about 5 feet. ~ Divide older distances in feet by 5.
 Zone* | Zones? | 05 | One clear part of a place. One Move takes you anywhere in it, or into the next one.
-Difficult Terrain | difficult terrain | 05 | Each Space costs 2.
+Difficult Terrain | difficult terrain | 05 | Each Space costs 2. ~ A feature that lets you move without triggering opportunity attacks also lets you ignore it.
 Half Cover | half cover | 05 | +2 to AC and Dexterity saves.
 Three-quarters Cover | three-quarters cover | 05 | +5 to AC and Dexterity saves.
 Total Cover | total cover | 05 | You can't be targeted directly.

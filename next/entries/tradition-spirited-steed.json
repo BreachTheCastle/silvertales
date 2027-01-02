@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You coax your mount into making a remarkable leap.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount, and at least 6 Spaces moved in a straight line first.</li><li><strong>Effect:</strong> Your mount can jump 2 Spaces farther and 1 Space higher than usual. Your movement this turn doesn't trigger opportunity attacks.</li><li><strong>From 9th level:</strong> It jumps 2 more Spaces farther.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount, and at least 6 Spaces moved in a straight line first.</li><li><strong>Effect:</strong> Your mount can jump 2 Spaces farther and 1 Space higher than usual. Your movement this turn ignores Difficult Terrain and doesn't trigger opportunity attacks.</li><li><strong>From 9th level:</strong> It jumps 2 more Spaces farther.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -77,7 +77,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You trample down enemies in your path.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to half your mount's Speed without triggering opportunity attacks, through creatures smaller than your mount.</li><li><strong>Save:</strong> Dexterity, for each one in your path.</li><li><strong>On a failure:</strong> It takes 2d6 bludgeoning damage and falls Prone.</li><li><strong>Limit:</strong> Each creature once a turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> A mount.</li><li><strong>Effect:</strong> Move up to half your mount's Speed without triggering opportunity attacks or being slowed by Difficult Terrain, through creatures smaller than your mount.</li><li><strong>Save:</strong> Dexterity, for each one in your path.</li><li><strong>On a failure:</strong> It takes 2d6 bludgeoning damage and falls Prone.</li><li><strong>Limit:</strong> Each creature once a turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

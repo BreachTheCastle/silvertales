@@ -46,7 +46,7 @@
    },
    {
     "name": "Hard to Catch ↺",
-    "description": "<ul><li><strong>Trigger:</strong> A foe scores a Critical Hit on you</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> Move up to your Speed without triggering opportunity attacks. Until the end of your next turn, attacks against you have Disadvantage.</li></ul>",
+    "description": "<ul><li><strong>Trigger:</strong> A foe scores a Critical Hit on you</li><li><strong>Cost:</strong> 1 Exertion</li><li><strong>Effect:</strong> Move up to your Speed without triggering opportunity attacks or being slowed by Difficult Terrain. Until the end of your next turn, attacks against you have Disadvantage.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

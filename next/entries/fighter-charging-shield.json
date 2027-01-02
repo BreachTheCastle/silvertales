@@ -56,7 +56,7 @@
    },
    {
     "name": "Epic Charge ◆◆",
-    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Move at least 4 Spaces, up to twice your Speed. You can go through creatures and objects up to one size bigger than you, and you don't trigger opportunity attacks.</li><li><strong>Save:</strong> Each creature you go through makes a Dexterity save against your Maneuver DC. It has Disadvantage if it is your size or smaller.</li><li><strong>On a failure:</strong> It takes 8d8 bludgeoning damage and falls Prone. On a success, it takes half.</li></ul>",
+    "description": "<ul><li><strong>Use:</strong> Once per Short Rest</li><li><strong>Effect:</strong> Move at least 4 Spaces, up to twice your Speed. You can go through creatures and objects up to one size bigger than you, and you ignore Difficult Terrain and don't trigger opportunity attacks.</li><li><strong>Save:</strong> Each creature you go through makes a Dexterity save against your Maneuver DC. It has Disadvantage if it is your size or smaller.</li><li><strong>On a failure:</strong> It takes 8d8 bludgeoning damage and falls Prone. On a success, it takes half.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

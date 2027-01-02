@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>You beckon someone to your side with infectious fervor, be they stranger or comrade-in-arms.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> An ally within 6 Spaces who can see you.</li><li><strong>Effect:</strong> They can use their Reaction to move up to their Speed in a straight line toward you, without triggering opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> An ally within 6 Spaces who can see you.</li><li><strong>Effect:</strong> They can use their Reaction to move up to their Speed in a straight line toward you, without triggering opportunity attacks or being slowed by Difficult Terrain.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

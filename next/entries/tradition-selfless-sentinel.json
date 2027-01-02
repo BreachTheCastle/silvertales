@@ -110,7 +110,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see that aren't hostile, not counting you.</li><li><strong>Effect:</strong> Each can use its Reaction to move up to its Speed towards safety, without triggering opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Range:</strong> 6 Spaces.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see that aren't hostile, not counting you.</li><li><strong>Effect:</strong> Each can use its Reaction to move up to its Speed towards safety, without triggering opportunity attacks or being slowed by Difficult Terrain.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

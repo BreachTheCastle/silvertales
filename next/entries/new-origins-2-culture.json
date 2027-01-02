@@ -57,7 +57,7 @@
     },
     {
      "name": "Howl",
-     "description": "<p>Your howl can be heard up to 1 mile away, and your allies always know that it is yours. Once per Short Rest, you can spend ◆ to howl. You and each ally within 12 Spaces who can hear you can move up to 2 Spaces at once. This doesn't trigger opportunity attacks.</p>"
+     "description": "<p>Your howl can be heard up to 1 mile away, and your allies always know that it is yours. Once per Short Rest, you can spend ◆ to howl. You and each ally within 12 Spaces who can hear you can move up to 2 Spaces at once. This ignores Difficult Terrain and doesn't trigger opportunity attacks.</p>"
     }
    ]
   }

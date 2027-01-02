@@ -55,7 +55,7 @@
     "exertion_cost": "1 or 2",
     "action_type": "1 AP",
     "description": "<em>You are ever-present in the moment, allowing you to evade foes with ease.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> For 1 Exertion, Move up to your Speed without triggering opportunity attacks. For 2, take the Full Defense action for 1 AP. Attacks against you have Disadvantage until the start of your next turn.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> For 1 Exertion, Move up to your Speed without triggering opportunity attacks or being slowed by Difficult Terrain. For 2, take the Full Defense action for 1 AP. Attacks against you have Disadvantage until the start of your next turn.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "3",
     "action_type": "Reaction",
     "description": "<em>When you realize an expedient exit is needed (perhaps due to the arrival of enemy reinforcements), you can quickly identify the best route and create the space for you and your allies to make a hasty escape.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature's turn starts or ends.</li><li><strong>Effect:</strong> Make a Deception check with Wisdom against a foe's passive Perception. On a success, you and your allies within 6 Spaces can each move up to twice your Speed without triggering opportunity attacks. In a ship battle, this covers the same region, and you can go to astral speed.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature's turn starts or ends.</li><li><strong>Effect:</strong> Make a Deception check with Wisdom against a foe's passive Perception. On a success, you and your allies within 6 Spaces can each move up to twice your Speed without triggering opportunity attacks or being slowed by Difficult Terrain. In a ship battle, this covers the same region, and you can go to astral speed.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

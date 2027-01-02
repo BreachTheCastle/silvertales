@@ -35,7 +35,7 @@ An adventure from another book still works. Change these as you read:
 | A 3rd-level spell slot | 3 Mana |
 | Dodge | Guard {1}, or Full Defense {2} |
 | Help | Aid {1} |
-| Advantage on opportunity attacks, or "doesn't provoke" | Only matters against creatures that have them |
+| Advantage on opportunity attacks, or "doesn't provoke" | Only matters against creatures that have them. "Doesn't provoke" also means Difficult Terrain doesn't slow that movement |
 | Exertion equal to twice your Proficiency Bonus | 3 + half your warrior level |
 | Regain on a Short or Long Rest | The same, but rests work differently |
 

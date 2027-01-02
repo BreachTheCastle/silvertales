@@ -160,10 +160,20 @@ def main(out=None):
     G.append({"n": "Incapacitated", "k": "Condition", "m": "incapacitated", "t": ["You have no AP and no Reaction."], "r": ids["06"]})
     for l in read(os.path.join(N, "terms.txt")).split("\n"):
         if not l.strip() or l.startswith("# "): continue
-        n, rest = l.split(" | ", 1); pat, k, t = rest.rsplit(" | ", 2); c = n.endswith("*"); n = n.rstrip("*"); re.compile(pat)
-        G.append({"n": n, "k": "Rule", "m": pat.strip(), "t": [x.strip() for x in t.split(" ~ ")], "r": ids[k.strip()], **({"c": 1} if c else {})})
+        n, rest = l.split(" | ", 1); pat, k, t = rest.rsplit(" | ", 2); c = n.endswith("*"); n = n.rstrip("*")
+        g = {"n": n, "k": "Rule", "m": pat.strip(), "t": [x.strip() for x in t.split(" ~ ")], "r": "", **({"c": 1} if c else {})}; k = k.strip(); K, _, v = k.partition(":")
+        if K == "Class": g.update(k="Class feature", href="#ClassDetail-" + classes_[v])
+        elif K == "Rule": g["r"] = next(r["id"] for r in old if r["name"].strip() == v and r["id"] not in hide)
+        elif k != "-": g["r"] = ids[k]
+        G.append(g)
     have = {g["n"].lower() for g in G}; gone = set(hide) | {None}
     G += [g for g in json.loads(read(os.path.join(out, "glossary.json"))) if g["n"].lower() not in have and g["r"] not in gone]
+    # a skill is explained wherever its name stands for the skill. The ones that are also everyday words need a number or another skill beside them
+    SK = [g for g in G if g["k"] == "Skill"]; every = "|".join(g["n"] for g in SK)
+    for g in SK:
+        n = g["n"]
+        if n in ("Culture", "History", "Medicine", "Nature", "Performance", "Religion", "Survival", "Engineering", "Insight"): g["m"] += rf"|{n}(?= [+−-]\d)|{n}(?=,? (?:and |or )?(?:{every}))|(?<=(?:{every})(?:,|,? and|,? or) ){n}"
+        else: g["m"] = n
     dump = lambda p, x: open(os.path.join(out, p), "w", encoding="utf-8").write(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n")
     for p in glob.glob(os.path.join(out, "next-[A-Z]*.json")): os.remove(p)
     for E in entries: dump(f"next-{E}.json", entries[E])

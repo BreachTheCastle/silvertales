@@ -1,5 +1,7 @@
 # Short answers for the tooltips and the quick lookup with 3 Action Points.
 # Name | pattern | page | sentence ~ sentence      (a * after the name: capital letters count)
+# page: a number in next/rules, Rule:Name for an older rule page, Class:Name for a class feature, - for no page.
+# A pattern like ^(?:Range):?$ only fits a label that says nothing else, such as the ones at the top of a spell.
 Action | actions?(?! points?| surge| die) | 03 | Older text: this costs 2 AP. ~ You have 3 AP each turn.
 Bonus action | bonus actions? | 03 | Older text: this costs 1 AP. ~ You have 3 AP each turn.
 Reaction | reactions? | 03 | You have one Reaction each round. ~ It needs a Trigger, and happens right after it.
@@ -29,8 +31,8 @@ Advantage | (?<!dis)advantage | 01 | Roll two d20s and keep the higher. ~ Advant
 Disadvantage | disadvantage | 01 | Roll two d20s and keep the lower. ~ Advantage and Disadvantage cancel out.
 Expertise Die | expertise di(?:e|ce) | 01 | A d4 you add to the d20. ~ Two of them become a single d6, and three or more a single d8.
 Proficiency Bonus | proficiency bonus(?:es)? | 01 | +2 at 1st level, +3 at 5th and +4 at 9th. ~ Add it to everything you're trained in, and to every saving throw.
-Saving throw | saving throws?|saves(?= against) | 01 | Roll a d20 and add the ability modifier and your Proficiency Bonus. ~ On your class's two good saves, also add an Expertise Die.
-Ability check | ability checks? | 01 | Roll a d20 and add the ability modifier. Add your Proficiency Bonus if you're trained.
+Saving throw | saving throws?|saves(?= against)|(?<=(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma) )saves? | 01 | Roll a d20 and add the ability modifier and your Proficiency Bonus. ~ On your class's two good saves, also add an Expertise Die.
+Ability check | ability checks?|(?<=(?:Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma) |\) )checks? | 01 | Roll a d20 and add the ability modifier. Add your Proficiency Bonus if you're trained.
 Critical Hit | critical hits? | 04 | A natural 20 doubles all the damage, including your modifier. ~ Slashing makes the target bleed, Piercing ignores resistance, and Bludgeoning knocks it Prone.
 Opportunity attack | opportunity attacks? | 04 | Only front-line classes, some feats and Guardian monsters have one. ~ When a foe leaves your reach, use your Reaction to Strike it once.
 Maneuver DC | maneuver (?:save )?dc | 04 | 8 + your Proficiency Bonus + the ability modifier of the weapon you're using.
@@ -43,7 +45,7 @@ Press the Attack | press the attack | 09 | This no longer exists. ~ Anything tha
 Fall Back | fall back | 09 | This no longer exists.
 Two weapons | two-weapon fighting | 04 | Your first Strike each turn also gives you one free Strike with a Light weapon in your other hand. ~ Don't add your ability modifier to its damage.
 Space* | Spaces? | 05 | One square or hex, about 5 feet. ~ Divide older distances in feet by 5.
-Zone* | Zones? | 05 | One clear part of a place. One Move takes you anywhere in it, or into the next one.
+Zone* | Zones?|(?<=\b(?:your|same|next|one|\d) )zones? | 05 | One clear part of a place. One Move takes you anywhere in it, or into the next one.
 Difficult Terrain | difficult terrain | 05 | Each Space costs 2. ~ A feature that lets you move without triggering opportunity attacks also lets you ignore it.
 Half Cover | half cover | 05 | +2 to AC and Dexterity saves.
 Three-quarters Cover | three-quarters cover | 05 | +5 to AC and Dexterity saves.
@@ -51,16 +53,18 @@ Total Cover | total cover | 05 | You can't be targeted directly.
 Burst* | Burst \d+ | 05 | Every Space within this many Spaces of a point.
 Emanation | emanation(?: \d+)? | 05 | Every Space within this distance of a creature. It moves with them, and doesn't affect them.
 Cone | cone(?: \d+)? | 05 | A triangle as wide as it is long.
+Line | line \d+|(?<=foot )line|(?<=foot-long )line | 05 | A row this many Spaces long and 1 wide.
+Cube | cube \d+ | 05 | A block this many Spaces on each side.
 Flanking | flank(?:ing|ed)? | 05 | You and an ally on opposite sides of a foe both gain an Expertise Die on melee attacks against it.
 Bright Light | bright light | 05 | You can see normally.
-Dim Light | dim light | 05 | You can Hide in it. Perception checks that use sight have Disadvantage.
+Dim Light | dim light|(?<=\bas )dim | 05 | You can Hide in it. Perception checks that use sight have Disadvantage.
 Darkvision | darkvision | 05 | You treat Dark as Dim within its range.
 Squeezing | squeez(?:e|ing) | 05 | Each Space costs 2. You have Disadvantage on attacks and Dexterity saves, and attacks against you have Advantage.
 Initiative | initiative | 03 | Roll d20 + Dexterity against the enemies' score. ~ If you meet or beat it, you act before them in the first round. After that, all heroes and then all enemies.
 Fatigue | fatigue | 06 | Wear on your body, from 1 to 7. ~ Level 1: you can only Move once a turn. ~ A Long Rest takes away 1.
 Strife | strife | 06 | Wear on your mind, from 1 to 7. ~ Level 1: Disadvantage on Intelligence, Wisdom and Charisma checks. ~ A Long Rest takes away 1.
-Resistance | resistan(?:ce|t) (?:to|against)|resistance | 07 | You take half damage of that type.
-Vulnerability | vulnerab(?:le|ility) | 07 | You take double damage of that type.
+Resistance | resistan(?:ce|t) (?:to|against)|resistances?|(?<=\b(?:you|it|they) )resists? | 07 | You take half damage of that type.
+Vulnerability | vulnerab(?:le|ility|ilities) | 07 | You take double damage of that type.
 Ongoing damage | ongoing(?: \w+)? damage | 07 | It happens at the end of each of your turns. ~ You, or anyone next to you, can spend 1 AP to end it, unless it says otherwise.
 Temporary Hit Points | temporary hit points | 07 | You lose these first. They never add up: keep the set you like better.
 Death save | death sav(?:e|es|ing throws?) | 07 | At 0 Hit Points, roll a d20 at the start of each turn. 10 or more is a success. ~ Three successes and you're stable. Three failures and you die.
@@ -101,3 +105,123 @@ Loading | loading | 17 | After a shot, spend 1 AP to reload. ~ With a crossbow, 
 Vicious | vicious | 17 | It gets a Critical Hit on a 19 or 20.
 Legendary Resistance | legendary resistances? | 15 | Older text: use the Boss rule. It can end an effect on itself by losing 10% of its Hit Points.
 Multiattack | multiattack | 15 | The whole routine costs the monster 2 AP. ~ One attack alone costs 1 AP, once a turn, and not on a turn it uses Multiattack.
+# ---- what stands on every sheet ----
+Hit Points | (?<!temporary )(?<!rage )hit points?|^HP:?$ | 07 | How much you can take before you drop. ~ At 0 you fall Unconscious and make death saves.
+Armor Class* | Armor Class|AC | 18 | The number an attack has to meet or beat to hit.
+Speed* | Speeds? | 05 | How many Spaces one Move takes you.
+Flying Speed* | [Ff]lying [Ss]peed|[Ff]ly(?= \d+ Spaces) | 05 | You can Move through the air. You fall if you're knocked Prone or your Speed becomes 0. ~ Before 5th level, one from your heritage or class only lasts for the Move.
+Climbing or swimming Speed | (?:climbing|swimming|climb|swim)(?: and (?:climbing|swimming))? speed|(?:climb|swim)(?= \d+ Spaces) | 05 | Each Space costs 1 when you move that way. Without it, each costs 2.
+Strength* | Strength|STR|Str(?= [+−-]) | 02 | One of the six ability scores. It sets your Strength weapons and Item Slots, and you force and lift things with it.
+Dexterity* | Dexterity|DEX|Dex(?= [+−-]) | 02 | One of the six ability scores. It sets your Dexterity weapons, your Initiative, and your AC in light and medium armor.
+Constitution* | Constitution|CON|Con(?= [+−-]) | 02 | One of the six ability scores. It sets your Hit Points and Constitution weapons, and you keep Concentration with it.
+Intelligence* | Intelligence|INT|Int(?= [+−-]) | 02 | One of the six ability scores. It sets your Intelligence weapons, and goes with skills about knowledge.
+Wisdom* | Wisdom|WIS|Wis(?= [+−-]) | 02 | One of the six ability scores. It sets your Wisdom weapons, and goes with Insight, Perception and Survival.
+Charisma* | Charisma|CHA|Cha(?= [+−-]) | 02 | One of the six ability scores. It sets your Charisma weapons, and goes with skills for talking to people.
+Ability modifier | (?:ability )?modifiers? | 02 | Your ability score minus 10, halved and rounded down. A 16 gives you +3.
+Ability Score Improvement | ability score (?:improvement|increase)s? | 23 | Raise one ability score by 2, or two by 1, or take a feat instead. You can't go above 20 this way.
+Proficient | proficien(?:t|cy|cies)(?= (?:in|with))|proficient | 01 | You're trained in it, so you add your Proficiency Bonus when you roll.
+Hit Die | ^(?:Hit Die):?$ | 08 | The die you roll to heal in a Short Rest. You have one for each level.
+Size* | (?:Tiny|Small|Medium|Large|Huge|Gargantuan|Titanic)(?= or (?:smaller|larger|Tiny|Small|Medium|Large|Huge|Gargantuan|Titanic)|-sized| creatures?\b| size| objects?\b| (?:humanoid|beast|construct|elemental|undead|fiend|celestial|Celestial|fey|dragon|monstrosity|giant|ooze|plant|aberration)s?\b)|(?<=(?:Tiny|Small|Medium|Large|Huge) or )(?:Small|Medium|Large|Huge|Gargantuan|Titanic)|^(?:Tiny|Small|Medium|Large|Huge|Gargantuan|Titanic)$ | 05 | Four Tiny creatures fit in one Space. Small and Medium take 1. ~ Large is 2 by 2, Huge 3 by 3, Gargantuan 4 by 4 and Titanic 5 by 5.
+Narrator* | Narrators? | 00 | The person who runs the game.
+# ---- rolling and fighting ----
+DC* | DCs? | 01 | The number a check or a save has to meet or beat.
+Attack roll | attack rolls? | 01 | Roll a d20 and add the weapon's ability modifier and your Proficiency Bonus. ~ You hit if you meet or beat the target's AC.
+Ranged attack | ranged (?:weapon )?attacks? | 04 | You have Disadvantage while a foe that can act is next to you. ~ You can shoot up to twice as far with Disadvantage, but never past 20 Spaces.
+Unarmed strike | unarmed strikes? | 04 | You deal 1 + your Strength or Dexterity modifier in Bludgeoning damage. Everyone is trained.
+Passive score | passive (?:scores?|acrobatics|arcana|athletics|deception|insight|intimidation|investigation|perception|stealth|survival) | 01 | 10 + everything you would add to the roll. ~ Add 5 for Advantage or 3 for an Expertise Die, and take away 5 for Disadvantage.
+Group check | group checks? | 01 | Everyone rolls. If more than half succeed, the whole group does.
+Surprised | surprised(?! by) | 03 | You roll Initiative with Disadvantage, and count as Surprised until the end of your first turn.
+Real threat | real threats? | 01 | Something that could really hurt you. You get nothing back for hitting or defeating anything harmless.
+Falling | fall(?:ing)? damage | 05 | 1d6 Bludgeoning damage for every 2 Spaces, up to 20d6, and you land Prone.
+Jumping | (?:long|high) jumps?|jump(?:ing)? (?:distance|height) | 05 | It's part of your Move. After 2 Spaces of run-up you can clear a gap of up to half your Speed. You can jump up 1 Space.
+Teleport | teleport(?:s|ed|ing|ation)? | 04 | You leave one place and appear in another, without crossing what's between. ~ It doesn't trigger opportunity attacks.
+Immunity | immun(?:e|ity|ities) | 07 | To damage: you take none of that type. ~ To a Condition: you ignore it completely.
+Bludgeoning | bludgeoning | 07 | Damage from heavy weapons, blows and falls. ~ A Critical Hit knocks the target Prone, unless it's more than one size larger than you.
+Piercing | piercing(?= damage|,| and| or|\.|\)|;|$) | 07 | Damage from points, arrows and bites. ~ A Critical Hit ignores resistance.
+Slashing | slashing(?= damage|,| and| or|\.|\)|;|$) | 07 | Damage from blades and claws. ~ After a Critical Hit the target bleeds: your Proficiency Bonus in damage at the end of each of its turns, until someone spends 1 AP to stop it.
+Elemental damage* | (?:[Aa]cid|[Cc]old|[Ff]ire|[Ll]ightning|[Tt]hunder)(?= damage)|(?:Acid|Cold|Fire|Lightning|Thunder)(?=,? (?:and |or )?(?:Acid|Cold|Fire|Lightning|Thunder|Poison|Psychic|Necrotic|Radiant|Force)\b)|(?<=\b(?:Acid|Cold|Fire|Lightning|Thunder|Poison|Psychic|Necrotic|Radiant|Force),? (?:and |or )?)(?:Acid|Cold|Fire|Lightning|Thunder) | 07 | Acid, Cold, Fire, Lightning and Thunder are damage from the elements and dragon breath.
+Necrotic and Radiant damage | necrotic|radiant(?= damage|,| and| or) | 07 | Necrotic damage comes from death, and Radiant from divine light.
+Poison, Psychic and Force damage* | (?:[Pp]oison|[Pp]sychic|[Ff]orce)(?= damage)|(?:Poison|Psychic|Force)(?=,? (?:and |or )?(?:Acid|Cold|Fire|Lightning|Thunder|Poison|Psychic|Necrotic|Radiant|Force)\b)|(?<=\b(?:Acid|Cold|Fire|Lightning|Thunder|Poison|Psychic|Necrotic|Radiant|Force),? (?:and |or )?)(?:Poison|Psychic|Force) | 07 | Poison damage comes from venom, Psychic from attacks on the mind, and Force from pure magic.
+Challenge Rating* | [Cc]hallenge [Rr]atings?|CR | 15 | How strong a monster is. ~ A fair fight has monsters whose ratings add up to half the heroes' levels.
+Tremorsense | tremorsense | - | You feel movement through the ground, so you know where creatures touching it are, within this distance.
+Telepathy | telepath(?:y|ic|ically) | - | Speaking mind to mind, without words.
+Aberration | aberrations? | - | A creature from somewhere alien to this world.
+Celestial | celestials? | - | A creature of the upper planes, such as an angel.
+Construct | (?<!to )(?<!they )constructs? | - | A creature that was made, not born, such as a golem.
+Fey* | [Ff]ey | - | A creature tied to the Dreaming, a magical mirror of the world.
+Fiend | fiends? | - | A creature of Hell, the Abyss or another cursed realm.
+Undead | undead | - | Something that died and still moves, such as a zombie, a ghost or a vampire.
+Material Plane* | Material Plane | Rule:Planes | The ordinary world.
+Ethereal Plane* | Ethereal Plane | Rule:Planes | A misty layer over the world. From there you can pass through solid things, and you usually can't be seen.
+Astral Plane* | Astral Plane | Rule:Planes | The silvery space between worlds, where you move by thought.
+Elemental Planes* | Elemental Planes?|Plane of (?:Air|Earth|Fire|Water) | Rule:Planes | The worlds the elements come from.
+# ---- maneuvers, weapons and armor ----
+Warrior class | warrior (?:class(?:es)?|levels?) | 09 | A class trained for battle, such as Fighter, Rogue or Adept. Half your levels in them add to your Exertion.
+Combat tradition | (?<!other )(?:combat )traditions? | 09 | A school of fighting with its own list of maneuvers. You learn maneuvers from the traditions you know.
+Maneuver | (?<!basic )(?:combat )?maneuvers?(?! (?:save )?dc) | 09 | A trained technique from a combat tradition. Most cost Exertion.
+Basic Maneuver | basic maneuvers? | 04 | Disarm, Grapple, Knockdown or Shove. Each costs 1 AP and counts as a Strike. Anyone can use them.
+Maneuver degree | maneuver degree|(?:1st|2nd|3rd|4th|5th)[- ]degree|(?<=highest |their |a )degree(?! of) | 09 | How advanced a maneuver is, from 1st to 5th. Your class sets the highest you can learn.
+Reach in a class | (?<=your )reach(?= in (?:a|an|each|every|one|that|this|the) ) | 23 | Your level in the class + half your other levels, and at most double your level in it. ~ It sets your best spells, powers and maneuvers.
+Reach | reach(?= \d+(?: Spaces?)?)|reach (?:weapons?|property) | 17 | You can hit creatures this many Spaces away.
+Simple weapon | simple (?:melee |ranged )?weapons? | 17 | Such as a dagger, mace, spear or sling. Everyone is trained with them.
+Martial weapon | (?<!simple and )martial (?:melee |ranged )?weapons? | 17 | Such as a longsword, rapier or longbow. You need training from a class or a feature.
+Rare weapon | rare (?:melee |ranged )?weapons? | 17 | You need a feature, or training between adventures, to be trained with one.
+Exotic weapon | exotic weapons? | 17 | Very hard to find. You can only train with one through its feat.
+Heavy weapon | heavy (?:melee |ranged )?(?:weapons?|property) | 17 | Small creatures have Disadvantage with it. You can't use it with a second weapon.
+Light weapon | light (?:melee |ranged )?(?:weapons?|property) | 17 | It works well in your other hand. ~ Your first Strike each turn also gives you one free Strike with it, if you hold two weapons and neither is Heavy.
+Two-handed | two-handed | 17 | You need both hands to attack with it.
+Versatile | versatile(?= \(| weapons?| property) | 17 | It deals the damage in brackets if you use both hands.
+Thrown | thrown(?= \d| weapons?| property) | 17 | You can throw it this many Spaces.
+Trip* | Trip(?=,|$) | 17 | +1 to your maneuver DC for Knockdown, or +2 against a rider.
+Breaker* | Breaker(?= \(|,|$) | 17 | Double damage to objects. If it names a material, only to that.
+Light armor | light armor | 18 | Padded cloth or leather. You add your whole Dexterity modifier to its AC.
+Medium armor | medium armor | 18 | Such as a chain shirt, a breastplate or half plate. You add at most 2 or 3 of your Dexterity modifier to its AC.
+Heavy armor | heavy armor | 18 | Such as splint or full plate. You don't add Dexterity to its AC. ~ While you Guard, each hit deals less damage to you: take away your Proficiency Bonus.
+Shield | (?:light|medium|heavy|tower) shields?|shields(?= ?(?:[.,;)]|$))|(?<=\ba )shield(?= ?[.,;)]) | 18 | You add its bonus to your AC while you hold it: +1 for a light one, +2 for the others. Only one counts.
+Masterwork | masterwork | Rule:Fine and Masterwork | Made so well that it can become a magic item of any rarity. It costs at least twice the full price.
+# ---- magic ----
+Casting time | ^(?:Casting|Manifestation) Time:?$ | 10 | What you pay to cast it. Most spells cost 2 AP. ~ One that takes a minute or more needs 2 AP every turn, and Concentration until it's done.
+Range | ^Range:?$ | 10 | How far away your target can be.
+Duration | ^Duration:?$ | 10 | How long it lasts.
+Instantaneous | instantaneous | Rule:Spellcasting | The magic ends as it's cast. What it did stays, and magic can't undo it.
+Components | ^Components:?$|^[VSM](?:, [SM]){0,2}(?= \(|$)|(?:spell|material|vocalized|seen) components? | Rule:Spellcasting | V: you have to speak. ~ S: you need a free hand, or one that holds your focus. ~ M: you need the material it names. A focus stands in for anything without a price.
+Spellcasting focus | (?:spellcasting|arcane|spell|druidic) focus|holy symbol|component pouch | Rule:Spellcasting Foci | Hold it and you don't need a spell's materials, unless they have a price.
+Spellcasting ability | spellcasting (?:ability|modifier)(?: modifier)? | 10 | The ability score you cast with. You add its modifier to your spell attacks and your spell DC.
+Spell level | (?:highest |maximum )?spell levels?|(?:1st|2nd|3rd|\dth)-level(?= (?:spells?|abjuration|conjuration|divination|enchantment|evocation|illusion|necromancy|transmutation)) | 10 | How strong a spell is, from 1st to 9th. It costs its level in Mana.
+Prepared | (?:always )?prepared(?= spells?)|spells prepared|always (?:have \w+ )?prepared|always have (?:\w+ ){1,4}prepared | Rule:Spellcasting | You can only cast spells you have ready. ~ One that is always prepared doesn't count against how many you can have.
+Cantrips known | cantrips known | 10 | How many cantrips you can cast. They cost no Mana.
+Abjuration | abjuration | Rule:Spellcasting | Spells that protect and ward.
+Conjuration | conjuration | Rule:Spellcasting | Spells that summon things, or move them from place to place.
+Divination | divination | Rule:Spellcasting | Spells that find things out.
+Enchantment | (?<=-level )enchantment|enchantment(?= (?:spells?|cantrips?)) | Rule:Spellcasting | Spells that twist the mind.
+Evocation | evocation | Rule:Spellcasting | Spells that call up raw magic, such as fire or healing.
+Illusion | (?<=-level )illusion|illusion(?= (?:spells?|cantrips?)) | Rule:Spellcasting | Spells that fool the senses.
+Necromancy | necromancy | Rule:Spellcasting | Spells about the power of death.
+Transmutation | transmutation | Rule:Spellcasting | Spells that change what something is or can do.
+Familiar | (?<=\b(?:a|the|your|my|witch's|its) )familiar(?! (?:with|to|sight|face|place))\b | - | A small magical companion, usually from the find familiar spell.
+Reflex | reflexes(?= known)|(?:psionic|known) reflex(?:es)? | Rule:Psionics | A power of level 0. It costs nothing, so you can use it as often as you like.
+Consumable | ^Consumable$ | - | It's gone once you use it.
+# ---- building a hero ----
+Archetype | (?<!player )archetypes?(?! features?) | - | The path you choose inside your class. It gives you features of its own.
+Knack | (?:martial |wanderer )?knacks?(?: known)? | - | A small talent you pick from a list your class gives you.
+Feat | feats?(?! of) | Rule:Feats and Multiclassing | A special talent. You can take one in place of an Ability Score Improvement.
+Prerequisites | ^Prerequisites?:?$ | - | What you need before you can take this.
+Motif class | motif class(?:es)? | 23 | A class that ends at 8th level. You can have one.
+Prestige class | prestige class(?:es)? | 23 | A class you earn in the story. Its entry says how.
+Prestige* | Prestige(?= (?:[Rr]atings?|checks?|level|score))|Prestige [Rr]ating | Rule:Prestige Rating | How well known you are. It helps you call in favors.
+# ---- class features that other entries speak of ----
+Sorcery Points | sorcery points?|(?<=\d )SP | Class:Sorcerer | What a sorcerer spends on Metamagic. ~ You regain half at a Short Rest and all at a Long Rest.
+Metamagic | metamagics? | Class:Sorcerer | Ways to change a spell as you cast it. You pay with Sorcery Points.
+Bardic Inspiration | bardic inspiration(?: (?:die|dice))? | Class:Bard | For 1 AP, give another creature within 12 Spaces a d6. Once in the next 10 minutes it can add it to a D20 Test. ~ The die grows with your bard level.
+Battle Hymn | battle hymns? | Class:Bard | A song that helps those who hear it. Starting one takes a use of Bardic Inspiration.
+Channel Divinity | channel divinity | Class:Cleric | You call on divine power for an effect you know, such as Turn Undead. ~ You have a few uses, and they return at a Short Rest.
+Wild Shape | wild shapes? | Class:Druid | For 2 AP, a druid becomes a beast or plant they know. Changing back costs 1 AP.
+Sneak Attack | sneak attack | Class:Rogue | Once a turn, extra damage when you hit with a finesse or ranged weapon. ~ You need Advantage, or another foe of the target next to it. You can't have Disadvantage.
+Divine Smite | divine smite | Class:Herald | Once a turn, when you hit with a weapon, a herald can deal extra Radiant damage.
+Lay on Hands | lay on hands | Class:Herald | For 1 AP, heal a creature you touch from a pool of five times your herald level.
+Martial Arts die | martial arts di(?:e|ce) | Class:Adept | The die an adept rolls for the damage of unarmed strikes and adept weapons. It grows with level.
+Flurry of Blows | flurry of blows | Class:Adept | When you make your extra unarmed strike, spend 1 Exertion to make one more.
+Rage | (?:while|when|if) (?:you )?(?:rage|raging|you're raging|you are raging)\b|(?<=\b(?:your|you) )rages?\b|rage hp | Class:Berserker | For 1 AP, a berserker rages for 1 minute. You resist Bludgeoning, Piercing and Slashing damage, gain rage Hit Points each turn, and can't cast spells.
+Eldritch Invocation | eldritch invocations?|invocations known|(?<=\b(?:one|an|another|bonus|this) )invocations? | Class:Warlock | A small gift from a warlock's patron. Your class table shows how many you know.
+Commanding Presence | commanding presence | Class:Marshal | A circle around a marshal. Allies in it can follow your orders.
+Fighting Style | fighting styles? | Class:Fighter | A way of fighting you specialize in. You can't take the same one twice.

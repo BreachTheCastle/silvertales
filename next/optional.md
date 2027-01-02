@@ -226,13 +226,6 @@ Set a timer for one hour when somebody lights a torch. When it rings, it's Dark 
 Stop the timer in breaks and when you look up a rule.
 **Don't use this** if anyone in your group needs more time to read, talk or decide.
 
-## Spell themes
-id: themes | Core | off
-short: Choose two themes, such as Fire or Shadow, and you know your spells.
-pages: 10
-house: You can pick themes in place of single spells. See Spell Themes.
-A simpler way to choose spells. No spell is gone, and one player can use it while another picks spells one by one. The lists are on Spell Themes.
-
 ## Lasting injuries
 id: injuries | Survival | off
 short: Falling to 0 can leave a mark that stays.

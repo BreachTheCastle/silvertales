@@ -94,13 +94,31 @@ function bit(e, hit, s) {
 /* opens the page at the part that was found: its tab, its fold, then scroll there */
 let going = 0;
 function reach(e) {
-  clearInterval(going); window.__stJump = null; if (!e.h || e.E === "Page") return; const want = fold(e.h), bare = s => fold(s).replace(/ (?:\d+ ap|no ap)$/, ""), aim = bare(e.h), until = Date.now() + 9000, done = new Set(); let still = 0;
+  clearInterval(going); window.__stJump = null; if (!e.h || e.E === "Page") return; const want = fold(e.h), bare = s => fold(s).replace(/ (?:\d+ ap|no ap)$/, ""), aim = bare(e.h), until = Date.now() + 9000, done = new Set(); let still = 0, landed = 0, seat = null;
   const stop = () => { clearInterval(going); ["pointerdown", "wheel", "keydown"].forEach(t => removeEventListener(t, stop, true)); };
+  const shown = x => x.getClientRects().length && !x.closest("nav,[role=tablist]"), near = e.u && e.u !== e.n ? bare(e.u) : "";
+  const press = x => { done.add(x.textContent); if (x.matches("[role=tab]")) x.dispatchEvent(new MouseEvent("mousedown", { bubbles: true, cancelable: true, button: 0 })); x.click(); still = 1; };
   const look = () => {
-    const main = document.querySelector("main"); if (Date.now() > until) return stop(); if (!main || !location.hash.includes(e.id)) return;
-    const L = [...main.querySelectorAll("h1,h2,h3,h4,h5,h6,button,summary,strong,b,dt,th,span,p,div,a")].filter(x => x.textContent.length < want.length + 40 && (bare(x.textContent) === aim || fold(x.textContent) === want)), t = L.filter(x => x.getClientRects().length && !x.closest("nav,[role=tablist]")), h = t.find(x => x.matches("h1,h2,h3,h4,h5,h6") || x.closest("h2,h3,h4,h5,h6")) || t[t.length - 1];
-    if (h) { stop(); const f = h.closest("details:not([open]) > summary,button[aria-expanded=false]"); if (f) f.click(); setTimeout(() => { h.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "start" }); h.classList.add("st-here"); setTimeout(() => h.classList.remove("st-here"), 2600); }, 150); return; }
-    if (++still < 4) return;                                                  // give the page a moment before opening anything
+    const main = document.querySelector("main"); if (Date.now() > until + (landed ? 2500 : 0)) return stop(); if (!main || !location.hash.includes(e.id)) return;
+    const L = [...main.querySelectorAll("h1,h2,h3,h4,h5,h6,button,summary,strong,b,dt,th,span,p,div,a")].filter(x => x.textContent.length < e.h.length + 40 && shown(x)), same = L.filter(x => bare(x.textContent) === aim || fold(x.textContent) === want);
+    /* when a name is there more than once, the one closest under the heading it belongs to */
+    const head = x => x.matches("h1,h2,h3,h4,h5,h6") || x.closest("h2,h3,h4,h5,h6"), from = near ? [...main.querySelectorAll("h1,h2,h3,h4,h5,h6,button,b,strong")].filter(x => shown(x) && bare(x.textContent).startsWith(near)) : [];
+    const gap = x => Math.min(...from.filter(f => f.compareDocumentPosition(x) & 4).map(f => Math.abs(x.getBoundingClientRect().top - f.getBoundingClientRect().top)), 1e9);
+    const pick = a => { const b = a.filter(head), c = b.length ? b : a.slice(-1); return from.length ? c.reduce((m, x) => gap(x) < gap(m) ? x : m, c[0]) : c[0]; }, h = pick(same) || still > 2 && pick(L.filter(x => (" " + fold(x.textContent) + " ").includes(" " + aim + " ") && !x.matches(".stl-line")));
+    /* long pages go on growing for a moment, so it holds on to the place until they're done or the person scrolls */
+    if (h) {
+      for (let f; f = h.closest("details:not([open])") || h.parentElement.closest("details:not([open])");) f.open = true; landed = landed || Date.now(); const y = h.getBoundingClientRect().top;
+      if (y !== seat) { h.scrollIntoView({ behavior: "instant", block: "start" }); seat = h.getBoundingClientRect().top; }
+      if (!h.classList.contains("st-here")) { h.classList.add("st-here"); setTimeout(() => h.classList.remove("st-here"), 2600); }
+      if (Date.now() - landed > 2500) stop(); return;
+    }
+    if (landed) return;
+    if (++still < 4 || !main.querySelector("h1,h2,h3,[role=tab]")) return;      // the page gets a moment before anything is opened
+    /* a rule's sections are in a drawer */
+    const box = document.querySelector("[role=dialog]"), S = box ? [...box.querySelectorAll("button")].filter(x => x.textContent.trim() && x.textContent.trim() !== "Close" && !done.has(x.textContent)) : [], sec = S.find(x => [near, aim].includes(bare(x.textContent))) || S[0];
+    if (sec) { press(sec); if (bare(sec.textContent) === aim) { stop(); scrollTo(0, 0); } return; } const way = !box && [...main.querySelectorAll("button[aria-haspopup=dialog]")].find(x => x.textContent.trim() === "Open Sections"); if (way) { way.click(); still = 2; return; } if (box) return stop();
+    const B = [...main.querySelectorAll("button,summary,[role=button]")].filter(x => !done.has(x.textContent) && x.getClientRects().length), next = near && B.find(x => bare(x.textContent).startsWith(near)) || B.find(x => x.matches("[role=tab]:not([aria-selected=true])")) || B.find(x => x.matches("details:not([open])>summary,button[data-state=closed]:not([aria-haspopup]),button[aria-expanded=false]:not([aria-haspopup])"));
+    if (next) press(next);
   };
   going = setInterval(look, 150); setTimeout(() => ["pointerdown", "wheel", "keydown"].forEach(t => addEventListener(t, stop, true)), 300);
 }

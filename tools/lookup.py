@@ -76,10 +76,10 @@ def build(D, new):
             for a, u, t in P: p.append([n, a, u] if u else [n, a]); tp.append(t)
     return {"k": KINDS, "e": e, "p": p}, {"e": te, "p": tp}
 def main(out=None):
-    out = out or D
+    out = out or D; src = out if os.path.exists(os.path.join(out, "Rule.0.json")) else D
     for new in (False, True):
-        if new and not os.path.exists(os.path.join(out, "next.json")): continue
-        for n, o in zip(("lookup", "lookup-text"), build(out, new)):
+        if new and not os.path.exists(os.path.join(src, "next.json")): continue
+        for n, o in zip(("lookup", "lookup-text"), build(src, new)):
             f = os.path.join(out, n + ("-next" if new else "") + ".json"); open(f, "w", encoding="utf-8").write(json.dumps(o, ensure_ascii=False, separators=(",", ":")))
             print(f"{os.path.basename(f)}: {len(o['e'])} entries, {len(o['p'])} parts, {os.path.getsize(f) // 1024} KB")
 if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else None)

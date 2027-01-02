@@ -11,7 +11,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>Making haphazard shots to dissuade enemies, you force opponents onto the defensive by unleashing death from above so an ally can move into position.</em>",
-    "mechanics": "<ul><li><strong>Range:</strong> Your weapon's normal range.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, they don't trigger opportunity attacks from creatures you can see. Spend one piece of ammunition each time this stops one.</li></ul>",
+    "mechanics": "<ul><li><strong>Range:</strong> Your weapon's normal range.</li><li><strong>Target:</strong> Up to your Proficiency Bonus creatures you can see.</li><li><strong>Effect:</strong> Until the start of your next turn, they ignore Difficult Terrain and don't trigger opportunity attacks from creatures you can see. Spend one piece of ammunition each time this stops one.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

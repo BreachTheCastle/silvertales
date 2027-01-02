@@ -34,7 +34,7 @@
     "exertion_cost": "2",
     "action_type": "Reaction",
     "description": "",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature damages your companion, and your companion can hear you.</li><li><strong>Effect:</strong> It moves up to its Speed straight toward you, and stops when you are between it and the attacker. It doesn't trigger opportunity attacks from creatures it can see.</li><li><strong>Farther:</strong> It can go up to twice its Speed and gain 1 Fatigue.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature damages your companion, and your companion can hear you.</li><li><strong>Effect:</strong> It moves up to its Speed straight toward you, and stops when you are between it and the attacker. It ignores Difficult Terrain and doesn't trigger opportunity attacks from creatures it can see.</li><li><strong>Farther:</strong> It can go up to twice its Speed and gain 1 Fatigue.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

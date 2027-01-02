@@ -58,8 +58,8 @@ In the 13 to 20 variant, choose one when you reach 20th level without 20 levels 
 - **Blade and Word:** once per Short Rest, after you Strike, cast a spell that costs {2} or less for {f}.
 - **Ready for Anything:** two more saves of your choice gain an Expertise Die.
 
-## Commoner, motif and prestige classes
+## Motif and prestige classes
 
-- **Commoner** ends at 8th level, and that 8th level doesn't count toward your character level.
 - **Motif classes** end at 8th level, and you can have one.
+- **Commoner** is a special motif class: its 8th level doesn't count toward your character level.
 - **Prestige classes** are earned in the story. Their entries say how.

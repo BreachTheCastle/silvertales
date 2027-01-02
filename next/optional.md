@@ -267,7 +267,7 @@ house: At most 6 levels in one class, or 10 if you play to 20th level.
 | 20th level | 10 |
 - **To go further,** take levels in another class. There are no requirements. See More Than One Class.
 - **A Commoner** keeps all 8 levels, because the last one is free.
-- **Motif classes** stop at 6 too in the 12-level game.
+- **Other motif classes** stop at 6 too in the 12-level game.
 - **Heroes who are already past it** keep what they have and take their next levels elsewhere.
 **Watch out for:** nobody reaches the strongest features of a class. Agree on it before you start.
 

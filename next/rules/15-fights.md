@@ -57,7 +57,7 @@ A role tells you how to play a monster. On a finished monster it is only a label
 
 *These are the middle values of the 1,100 monsters on this site, smoothed where one level jumped.*
 
-Split the damage between its attacks. The whole routine costs {2}.
+Split the damage between its attacks. The whole routine costs {2}. One attack alone costs {1}, once a turn, and not on a turn it uses the routine.
 
 | Role | Change | How it fights |
 | Minion | Any hit kills it. Four Minions count as one monster of that CR and make one attack roll together | Surround someone |
@@ -98,6 +98,7 @@ Every monster on this site is ready to use. For one from somewhere else, change 
 | The page says | At the table |
 | Speed 30 ft. | Speed 6. Divide feet by 5 |
 | Multiattack | {2} for the whole routine |
+| One attack from its Multiattack | {1}. Once a turn, and not on a turn it uses Multiattack |
 | Any other action | {2} |
 | Bonus action | {1} |
 | A Move | {1} |

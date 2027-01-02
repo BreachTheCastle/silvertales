@@ -206,7 +206,7 @@ html:not([data-edit]) main :is(.prose,.rule-content) :is(p,span)[style*="backgro
 main .school-chip-tome{font-size:11.5px!important;letter-spacing:.02em;padding:2px 7px}
 
 /* ---------- 6. Rules words, quick facts, stat blocks ---------- */
-::highlight(st-term){background-color:#efe7ff;text-decoration:underline dotted;text-decoration-color:var(--st-brand);text-decoration-thickness:2px;text-underline-offset:3px}
+::highlight(st-term){text-decoration:underline dotted;text-decoration-color:var(--st-brand);text-decoration-thickness:1.5px;text-underline-offset:4px}
 #st-tip{position:fixed;z-index:80;width:min(360px,calc(100vw - 20px));max-height:min(62vh,440px);overflow-y:auto;overscroll-behavior:contain;padding:14px 16px 13px;background:#fff;color:var(--st-body);border:1px solid var(--st-line);border-top:3px solid var(--st-brand);border-radius:10px;box-shadow:0 12px 36px rgba(28,18,56,.22);font-size:14.5px;line-height:1.5}
 #st-tip[hidden]{display:none}
 #st-tip .h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
@@ -394,3 +394,7 @@ html:not([data-edit]) main .game-term-hover{color:inherit!important;font-weight:
 
 /* a wide table of the rules pages, on a phone: each row is a block with its name on top, so no column is off the screen (tools/next.py) */
 @media (max-width:640px){html:not([data-edit]) main .rule-content table.nx-wide.nx-wide{min-width:0;width:100%}main table.nx-wide,main table.nx-wide tbody,main table.nx-wide tr{display:block!important}main table.nx-wide thead{display:none}html:not([data-edit]) main .rule-content table.nx-wide tr{padding:10px 2px;border-bottom:1px solid var(--st-line)}html:not([data-edit]) main .rule-content table.nx-wide td{display:inline-block;padding:0!important;border:0!important;margin-right:14px;line-height:1.75;background:none}html:not([data-edit]) main .rule-content table.nx-wide td:first-child{display:block;margin:0;font-weight:700;font-size:16px;color:var(--st-ink)}html:not([data-edit]) main .rule-content table.nx-wide td:empty{display:none}table.nx-wide td+td::before{content:attr(data-l) ": ";color:var(--st-soft)}}
+
+/* js/easy.js: what a Condition does, under the effect that gives it; and names above their text in lists with long points */
+html:not([data-edit]) .ez-note{display:block;width:fit-content;margin:6px 0 2px;padding:3px 10px;border-left:3px solid #d9ccf3;font-size:.92em;line-height:1.5;color:#55506a}
+html:not([data-edit]) li[data-tall]>:is(strong,b):first-child,html:not([data-edit]) li[data-tall]>p:first-child>:is(strong,b):first-child{display:block;margin-bottom:2px}

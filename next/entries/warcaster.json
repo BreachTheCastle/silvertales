@@ -242,7 +242,7 @@
     "spell_ability_table_v2": null,
     "feature_connections": [],
     "name": "Spellcasting",
-    "description": "<p>You know a few simple spells, and you use them better than anyone alive.</p><ul><li><strong>Cantrips:</strong> You know four cantrips from the warcaster spell list. The <strong>Cantrips Known</strong> column of the Warcaster table shows when you learn more.</li><li><strong>Swapping:</strong> When you gain a warcaster level, you can replace one warcaster cantrip with another.</li><li><strong>Spellcasting ability:</strong> Intelligence or Charisma. Your Initiation decides which.</li><li><strong>Spell save DC:</strong> 8 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Spell attack:</strong> d20 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Focus:</strong> Any arcane focus, component pouch, or weapon you hold.</li></ul><p>You have no Mana. Your big effects cost <strong>Exertion</strong>.</p>",
+    "description": "<p>You know a few simple spells, and you use them better than anyone alive.</p><ul><li><strong>Cantrips:</strong> You know four cantrips from the warcaster spell list. The <strong>Cantrips Known</strong> column of the Warcaster table shows when you learn more.</li><li><strong>Swapping:</strong> When you gain a warcaster level, you can replace one warcaster cantrip with another.</li><li><strong>Spellcasting ability:</strong> Intelligence or Charisma. You choose which.</li><li><strong>Spell save DC:</strong> 8 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Spell attack:</strong> d20 + your Proficiency Bonus + your spellcasting modifier</li><li><strong>Focus:</strong> Any arcane focus, component pouch, or weapon you hold.</li></ul><p>You have no Mana. Your big effects cost <strong>Exertion</strong>.</p>",
     "spell_ability_tables": [],
     "choices": [],
     "optional_rules": [],
@@ -339,56 +339,56 @@
     "spell_ability_table_v2": null,
     "feature_connections": [],
     "name": "Initiation",
-    "description": "<p>Few warcasters start in an academy. Choose how you first learned magic. It sets your spellcasting ability and gives you two extra cantrips.</p>",
+    "description": "<p>Few warcasters start in an academy. Choose how you first learned magic. It gives you two extra cantrips.</p>",
     "spell_ability_tables": [],
     "choices": [
      {
       "count": 1,
       "name": "Adventurers",
       "prerequisites": "",
-      "description": "<p>You learned by watching adventurers. You know <strong>Prestidigitation</strong> and <strong>Mage Hand</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+      "description": "<p>You learned by watching adventurers. You know <strong>Prestidigitation</strong> and <strong>Mage Hand</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Circus Folk",
       "prerequisites": "",
-      "description": "<p>You learned from entertainers. You know <strong>Minor Illusion</strong> and <strong>Vicious Mockery</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+      "description": "<p>You learned from entertainers. You know <strong>Minor Illusion</strong> and <strong>Vicious Mockery</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Eldritch Encounter",
       "prerequisites": "",
-      "description": "<p>Something that shouldn't exist touched you. You know <strong>Dancing Lights</strong> and <strong>Pestilence</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+      "description": "<p>Something that shouldn't exist touched you. You know <strong>Dancing Lights</strong> and <strong>Pestilence</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Hedge Witch",
       "prerequisites": "",
-      "description": "<p>A hedge witch or the fey taught you. You know <strong>Druidcraft</strong> and <strong>Produce Flame</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+      "description": "<p>A hedge witch or the fey taught you. You know <strong>Druidcraft</strong> and <strong>Produce Flame</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Priesthood",
       "prerequisites": "",
-      "description": "<p>You learned in a temple or monastery. You know <strong>Sacred Flame</strong> and <strong>Spare the Dying</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+      "description": "<p>You learned in a temple or monastery. You know <strong>Sacred Flame</strong> and <strong>Spare the Dying</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Scholastics",
       "prerequisites": "",
-      "description": "<p>You studied with care, in a school or under a mentor. You know <strong>Light</strong> and <strong>Message</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+      "description": "<p>You studied with care, in a school or under a mentor. You know <strong>Light</strong> and <strong>Message</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Unholy Power",
       "prerequisites": "",
-      "description": "<p>Necromancy soaked into you when you were young. You know <strong>Ghastly Touch</strong> and <strong>Thaumaturgy</strong>. Your spellcasting ability is <strong>Charisma</strong>.</p>"
+      "description": "<p>Necromancy soaked into you when you were young. You know <strong>Ghastly Touch</strong> and <strong>Thaumaturgy</strong>.</p>"
      },
      {
       "count": 1,
       "name": "Warmaster",
       "prerequisites": "",
-      "description": "<p>Combat casters trained you. You know <strong>Arcane Muscles</strong> and <strong>Fire Bolt</strong>. Your spellcasting ability is <strong>Intelligence</strong>.</p>"
+      "description": "<p>Combat casters trained you. You know <strong>Arcane Muscles</strong> and <strong>Fire Bolt</strong>.</p>"
      }
     ],
     "optional_rules": [],

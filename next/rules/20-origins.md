@@ -17,3 +17,11 @@ You don't have to read hundreds of pages to begin. Pick a class, then pick one o
 Open the pages for heritages, cultures and backgrounds, and mix them as you like. Any heritage goes with any culture and any background. Each background also gives you **one more language or tool** of your choice.
 
 ?> Five layers of choices before the first roll put many new players off. The layers are all still here, but now you open them when you want to.
+
+## The story is yours, the rules stay
+
+What a heritage, class, archetype, gift or feat says about its past, its looks and its name is **an example**. Change any of it to fit your hero and your world. The rules under it stay the same.
+
+- **Pick for the rules, then tell the story.** If you want what one option does and how another looks, take the first and describe it as the second.
+- **The story never costs you.** You don't lose a feature because your hero sees the world in another way than the text does. A few features have a rule of their own for this, such as a Knight's code, and then you follow that rule.
+- **Some limits are rules.** When a feature needs something to work, such as a shield, a familiar or a body of flesh, you still need it.

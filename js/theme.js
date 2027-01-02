@@ -157,14 +157,16 @@ function find(n) {
 }
 const NOTERM = "a,button,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
 const shown = (h, here) => (h.gs || [h.g]).map(i => terms[i]).filter(t => !here.includes(t.r));
+const EVERY = /^(?:AP|Action Points?|Spaces?|Hit Points?|Strikes?|Mana|Exertion|Advantage|Disadvantage|Reaction|Proficiency Bonus|Saving throw|Spell DC|Spell attack|Ability check|Critical Hit|Short Rest|Long Rest)$/i, deepest = e => { while (e.lastChild) e = e.lastChild; return e; };
 function glossary(p) {
   if (!words2 || !paint) return; paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
-  const here = location.hash + location.search;
+  /* each word is marked once in a feature or under a heading, and the ones in nearly every sentence once on the page; pointing at any of them still explains it */
+  const here = location.hash + location.search, page = new Set();
   for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : (panel ? ".stl-pane" : "main") + " :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
     if (box.parentElement.closest(".prose,.rule-content") || editing(box) || box.closest("[contenteditable=true]")) continue;
-    const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : n.matches(NOTERM) ? 2 : 3 });
-    for (let n; (n = w.nextNode());) for (const h of find(n)) {
-      if (shown(h, here).length < 1) continue; const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r);
+    const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : /^H[1-4]$/.test(n.nodeName) ? 1 : n.matches(NOTERM + ",.ez-note") ? 2 : 3 }); let seen = new Set();
+    for (let n; (n = w.nextNode());) if (n.nodeType === 1) { seen = new Set(); if (n.textContent) w.currentNode = deepest(n); } else for (const h of find(n)) {
+      const S = shown(h, here); if (S.length < 1) continue; const k = S.map(t => t.n).join("+"), in_ = EVERY.test(k) ? page : seen; if (in_.has(k)) continue; in_.add(k); const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r);
     }
   }
 }

@@ -25,7 +25,7 @@ Illusionist | None of it is real. They still bleed. | tricks, control, making fo
 Inquisitor | You ask once. | hunting one foe, finding lies, holy fire. | crowds.
 Keeper | You read the books nobody should, and you carry what was in them. | knowing what a monster fears, and bringing it. | foes you know nothing about.
 Lancer | You own every step your spear can reach. | reach, control, keeping foes away. | tight spaces.
-Legionnaire | One weapon, drilled until it's part of you. | steady damage and holding a line. | switching weapons.
+Armsman | One weapon, drilled until it's part of you. | steady damage and holding a line. | switching weapons.
 Leyline Master | Magic runs under the ground, and you can feel where. | turning a place into your power. | fights that keep moving.
 Logos | You say it, and the world agrees. | changing what is true. | things that won't listen.
 Mad Shootist | Your gun does six things. Only one is bullets. | a different shot for every problem. | keeping it clean and safe.
@@ -40,7 +40,7 @@ Psyknight | Your mind is your armor, and your other weapon. | tough, pushing foe
 Ranger | You know this land, and you know what's hiding in it. | tracking, hunting one foe, travel. | cities and sudden crowds.
 Rogue | They never saw it. That's the point. | one perfect hit, sneaking, skills. | fair fights.
 Runespell Rager | Runes burn on your skin when you lose your temper. | magic and fury at once. | staying calm.
-Runewright | You work out how the world is written, then edit it. | inventions, analysis, clever answers. | fights that start too soon.
+Praxist | You work out how the world is written, then edit it. | inventions, analysis, clever answers. | fights that start too soon.
 Savant | You have already thought about this. | plans, skills, turning a foe's mistakes on them. | brute force.
 Scarred Avenger | A fallen goddess walks with you, and she remembers. | fear, revenge, three minds in one. | letting things go.
 Scholar | You know the weak spot because you read the book. | knowledge, helping allies hit harder. | standing in front.
@@ -51,7 +51,7 @@ Slayer | You pick one. It dies. | killing a single big foe. | many small ones.
 Sorcerer | The magic was born in you, and it wants out. | bending and doubling your best spells. | knowing many spells.
 Spellslinger | You load spells like bullets. | magic shots from far away. | foes who get close.
 Spiritualist | The dead are good company, and they know things. | spirits, secrets, healing and harm. | heavy fighting up close.
-Starwright | You read the sky, and sometimes you call it down. | fate, light, one huge moment. | small, steady work.
+Starcaller | You read the sky, and sometimes you call it down. | fate, light, one huge moment. | small, steady work.
 Urban Empath | The city is alive, and it likes you. | everything inside a town. | the wilderness.
 Vanguard | You are the wall, and the wall is walking toward them. | stopping foes with a huge shield. | speed and quiet.
 Warcaster | You were trained to cast in the mud with arrows coming in. | tough battle magic, shielding a squad. | quiet, careful magic.

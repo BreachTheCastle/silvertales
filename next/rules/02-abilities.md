@@ -11,7 +11,7 @@ Your modifier is your score minus 10, halved and rounded down. A 16 gives you +3
 | Strength | Strength weapons, Item Slots, forcing and lifting | Athletics |
 | Dexterity | Dexterity weapons, AC in light and medium armor, Initiative | Acrobatics, Sleight of Hand, Stealth |
 | Constitution | Hit Points, Constitution weapons, Concentration | None |
-| Intelligence | Intelligence weapons | Arcana, Culture, Engineering, History, Investigation, Nature, Religion |
+| Intelligence | Intelligence weapons | Arcana, Culture, Engineering, History, Investigation, Nature, Religion, Science |
 | Wisdom | Wisdom weapons | Animal Handling, Insight, Medicine, Perception, Survival |
 | Charisma | Charisma weapons | Deception, Intimidation, Performance, Persuasion |
 
@@ -50,6 +50,7 @@ A trained hero with +5 succeeds at DC 10 80% of the time, at DC 15 55%, at DC 20
 | Performance | Hold a tavern's attention | Earn a good tip | Move a noble crowd to tears | Be remembered for a generation |
 | Persuasion | Get a fair price | Get a favor from a stranger | Talk a guard into breaking a rule | Turn an enemy into an ally |
 | Religion | Know a major god's symbol | Lead a proper rite | Know a forbidden sect's signs | Settle a question of divine law |
+| Science | Name a common substance | See why an experiment failed | Predict an eclipse | Explain a force no one has named |
 | Sleight of Hand | Palm a coin | Lift a loose purse | Take a key off a belt | Swap a ring on a finger |
 | Stealth | Slip past a distracted crowd | Slip past a guard at night | Cross a lit hall behind guards | Steal past a sleeping dragon |
 | Survival | Find water in a forest | Follow a day-old trail | Track across bare rock | Cross a cursed waste safely |

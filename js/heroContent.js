@@ -25,7 +25,7 @@ export function parseRaise(text) {
   const t = plain(text); if (!/\d/.test(t)) return []; const two = /any two/i.test(t); if (two) return [{ v: 1, from: AB }, { v: 1, from: AB }];
   return t.split(",").map(p => ({ v: +(/\+(\d)/.exec(p) || [])[1] || 1, from: /\bany\b/i.test(p) ? AB : AB.filter(a => new RegExp(ABN[a], "i").test(p)) })).filter(x => x.from.length);
 }
-const SKILLS = ["Acrobatics", "Animal Handling", "Arcana", "Athletics", "Culture", "Deception", "Engineering", "History", "Insight", "Intimidation", "Investigation", "Medicine", "Nature", "Perception", "Performance", "Persuasion", "Religion", "Sleight of Hand", "Stealth", "Survival"];
+const SKILLS = ["Acrobatics", "Animal Handling", "Arcana", "Athletics", "Culture", "Deception", "Engineering", "History", "Insight", "Intimidation", "Investigation", "Medicine", "Nature", "Perception", "Performance", "Persuasion", "Religion", "Science", "Sleight of Hand", "Stealth", "Survival"];
 export { SKILLS };
 /* skills a trait gives: only sentences that plainly say so */
 function traitSkills(desc) {

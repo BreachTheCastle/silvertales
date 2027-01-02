@@ -172,7 +172,7 @@ def main(out=None):
     SK = [g for g in G if g["k"] == "Skill"]; every = "|".join(g["n"] for g in SK)
     for g in SK:
         n = g["n"]
-        if n in ("Culture", "History", "Medicine", "Nature", "Performance", "Religion", "Survival", "Engineering", "Insight"): g["m"] += rf"|{n}(?= [+−-]\d)|{n}(?=,? (?:and |or )?(?:{every}))|(?<=(?:{every})(?:,|,? and|,? or) ){n}"
+        if n in ("Culture", "History", "Medicine", "Nature", "Performance", "Religion", "Survival", "Engineering", "Insight", "Science"): g["m"] += rf"|{n}(?= [+−-]\d)|{n}(?=,? (?:and |or )?(?:{every}))|(?<=(?:{every})(?:,|,? and|,? or) ){n}"
         else: g["m"] = n
     dump = lambda p, x: open(os.path.join(out, p), "w", encoding="utf-8").write(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n")
     for p in glob.glob(os.path.join(out, "next-[A-Z]*.json")): os.remove(p)

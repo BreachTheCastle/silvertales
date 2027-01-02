@@ -41,6 +41,7 @@ function toHash(url) {
 function fromHash(h) {
   const m = /^#([A-Z][A-Za-z]+)(?:-(?:([cem])-)?([A-Za-z0-9]+))?$/.exec(h || ""); if (!m) return null;
   const k = { c: "class_id", e: "entity_id", m: "campaign_id" }[m[2]] || "id";
+  if (/^PatchNote/.test(m[1])) return "/";   // a page that was taken down
   return "/" + (m[1] === "Home" ? "" : m[1]) + (m[3] ? "?" + k + "=" + m[3] : "");
 }
 const rh = window.history, ORIGIN = "https://silvertales.local"; let cur = "/", st = null; const pops = new Set();

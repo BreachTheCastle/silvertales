@@ -1,0 +1,62 @@
+[
+ {
+  "e": "Background",
+  "data": {
+   "id": "4fa2d032a083ef0b98822f97",
+   "name": "Herder",
+   "feature_description": "<p>You can calm a herd or flock of ordinary animals by talking to it for a minute, and it will follow you for the rest of the day. When you travel, you can keep up to ten animals or people together: none of them gets lost or falls behind, whatever the weather. Herders and farmers will give you and your companions a dry place to sleep.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Traveler's clothes, a shepherd's crook (quarterstaff), a sling, a wool blanket, a cowbell, a whistle",
+     "cost": "6 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "6f79344c5fbb0807ffa7ef81",
+   "name": "Duelist",
+   "feature_description": "<p>You know the customs of dueling, and your challenges are taken seriously. When you formally challenge a person who cares about their good name, they have to accept, offer an apology, or lose face in front of everyone there. After you watch a creature fight or practice for 1 minute, you learn whether its Strength, Dexterity and Armor Class are higher than, lower than or equal to yours.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Fine clothes, a pair of gloves (one for throwing), a whetstone, a book on the rules of dueling, a letter of challenge that was never answered",
+     "cost": "15 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "15183d6397723d9d99e3b62a",
+   "name": "Cartographer",
+   "feature_description": "<p>You can't get lost in a place that you have a map of, or have mapped yourself. When you spend 10 minutes with a map, you can tell how old it is, whether it was made honestly, and where something has been left out or hidden. Anyone who travels with a map you made of the area gains an Expertise Die on checks to find their way.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "Traveler's clothes, a map case, 10 sheets of parchment, ink and pens, a measuring cord, a half-finished map",
+     "cost": "10 silver"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Background",
+  "data": {
+   "id": "c28cdcb51da0c33d48e7bc54",
+   "name": "Jester",
+   "feature_description": "<p>You can say almost anything to a person of rank, as long as you make it funny. If you insult someone or tell them an unwelcome truth as a joke, they and their guards take no action against you for it, unless you do it to the same person twice in one day. At any court, feast or fair, you can perform to earn food and lodging for yourself and your companions, and you overhear one piece of gossip that is worth knowing.</p>",
+   "suggested_equipment": [
+    {
+     "name": "",
+     "items": "A motley costume with bells, common clothes without bells, juggling balls, a puppet that looks like you, a pig's bladder on a stick",
+     "cost": "7 silver"
+    }
+   ]
+  }
+ }
+]

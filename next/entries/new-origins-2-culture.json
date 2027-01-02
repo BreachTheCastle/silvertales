@@ -1,0 +1,86 @@
+[
+ {
+  "e": "Culture",
+  "data": {
+   "id": "a9c1f9c7895d2b8c148c5471",
+   "name": "Cloistered",
+   "traits": [
+    {
+     "name": "Quiet Mind",
+     "description": "<p>Your thoughts stay where you put them. You gain an Expertise Die on saves to keep Concentration.</p>"
+    },
+    {
+     "name": "House Trade",
+     "description": "<p>You gain proficiency with one type of artisan's tools of your choice. You also gain proficiency in one of the following skills: Culture, History, Medicine, Nature or Religion.</p>"
+    },
+    {
+     "name": "The Bell Rings",
+     "description": "<p>You always know what time of day it is, and you can wake at any hour you choose. During a Short Rest, you can lead up to five other creatures in a quiet habit from your house, such as a song, a prayer or sweeping the floor. Each of you who spends at least one Hit Die during that rest regains extra Hit Points equal to your Proficiency Bonus.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "730230439443423becf4f9a9",
+   "name": "Plague Town",
+   "traits": [
+    {
+     "name": "Been Through Worse",
+     "description": "<p>You have Advantage on saves against disease, and you gain an Expertise Die on saves against being Poisoned.</p>"
+    },
+    {
+     "name": "Sickroom Habits",
+     "description": "<p>You gain proficiency in Medicine, and with either the herbalism kit or alchemist's supplies. When you examine a creature for 1 minute, you learn whether it carries a disease or a poison, even if it shows no sign of it.</p>"
+    },
+    {
+     "name": "Nobody Left Behind",
+     "description": "<p>Once per Long Rest, when a creature within 1 Space of you drops to 0 Hit Points, you can use your Reaction ↺ to make it stable.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "14e82bde30710788fee9a213",
+   "name": "Wolf-Raised",
+   "traits": [
+    {
+     "name": "Nose to the Ground",
+     "description": "<p>You gain proficiency in Survival. You gain an Expertise Die on checks that rely on smell, and on checks to follow tracks less than a day old.</p>"
+    },
+    {
+     "name": "Bring It Down Together",
+     "description": "<p>Once on each of your turns, when you hit a creature that is next to one of your allies, you can deal extra damage to it equal to half your Proficiency Bonus, rounded up.</p>"
+    },
+    {
+     "name": "Howl",
+     "description": "<p>Your howl can be heard up to 1 mile away, and your allies always know that it is yours. Once per Short Rest, you can spend ◆ to howl. You and each ally within 12 Spaces who can hear you can move up to 2 Spaces at once. This doesn't trigger opportunity attacks.</p>"
+    }
+   ]
+  }
+ },
+ {
+  "e": "Culture",
+  "data": {
+   "id": "235cab1b3941e91acac09075",
+   "name": "Long Winter",
+   "traits": [
+    {
+     "name": "Born in the Snow",
+     "description": "<p>You resist Cold damage. Cold weather doesn't give you Fatigue, and snow and ice aren't Difficult Terrain for you.</p>"
+    },
+    {
+     "name": "Put Something Away for Later",
+     "description": "<p>You gain proficiency in Survival. When you hunt, fish or gather food, you find 1 extra Supply.</p>"
+    },
+    {
+     "name": "Room by the Fire",
+     "description": "<p>Once per Long Rest, when you take a Short or Long Rest with others around a fire or in a shelter, you can tell a tale of the north. You and up to five creatures who listen each gain Temporary Hit Points equal to your level + your Proficiency Bonus when the rest ends.</p>"
+    }
+   ]
+  }
+ }
+]

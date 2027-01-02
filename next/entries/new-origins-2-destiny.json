@@ -1,0 +1,42 @@
+[
+ {
+  "e": "Destiny",
+  "data": {
+   "id": "7f70eb718e558ef9a8196883",
+   "name": "Love",
+   "inspiration_feature": "<p><strong><em>Not While I'm Here ↺.</em></strong></p><p><strong>Trigger:</strong> A creature you care about within 6 Spaces of you takes damage</p><p><strong>Cost:</strong> Your Inspiration</p><p><strong>Effect:</strong> You move up to your Speed toward it, without triggering opportunity attacks. If you end next to it, you take half the damage and it takes none.</p>",
+   "fulfillment_feature": "<p><strong><em>Two Hearts.</em></strong> At the end of a Long Rest, choose one willing creature that you love. This lasts until your next Long Rest.</p><p><strong>Always near:</strong> Each of you knows how the other is feeling and in which direction they are, as long as you are on the same plane.</p><p><strong>Side by side:</strong> While you are within 6 Spaces of each other, you both gain an Expertise Die on saves.</p><p><strong>Hold on:</strong> The first time one of you would drop to 0 Hit Points, that creature drops to 1 instead. The other loses Hit Points equal to their level.</p>",
+   "source_of_inspiration": "<p><strong><em>Grand Gestures.</em></strong> You gain Inspiration when you take a real risk or pay a real price for the sake of someone you love.</p><p><em>Cross enemy land to deliver a letter, stand up for them in front of people who matter, give away something precious because they need it more.</em></p>"
+  }
+ },
+ {
+  "e": "Destiny",
+  "data": {
+   "id": "e96aee8e53fbd3f18aac1b3e",
+   "name": "Freedom",
+   "inspiration_feature": "<p><strong><em>Slip the Chain (no AP).</em></strong> Spend your Inspiration at any time, even when it isn't your turn or you can't act. One of these ends on you or on an ally next to you: Charmed, Grappled, Paralyzed, Restrained or Stunned.</p>",
+   "fulfillment_feature": "<p><strong><em>Nothing Holds You.</em></strong> Difficult Terrain and magic can't lower your Speed. You have Advantage on saves and checks to avoid or escape being Charmed, Grappled, Paralyzed or Restrained.</p><p><strong>Every Door Open ◆◆:</strong> Once per Long Rest, every lock, shackle and cage within 12 Spaces of you opens. This doesn't work on those protected by magic of 6th level or higher.</p>",
+   "source_of_inspiration": "<p><strong><em>No Masters.</em></strong> You gain Inspiration when you set someone free, or refuse an order that you could have been rewarded for obeying.</p><p><em>Open a cell on your way out, turn down a place at court, help a servant slip away, tell a powerful person no to their face.</em></p>"
+  }
+ },
+ {
+  "e": "Destiny",
+  "data": {
+   "id": "7bbff7f3456560c9012b2382",
+   "name": "War",
+   "inspiration_feature": "<p><strong><em>Battle Cry ◆.</em></strong></p><p><strong>Cost:</strong> Your Inspiration</p><p><strong>Target:</strong> You and up to five allies within 12 Spaces who can hear you</p><p><strong>Effect:</strong> Each of you gains Temporary Hit Points equal to your level, and an Expertise Die on your first attack roll before the end of your next turn.</p>",
+   "fulfillment_feature": "<p><strong><em>Veteran of Every War.</em></strong> Your name is enough to make soldiers stand straighter. Your Prestige goes up by 2.</p><p><strong>Ready:</strong> You can't be Surprised while you are conscious, and you have Advantage on Initiative.</p><p><strong>Keep going:</strong> Once per Long Rest, when you drop an enemy to 0 Hit Points on your turn, you gain ◆◆ to spend that turn.</p>",
+   "source_of_inspiration": "<p><strong><em>First Into the Breach.</em></strong> You gain Inspiration when you face a dangerous fight that you could have avoided, or when you lead others through one and bring them all back.</p><p><em>Charge a stronger enemy to give others time, accept a duel, train villagers and win with them, hold a gate that everybody else has given up.</em></p>"
+  }
+ },
+ {
+  "e": "Destiny",
+  "data": {
+   "id": "38171d5dc6bed04ef0168cde",
+   "name": "Family",
+   "inspiration_feature": "<p><strong><em>I've Got You (no AP).</em></strong> When an ally within 12 Spaces that you can see fails an ability check or a save, spend your Inspiration. The ally rolls it again and adds your Proficiency Bonus to the new roll. They use the higher result.</p>",
+   "fulfillment_feature": "<p><strong><em>Head of the Table.</em></strong> Choose up to five creatures that you think of as family. You can change your choices at the end of a Long Rest.</p><p><strong>Around the table:</strong> When you finish a Long Rest with at least one of them, each of you loses 1 extra Fatigue or Strife. You also gain Temporary Hit Points equal to your level, which last until your next Long Rest.</p><p><strong>Not today:</strong> Once per Long Rest, when one of them fails a death save, you can turn it into a success, no matter how far away you are.</p>",
+   "source_of_inspiration": "<p><strong><em>For My Own.</em></strong> You gain Inspiration when you put a member of your family, by blood or by choice, ahead of something you want for yourself.</p><p><em>Send home the gold you were saving, take the blame for a younger brother, make peace between two people who won't speak, miss your chance at glory to keep a promise.</em></p>"
+  }
+ }
+]

@@ -93,7 +93,7 @@ You don't count ordinary arrows and bolts. See Supply.
 | Hand-mounted | You can climb and hold a ladder with it, and you have Advantage on saves against being Disarmed. That hand can't do delicate work or cast |
 | Heavy | Small creatures have Disadvantage with it. You can't use it with a second weapon |
 | Light | Good in your other hand. See Two weapons in Attacks and Maneuvers |
-| Loading | After a shot, spend {1} to reload before the next |
+| Loading | After a shot, spend {1} to reload before the next. With a crossbow, the first reload each turn costs no AP |
 | Mounted | It deals the damage in brackets while you ride |
 | Parrying | Once each round, add an Expertise Die to your AC against one melee attack you can see. Not with a shield, and not if you're Restrained, Paralyzed or Stunned |
 | Range | How many Spaces you can shoot. Up to twice as far with Disadvantage, but never past 20 |

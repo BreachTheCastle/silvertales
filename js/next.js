@@ -120,7 +120,7 @@ window.stNext = {
     return Object.keys(nxt).length ? { ...o, nxt } : o;
   },
   fresh: () => active() ? { nx: 1 } : {},          // a new entry is written in these rules already
-  extra: async E => { if (!on) return []; const d = await load(); return E === "Rule" ? d.rules : /^(Spell|Feat|PsionicPower|MartialKnack)$/.test(E) && d.has[E] ? (await kind(d, E), Object.values(d.entries[E])) : []; }, noAP, hidden: async () => on ? (await load()).gone : new Set(), conv, coins,
+  noAP, conv, coins,
   /* for the character pages, which show the new text beside the saved one: { Kind: { id: entry } }, plus class kinds and ready-made origins */
   async entries(E) { const d = await load(); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles }; },
   async broad() { const d = await load(); await fresh(d, "Heritage"); return d.fresh; },

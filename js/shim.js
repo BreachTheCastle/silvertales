@@ -157,7 +157,8 @@ const rpcAnon = (fn, args) => http("/rest/v1/rpc/" + fn, { method: "POST", body:
 const hid = new Map();                         // full text of locked entries, owner only
 const hidden = async E => { if (!await isOwner()) return new Map(); if (!hid.has(E)) hid.set(E, rpc("hidden_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { hid.delete(E); throw e; })); return hid.get(E); };
 const fri = new Map();                         // friends-only entries: the database gives them to the owner and approved accounts only
-window.__stNewer = async E => [...await overlay(E, []), ...window.stNext ? await stNext.extra(E) : []];        // for the quick lookup: edits newer than the files, and friends-only entries for those allowed
+/* for the search at the top: what the files don't have yet. Entries edited since, and friends-only ones for those allowed, as the site shows them, and the ids of entries taken away */
+window.__stNewer = async E => { const l = await overlay(E, []), shut = r => r.is_locked && !r.description, a = l.filter(r => !shut(r)), o = (await edits() || new Map()).get(E) || new Map(); return { rows: window.stNext ? await Promise.all(a.map(r => stNext.one(E, r.id, r))) : a, gone: [...[...o].filter(x => !x[1]).map(x => x[0]), ...l.filter(shut).map(r => r.id)] }; };
 const friends = async E => {
   let m = null; try { m = ses && await who(); } catch {} if (!m || !(m.friend || m.role === "owner")) return new Map();
   if (!fri.has(E)) fri.set(E, rpc("friends_list", { p_e: E }).then(a => new Map(a.map(r => [r.id, r]))).catch(e => { fri.delete(E); console.warn("Friends-only entries not loaded:", e.message); return new Map(); }));

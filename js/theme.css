@@ -398,3 +398,4 @@ html:not([data-edit]) main .game-term-hover{color:inherit!important;font-weight:
 /* js/easy.js: what a Condition does, under the effect that gives it; and names above their text in lists with long points */
 html:not([data-edit]) .ez-note{display:block;width:fit-content;margin:6px 0 2px;padding:3px 10px;border-left:3px solid #d9ccf3;font-size:.92em;line-height:1.5;color:#55506a}
 html:not([data-edit]) li[data-tall]>:is(strong,b):first-child,html:not([data-edit]) li[data-tall]>p:first-child>:is(strong,b):first-child{display:block;margin-bottom:2px}
+#st-lkl mark{background:#e9defd;color:var(--st-ink);border-radius:3px;padding:0 2px}#st-lkl button{display:block;width:100%;padding:12px;border-radius:10px;font-weight:650;color:var(--st-brand)}#st-lkl button[aria-selected=true]{background:#f3eeff}

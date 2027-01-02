@@ -1,5 +1,5 @@
 __pycache__/
 node_modules/
 *.txt
-d/lookup.json
+d/lookup*.json
 !next/*.txt

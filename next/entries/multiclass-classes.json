@@ -12,7 +12,7 @@
   "data": {
    "id": "699bbb18e03fd911eaafd258",
    "name": "Scholar",
-   "multiclass_rules": "You gain proficiency with light armor, simple weapons, and one skill from the classes skill list. You don't gain the bonus feat from Scholar's Studies at 1st level; you gain it when you reach 3rd level in this class instead."
+   "multiclass_rules": "You gain proficiency with light armor, simple weapons, and one skill from the class's skill list. You don't gain the bonus feat from Scholar's Studies at 1st level; you gain it when you reach 3rd level in this class instead."
   }
  },
  {
@@ -36,7 +36,7 @@
   "data": {
    "id": "699f644fdabdc402c8ba2f54",
    "name": "Keeper",
-   "multiclass_rules": "You gain proficiency in Arcana and its forbidden knowledge skill specialty. Track your keeper Mana separately from Mana or Exertion granted by any other class: they can only be spent on relics, keeper maneuvers, and keeper features, and features that restore another class's points don't restore them."
+   "multiclass_rules": "You gain proficiency in Arcana and its forbidden knowledge skill specialty. Keep your keeper Mana apart from the Mana and Exertion of your other classes. You can spend it only on relics, keeper maneuvers and keeper features, and features that restore another class's points don't restore it."
   }
  },
  {
@@ -44,7 +44,7 @@
   "data": {
    "id": "699f64f5accf97765cef7d63",
    "name": "Inquisitor",
-   "multiclass_rules": "You gain proficiency in both the Religion and Insight skills. Two thirds of your inquisitor levels (rounded down) count towards your Mana on the Multiclass Spellcaster table."
+   "multiclass_rules": "You gain proficiency in both the Religion and Insight skills. Your Mana from this class is half your inquisitor level + 2. Add it to the Mana of your other classes, but keep only one of the bonuses."
   }
  },
  {
@@ -52,7 +52,7 @@
   "data": {
    "id": "699f6755db68be47bea2607c",
    "name": "Gambler",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into gambler grants the following proficiencies: light armor, simple weapons, one-handed martial weapons with the Parrying quality.</p><h2>Multiclassing into Marshal</h2><p>If you multiclass into marshal, you can add together your gambler and marshal levels to determine how many followers you gain, and to the healing of your rallying surge.</p><h2>Multiclassing into Rogue</h2><p>If you multiclass into rogue, you may immediately gain two Mist and Shade combat maneuvers of your choice.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into gambler grants the following proficiencies: light armor, simple weapons, one-handed martial weapons with the parrying property.</p><h2>Multiclassing into Marshal</h2><p>If you multiclass into marshal, you can add together your gambler and marshal levels to determine how many followers you gain, and to the healing of your rallying surge.</p><h2>Multiclassing into Rogue</h2><p>If you multiclass into rogue, you may immediately gain two Mist and Shade combat maneuvers of your choice.</p>"
   }
  },
  {
@@ -60,7 +60,7 @@
   "data": {
    "id": "699f6885c4b17b0d209e85db",
    "name": "Dirgesinger",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into dirgesinger grants the following proficiencies: hand crossbows, longswords, rapiers, shortswords. You also learn one skill of your choice and gain proficiency in your voice as a musical instrument.</p><h2>Multiclassing into Bard</h2><p>Combine your total bard and dirgesinger levels when determining the number of spells you know and the highest level of spell you may learn, using the bard Spellcasting chart. You can use Intelligence as your bardic spellcasting ability.</p><p>You gain inspiration dice as a separate pool from your Chant dice. Inspiration dice fuel battle hymns; Chant dice fuel battle dirges. However, you combine your total bard and dirgesinger levels when determining the number of battle dirges and battle hymns you know; whenever you would learn a new battle hymn, you can choose a battle dirge instead. You may have a battle hymn and a battle dirge active simultaneously, even though both require Concentration.</p><p>Features that modify your battle hymns and battle dirges don't modify the other unless the feature explicitly states otherwise.</p><h2>Multiclassing into Warlock</h2><p>Combine your total warlock and dirgesinger levels for Extra Blast.</p><p>Combine your total warlock and dirgesinger levels when determining how many spells you know, how many Mana you have, the level of spell you can learn, and how many cantrips you know, using the bard Spellcasting table. You never gain Mana of 6th level or higher in this way, and gaining warlock levels doesn't grant you Mana. You still only learn spells from the warlock spell list when taking warlock levels.</p><p>Combine your total warlock and dirgesinger levels to meet level requirements for invocations.</p><p>At no action cost on your turn, you may convert Mana into Mana using the warlock Mana table. These Mana may not be converted back into Mana but may be used to power warlock features and invocations.</p><p>Invocations and features that cost Mana and end on a Short or Long Rest - if activated using Mana converted from Mana - last until a Long Rest instead. Invocations that refresh after spending a certain number of Mana can also refresh after spending Mana with a total Mana value equal to or greater than that feature.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into dirgesinger grants the following proficiencies: hand crossbows, longswords, rapiers, shortswords. You also learn one skill of your choice and gain proficiency in your voice as a musical instrument.</p><h2>Multiclassing into Bard</h2><p>Combine your total bard and dirgesinger levels when determining the number of spells you know and the highest level of spell you may learn, using the bard Spellcasting table. You can use Intelligence as your bardic spellcasting ability.</p><p>You gain inspiration dice as a separate pool from your Chant dice. Inspiration dice fuel battle hymns; Chant dice fuel battle dirges. However, you combine your total bard and dirgesinger levels when determining the number of battle dirges and battle hymns you know; whenever you would learn a new battle hymn, you can choose a battle dirge instead. You may have a battle hymn and a battle dirge active simultaneously, even though both require Concentration.</p><p>Features that modify your battle hymns and battle dirges don't modify the other unless the feature explicitly states otherwise.</p><h2>Multiclassing into Warlock</h2><p>Combine your total warlock and dirgesinger levels for Extra Blast, for how many cantrips and spells you know, and for the highest level of spell you can cast, using the bard Spellcasting table. This never gives you spells of 6th level or higher. When you take a warlock level, you still learn spells from the warlock spell list only.</p><p>Combine both levels to meet the level requirements of invocations.</p><p>Your Mana from both classes is one pool. You can spend it on spells, warlock features and invocations.</p>"
   }
  },
  {
@@ -76,7 +76,7 @@
   "data": {
    "id": "699f6f0d9f13ea10ab9c8701",
    "name": "Leyline Master",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into leyline master grants the following proficiencies: light armor, simple weapons.</p><h2>Multiclassing into Druid</h2><p>If you multiclass into druid, you can add together your leyline master and druid levels for the purposes of determining which druid spells you get access to.</p><h2>Multiclassing into Wizard</h2><p>If you multiclass into wizard, you can add together your leyline master and wizard levels for the purposes of determining which wizard spells you get access to. Leyline master levels count fully when you determine your Mana on the Multiclass Spellcaster table.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into leyline master grants the following proficiencies: light armor, simple weapons.</p><h2>Multiclassing into Druid</h2><p>If you multiclass into druid, you can add together your leyline master and druid levels for the purposes of determining which druid spells you get access to.</p><h2>Multiclassing into Wizard</h2><p>If you multiclass into wizard, you can add together your leyline master and wizard levels for the purposes of determining which wizard spells you get access to.</p>"
   }
  },
  {
@@ -84,7 +84,7 @@
   "data": {
    "id": "699f6f719a9d5cf11cc8a2ad",
    "name": "Pious Protector",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into pious protector grants the following proficiencies: light armor, medium armor, shields, simple weapons, and one martial weapon of your choice.</p><h2>Multiclassing into Spellcasting Classes</h2><p>If you multiclass into a class that allows for spellcasting, you count three-fourths of your pious protector levels (rounded down, minimum value of 1) for the purposes of determining how many Mana you get.</p><h2>Multiclassing into Cleric</h2><p>If you multiclass into cleric, you can add together your pious protector and cleric levels for the purposes of determining which cleric spells you get access to.</p><h2>Multiclassing into Herald</h2><p>If you multiclass into herald, you can add together your Healing Pool and Lay on Hands pool and can use the points interchangeably with either feature.</p><p>In addition, if you use your Divine Smite and Strike of Judgment or Righteous Judgment abilities on the same melee attack, it deals an additional 1d8 Radiant damage.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into pious protector grants the following proficiencies: light armor, medium armor, shields, simple weapons, and one martial weapon of your choice.</p><h2>Multiclassing into Spellcasting Classes</h2><p>If you have another class that casts spells, add its Mana to half your pious protector level + 2, but keep only one of the bonuses.</p><h2>Multiclassing into Cleric</h2><p>If you multiclass into cleric, you can add together your pious protector and cleric levels for the purposes of determining which cleric spells you get access to.</p><h2>Multiclassing into Herald</h2><p>If you multiclass into herald, you can add together your Healing Pool and Lay on Hands pool and can use the points interchangeably with either feature.</p><p>In addition, if you use your Divine Smite and Strike of Judgment or Righteous Judgment abilities on the same melee attack, it deals an additional 1d8 Radiant damage.</p>"
   }
  },
  {
@@ -92,7 +92,7 @@
   "data": {
    "id": "699f701ff9bcf1237f39cf0d",
    "name": "Runespell Rager",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into runespell rager grants the following proficiencies: light armor, shields, simple weapons, martial weapons.</p><h2>Multiclassing into Berserker</h2><p>Rather than having two separate rage abilities, Rage and Runespell Rage combine in the following ways:</p><ul><li>Raging grants the benefits of the berserker Rage and the runespell rager Runespell Rage simultaneously, providing the better of two redundant features.</li><li>Add all runespell rager and berserker levels together and consult the Rages column of the Berserker class table to determine how many times per day this feature may be used.</li><li>You may combine your total runespell rager and berserker levels to determine whether you meet the prerequisites for optional berserker features with a level requirement.</li></ul><h2>Multiclassing into Warlock</h2><p>Combine your total runespell rager and warlock levels to determine the number of spells you know, Mana you have, and the spell level you can cast, using the Warlock class table. Your runespell rager spells are treated as warlock spells and vice versa for the purpose of class features.</p><p>Whenever you learn a new spell, you must learn spells from the runespell rager spell list if the spell is 4th level or lower.</p><p>You can cast and concentrate on spells learned through the Sixth Arcanum, Seventh Arcanum, Eighth Arcanum, and Penultimate Arcanum invocations while raging.</p><p>When you learn a new invocation, you combine your runespell rager and warlock levels to meet level prerequisites.</p><p>You don't gain Eldritch Blast. Instead, once a turn, after you Strike twice with your runescar weapon, you can Strike with it once more for no AP if your combined levels are at least 11, or twice more if they are at least 17. These take no penalty and don't count toward your Strikes. You may learn an Eldritch Blast of your choice by taking the Versatile Blast invocation.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into runespell rager grants the following proficiencies: light armor, shields, simple weapons, martial weapons.</p><h2>Multiclassing into Berserker</h2><p>Rather than having two separate rage abilities, Rage and Runespell Rage combine in the following ways:</p><ul><li>Raging grants the benefits of the berserker Rage and the runespell rager Runespell Rage simultaneously, providing the better of two redundant features.</li><li>Add all runespell rager and berserker levels together and use the Rages column of the Berserker table to see how often you can rage.</li><li>You may combine your total runespell rager and berserker levels to determine whether you meet the prerequisites for optional berserker features with a level requirement.</li></ul><h2>Multiclassing into Warlock</h2><p>Combine your total runespell rager and warlock levels to determine the number of spells you know and the spell level you can cast, using the Warlock class table. Your Mana from both classes is one pool. Your runespell rager spells are treated as warlock spells and vice versa for the purpose of class features.</p><p>Whenever you learn a new spell, you must learn spells from the runespell rager spell list if the spell is 4th level or lower.</p><p>You can cast and concentrate on spells learned through the Sixth Arcanum, Seventh Arcanum, Eighth Arcanum, and Penultimate Arcanum invocations while raging.</p><p>When you learn a new invocation, you combine your runespell rager and warlock levels to meet level prerequisites.</p><p>You don't gain Eldritch Blast. Instead, once a turn, after you Strike twice with your runescar weapon, you can Strike with it once more for no AP if your combined levels are at least 11, or twice more if they are at least 17. These take no penalty and don't count toward your Strikes. You may learn an Eldritch Blast of your choice by taking the Versatile Blast invocation.</p>"
   }
  },
  {
@@ -100,7 +100,7 @@
   "data": {
    "id": "699f708889f8f3d6ac54a826",
    "name": "Spellslinger",
-   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into spellslinger grants the following proficiencies: firearms.</p><h2>Multiclassing into Spellcasting Classes</h2><p>If you multiclass into a class that allows for spellcasting, you count three-fourths of your spellslinger levels (rounded down, minimum value of 1) for the purposes of determining how many Mana you get.</p><h2>Multiclassing into Ranger</h2><p>If you multiclass into ranger, you can use Charisma for any ranger ability that typically requires Wisdom.</p><h2>Multiclassing into Sorcerer</h2><p>If you multiclass into sorcerer, you can add together your spellslinger and sorcerer levels to determine the size of your Font of Magic feature.</p>"
+   "multiclass_rules": "<h2>Multiclassing Proficiencies</h2><p>Multiclassing into spellslinger grants the following proficiencies: firearms.</p><h2>Multiclassing into Spellcasting Classes</h2><p>Spellslinger levels give you no Mana. You can spend the Mana of another class on your spellslinger spells.</p><h2>Multiclassing into Ranger</h2><p>If you multiclass into ranger, you can use Charisma for any ranger ability that typically requires Wisdom.</p><h2>Multiclassing into Sorcerer</h2><p>If you multiclass into sorcerer, you can add together your spellslinger and sorcerer levels to determine the size of your Font of Magic feature.</p>"
   }
  },
  {
@@ -108,7 +108,7 @@
   "data": {
    "id": "69c9021aa516993bd2b9f120",
    "name": "Fire Lord",
-   "multiclass_rules": "When you multiclass into a fire lord, you become proficient in either Persuasion or Intimidation as well as in light and medium armor. The Fire Lord is a motif class with a maximum of eight levels, and it has no designated base classes, so you can take levels in any normal class at any time. Your fire lord Mana work as Pact Magic for the purpose of multiclassing: you can spend them on spells you know from other classes and spend Mana on fire lord spells. If you also have warlock levels, track the two pools of Mana separately."
+   "multiclass_rules": "When you multiclass into a fire lord, you become proficient in either Persuasion or Intimidation as well as in light and medium armor. The Fire Lord is a motif class with a maximum of eight levels, and it has no designated base classes, so you can take levels in any normal class at any time. Your Mana from all your classes is one pool, and you can spend it on spells from any of them."
   }
  },
  {
@@ -116,7 +116,7 @@
   "data": {
    "id": "69cc9de27a3efbd4dacf3797",
    "name": "Arcanist",
-   "multiclass_rules": "You gain no proficiencies. You add all your arcanist levels for the purposes of determining multiclass Mana."
+   "multiclass_rules": "You gain no proficiencies. Add your arcanist levels to those of your other full caster classes when you work out your Mana."
   }
  }
 ]

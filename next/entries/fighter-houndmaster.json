@@ -6,7 +6,7 @@
   "features": [
    {
     "name": "Hunting Companion",
-    "description": "<p>A dog or wolf fights at your side, and it understands you better than most people do.</p><ul><li><strong>Its stats:</strong> A wolf's, with your Proficiency Bonus added to its AC, attack rolls and damage rolls. You follow the rules of the <strong>Beast Friend</strong> ranger knack, except that your companion must be a dog or wolf.</li><li><strong>Tougher:</strong> When a fight starts, and when you finish a Short Rest or a Long Rest, it gains Temporary Hit Points equal to your fighter level × your Proficiency Bonus.</li><li><strong>Its turn:</strong> It acts on yours. It can Move once each turn for free.</li><li><strong>Order ◆:</strong> It makes one attack, or it uses Guard, Aid, Search or Hide. You can order one attack a turn. This isn't one of your Strikes.</li></ul>",
+    "description": "<p>A dog or <a href=\"/MonsterDetail?id=6a3dadbb8d5d0d7b7c9c1ff5\">wolf</a> fights at your side, and it understands you better than most people do.</p><ul><li><strong>Its stats:</strong> A wolf's, with your Proficiency Bonus added to its AC, attack rolls and damage rolls. You follow the rules of the <strong>Beast Friend</strong> ranger knack, except that your companion must be a dog or wolf.</li><li><strong>Tougher:</strong> When a fight starts, and when you finish a Short Rest or a Long Rest, it gains Temporary Hit Points equal to your fighter level × your Proficiency Bonus.</li><li><strong>Its turn:</strong> It acts on yours. It can Move once each turn for free.</li><li><strong>Order ◆:</strong> It makes one attack, or it uses Guard, Aid, Search or Hide. You can order one attack a turn. This isn't one of your Strikes.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],
@@ -46,7 +46,7 @@
    },
    {
     "name": "Superb Training",
-    "description": "<p>Your companion now uses the stats of a dire wolf. Choose whether it is Medium or Large.</p>",
+    "description": "<p>Your companion now uses the stats of a <a href=\"/MonsterDetail?id=6a3dad79058179d9c46c5ae6\">dire wolf</a>. Choose whether it is Medium or Large.</p>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

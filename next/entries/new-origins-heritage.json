@@ -126,7 +126,7 @@
       },
       {
        "name": "Corgi Rider",
-       "description": "<p><em>Everyone else rides horses. They are missing out.</em></p><p><strong>Faithful Corgi.</strong> You have a corgi that is strong enough to carry you. It uses the numbers of a Mastiff, and it obeys you in and out of fights. If it dies, another corgi finds you when you next take a Long Rest.</p><p><strong>Born Rider (no AP).</strong> Once each turn, you can get on or off your corgi without using movement. While you ride it, attacks that would hit it hit you instead, if you want them to.</p>",
+       "description": "<p><em>Everyone else rides horses. They are missing out.</em></p><p><strong>Faithful Corgi.</strong> You have a corgi that is strong enough to carry you. It uses the <a href=\"/MonsterDetail?id=6a3dadad5f4cbea5850b4009\">mastiff</a> stat block, and it obeys you in and out of fights. If it dies, another corgi finds you when you next take a Long Rest.</p><p><strong>Born Rider (no AP).</strong> Once each turn, you can get on or off your corgi without using movement. While you ride it, attacks that would hit it hit you instead, if you want them to.</p>",
        "prerequisites": ""
       }
      ]
@@ -734,7 +734,7 @@
      "traits": [
       {
        "name": "Run on Four Legs",
-       "description": "<p><em>You can still take the old shape.</em></p><p><strong>Wolf Shape ◆.</strong> You turn into a wolf. You use the numbers of a Wolf, but you keep your own Hit Points, your Intelligence, Wisdom and Charisma, and your Proficiency Bonus. Your AC is 10 + your Dexterity modifier, unless one of your features gives you a better AC without armor. Your equipment becomes part of your new shape and does nothing until you change back.</p><p><strong>How Long.</strong> You stay a wolf for 1 hour. You change back early if you spend ◆ or fall Unconscious. You can do this a number of times equal to your Proficiency Bonus (twice that number from 10th level). All uses return on a Long Rest, half on a Short Rest.</p><p><strong>Not Wild Shape.</strong> Features that improve Wild Shape don't work on this.</p>",
+       "description": "<p><em>You can still take the old shape.</em></p><p><strong>Wolf Shape ◆.</strong> You turn into a wolf. You use the <a href=\"/MonsterDetail?id=6a3dadbb8d5d0d7b7c9c1ff5\">wolf</a> stat block, but you keep your own Hit Points, your Intelligence, Wisdom and Charisma, and your Proficiency Bonus. Your AC is 10 + your Dexterity modifier, unless one of your features gives you a better AC without armor. Your equipment becomes part of your new shape and does nothing until you change back.</p><p><strong>How Long.</strong> You stay a wolf for 1 hour. You change back early if you spend ◆ or fall Unconscious. You can do this a number of times equal to your Proficiency Bonus (twice that number from 10th level). All uses return on a Long Rest, half on a Short Rest.</p><p><strong>Not Wild Shape.</strong> Features that improve Wild Shape don't work on this.</p>",
        "prerequisites": ""
       },
       {

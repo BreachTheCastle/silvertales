@@ -1,0 +1,73 @@
+[
+ {
+  "e": "Heritage",
+  "data": {
+   "id": "351c0baeeadd612869ecb8d9",
+   "name": "Gorgon",
+   "speed": "Your Speed is 6 Spaces.",
+   "traits": [
+    {
+     "name": "Living Hair",
+     "description": "<p>Your snakes watch what you don't. You gain an Expertise Die on Perception checks, and your passive Perception works as normal while you sleep.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Venom in the Veins",
+     "description": "<p>You resist Poison damage, and you gain an Expertise Die on saves against being Poisoned.</p>",
+     "is_prominent": false
+    },
+    {
+     "name": "Stony Stare",
+     "description": "<p><strong>Look at me.</strong> Spend ◆ to meet the eyes of one creature within 6 Spaces that can see you. It makes a Constitution save against a DC of 8 + your Proficiency Bonus + your Charisma modifier. On a failure, its legs turn to stone: its Speed is 0 until the end of its next turn.</p><p><strong>Limit.</strong> You can use this a number of times equal to your Proficiency Bonus. All uses return at a Long Rest.</p>",
+     "is_prominent": false
+    }
+   ],
+   "options": [
+    {
+     "name": "Gorgon Gifts",
+     "prerequisites": "",
+     "description": "<p>The snakes, the stare and the blood are all part of being a gorgon, but one of them is always the strongest. Choose one of the following gifts.</p>",
+     "traits": [
+      {
+       "name": "Crown of Vipers",
+       "description": "<p><em>Your snakes bite, and they enjoy it.</em></p><p><strong>Bite.</strong> Your unarmed Strikes can use your snakes. They deal 1d4 Piercing damage, plus your Strength or Dexterity modifier. You can use either one for the attack roll, and you don't need a free hand.</p><p><strong>Venom.</strong> Once each turn when you hit with your snakes, the target also takes 1d4 Poison damage. This becomes 2d4 at 5th level and 3d4 at 11th level.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Two Kinds of Blood",
+       "description": "<p><em>The old healers said that a gorgon's blood can kill on one side and cure on the other. They were right.</em></p><p><strong>The cure.</strong> At the end of a Long Rest, you can fill a vial with your healing blood. A creature that spends ◆ to drink it regains Hit Points equal to 1d8 + your level, and it stops being Poisoned.</p><p><strong>The poison.</strong> You can fill the vial with your deadly blood instead. You or an ally can spend ◆ to coat a weapon with it. The next hit with that weapon within 1 minute deals extra Poison damage equal to 1d8 + half your level.</p><p><strong>Limit.</strong> You can only have one vial at a time. It loses its power when you fill a new one.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Heavy Gaze",
+       "description": "<p><em>People feel you looking before they see you.</em></p><p><strong>Long look.</strong> The range of your Stony Stare becomes 12 Spaces.</p><p><strong>Cold grip.</strong> A creature that fails its save against your Stony Stare also has no Reaction until the end of its next turn. From 5th level, it takes Bludgeoning damage equal to your Proficiency Bonus as well.</p>",
+       "prerequisites": ""
+      }
+     ]
+    },
+    {
+     "name": "Gorgon Paragon",
+     "prerequisites": "",
+     "description": "<p>When you reach 10th level, choose one of the following paragon gifts.</p>",
+     "traits": [
+      {
+       "name": "Turn to Stone",
+       "description": "<p><strong>All the way.</strong> Once per Long Rest, when a creature fails its save against your Stony Stare, you can turn all of it to stone. It is Petrified for up to 1 minute.</p><p><strong>Breaking free.</strong> The creature repeats the save at the end of each of its turns, and the effect ends when it succeeds. It also ends if the creature takes any damage.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Golden Wings",
+       "description": "<p><em>The oldest gorgons had wings of bright gold. Now you do too.</em></p><p>You have a flying Speed of 6 Spaces while you aren't wearing heavy armor.</p>",
+       "prerequisites": ""
+      },
+      {
+       "name": "Hard as Marble",
+       "description": "<p>You can turn your own skin to stone for a moment. When you take Bludgeoning, Piercing or Slashing damage, you can use your Reaction ↺ to halve it. You can do this a number of times equal to your Proficiency Bonus. All uses return at a Long Rest.</p>",
+       "prerequisites": ""
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

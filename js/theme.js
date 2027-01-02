@@ -131,6 +131,8 @@ function sheet() {
 }
 
 /* ---------- rules words: point at (or tap) one to read what it means ---------- */
+/* Every word that explains itself is marked, every time it stands there: a tooltip nobody can see is no tooltip. What is painted
+   and what answers are the same words in the same places (AREA and NOTERM), so change both by changing those. */
 /* d/glossary.json is built from the site's own rule entries (tools/glossary.py). Words are only
    painted, never wrapped in new tags, so nothing here can end up in saved text. */
 const DETAIL = /Detail$/; let hits = new WeakMap(), words2 = null, terms = [], tip = null, tipOf = null, tipT = 0;
@@ -151,33 +153,31 @@ function joined(g) {
 terms2(); addEventListener("st_rules", () => { symbols(); terms2(); });
 function find(n) {
   const old = hits.get(n); if (old && old.d === n.data) return old.h; const h = [];
-  if (n.data.length > 3) for (const re of words2) for (const m of n.data.matchAll(re)) { const k = Object.keys(m.groups).find(k => m.groups[k] !== undefined); if (k) h.push({ a: m.index, b: m.index + m[0].length, g: +k.slice(1) }); }
+  if (n.data.length > 1) for (const re of words2) for (const m of n.data.matchAll(re)) { const k = Object.keys(m.groups).find(k => m.groups[k] !== undefined); if (k) h.push({ a: m.index, b: m.index + m[0].length, g: +k.slice(1) }); }
   if (n.data.length > 9) for (const j of joins) for (const m of n.data.matchAll(j.re)) { const a = m.index, b = a + m[0].length, gs = j.W.filter(w => w[0].test(m[0])).map(w => w[1]); if (gs.length < 2) continue; for (let i = h.length; i--;) if (h[i].a < b && h[i].b > a) h.splice(i, 1); h.push({ a, b, g: gs.join("+"), gs }); }
   h.sort((x, y) => x.a - y.a); hits.set(n, { d: n.data, h }); return h;
 }
-const NOTERM = "a,button,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
-const shown = (h, here) => (h.gs || [h.g]).map(i => terms[i]).filter(t => !here.includes(t.r));
-const EVERY = /^(?:AP|Action Points?|Spaces?|Hit Points?|Strikes?|Mana|Exertion|Advantage|Disadvantage|Reaction|Proficiency Bonus|Saving throw|Spell DC|Spell attack|Ability check|Critical Hit|Short Rest|Long Rest)$/i, deepest = e => { while (e.lastChild) e = e.lastChild; return e; };
-function glossary(p) {
-  if (!words2 || !paint) return; paint.clear(); if (!DETAIL.test(p) && p !== "CharacterSheet" && !document.querySelector("[data-terms]")) return;
-  /* each word is marked once in a feature or under a heading, and the ones in nearly every sentence once on the page; pointing at any of them still explains it */
-  const here = location.hash + location.search, page = new Set();
-  for (const box of $(p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : (panel ? ".stl-pane" : "main") + " :is([data-terms],.prose,.rule-content,[data-stat='3'],[data-needs])")) {
-    if (box.parentElement.closest(".prose,.rule-content") || editing(box) || box.closest("[contenteditable=true]")) continue;
-    const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : /^H[1-4]$/.test(n.nodeName) ? 1 : n.matches(NOTERM + ",.ez-note") ? 2 : 3 }); let seen = new Set();
-    for (let n; (n = w.nextNode());) if (n.nodeType === 1) { seen = new Set(); if (n.textContent) w.currentNode = deepest(n); } else for (const h of find(n)) {
-      const S = shown(h, here); if (S.length < 1) continue; const k = S.map(t => t.n).join("+"), in_ = EVERY.test(k) ? page : seen; if (in_.has(k)) continue; in_.add(k); const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r);
-    }
+const NOTERM = "a,button,nav,summary,script,style,[role=heading],[data-stname],.stl-bar,.stl-toc,#st-toc,#st-tip,.nx-c,h1,h2,h3,h4,input,textarea,select,label,svg,.game-term-hover,[contenteditable=true],.ql-editor,[role=button],[data-stopt]>p:first-child";
+const shown = (h, here) => (h.gs || [h.g]).map(i => terms[i]).filter(t => !t.r || !here.includes(t.r));
+/* an entry explains its words all over its page or panel; elsewhere only the parts that ask for it do */
+const AREA = p => panel ? "main .stl-pane" : DETAIL.test(p) ? "main" : p === "CharacterSheet" ? ".sheet-container .prose,[data-terms]" : "main [data-terms]";
+function glossary() {
+  if (!words2 || !paint) return; paint.clear(); const here = location.hash + location.search, seen = new Set();
+  for (const box of $(AREA(page()))) {
+    if (editing(box)) continue; const w = document.createTreeWalker(box, 5, { acceptNode: n => n.nodeType === 3 ? 1 : n.matches(NOTERM) ? 2 : 3 });
+    for (let n; (n = w.nextNode());) { if (seen.has(n)) continue; seen.add(n); for (const h of find(n)) if (shown(h, here).length) { const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); paint.add(r); } }
   }
 }
 function termAt(x, y, el) {
-  if (!words2 || !el || !el.closest || H.hasAttribute("data-edit") || !el.closest(".prose,.rule-content,[data-stat='3'],[data-needs],[data-terms]") || el.closest(NOTERM)) return null;
+  if (!words2 || !el || !el.closest || H.hasAttribute("data-edit") || !el.closest(AREA(page())) || el.closest(NOTERM)) return null;
   let n, o; if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (c) { n = c.offsetNode; o = c.offset; } } else if (document.caretRangeFromPoint) { const c = document.caretRangeFromPoint(x, y); if (c) { n = c.startContainer; o = c.startOffset; } }
   if (!n || n.nodeType !== 3) return null; const h = find(n).find(h => o >= h.a && o <= h.b); if (!h) return null;
   const gs = shown(h, location.hash + location.search); if (!gs.length) return null;
   const r = new Range(); r.setStart(n, h.a); r.setEnd(n, h.b); const b = [...r.getClientRects()].find(b => x >= b.left - 2 && x <= b.right + 2 && y >= b.top - 2 && y <= b.bottom + 2);
   return b ? { g: gs[0], gs, b, key: n.data.slice(h.a - 9, h.b + 9) + h.a } : null;
 }
+/* a fingertip is wider than a word: a tap just beside one counts */
+function nearTerm(e) { if (e.target.closest(NOTERM)) return null; for (const [x, y] of [[0, -9], [0, 9], [-10, 0], [10, 0]]) { const t = termAt(e.clientX + x, e.clientY + y, document.elementFromPoint(e.clientX + x, e.clientY + y)); if (t) return t; } return null; }
 function hideTip() { clearTimeout(tipT); if (tip) tip.hidden = true; tipOf = null; }
 function showTip(t) {
   if (tipOf === t.key) return; tipOf = t.key;
@@ -190,7 +190,7 @@ function showTip(t) {
     if (list && /^Level/.test(g.t[1])) { const p = document.createElement("p"); p.textContent = g.t[0]; d.append(p); }
     for (const s of list && d.querySelector("p") ? g.t.slice(1) : g.t) { const l = document.createElement(list ? "li" : "p"), m = /^(Level \d+:) (.*)/.exec(s); if (m) { const q = document.createElement("b"); q.textContent = m[1] + " "; l.append(q, m[2]); } else l.textContent = s; u.append(l); }
     if (list) d.append(u);
-    const a = document.createElement("a"); a.href = g.href || "#RuleDetail-" + g.r; a.textContent = g.go || "Read the full rule"; if (!g.go) a.setAttribute("aria-label", "Read the full rule: " + g.n); a.onclick = () => { window.__stJump = g.href ? null : { h: g.n, id: g.r, at: Date.now() }; setTimeout(hideTip, 0); }; d.append(a); tip.append(d);
+    if (!g.r && !g.href) { tip.append(d); continue; } const a = document.createElement("a"); a.href = g.href || "#RuleDetail-" + g.r; a.textContent = g.go || (g.href ? "Open the class" : "Read the full rule"); if (!g.go) a.setAttribute("aria-label", a.textContent + ": " + g.n); a.onclick = () => { window.__stJump = g.href ? null : { h: g.n, id: g.r, at: Date.now() }; setTimeout(hideTip, 0); }; d.append(a); tip.append(d);
   } tip.hidden = false; tip.scrollTop = 0;
   /* a panel that covers the page (a dialog) hides what lies outside it, so the explanation moves into it and above it */
   const over = [...document.querySelectorAll("dialog[open]")].pop() || document.body; if (tip.parentElement !== over) over.append(tip);
@@ -217,7 +217,7 @@ let mv = 0; document.addEventListener("pointermove", e => {
     if (t) { if (tipOf !== t.key) tipT = setTimeout(() => showTip(t), 140); } else if (tipOf) tipT = setTimeout(hideTip, 260);
   });
 }, { passive: true });
-document.addEventListener("click", e => { if (tip && tip.contains(e.target)) return; const y = e.target.closest && e.target.closest(".st-sym"); if (y) { tipOf = null; showTip(tipFor(y)); return; } const t = termAt(e.clientX, e.clientY, e.target); if (t && !String(getSelection())) { tipOf = null; showTip(t); } else hideTip(); });
+document.addEventListener("click", e => { if (tip && tip.contains(e.target)) return; const y = e.target.closest && e.target.closest(".st-sym"); if (y) { tipOf = null; showTip(tipFor(y)); return; } const t = termAt(e.clientX, e.clientY, e.target) || e.pointerType === "touch" && nearTerm(e); if (t && !String(getSelection())) { tipOf = null; showTip(t); } else hideTip(); });
 document.addEventListener("keydown", e => e.key === "Escape" && hideTip()); addEventListener("scroll", e => tipOf && !(tip && tip.contains(e.target)) && hideTip(), { passive: true, capture: true });
 
 /* ---------- which kinds of action a feature uses ---------- */
@@ -271,7 +271,7 @@ function run() {
   document.querySelectorAll("main .overflow-x-auto").forEach(e => { if (e.scrollWidth > e.clientWidth + 1 && !e.querySelector("a,button,input")) { set(e, "tabindex", "0"); set(e, "role", "region"); set(e, "aria-label", "Table, scrolls sideways"); } });
   if (p === "RuleDetail") { const n = document.querySelector("main .bg-card.shadow-xl .tracking-tight.font-semibold"); if (n) { set(n, "data-stname", ""); set(n, "role", "heading"); set(n, "aria-level", "1"); } }
   if (p === "CharacterSheet") sheet(); if (p === "MonsterDetail" || p === "SummonDetail") monster();
-  if (!H.hasAttribute("data-edit")) { panel = DETAIL.test(p) ? null : document.querySelector("main .stl-pane>.stl-entry[data-entry]"); const q = panel ? panel.dataset.entry : p; easy(q); chips(q); colours(); sections(q); toc(); panelToc(q); window.stLinks && stLinks(); glossary(q); jump(p); } else if (bar) toc();
+  if (!H.hasAttribute("data-edit")) { panel = DETAIL.test(p) ? null : document.querySelector("main .stl-pane>.stl-entry[data-entry]"); const q = panel ? panel.dataset.entry : p; easy(q); chips(q); colours(); sections(q); toc(); panelToc(q); window.stLinks && stLinks(); glossary(); jump(p); } else if (bar) toc();
 }
 let t = 0, last = 0;
 const soon = () => { if (t) return; t = setTimeout(() => { t = 0; last = Date.now(); try { run(); } catch (e) { console.error("look", e); } }, Date.now() - last > 400 ? 30 : 250); };

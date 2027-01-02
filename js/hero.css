@@ -120,4 +120,4 @@
 .hs-pipn{color:var(--so);font-weight:600;font-size:15px;white-space:nowrap}.hs-pipn b{font-size:18px;color:var(--in);font-variant-numeric:tabular-nums}
 @media(max-width:899px){.hs-pipr{justify-content:space-between;flex-wrap:wrap;gap:4px 5px}.hs-pipd{gap:4px}.hs-pipr .hs-pips button{width:8.6px;height:36px}.hs-pipr .hs-pips button::before{width:8px;height:8px;border-width:1.5px}.hs-pipb{gap:4px}.hs-pipb .hs-ib{width:33px;height:36px}.hs-pipf{width:100%;justify-content:space-between}.hs-pipf span{display:inline}}
 @media(max-width:380px){.hs-pipr .hs-pips button{width:7.2px}.hs-pipr .hs-pips button::before{width:7px;height:7px}.hs-pipn{font-size:14px}.hs-v small{font-size:12px}.hs-who h1{font-size:17px}}
-.hs:is([data-paper=grey],[data-paper=starfield],[data-paper=blueprint],[data-paper=forest]) ::highlight(st-term){background-color:transparent;text-decoration-color:#cdb8f7}
+.hs:is([data-paper=grey],[data-paper=starfield],[data-paper=blueprint],[data-paper=forest]) ::highlight(st-term){background-color:rgba(205,184,247,.16);text-decoration-color:#cdb8f7}

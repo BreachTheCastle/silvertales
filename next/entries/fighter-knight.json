@@ -59,7 +59,7 @@
    },
    {
     "name": "Additional Fighting Style",
-    "description": "<p>Choose another Fighting Style from this list: Battle Ready, Defense, Dueling, Great Weapon Fighting, Mounted Combatant, Protection, or Tireless Fighting.</p>",
+    "description": "<p>Choose another Fighting Style from this list: Battle Ready, Bulwark, Concussive Iron, Defense, Dueling, Flail Fighting, Great Weapon Fighting, Groundshaker, Immovable Object, Iron Swan, Mounted Combatant, Protection, Royal Games Veteran, Technical Fighting, or Tireless Fighting.</p>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

@@ -220,7 +220,7 @@
     "spell_ability_table_v2": null,
     "feature_connections": [],
     "name": "Fighting Style",
-    "description": "<p>You fight in a way that is yours. Choose one style. You can't take the same one twice.</p><p><strong>Good first picks:</strong> Archery, Defense, Dueling, Great Weapon Fighting.</p>",
+    "description": "<p>You fight in a way that is yours. Choose one style. You can't take the same one twice.</p>",
     "spell_ability_tables": [],
     "choices": [
      {
@@ -465,7 +465,7 @@
      },
      {
       "count": 1,
-      "name": "Two weapons",
+      "name": "Two-Weapon Fighting",
       "prerequisites": "",
       "description": "<p>When you fight with two weapons, add your ability modifier to the damage of the second one too.</p>"
      },

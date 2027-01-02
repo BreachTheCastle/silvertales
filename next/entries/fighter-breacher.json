@@ -6,7 +6,7 @@
   "features": [
    {
     "name": "Sword and Shot",
-    "description": "<p>You gain the Archery or Dueling Fighting Style, as well as the one you have.</p><ul><li><strong>Dueling:</strong> It works even with a one-handed firearm in your other hand.</li><li><strong>Sword and gun:</strong> While you hold a melee weapon, adjacent foes don't give you Disadvantage with a light caster or firearm. When you fight with two weapons, your second one can be a light caster or firearm.</li></ul>",
+    "description": "<p>You gain one more Fighting Style: Archery, Arsenal, Bayonetter, Crossbower, Dueling, Fencer, or Two-Weapon Fighting.</p><ul><li><strong>Dueling:</strong> It works even with a one-handed firearm in your other hand.</li><li><strong>Sword and gun:</strong> While you hold a melee weapon, adjacent foes don't give you Disadvantage with a light caster or firearm. When you fight with two weapons, your second one can be a light caster or firearm.</li></ul>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

@@ -57,7 +57,7 @@
       },
       {
        "name": "Borrowed Face",
-       "description": "<p>You can cast <em>alter self</em> on yourself as often as you like, for no Mana and without components, but only to look like a human or an elf. You always take the same human or elf shape, which you choose when you gain this gift.</p>",
+       "description": "<p>You can cast <em>alter self</em> on yourself as often as you like, for no Mana and without components, but only to look like a person of one Medium heritage, such as a human or an elf. You always take the same shape, which you choose when you gain this gift.</p>",
        "prerequisites": ""
       },
       {
@@ -241,7 +241,7 @@
    "traits": [
     {
      "name": "Two Shapes ◆◆",
-     "description": "<p>You change from your fox shape to your human shape or back. Your human shape always looks the same. Your numbers and your equipment stay as they are. You stay in a shape for as long as you like, and you return to your true shape if you die. You gain an Expertise Die on Deception checks to pass as human.</p>",
+     "description": "<p>You change from your fox shape to your other shape or back. The other shape is a person of any Medium heritage you like. For most foxfolk it is a human, so these rules call it your human shape. It always looks the same. Your numbers and your equipment stay as they are. You stay in a shape for as long as you like, and you return to your true shape if you die. You gain an Expertise Die on Deception checks to pass as that kind of person.</p>",
      "is_prominent": false
     },
     {
@@ -290,7 +290,7 @@
      "traits": [
       {
        "name": "Perfect Likeness",
-       "description": "<p>When you use Two Shapes, you can take the shape of any human you have met instead of your usual one. You gain an Expertise Die on Deception checks to pass as that person, even in front of people who know them.</p>",
+       "description": "<p>When you use Two Shapes, you can take the shape of any Medium humanoid you have met instead of your usual one. You gain an Expertise Die on Deception checks to pass as that person, even in front of people who know them.</p>",
        "prerequisites": ""
       },
       {
@@ -550,7 +550,7 @@
     },
     {
      "name": "Flammable",
-     "description": "<p>When you take Fire damage, you take extra Fire damage equal to your Proficiency Bonus.</p>",
+     "description": "<p>Every doll has something it can't stand. Choose Fire, or another type that suits what you're made of: Cold for porcelain that cracks, or Lightning for tin. When you take that damage, you take extra damage of the same type equal to your Proficiency Bonus.</p>",
      "is_prominent": false
     },
     {
@@ -563,7 +563,7 @@
     {
      "name": "Poppet Gifts",
      "prerequisites": "",
-     "description": "<p>What you're made of matters a great deal. Choose one of the following gifts.</p>",
+     "description": "<p>Choose one of the following gifts. What you're made of doesn't limit your choice.</p>",
      "traits": [
       {
        "name": "Stuffed",
@@ -604,7 +604,7 @@
       },
       {
        "name": "Fireproofed",
-       "description": "<p>Someone finally treated you with the right varnish. You lose the Flammable trait, and you resist Fire damage.</p>",
+       "description": "<p>Someone finally treated you with the right varnish. You lose the Flammable trait, and you resist the damage type you chose for it.</p>",
        "prerequisites": ""
       },
       {

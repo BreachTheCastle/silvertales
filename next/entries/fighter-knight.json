@@ -40,7 +40,7 @@
       "name": "Loyal to the Code",
       "count": 1,
       "prerequisites": "",
-      "description": "<p>You gain an Expertise Die on Persuasion checks. If you break your code, you gain 1 Strife and have Disadvantage on Persuasion checks for 7 days instead. Choose a code:</p><ul><li>I will never harm a creature that has surrendered.</li><li>I will never steal from a living soul.</li><li>I will never let a lie pass my lips.</li></ul>"
+      "description": "<p>You gain an Expertise Die on Persuasion checks. If you break your code, you lose this die until you finish a Long Rest. Choose a code, or write one of your own with your Narrator:</p><ul><li>I will never harm a creature that has surrendered.</li><li>I will never steal from a living soul.</li><li>I will never let a lie pass my lips.</li></ul>"
      }
     ],
     "levels": [

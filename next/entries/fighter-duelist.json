@@ -56,7 +56,7 @@
    },
    {
     "name": "Elusive",
-    "description": "<p>Your movement never triggers opportunity attacks. When you parry, the Expertise Die you add to AC is one step bigger.</p>",
+    "description": "<p>Your movement ignores Difficult Terrain and never triggers opportunity attacks. When you parry, the Expertise Die you add to AC is one step bigger.</p>",
     "notes": null,
     "spell_ability_table_v2": null,
     "choices": [],

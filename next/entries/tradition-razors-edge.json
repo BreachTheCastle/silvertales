@@ -55,7 +55,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>With a series of low steps and somersaults you expertly maneuver around opponents.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without triggering opportunity attacks from creatures you can see.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to 4 Spaces without being slowed by Difficult Terrain or triggering opportunity attacks from creatures you can see.</li></ul>",
     "is_stance": false,
     "ap": 1
    },

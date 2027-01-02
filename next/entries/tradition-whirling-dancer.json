@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "Reaction",
     "description": "<em>As your partner advances you dance back, keeping the range on your terms.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you moves closer to you.</li><li><strong>Effect:</strong> Make a Performance check. Move 1 Space away from it for every 5 points, without triggering opportunity attacks. If you are Fixated on it too, moving away still costs double.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you moves closer to you.</li><li><strong>Effect:</strong> Make a Performance check. Move 1 Space away from it for every 5 points, without triggering opportunity attacks or being slowed by Difficult Terrain. If you are Fixated on it too, moving away still costs double.</li><li><strong>Fixated:</strong> Moving away from the source costs double, and it has Disadvantage on Investigation and Perception checks about anything else.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },
@@ -99,7 +99,7 @@
     "exertion_cost": "1",
     "action_type": "2 AP",
     "description": "<em>Your partner may be far, but not far enough to escape your rhythm.</em>",
-    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Move up to 6 Spaces towards it without triggering opportunity attacks, then make two Strikes against it.</li></ul>",
+    "mechanics": "<ul><li><strong>Target:</strong> A creature Fixated on you.</li><li><strong>Effect:</strong> Move up to 6 Spaces towards it without triggering opportunity attacks or being slowed by Difficult Terrain, then make two Strikes against it.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -110,7 +110,7 @@
     "exertion_cost": "1",
     "action_type": "Reaction",
     "description": "<em>You're in control of this dance, and your injury is not in the steps.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you attacks you with a weapon.</li><li><strong>Effect:</strong> You have an Expertise Die to AC against it. If it misses, move up to 4 Spaces without triggering opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature Fixated on you attacks you with a weapon.</li><li><strong>Effect:</strong> You have an Expertise Die to AC against it. If it misses, move up to 4 Spaces without triggering opportunity attacks or being slowed by Difficult Terrain.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },
@@ -121,7 +121,7 @@
     "exertion_cost": "2",
     "action_type": "1 AP",
     "description": "<em>With twisting leaps and graceful kicks you dance through the air as if flying.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> You have a Fly Speed equal to your Speed while you are within 2 Spaces of something solid to kick off from. Other creatures' heads count. You fall if you end your turn in the air. You don't trigger opportunity attacks.</li><li><strong>The price:</strong> You gain 1 Fatigue for each minute you stay in this stance.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> You have a Fly Speed equal to your Speed while you are within 2 Spaces of something solid to kick off from. Other creatures' heads count. You fall if you end your turn in the air. You ignore Difficult Terrain and don't trigger opportunity attacks.</li><li><strong>The price:</strong> You gain 1 Fatigue for each minute you stay in this stance.</li></ul>",
     "is_stance": true,
     "ap": 1
    },

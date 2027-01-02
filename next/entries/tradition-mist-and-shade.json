@@ -165,7 +165,7 @@
     "exertion_cost": "3",
     "action_type": "Reaction",
     "description": "<em>You dart forward and snatch an item from a foe just as they start to use it.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within 3 Spaces draws or uses an item.</li><li><strong>Effect:</strong> Move next to it without triggering opportunity attacks.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Take the item, or choose the target it is used on.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature within 3 Spaces draws or uses an item.</li><li><strong>Effect:</strong> Move next to it without triggering opportunity attacks or being slowed by Difficult Terrain.</li><li><strong>Save:</strong> Wisdom.</li><li><strong>On a failure:</strong> Take the item, or choose the target it is used on.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    }

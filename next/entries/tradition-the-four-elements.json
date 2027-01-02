@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "1 AP",
     "description": "<em>You run with the four nations at your back.</em>",
-    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed. The bonus lasts until the end of your next turn.</li><li><strong>Water or Earth:</strong> your movement doesn't trigger opportunity attacks.</li><li><strong>Fire or Air:</strong> your Speed is 2 Spaces higher, and you jump 2 Spaces farther and higher. This counts for this Move too.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Move up to your Speed. The bonus lasts until the end of your next turn.</li><li><strong>Water or Earth:</strong> your movement ignores Difficult Terrain and doesn't trigger opportunity attacks.</li><li><strong>Fire or Air:</strong> your Speed is 2 Spaces higher, and you jump 2 Spaces farther and higher. This counts for this Move too.</li></ul>",
     "is_stance": false,
     "ap": 1
    },
@@ -111,7 +111,7 @@
     "action_type": "1 AP",
     "description": "<em>Channeling the elements you know into a powerful hybrid stance, you gain the following benefits based on your chosen element.</em>",
     "is_stance": true,
-    "mechanics": "<ul><li><strong>Effect:</strong> Choose an element when you enter this stance.</li><li><strong>Water:</strong> your unarmed strikes reach 2 Spaces farther.</li><li><strong>Earth:</strong> while you fight unarmed, a creature that fails a Strength or Dexterity save against your maneuvers or focus features also falls Prone.</li><li><strong>Fire:</strong> your Critical Hit range is 1 wider, to 17 at best.</li><li><strong>Air:</strong> your Moves don't trigger opportunity attacks, your Speed is 2 Spaces higher, and you jump 2 Spaces farther.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Choose an element when you enter this stance.</li><li><strong>Water:</strong> your unarmed strikes reach 2 Spaces farther.</li><li><strong>Earth:</strong> while you fight unarmed, a creature that fails a Strength or Dexterity save against your maneuvers or focus features also falls Prone.</li><li><strong>Fire:</strong> your Critical Hit range is 1 wider, to 17 at best.</li><li><strong>Air:</strong> your Moves ignore Difficult Terrain and don't trigger opportunity attacks, your Speed is 2 Spaces higher, and you jump 2 Spaces farther.</li></ul>",
     "ap": 1
    },
    {

@@ -44,7 +44,7 @@
     "exertion_cost": "1",
     "action_type": "Reaction",
     "description": "<em>Lashing out at your target gives you a moment to escape amongst concealing shadows.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee.</li><li><strong>Effect:</strong> Deal basic melee damage instead of your weapon's. Then move up to 3 Spaces without triggering opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You hit in melee.</li><li><strong>Effect:</strong> Deal basic melee damage instead of your weapon's. Then move up to 3 Spaces without triggering opportunity attacks or being slowed by Difficult Terrain.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

@@ -143,7 +143,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "<em>By rushing out of cover, you can briefly take your enemies by surprise.</em>",
-    "mechanics": "<ul><li><strong>Needs:</strong> You are in cover.</li><li><strong>Effect:</strong> Move up to 2 Spaces without triggering opportunity attacks and make two Strikes. While you are out of cover, your firearm attacks this turn have an Expertise Die.</li></ul>",
+    "mechanics": "<ul><li><strong>Needs:</strong> You are in cover.</li><li><strong>Effect:</strong> Move up to 2 Spaces without triggering opportunity attacks or being slowed by Difficult Terrain and make two Strikes. While you are out of cover, your firearm attacks this turn have an Expertise Die.</li></ul>",
     "is_stance": false,
     "ap": 2
    },

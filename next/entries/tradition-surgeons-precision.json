@@ -22,7 +22,7 @@
     "exertion_cost": "1",
     "action_type": "Reaction",
     "description": "<em>When another is wounded, disabled, or compromised, you are able to intervene more rapidly than most.</em>",
-    "mechanics": "<ul><li><strong>Trigger:</strong> You see an ally within 2 Spaces drop to 0 Hit Points or become Stunned or Paralyzed.</li><li><strong>Effect:</strong> Move into their Space without triggering opportunity attacks. While you stay, they have three-quarters cover, or total cover if you are bigger than them.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see an ally within 2 Spaces drop to 0 Hit Points or become Stunned or Paralyzed.</li><li><strong>Effect:</strong> Move into their Space without triggering opportunity attacks or being slowed by Difficult Terrain. While you stay, they have three-quarters cover, or total cover if you are bigger than them.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },
@@ -132,7 +132,7 @@
     "exertion_cost": "2",
     "action_type": "2 AP",
     "description": "",
-    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. In place of one or both, use a healing potion or medicine on an ally within your reach, with its full effect.</li><li><strong>Cover them:</strong> If you attack a creature next to that ally first, attacks against the ally have Disadvantage until the end of their next turn, or they can move without triggering opportunity attacks for that long. You choose.</li></ul>",
+    "mechanics": "<ul><li><strong>Effect:</strong> Make two Strikes. In place of one or both, use a healing potion or medicine on an ally within your reach, with its full effect.</li><li><strong>Cover them:</strong> If you attack a creature next to that ally first, attacks against the ally have Disadvantage until the end of their next turn, or they can move without triggering opportunity attacks or being slowed by Difficult Terrain for that long. You choose.</li></ul>",
     "is_stance": false,
     "ap": 2
    },
@@ -143,7 +143,7 @@
     "exertion_cost": "2",
     "action_type": "Reaction",
     "description": "",
-    "mechanics": "<ul><li><strong>Trigger:</strong> You see a creature drop to 0 Hit Points.</li><li><strong>Effect:</strong> Move up to half your Speed. If you end within 1 Space of it, move up to half your Speed again and drag it with you. None of this triggers opportunity attacks.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> You see a creature drop to 0 Hit Points.</li><li><strong>Effect:</strong> Move up to half your Speed. If you end within 1 Space of it, move up to half your Speed again and drag it with you. This ignores Difficult Terrain and doesn't trigger opportunity attacks.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

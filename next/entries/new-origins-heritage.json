@@ -214,7 +214,7 @@
      "traits": [
       {
        "name": "Shell Expert ↺",
-       "description": "<p>When a creature you can see hits you with a melee attack, you turn your shell into it. Add your Proficiency Bonus to your AC against that attack, which can make it miss. If it misses, you can move 1 Space without triggering opportunity attacks.</p>",
+       "description": "<p>When a creature you can see hits you with a melee attack, you turn your shell into it. Add your Proficiency Bonus to your AC against that attack, which can make it miss. If it misses, you can move 1 Space without triggering opportunity attacks or being slowed by Difficult Terrain.</p>",
        "prerequisites": ""
       },
       {

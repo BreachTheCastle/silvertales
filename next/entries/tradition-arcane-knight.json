@@ -55,7 +55,7 @@
     "exertion_cost": "2",
     "action_type": "Reaction",
     "description": "",
-    "mechanics": "<ul><li><strong>Trigger:</strong> A creature leaves your reach.</li><li><strong>Effect:</strong> Move up to 4 Spaces after it without triggering opportunity attacks, and Strike it if you reach it. Until the end of your next turn, your weapons can deal fire damage instead of their own type.</li></ul>",
+    "mechanics": "<ul><li><strong>Trigger:</strong> A creature leaves your reach.</li><li><strong>Effect:</strong> Move up to 4 Spaces after it without triggering opportunity attacks or being slowed by Difficult Terrain, and Strike it if you reach it. Until the end of your next turn, your weapons can deal fire damage instead of their own type.</li></ul>",
     "is_stance": false,
     "ap": "reaction"
    },

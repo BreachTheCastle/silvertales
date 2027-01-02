@@ -97,7 +97,7 @@ Guardian* | Guardians?(?= monster) | 15 | A monster that protects others. It has
 Defensive | defensive \((?:light|medium|heavy|any)\) | 17 | When you Guard with a shield of this size or lighter, you gain +3 AC in place of +2.
 Finesse | finesse | 17 | It works with features such as Sneak Attack. You can use Strength as well.
 Parrying | parrying(?! immunity) | 17 | Once each round, add an Expertise Die to your AC against one melee attack you can see.
-Loading | loading | 17 | After a shot, spend 1 AP to reload.
+Loading | loading | 17 | After a shot, spend 1 AP to reload. ~ With a crossbow, the first reload each turn costs no AP.
 Vicious | vicious | 17 | It gets a Critical Hit on a 19 or 20.
 Legendary Resistance | legendary resistances? | 15 | Older text: use the Boss rule. It can end an effect on itself by losing 10% of its Hit Points.
 Multiattack | multiattack | 15 | The whole routine costs the monster 2 AP. ~ One attack alone costs 1 AP, once a turn, and not on a turn it uses Multiattack.

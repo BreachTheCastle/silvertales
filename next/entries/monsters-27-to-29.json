@@ -1,0 +1,534 @@
+[
+ {
+  "e": "Monster",
+  "data": {
+   "id": "127427f901b226828cae0c1a",
+   "name": "Phoenix of the First Dawn",
+   "speed": "8 Spaces, fly 24 Spaces (hover)",
+   "senses": "truesight 24 Spaces, passive Perception 25",
+   "traits": [
+    {
+     "name": "Burning Wings",
+     "description": "<p>A creature that touches the phoenix, or hits it with a melee attack while within 1 Space of it, takes 14 (4d6) Fire damage.</p>"
+    },
+    {
+     "name": "Morning Always Comes",
+     "description": "<ul><li><strong>Effect:</strong> When the phoenix drops to 0 Hit Points, it bursts into flame and leaves an egg of black glass. At the next sunrise it returns with all its Hit Points.</li><li><strong>The way out:</strong> It is dead for good if the egg spends one whole day in magical darkness.</li></ul>"
+    },
+    {
+     "name": "Light of the First Day",
+     "description": "<p>The phoenix sheds Bright light for 24 Spaces. Magical darkness of 8th level or lower ends when the light touches it.</p>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>The phoenix has Advantage on saves against spells and magical effects.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>The phoenix attacks once with its beak and twice with its talons. It can use Falling Feathers in place of its beak attack.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Beak",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +17 to hit, reach 3 Spaces, one target.</li><li><strong>Hit:</strong> 31 (4d10 + 9) Piercing damage plus 14 (4d6) Fire damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Talons",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +17 to hit, reach 2 Spaces, one target.</li><li><strong>Hit:</strong> 27 (4d8 + 9) Slashing damage. If the target is a Huge or smaller creature, the phoenix can carry it along when it flies. The target is Grappled (escape DC 25). <em>Grappled: Speed 0, and Disadvantage on attacks against anyone except the grappler.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Falling Feathers",
+     "description": "<ul><li><strong>Effect:</strong> The phoenix shakes burning feathers over a point within 24 Spaces.</li><li><strong>Target:</strong> Each creature within 2 Spaces of that point.</li><li><strong>Save:</strong> DC 24 Dexterity.</li><li><strong>On a failure:</strong> It takes 28 (8d6) Fire damage.</li><li><strong>On a success:</strong> Half damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Break of Day (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> The phoenix opens its wings, and for a moment it is noon everywhere.</li><li><strong>Target:</strong> Each creature of its choice within 18 Spaces that can see it.</li><li><strong>Save:</strong> DC 25 Constitution.</li><li><strong>On a failure:</strong> It takes 55 (10d10) Fire damage and 55 (10d10) Radiant damage, and is Blinded until the end of its next turn. <em>Blinded: can't see. Disadvantage on its attacks, Advantage on attacks against it.</em></li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Tears",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 12 Spaces that has been honest with the phoenix drops to 0 Hit Points.</li><li><strong>Effect:</strong> The phoenix weeps. The creature regains 50 Hit Points.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1053 (54d20 + 486; bloodied 526)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of its turns, it can lose 105 Hit Points to end one Condition or effect on itself. Its flames burn lower.</li></ul><p>On each of its turns, it can also do these:</p><p><strong>Move ◆</strong></p><p>The phoenix flies up to half its flying Speed without provoking opportunity attacks.</p><p><strong>Talons ◆</strong></p><p>The phoenix makes one talons attack.</p><p><strong>Song of Embers ◆◆</strong></p><p>Each enemy within 12 Spaces that can hear the phoenix takes 22 (4d10) Fire damage, and it can't regain Hit Points until the start of the phoenix's next turn.</p>",
+   "combat": "<p>The phoenix stays in the air, where it can choose who to burn. It opens with Break of Day, then picks up the strongest fighter in its talons and carries them away from their friends. It shows mercy to anyone who puts down their weapon.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Fly above the heroes and use Break of Day on as many as you can."
+    ],
+    [
+     "After that",
+     "Use Break of Day again each time it recharges. Otherwise use Multiattack, and carry someone off. Spend the third AP on Move."
+    ],
+    [
+     "When it runs",
+     "Never. It has died before, and it doesn't mind."
+    ]
+   ],
+   "initiative_score": 17
+  }
+ },
+ {
+  "e": "Monster",
+  "data": {
+   "id": "cd56d995ccb57e76ab023e99",
+   "name": "The Pale Rider",
+   "speed": "16 Spaces, fly 16 Spaces (hover)",
+   "senses": "truesight 24 Spaces, passive Perception 25",
+   "traits": [
+    {
+     "name": "Breath of the Grave",
+     "description": "<p>Creatures within 6 Spaces of the rider can't regain Hit Points unless the rider allows it.</p>"
+    },
+    {
+     "name": "One Name Less",
+     "description": "<p>When the rider reduces a creature to 0 Hit Points, the rider regains 50 Hit Points.</p>"
+    },
+    {
+     "name": "No Door, No Wall",
+     "description": "<p>The rider can move through creatures and objects as if they were Difficult Terrain. It can't end its turn inside one.</p>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>The rider has Advantage on saves against spells and magical effects.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>The rider attacks twice with its scythe and once with its horse's hooves.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Scythe",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +17 to hit, reach 3 Spaces, one target.</li><li><strong>Hit:</strong> 30 (4d10 + 8) Slashing damage plus 18 (4d8) Necrotic damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Hooves",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +17 to hit, reach 1 Space, one target.</li><li><strong>Hit:</strong> 26 (4d8 + 8) Bludgeoning damage. If the target is a Large or smaller creature, it falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Ride Them Down (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> The rider moves up to its Speed in a straight line, through everyone in its way. This doesn't provoke opportunity attacks.</li><li><strong>Target:</strong> Each creature it passes through.</li><li><strong>Save:</strong> DC 25 Dexterity.</li><li><strong>On a failure:</strong> It takes 99 (18d10) Necrotic damage and falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Call the Name",
+     "description": "<ul><li><strong>Effect:</strong> The rider reads one name from its list. It has to be a creature within 24 Spaces.</li><li><strong>Target:</strong> The creature.</li><li><strong>Save:</strong> DC 25 Charisma.</li><li><strong>On a failure:</strong> It is marked until the end of the rider's next turn. While it is marked, each attack that hits it deals an extra 22 (4d10) Necrotic damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Not Your Time",
+     "description": "<ul><li><strong>Trigger:</strong> An ally of the rider drops to 0 Hit Points within 12 Spaces of it.</li><li><strong>Effect:</strong> The ally drops to 1 Hit Point instead, and can move up to its Speed.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1054 (68d12 + 612; bloodied 527)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of its turns, it can lose 105 Hit Points to end one Condition or effect on itself. A little of its shadow is left behind on the ground.</li></ul><p>On each of its turns, it can also do these:</p><p><strong>Ride On ◆</strong></p><p>The rider moves up to half its Speed without provoking opportunity attacks.</p><p><strong>Reap ◆◆</strong></p><p>The rider makes one scythe attack.</p><p><strong>Bell in the Distance ◆◆</strong></p><p>Each enemy within 12 Spaces that can hear the rider makes a DC 25 Wisdom save. On a failure, it is Frightened until the end of its next turn. <em>Frightened: while it can see the source, Disadvantage on D20 Tests, and it can't move closer.</em></p>",
+   "combat": "<p>The rider never stops moving. It rides through the whole group, turns, and calls the name of whoever fell Prone. It leaves people alone who run away, because they are on another page.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Use Ride Them Down through as many heroes as you can."
+    ],
+    [
+     "After that",
+     "Use Ride Them Down again each time it recharges. Otherwise use Multiattack on whoever is Prone. Spend the third AP on Ride On."
+    ],
+    [
+     "When it runs",
+     "When the person it came for is dead, or has beaten it at a game."
+    ]
+   ],
+   "initiative_score": 16
+  }
+ },
+ {
+  "e": "Monster",
+  "data": {
+   "id": "ba976e0236a232ab754d319a",
+   "name": "Surtr, the Last Fire",
+   "speed": "12 Spaces",
+   "senses": "darkvision 24 Spaces, passive Perception 23",
+   "traits": [
+    {
+     "name": "Burning Ground",
+     "description": "<p>The ground within 3 Spaces of Surtr is on fire. It is Difficult Terrain, and a creature other than a giant that starts its turn there takes 14 (4d6) Fire damage.</p>"
+    },
+    {
+     "name": "Fire Finds a Way",
+     "description": "<p>Surtr's Fire damage ignores resistance to fire. Creatures that are immune to fire take half damage from it instead of none.</p>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>Surtr has Advantage on saves against spells and magical effects.</p>"
+    },
+    {
+     "name": "Siege Monster",
+     "description": "<p>Surtr deals double damage to objects and structures.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>Surtr attacks twice with his sword and stomps once.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Sword of the Last Day",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +18 to hit, reach 4 Spaces, one target.</li><li><strong>Hit:</strong> 36 (4d12 + 10) Slashing damage plus 17 (5d6) Fire damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Stomp",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +18 to hit, reach 2 Spaces, one target.</li><li><strong>Hit:</strong> 28 (4d8 + 10) Bludgeoning damage. If the target is a Huge or smaller creature, it falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Hurl Mountain",
+     "description": "<ul><li><strong>Attack:</strong> Ranged, +18 to hit, range 48 Spaces, one target.</li><li><strong>Hit:</strong> 54 (8d10 + 10) Bludgeoning damage. Each other creature within 2 Spaces of the target takes 22 (4d10) Fire damage.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Burn It Down (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> Surtr sweeps his sword in front of him, and everything catches fire.</li><li><strong>Target:</strong> Each creature in a Cone 18.</li><li><strong>Save:</strong> DC 26 Dexterity.</li><li><strong>On a failure:</strong> It takes 110 (20d10) Fire damage and is burning. While it is burning, it takes 16 (3d10) Fire damage at the start of each of its turns. A creature next to it, or the creature itself, can use 1 AP to put out the fire.</li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Is That All?",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 4 Spaces hits Surtr with a melee attack.</li><li><strong>Effect:</strong> Surtr makes one stomp attack against it.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1066 (52d20 + 520; bloodied 533)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of his turns, he can lose 106 Hit Points to end one Condition or effect on himself. A plate of his armor glows white and drips to the ground.</li></ul><p>On each of his turns, he can also do these:</p><p><strong>Stride ◆</strong></p><p>Surtr moves up to half his Speed.</p><p><strong>Stomp ◆</strong></p><p>Surtr makes one stomp attack.</p><p><strong>Rain of Sparks ◆◆</strong></p><p>Surtr chooses up to three creatures within 24 Spaces. Each makes a DC 24 Dexterity save, and takes 27 (5d10) Fire damage on a failure.</p>",
+   "combat": "<p>Surtr walks straight at his goal and doesn't chase anyone who leaves the road. He uses Burn It Down whenever three or more enemies stand together, and throws mountains at anything that flies.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Use Burn It Down on as many heroes as you can."
+    ],
+    [
+     "After that",
+     "Use Burn It Down again each time it recharges. Otherwise use Multiattack on whoever stands in the road. Spend the third AP on Stomp."
+    ],
+    [
+     "When it runs",
+     "When someone proves to him that the world doesn't end today."
+    ]
+   ],
+   "initiative_score": 12
+  }
+ },
+ {
+  "e": "Monster",
+  "data": {
+   "id": "3c01f2efb2c9cb3c02e3d721",
+   "name": "Leviathan",
+   "speed": "4 Spaces, swim 24 Spaces",
+   "senses": "blindsight 24 Spaces, darkvision 60 Spaces, passive Perception 24",
+   "traits": [
+    {
+     "name": "Amphibious",
+     "description": "<p>The leviathan can breathe air and water.</p>"
+    },
+    {
+     "name": "Closed Scales",
+     "description": "<p>A critical hit against the leviathan from a weapon attack counts as a normal hit, unless the attacker is inside or underneath it.</p>"
+    },
+    {
+     "name": "Bring the Sea",
+     "description": "<ul><li><strong>Effect:</strong> The area within 12 Spaces of the leviathan floods to a depth of 1 Space. It is Difficult Terrain for creatures without a swimming Speed.</li><li><strong>Afterward:</strong> The water drains away an hour after the leviathan leaves.</li></ul>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>The leviathan has Advantage on saves against spells and magical effects.</p>"
+    },
+    {
+     "name": "Siege Monster",
+     "description": "<p>The leviathan deals double damage to objects and structures.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>The leviathan attacks once with its bite, once with its coils and once with its tail. It can use Swallow in place of its bite.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Bite",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +18 to hit, reach 4 Spaces, one target.</li><li><strong>Hit:</strong> 42 (5d12 + 10) Piercing damage. If the target is a Huge or smaller creature, it is Grappled (escape DC 26). The leviathan can hold one creature in its jaws. <em>Grappled: Speed 0, and Disadvantage on attacks against anyone except the grappler.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Coils",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +18 to hit, reach 4 Spaces, one target.</li><li><strong>Hit:</strong> 32 (5d8 + 10) Bludgeoning damage. If the target is a Huge or smaller creature, the leviathan can pull it up to 3 Spaces.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Tail",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +18 to hit, reach 6 Spaces, one target.</li><li><strong>Hit:</strong> 32 (5d8 + 10) Bludgeoning damage. If the target is a Huge or smaller creature, it is pushed 3 Spaces and falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Swallow",
+     "description": "<ul><li><strong>Target:</strong> A creature the leviathan holds in its jaws.</li><li><strong>Save:</strong> DC 26 Strength.</li><li><strong>On a failure:</strong> It is swallowed and no longer held. A swallowed creature is Blinded and Restrained, can't be hit from outside, and takes 42 (12d6) Acid damage at the start of each of the leviathan's turns. <em>Restrained: Speed 0, Disadvantage on attacks and Dexterity saves, and attacks against it have Advantage. Blinded: can't see. Disadvantage on its attacks, Advantage on attacks against it.</em></li><li><strong>Getting out:</strong> If creatures inside deal 60 or more damage to the leviathan in one turn, or if it dies, it spits out everyone it has swallowed.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Boiling Breath (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> The leviathan breathes out steam and boiling water.</li><li><strong>Target:</strong> Each creature in a Cone 24.</li><li><strong>Save:</strong> DC 26 Constitution.</li><li><strong>On a failure:</strong> It takes 55 (10d10) Fire damage and 55 (10d10) Bludgeoning damage, and is pushed 6 Spaces away.</li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Roll Over",
+     "description": "<ul><li><strong>Trigger:</strong> A creature that stands on or is climbing the leviathan damages it.</li><li><strong>Effect:</strong> The leviathan rolls. The creature makes a DC 26 Strength save. On a failure, it is thrown 6 Spaces and falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1066 (52d20 + 520; bloodied 533)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of its turns, it can lose 106 Hit Points to end one Condition or effect on itself. Some of its scales come loose and sink.</li></ul><p>On each of its turns, it can also do these:</p><p><strong>Swim ◆</strong></p><p>The leviathan moves up to half its Speed.</p><p><strong>Tail ◆</strong></p><p>The leviathan makes one tail attack.</p><p><strong>Whirlpool ◆◆</strong></p><p>The water around the leviathan turns. Each creature within 12 Spaces that isn't flying makes a DC 26 Strength save. On a failure, it is pulled up to 6 Spaces toward the leviathan.</p>",
+   "combat": "<p>The leviathan starts from below. It pulls enemies together with Whirlpool, breathes on them, and swallows whoever looks the most like food. It breaks ships before it bothers with sailors.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Come up from below and catch as many heroes as you can with Boiling Breath."
+    ],
+    [
+     "After that",
+     "Use Boiling Breath again each time it recharges. Otherwise use Multiattack, and swallow anyone it holds. Spend the third AP on Tail."
+    ],
+    [
+     "When it runs",
+     "When it has less than a quarter of its Hit Points, it sinks out of reach."
+    ]
+   ],
+   "initiative_score": 13
+  }
+ },
+ {
+  "e": "Monster",
+  "data": {
+   "id": "fe79c2a46c7325980a970023",
+   "name": "Typhon, Father of Monsters",
+   "speed": "12 Spaces, climb 12 Spaces, fly 12 Spaces",
+   "senses": "blindsight 12 Spaces, darkvision 24 Spaces, passive Perception 24",
+   "traits": [
+    {
+     "name": "A Hundred Heads",
+     "description": "<p>Typhon can't be surprised or flanked, and he has Advantage on saves against being Blinded, Deafened, Stunned, or knocked unconscious. <em>Stunned: 1 AP and no Reaction, and attacks against it have Advantage. Blinded: can't see. Disadvantage on its attacks, Advantage on attacks against it. Deafened: can't hear, and fails checks that need hearing.</em></p>"
+    },
+    {
+     "name": "Storm in Person",
+     "description": "<p>Strong wind blows within 12 Spaces of Typhon. Ranged weapon attacks made into or out of that area have Disadvantage, and it is Difficult Terrain for flying creatures.</p>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>Typhon has Advantage on saves against spells and magical effects.</p>"
+    },
+    {
+     "name": "Siege Monster",
+     "description": "<p>Typhon deals double damage to objects and structures.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>Typhon attacks twice with his fists and once with his snakes.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Fist",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +19 to hit, reach 4 Spaces, one target.</li><li><strong>Hit:</strong> 42 (5d12 + 10) Bludgeoning damage. If the target is a Huge or smaller creature, it is pushed 2 Spaces.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Snakes",
+     "description": "<ul><li><strong>Attack:</strong> Melee, +19 to hit, reach 6 Spaces, one target.</li><li><strong>Hit:</strong> 32 (5d8 + 10) Piercing damage plus 21 (6d6) Poison damage. The target is Poisoned until the end of its next turn. <em>Poisoned: Disadvantage on attacks and ability checks.</em></li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Eruption (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> The ground opens in up to three places within 60 Spaces, and fire and rock shoot up.</li><li><strong>Target:</strong> Each creature within 4 Spaces of one or more of these places.</li><li><strong>Save:</strong> DC 27 Dexterity.</li><li><strong>On a failure:</strong> It takes 60 (11d10) Fire damage and 60 (11d10) Bludgeoning damage, and falls Prone. <em>Prone: standing up costs 1 AP. Until then it has Disadvantage on Strikes, attacks from next to it have Advantage, and attacks from further away have Disadvantage.</em></li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "A Hundred Voices",
+     "description": "<ul><li><strong>Effect:</strong> All of Typhon's heads shout at the same time.</li><li><strong>Target:</strong> Each enemy within 24 Spaces that can hear him.</li><li><strong>Save:</strong> DC 25 Wisdom.</li><li><strong>On a failure:</strong> It is Frightened for 1 minute. It is also Deafened for as long as it is Frightened. <em>Frightened: while it can see the source, Disadvantage on D20 Tests, and it can't move closer. Deafened: can't hear, and fails checks that need hearing.</em></li><li><strong>On a success:</strong> It is immune to this for 24 hours.</li><li>A creature repeats the save at the end of each of its turns, ending the effect on itself on a success.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Snap",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 6 Spaces of Typhon casts a spell.</li><li><strong>Effect:</strong> Typhon makes one snakes attack against it. If it hits and the spell needs concentration, the creature makes the save to keep it with Disadvantage.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1107 (54d20 + 540; bloodied 553)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of his turns, he can lose 110 Hit Points to end one Condition or effect on himself. One of his heads goes quiet.</li></ul><p>On each of his turns, he can also do these:</p><p><strong>Slither ◆</strong></p><p>Typhon moves up to half his Speed.</p><p><strong>Snakes ◆</strong></p><p>Typhon makes one snakes attack.</p><p><strong>Call the Children ◆◆◆</strong></p><p>Once per day, up to two monsters of CR 8 or lower climb out of the earth within 12 Spaces of Typhon, such as a hydra or a chimera. They obey him, and they act right after him.</p>",
+   "combat": "<p>Typhon starts with a shout, and then breaks the ground under anyone who is still standing. He hates spellcasters, because they remind him of the gods. He talks the whole time, often to himself.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Use A Hundred Voices, then move toward the heroes."
+    ],
+    [
+     "After that",
+     "Use Eruption each time it is ready. Otherwise use Multiattack, with the fists on fighters and the snakes on spellcasters. Spend the third AP on Snakes."
+    ],
+    [
+     "When it runs",
+     "He doesn't. If he loses, he falls back under his mountain and waits."
+    ]
+   ],
+   "initiative_score": 14
+  }
+ },
+ {
+  "e": "Monster",
+  "data": {
+   "id": "843dd538925328bac5de4e79",
+   "name": "The Hungry Star",
+   "speed": "0 Spaces, fly 12 Spaces (hover)",
+   "senses": "blindsight 60 Spaces, passive Perception 27",
+   "traits": [
+    {
+     "name": "Everything Falls",
+     "description": "<p>At the start of each of its turns, the star pulls each creature within 12 Spaces that isn't holding on to something fixed up to 2 Spaces toward it.</p>"
+    },
+    {
+     "name": "The Edge",
+     "description": "<p>A creature that enters the star's space, or starts its turn there, takes 27 (5d10) Force damage.</p>"
+    },
+    {
+     "name": "Eater of Light",
+     "description": "<p>Within 24 Spaces of the star, Bright light becomes dim light. Spells of 3rd level or lower that target only the star have no effect on it.</p>"
+    },
+    {
+     "name": "Magic Resistance",
+     "description": "<p>The star has Advantage on saves against spells and magical effects.</p>"
+    }
+   ],
+   "actions": [
+    {
+     "name": "Multiattack",
+     "description": "<p>The star attacks three times with its tides. It can use Forget in place of one of these attacks.</p>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Tide",
+     "description": "<ul><li><strong>Attack:</strong> Ranged, +19 to hit, range 18 Spaces, one target.</li><li><strong>Hit:</strong> 41 (7d8 + 10) Force damage. The target is pulled up to 3 Spaces toward the star.</li></ul>",
+     "action_type": "action",
+     "is_attack": false
+    },
+    {
+     "name": "Forget",
+     "description": "<ul><li><strong>Effect:</strong> The star pulls at the mind of one creature within 24 Spaces.</li><li><strong>Target:</strong> The creature.</li><li><strong>Save:</strong> DC 27 Intelligence.</li><li><strong>On a failure:</strong> It takes 33 (6d10) Psychic damage and forgets one spell or combat maneuver it knows, chosen by the star, until it finishes a Long Rest.</li><li><strong>On a success:</strong> Half damage, and nothing else.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Fall In (Recharge 5–6)",
+     "description": "<ul><li><strong>Effect:</strong> For one moment, down is toward the star.</li><li><strong>Target:</strong> Each creature within 24 Spaces.</li><li><strong>Save:</strong> DC 27 Strength.</li><li><strong>On a failure:</strong> It takes 110 (20d10) Force damage and is pulled up to 12 Spaces toward the star.</li><li><strong>On a success:</strong> It takes half damage and isn't moved.</li></ul>",
+     "action_type": "action",
+     "is_attack": false,
+     "ap": 2
+    },
+    {
+     "name": "Swallow the Spell",
+     "description": "<ul><li><strong>Trigger:</strong> A creature within 12 Spaces casts a spell of 5th level or lower.</li><li><strong>Effect:</strong> The creature makes a DC 27 Charisma save. On a failure, the spell falls into the star and has no effect.</li></ul>",
+     "action_type": "reaction",
+     "ap": "reaction"
+    }
+   ],
+   "hit_points": "1107 (54d20 + 540; bloodied 553)",
+   "legendary_actions": "<ul><li><strong>Two turns a round:</strong> The Boss acts after the fastest heroes, and again after everyone else. The Boss has 3 AP and a Reaction each time.</li><li><strong>Shake It Off:</strong> At the end of each of its turns, it can lose 110 Hit Points to end one Condition or effect on itself. Something it ate long ago falls out, such as a tower, a ship or a small moon.</li></ul><p>On each of its turns, it can also do these:</p><p><strong>Drift ◆</strong></p><p>The star flies up to half its Speed.</p><p><strong>Tide ◆</strong></p><p>The star makes one tide attack.</p><p><strong>Collapse ◆◆</strong></p><p>The star becomes very small and very heavy. Each creature within 6 Spaces makes a DC 27 Constitution save. On a failure, it is Slowed until the end of its next turn. <em>Slowed: 1 fewer AP.</em></p>",
+   "combat": "<p>The star doesn't think of this as a fight. It pulls in whatever is closest and brightest, which is usually the person with the most magic. Creatures that hide, stand still or put out their lights can go unnoticed for a while.</p>",
+   "role": "Boss",
+   "guardian": true,
+   "routine": [
+    [
+     "First turn",
+     "Use Fall In on as many heroes as you can."
+    ],
+    [
+     "After that",
+     "Use Fall In again each time it recharges. Otherwise use Multiattack on whoever shines the brightest. Spend the third AP on Collapse."
+    ],
+    [
+     "When it runs",
+     "When someone speaks the name of a star it has eaten, it stops for a round. When it is beaten, it goes out."
+    ]
+   ],
+   "initiative_score": 15
+  }
+ }
+]

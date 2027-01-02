@@ -43,7 +43,7 @@ If you hold two weapons, neither is Heavy, and at least one is Light, your first
 - **Effect:** Strike it once, just before it leaves.
 - Moving at half Speed, teleporting and being pushed don't trigger it.
 
-These classes have it: Berserker, Fighter, Herald, Legionnaire, Marshal, Sentinel, Vanguard and Warcaster. Any monster whose job is to protect others can be a Guardian, which has one too.
+These classes have it: Berserker, Fighter, Herald, Armsman, Marshal, Sentinel, Vanguard and Warcaster. Any monster whose job is to protect others can be a Guardian, which has one too.
 
 ?> When everyone has opportunity attacks, nobody moves. Keeping them for the front line means a shield wall still works and everyone else can use the room.
 

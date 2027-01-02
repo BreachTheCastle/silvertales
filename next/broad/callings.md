@@ -222,7 +222,7 @@ good: armor, weapons and magic in the same turn.
 14 Battle Trance | You can use Flow as often as you like.
 
 # Marksman
-was: Adept:Focused Archer,Gun Dancer,Way of the Gun;Fighter:Sharpshooter,Breacher;Legionnaire:Gunner;Magus:Eldritch Archer;Marshal:Cannonade;Ranger:Fantastic Fletcher;Rogue:Throwing Ace;Warlock:Eldritch Gunslinger
+was: Adept:Focused Archer,Gun Dancer,Way of the Gun;Fighter:Sharpshooter,Breacher;Armsman:Gunner;Magus:Eldritch Archer;Marshal:Cannonade;Ranger:Fantastic Fletcher;Rogue:Throwing Ace;Warlock:Eldritch Gunslinger
 hook: You only need the one shot. You have plenty more, though.
 good: hitting from very far away, past anything in between.
 3 Steady Hands | You are proficient with all ranged and thrown weapons. You have no Disadvantage for a foe next to you. Your ranged attacks and spells ignore Half cover.
@@ -278,7 +278,7 @@ good: keeping friends alive and foes busy.
 14 Living Wall ◆◆ | Once per Long Rest, for 1 minute, each ally within 6 Spaces resists all damage.
 
 # Healer
-was: Bard:Soul Soother;Cleric:Healer;Esper:Chirurgeon;Inquisitor:Plague Doctor;Psion:Voidmender;Runewright:Medic;Savant:Frontline Physician;Scholar:Master Physician;Berserker:Hearthkeeper
+was: Bard:Soul Soother;Cleric:Healer;Esper:Chirurgeon;Inquisitor:Plague Doctor;Psion:Voidmender;Praxist:Medic;Savant:Frontline Physician;Scholar:Master Physician;Berserker:Hearthkeeper
 hook: Hold still. This is the part I'm good at.
 good: healing in the middle of a fight, with magic or without.
 3 Mend ◆ | You have a pool of d6s equal to your level + 2. Touch a creature, or choose one within 6 Spaces that hears you, and spend up to half your level (rounded up) in dice. It regains what you roll. Half the pool returns on a Short Rest, and all of it on a Long Rest.
@@ -291,7 +291,7 @@ good: healing in the middle of a fight, with magic or without.
 14 Too Soon ◆◆ | Once per Long Rest, a creature that died in the last minute returns with half its Hit Points.
 
 # Mask
-was: Adept:Field Agent;Bard:Mountebank,Whisperkeeper,Rumormonger;Cleric:Charlatan,Trickster Priest;Legionnaire:Operative;Marshal:Spymaster;Rogue:Masquerader,Courtier;Scout:Crown Spy,Scammer;Wizard:Confidence Mage,Street Magician,Court Magician
+was: Adept:Field Agent;Bard:Mountebank,Whisperkeeper,Rumormonger;Cleric:Charlatan,Trickster Priest;Armsman:Operative;Marshal:Spymaster;Rogue:Masquerader,Courtier;Scout:Crown Spy,Scammer;Wizard:Confidence Mage,Street Magician,Court Magician
 hook: They've all met you. None of them could describe you.
 good: lies, disguises and winning before the fight begins.
 3 New Face | You are proficient in Deception and with the disguise kit, or gain an Expertise Die on both if you already are. You can become someone else in 1 minute. A face you have studied for an hour is good enough to fool their friends.
@@ -302,7 +302,7 @@ good: lies, disguises and winning before the fight begins.
 14 You Were Never Here | Once per Long Rest, after a scene, everyone who saw you remembers someone else.
 
 # Hunter
-was: Berserker:Troll Slayer;Fighter:Militarist;Herald:Adjudicator,Vindicator;Inquisitor:Witch Hunter;Legionnaire:Bounty Hunter;Ranger:Fugitive Hunter,Monster Hunter,Hunter;Shamanist:Demon Hunter;Slayer:Eradicator,Terminator;Spiritualist:Ghost Hunter
+was: Berserker:Troll Slayer;Fighter:Militarist;Herald:Adjudicator,Vindicator;Inquisitor:Witch Hunter;Armsman:Bounty Hunter;Ranger:Fugitive Hunter,Monster Hunter,Hunter;Shamanist:Demon Hunter;Slayer:Eradicator,Terminator;Spiritualist:Ghost Hunter
 hook: It has a weakness. They all do. You wrote it down.
 good: finding one thing, learning about it and killing it.
 3 Mark ◆ | Choose a creature you can see, or whose tracks or belongings you have. Until you Mark another, you know its direction within a mile. Once a turn when you hit it, deal 1d8 extra damage. This is 2d6 from 9th level.
@@ -316,7 +316,7 @@ good: finding one thing, learning about it and killing it.
 14 The End of the Hunt | When a creature you Marked has 50 Hit Points or fewer and you hit it, it drops to 0.
 
 # Delver
-was: Artificer:Bombardier;Cleric:Labyrinth Priest;Fighter:Dungeoneer,Gadgeteer;Keeper:Relic Seeker;Legionnaire:Sapper;Rogue:Trapsmith,Contriver;Savant:Archaeologist,Trap Warden;Scholar:Tomb Scholar;Wizard:Antiquarian;Ranger:Wayfinder
+was: Artificer:Bombardier;Cleric:Labyrinth Priest;Fighter:Dungeoneer,Gadgeteer;Keeper:Relic Seeker;Armsman:Sapper;Rogue:Trapsmith,Contriver;Savant:Archaeologist,Trap Warden;Scholar:Tomb Scholar;Wizard:Antiquarian;Ranger:Wayfinder
 hook: Old doors, older traps, and a bag with the right thing in it.
 good: traps, ruins, bombs and being prepared.
 3 Dungeon Sense | You gain an Expertise Die on checks to find or disarm traps and secret doors, and on saves against traps. You are proficient with thieves' tools.

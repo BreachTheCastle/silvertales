@@ -13,10 +13,13 @@ const NAMES = { ...ABN, prof: "Proficiency bonus", "8": "Base", "10": "Base" };
 /* a commoner's 8th level doesn't count against character level (Common No More) */
 const freeLevel = (s, lv) => lv > 8 && list(s.classes_list).some(c => c && /^commoner$/i.test(String(c.name || "").trim()) && parseInt(c.level) >= 8) ? 1 : 0;
 export const level = (s, char) => { const n = list(s.classes_list).reduce((n, c) => n + (parseInt(c.level) || 0), 0); return n - freeLevel(s, n) || num(s.total_level) || (char && num(char.level)) || 1; };
+/* classes and a culture that got a new name: characters saved before still carry the old one */
+const RENAMED = { runewright: "Praxist", legionnaire: "Armsman", starwright: "Starcaller", "runewright enclave": "Praxist Enclave" };
+export const nameNow = n => RENAMED[String(n ?? "").trim().toLowerCase()] || n;
 let POWER = {}, LITTLE = new Set();
 export const powers = (classes, little) => { LITTLE = new Set(list(little).map(n => String(n).trim().toLowerCase())); POWER = Object.fromEntries(list(classes).filter(c => c.power).map(c => [String(c.name).trim().toLowerCase(), { half: "half_caster" }[c.power] || c.power])); };
 export function vars(s, char) {
-  const v = { level: level(s, char), prof: num(s.proficiency_bonus), warrior: 0, caster: 0, half_caster: 0, little: 0 }; for (const c of list(s.classes_list)) { const r = POWER[String(c && c.name || "").trim().toLowerCase()]; if (r in v) v[r] += parseInt(c.level) || 0; if (r !== "caster" && r !== "half_caster" && LITTLE.has(String(c && c.subclass || "").trim().toLowerCase())) v.little += parseInt(c.level) || 0; }
+  const v = { level: level(s, char), prof: num(s.proficiency_bonus), warrior: 0, caster: 0, half_caster: 0, little: 0 }; for (const c of list(s.classes_list)) { const r = POWER[String(nameNow(c && c.name) || "").trim().toLowerCase()]; if (r in v) v[r] += parseInt(c.level) || 0; if (r !== "caster" && r !== "half_caster" && LITTLE.has(String(c && c.subclass || "").trim().toLowerCase())) v.little += parseInt(c.level) || 0; }
   for (const a of AB) { v[a] = num(s[a + "_mod"]); v[a + "_score"] = num(s[a + "_score"]); }
   return v;
 }

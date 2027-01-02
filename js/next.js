@@ -124,8 +124,10 @@ window.stNext = {
   /* for the character pages, which show the new text beside the saved one: { Kind: { id: entry } }, plus class kinds and ready-made origins */
   async entries(E) { const d = await load(); await Promise.all(E.flatMap(k => [kind(d, k), own(d, k)])); return { entries: Object.fromEntries(E.map(k => [k, { ...d.entries[k], ...d.fr[k] }])), power: d.power, bundles: d.bundles }; },
   async broad() { const d = await load(); await fresh(d, "Heritage"); return d.fresh; },
+  /* the attacks a monster has only inside its Multiattack: one of them can be made alone for 1 AP */
+  lone(m) { const a = Array.isArray(m.actions) ? m.actions : [], many = x => /^multiattack/i.test(x.name || ""); return a.some(many) ? a.filter(x => !many(x) && x.ap == null && /<strong>Attack:|to hit/.test(x.description || "")).map(x => x.name.replace(/\s*\([^)]*\)\s*$/, "").trim()).filter((n, i, l) => n && l.indexOf(n) === i) : []; },
   /* role and routine at the top of a monster */
-  top(m) { const e = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); if (!m.nx || !m.role) return ""; return `<div class="nx-role"><p><b>${e(m.role)}</b>${m.guardian ? " <span>Has opportunity attacks ↺</span>" : ""}${m.initiative_score ? ` <span>Initiative score ${e(m.initiative_score)}</span>` : ""}</p>${Array.isArray(m.routine) && m.routine.length ? "<dl>" + m.routine.map(([k, v]) => `<div><dt>${e(k)}</dt><dd>${v}</dd></div>`).join("") + "</dl>" : ""}</div>`; }
+  top(m) { const e = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); if (!m.nx || !m.role) return ""; const L = this.lone(m), one = L.length ? [["One attack", `1 AP: ${e(L.length > 1 ? L.slice(0, -1).join(", ") + " or " + L[L.length - 1] : L[0])}. Once a turn, and not on a turn it uses Multiattack.`]] : [], rows = [...(Array.isArray(m.routine) ? m.routine : []), ...one]; return `<div class="nx-role"><p><b>${e(m.role)}</b>${m.guardian ? " <span>Has opportunity attacks ↺</span>" : ""}${m.initiative_score ? ` <span>Initiative score ${e(m.initiative_score)}</span>` : ""}</p>${rows.length ? "<dl>" + rows.map(([k, v]) => `<div><dt>${e(k)}</dt><dd>${v}</dd></div>`).join("") + "</dl>" : ""}</div>`; }
 };
 
 /* ---------- the switch ---------- */

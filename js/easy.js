@@ -79,12 +79,21 @@ function points(p) {
   for (const g of p) { const l = o[o.length - 1]; if (g.t === "p" && l && l.t === "p") l.b = g.b; else o.push(g.t === "p" ? { ...g, k: "" } : g); }
   return o;
 }
+/* what a Condition does, written out in italics after the effect that gives it: a small line of its own, so it doesn't read as the next sentence */
+const NOTE = /^\s*(?:Blinded|Charmed|Confused|Deafened|Doomed|Enraged|Frightened|Grappled|Invisible|Paralyzed|Petrified|Poisoned|Prone|Rattled|Restrained|Slowed|Stunned|Unconscious): /;
+function notes(box) { for (const m of box.querySelectorAll("p>em,li>em")) if (!m.className && !m.closest("table") && NOTE.test(m.textContent)) m.className = "ez-note"; }
 function leaf(e) {
+  const t = e.lastElementChild; if (!t || t.className !== "ez-note" || t.nextSibling && t.nextSibling.data.trim()) return cut(e);
+  /* set aside while the sentences before it are sorted */
+  const li = e.tagName === "LI", next = e.nextSibling, home = e.parentNode; t.remove(); cut(e); if (li || e.isConnected) { e.append(t); return; }
+  const p = document.createElement("p"); p.setAttribute("data-ez", ""); p.append(t); home.insertBefore(p, next);
+}
+function cut(e) {
   const t = e.textContent; if (t.length < 90 || e.querySelector(BLOCKY)) return; let p = plan(t); if (!p) return; if (e.tagName === "LI" && !(p = points(p))) return;
-  const cut = cutter(e), f = document.createDocumentFragment(), li = e.tagName !== "P";
+  const piece = cutter(e), f = document.createDocumentFragment(), li = e.tagName !== "P";
   for (const g of p) {
-    if (g.t === "p") { const q = li ? document.createElement("p") : e.cloneNode(false); q.append(cut(g.a, g.b)); q.setAttribute("data-ez", ""); if (g.k && g !== p[0]) bold(q); f.append(q); continue; }
-    const u = document.createElement("ul"); u.setAttribute("data-ez", ""); for (const i of g.items) { const l = document.createElement("li"); l.append(cut(...i)); bold(l); u.append(l); } f.append(u);
+    if (g.t === "p") { const q = li ? document.createElement("p") : e.cloneNode(false); q.append(piece(g.a, g.b)); q.setAttribute("data-ez", ""); if (g.k && g !== p[0]) bold(q); f.append(q); continue; }
+    const u = document.createElement("ul"); u.setAttribute("data-ez", ""); for (const i of g.items) { const l = document.createElement("li"); l.append(piece(...i)); bold(l); u.append(l); } f.append(u);
   }
   if (squash(f.textContent) !== squash(t)) return;
   if (li) e.replaceChildren(f); else e.replaceWith(f);
@@ -109,15 +118,29 @@ function alone(u) {
   const l = u.children[0]; if (u.children.length !== 1 || l.tagName !== "LI" || u.className || l.className || own(l) || u.closest("li") || l.querySelector(BLOCKY)) return;
   const p = document.createElement("p"); p.append(...l.childNodes); u.replaceWith(p);
 }
+/* names at the start of every point ("Terror. People fear death.") are bold, as they are everywhere else */
+const PLAIN = /^([A-Z][^.!?:;,()]{2,40}\.)\s+\S/, SAYS = /\b(?:is|are|has|have|can|can't|must|you|your|it|they|this|these|there|choose|roll|know|gain|takes?|makes?)\b/i;
+function names(u) {
+  const L = [...u.children]; if (L.length < 3 || u.className || !L.every(l => { const x = l.firstChild && l.firstChild.nodeName === "P" ? l.firstChild.firstChild : l.firstChild, m = x && x.nodeType === 3 && PLAIN.exec(x.data.trimStart()); return m && n(m[1]) < 7 && !SAYS.test(m[1]); })) return;
+  for (const l of L) { const x = l.firstChild.nodeName === "P" ? l.firstChild.firstChild : l.firstChild, rest = x.splitText(x.data.length - x.data.trimStart().length + PLAIN.exec(x.data.trimStart())[1].length), b = document.createElement("strong"); b.textContent = x.data.trim(); x.replaceWith(b); b.after(rest); }
+}
+/* in a list with long points, each name stands on a line of its own above its text */
+function tall(u) {
+  const L = [...u.children], long = l => { const c = l.cloneNode(true); c.querySelectorAll("ul,ol,table,.ez-note").forEach(x => x.remove()); return n(c.textContent) > 60; };
+  if (L.length < 2 || !L.some(l => label(l) && long(l))) return; for (const l of L) if (label(l)) l.setAttribute("data-tall", "");
+}
 const squash = s => s.replace(/\s+/g, "");
 const fixed = new WeakMap();
 const own = e => { for (const k in e) if (k.startsWith("__reactProps$")) return e[k]; return null; };
 window.easyRead = box => {
   const l = box.innerHTML.length; if (fixed.get(box) === l) return; const mine = own(box);
   if (!mine || mine.dangerouslySetInnerHTML) {   /* text the page builder still manages is left alone */
-    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) { nest(u); alone(u); }
+    for (const u of box.querySelectorAll("ol")) if (!u.closest("table") && !own(u)) names(u);
+    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) { names(u); nest(u); alone(u); }
+    notes(box);
     for (const e of box.querySelectorAll("p,li")) if (!e.closest("table,[data-ez],h1,h2,h3,h4") && !own(e)) leaf(e);
     if (!box.querySelector(BLOCKY)) leaf(box);
+    for (const u of box.querySelectorAll("ul")) if (!u.closest("table,[data-ez]") && !own(u)) tall(u);
   }
   fixed.set(box, box.innerHTML.length);
 };

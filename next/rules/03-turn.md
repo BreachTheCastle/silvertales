@@ -41,7 +41,7 @@ You have **3 Action Points (AP)** and **1 Reaction**. Both come back at the star
 - **A Strike with no attack roll,** such as a Basic Maneuver, takes the penalty off its save DC instead.
 - **If something counts as two Strikes** but isn't two separate attacks, all of it takes the penalty of the first. Your next Strike moves two steps along.
 - **Strikes that don't count toward your Strikes** take no penalty, and don't make the next one harder. That goes for Strikes a feature gives you, unless it says they count, and for Strikes outside your turn.
-- **Monsters** attack as their page says, with no penalty.
+- **Monsters** attack as their page says, with no penalty. One with Multiattack can make a single attack for {1} instead, once a turn.
 - You can draw or stow one weapon with each Strike.
 
 **Move** {1}
